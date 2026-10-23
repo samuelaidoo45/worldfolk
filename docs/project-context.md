@@ -4,7 +4,7 @@
 
 Read [AGENTS.md](../AGENTS.md) for working rules, [architecture](architecture.md) for code boundaries and the [roadmap](roadmap.md) for acceptance criteria.
 
-## Current local follow-up — prepared world entry (23 October 2026)
+## Prepared world entry release — 23 October 2026
 
 Enter World and Continue Story now render behind an opaque loading screen until
 map tiles, the selected nearby models, characters, textures and graphics jobs
@@ -13,7 +13,24 @@ slow loads offer Retry / Back to City. Saved-home rest survives cancellation.
 See the [entry verification record](realism/browser-main-thread-performance.md#prepared-arrival-screen--23-october-2026-local).
 122 smoke tests and production build passed. Native browser activation remains
 unreliable; neither full entry-flow visual acceptance nor smooth gameplay is
-claimed. Latest changes are local only, uncommitted and undeployed.
+claimed. Runtime commit `ea08a78` is pushed and deployed; see the release record below.
+
+**Release verified 23 October 2026 at 13:56 UTC:** runtime commit `ea08a78`
+is on GitHub `main` and deployed as Worker version
+`69f8daff-c58f-44f2-a48b-18ad563eedb9`, serving 100% of traffic on both
+Worldfolk hostnames. The release includes static landmark construction workers,
+bounded ambient visuals, indexed collision checks, minimap/facade optimizations,
+opt-in diagnostics and prepared world entry. All 122 smoke tests, 19 rendering
+asset checks, production build and redacted file-secret scan passed. All 22
+changed runtime assets match the committed SHA-256 hashes over HTTPS. The two
+benchmark HTML files retain their exact source prefix with the provider's Web
+Analytics script appended. Apex `/`, `/game/` and `www` game entry return 200.
+Full entry-flow visual acceptance, smooth gameplay and physical-phone acceptance
+remain unverified. Existing DB/R2/Durable Object bindings and migration tags are
+retained; no database migration was applied. Compatible rollback version:
+`2d9b2cb9-e773-429f-9342-cd5c7c90d94c`. Private release evidence is under
+`review-artifacts/performance/release-2026-10-23-*`. Wrangler's supported fresh
+login succeeded; Git push used the existing Git credential helper.
 
 ## Product direction established so far
 

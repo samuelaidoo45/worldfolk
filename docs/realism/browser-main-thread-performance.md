@@ -1,6 +1,6 @@
 # Browser main-thread performance — 21 October 2026
 
-Related task: **WF-001, partial**. Deployed on 21 October 2026 at 17:46 UTC as Worker version `2d9b2cb9-e773-429f-9342-cd5c7c90d94c`; source changes remain uncommitted and unpushed. This follows the [simulation CPU work](simulation-performance.md) and addresses both entry/loading stalls and repeated gameplay CPU work. Full-game GPU/frame timing and physical-phone acceptance remain open. See the [release handoff](../project-context.md) for build identity, verification and rollback.
+Related task: **WF-001, partial**. Deployed on 21 October 2026 at 17:46 UTC as Worker version `2d9b2cb9-e773-429f-9342-cd5c7c90d94c`; source changes were subsequently committed and released as `ea08a78` on 23 October 2026. This follows the [simulation CPU work](simulation-performance.md) and addresses both entry/loading stalls and repeated gameplay CPU work. Full-game GPU/frame timing and physical-phone acceptance remain open. See the [release handoff](../project-context.md) for build identity, verification and rollback.
 
 ## Changes
 
@@ -252,3 +252,20 @@ unreliable and local browser use is disabled in Work settings. A controlled
 visual capture of both entry flows and post-change smoothness acceptance remain
 unverified. This change prevents exposing incomplete arrivals; it does not claim
 to eliminate loading time, distant streaming or frame-time spikes.
+
+
+## Production release — 23 October 2026
+
+Commit `ea08a78` is pushed to `main` and deployed as Worker version
+`69f8daff-c58f-44f2-a48b-18ad563eedb9` at 13:56 UTC. All 122 smoke tests,
+19 rendering asset checks, production build and redacted file-secret scan passed.
+All 22 changed runtime files match committed source hashes on the live domain.
+The two benchmark HTML fixtures match their source with only the provider's Web
+Analytics script appended. Apex `/`, `/game/` and `www` game entry return 200.
+Existing persistence bindings/migration tags remain; no DB migration was applied.
+Compatible rollback: `2d9b2cb9-e773-429f-9342-cd5c7c90d94c`.
+
+This release does not close smoothness or physical-phone acceptance. Controlled
+visual verification of both prepared-entry flows also remains open. Private
+manifest, deploy output and HTTPS checks are in ignored
+`review-artifacts/performance/release-2026-10-23-*` files.
