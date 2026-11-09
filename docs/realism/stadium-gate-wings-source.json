@@ -1,0 +1,638 @@
+{
+  "reviewed": "2026-11-05",
+  "scope": "Osu OSU-01 / ACC-163 / ACC-287",
+  "status": "historical-layout-estimate-with-dated-frontage-detail",
+  "frames": [
+    {
+      "key": "photo1",
+      "url": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-entrance-2744633457?dd_referrer=",
+      "imageUrl": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-600w-2744633457.jpg",
+      "credit": "Delali Adogla-Bessa / Shutterstock",
+      "captureDate": "2026-02-27",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.175Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Oblique public facade: pale fascia, gray cheeks and heavy horizontal canopy.",
+      "file": ".cache/city-stadium-presidential-entrance/photo1.jpg",
+      "sha256": "374046745fc2e23506a0a8243f82048138e499f5725240d5cdac623d164ec058",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "photo2",
+      "url": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-entrance-2744633455",
+      "imageUrl": "https://www.shutterstock.com/shutterstock/photos/2744633455/display_1500/stock-photo-accra-ghana-february-the-entrance-to-the-accra-sports-stadium-2744633455.jpg",
+      "credit": "Delali Adogla-Bessa / Shutterstock",
+      "captureDate": "2026-02-27",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.244Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Front view confirms two piers, gray soffit and upper venue-name lettering. Temporary tournament graphics are excluded.",
+      "file": ".cache/city-stadium-presidential-entrance/photo2.jpg",
+      "sha256": "51dbc0b58e9a4bced7a7ca1007dee8bbd2e1050dac00b881bb4a4e1e8e556055",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "aerial",
+      "url": "https://www.google.com/maps/@5.5510424,-0.1936981,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "credit": "Google Maps",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:08:13.775Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "North-up overhead, showing the roof line crossing the mapped approach, adjoining roofs and the forecourt. Capture date and roof parallax are unknown.",
+      "file": ".cache/city-stadium-presidential-entrance/aerial.jpg",
+      "sha256": "e63cd6b19208e0e6a73098f64258c246bc0fd6d2c512c539e84fd2d76b9eea27",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "a",
+      "position": [
+        -0.1938111,
+        5.5508392
+      ],
+      "headingDegrees": 29,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565674,
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "pano": "Wquk8iWA2b4I210ACFpogQ",
+      "url": "https://www.google.com/maps/@5.5508392,-0.1938111,23a,90y,29h,90t/data=!3m7!1e1!3m5!1sWquk8iWA2b4I210ACFpogQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DWquk8iWA2b4I210ACFpogQ%26yaw%3D29!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-stadium-lower-walk/street-a.jpg",
+      "sha256": "5a80f5162bfa5bbd58792856c05cac9cbaf92879f9a336eff7fda00d4e4ff6a3",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T12:05:35.090Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. Imagery remains with Google. No source pixels ship in the game."
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1939003,
+        5.5508725
+      ],
+      "headingDegrees": 83,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565674,
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "pano": "SzT4Z-JuLsjfoTaolCpcxw",
+      "url": "https://www.google.com/maps/@5.5508725,-0.1939003,23a,90y,83h,90t/data=!3m7!1e1!3m5!1sSzT4Z-JuLsjfoTaolCpcxw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DSzT4Z-JuLsjfoTaolCpcxw%26yaw%3D83!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-stadium-lower-walk/street-b.jpg",
+      "sha256": "80f71794f71ea1f6d637cf27967d508ab4115ba00dadafaff304f657a7b0d38b",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T12:03:10.869Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. Imagery remains with Google. No source pixels ship in the game."
+    },
+    {
+      "id": "c",
+      "position": [
+        -0.1936017,
+        5.5507643
+      ],
+      "headingDegrees": 307,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565674,
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "pano": "ZG_UtSj5aCMwdpJeRFxRcA",
+      "url": "https://www.google.com/maps/@5.5507643,-0.1936017,23a,90y,307h,90t/data=!3m7!1e1!3m5!1sZG_UtSj5aCMwdpJeRFxRcA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DZG_UtSj5aCMwdpJeRFxRcA%26yaw%3D307!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-stadium-lower-walk/street-c.jpg",
+      "sha256": "28b307ddfe8cf5cb40bfddcb8b39dec26e8a6597da8383d1f03ef67f148019ba",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T12:04:25.428Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. Imagery remains with Google. No source pixels ship in the game."
+    }
+  ],
+  "roadIds": [
+    11155713,
+    169135212
+  ],
+  "gateNativeId": 1803019793,
+  "adjacentSourceIds": [
+    1810179374,
+    1759525656
+  ],
+  "nativeOwnershipChanged": false,
+  "currentExteriorAccepted": false,
+  "registeredRoofPixels": {
+    "north": [
+      [
+        815,
+        322
+      ],
+      [
+        872,
+        310
+      ],
+      [
+        894,
+        390
+      ],
+      [
+        829,
+        406
+      ]
+    ],
+    "south": [
+      [
+        866,
+        539
+      ],
+      [
+        929,
+        521
+      ],
+      [
+        1005,
+        729
+      ],
+      [
+        930,
+        747
+      ]
+    ]
+  },
+  "registration": [
+    {
+      "pixel": [
+        1220,
+        600
+      ],
+      "longitudeLatitude": [
+        -0.193459,
+        5.550943
+      ]
+    },
+    {
+      "pixel": [
+        600,
+        520
+      ],
+      "longitudeLatitude": [
+        -0.193875,
+        5.550996
+      ]
+    },
+    {
+      "pixel": [
+        990,
+        300
+      ],
+      "longitudeLatitude": [
+        -0.193614,
+        5.551143
+      ]
+    }
+  ],
+  "southReturnReview": {
+    "pickedCornerPairs": [
+      {
+        "pixels": [
+          1401,
+          null,
+          1182
+        ],
+        "position": [
+          -0.19369270805384406,
+          5.550904889243032
+        ],
+        "residuals": [
+          0,
+          1.7763568394002505e-15
+        ],
+        "maxResidualMetres": 1.7763568394002505e-15,
+        "independentThirdRay": false,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false
+      },
+      {
+        "pixels": [
+          1401,
+          913,
+          null
+        ],
+        "position": [
+          -0.19373117700549608,
+          5.550883544916865
+        ],
+        "residuals": [
+          8.881784197001252e-16,
+          8.881784197001252e-16
+        ],
+        "maxResidualMetres": 8.881784197001252e-16,
+        "independentThirdRay": false,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false
+      },
+      {
+        "pixels": [
+          null,
+          913,
+          1182
+        ],
+        "position": [
+          -0.193681011915811,
+          5.550886821048811
+        ],
+        "residuals": [
+          8.881784197001252e-16,
+          3.552713678800501e-15
+        ],
+        "maxResidualMetres": 3.552713678800501e-15,
+        "independentThirdRay": false,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false
+      }
+    ],
+    "threeOriginFitRejected": true,
+    "reason": "The apparent southern wall end or exact corner identity varies across views. The fitted points are retained as research. Layout uses conservative separate sections within the registered roof bands, with an inset at the south end to clear the retained walk."
+  },
+  "wings": [
+    {
+      "id": "stadium-presidential-north-wing",
+      "body": [
+        -10.48,
+        -4.3,
+        -1.62,
+        2.21
+      ],
+      "roofDepth": [
+        -1.88,
+        2.78
+      ],
+      "roof": [
+        [
+          -10.64,
+          3.11
+        ],
+        [
+          -4.27,
+          3.11
+        ]
+      ],
+      "thickness": 0.24,
+      "front": [
+        {
+          "kind": "vent",
+          "span": [
+            -10.13,
+            -8.97,
+            1.61,
+            2.48
+          ]
+        },
+        {
+          "kind": "dark",
+          "span": [
+            -8.56,
+            -5.41,
+            2.35,
+            2.89
+          ]
+        },
+        {
+          "kind": "glass",
+          "span": [
+            -7.5,
+            -6.04,
+            0.86,
+            1.43
+          ]
+        }
+      ],
+      "end": []
+    },
+    {
+      "id": "stadium-presidential-south-wing",
+      "body": [
+        4.29,
+        18.35,
+        -3.38,
+        2.63
+      ],
+      "roofDepth": [
+        -3.58,
+        3.12
+      ],
+      "roof": [
+        [
+          4.27,
+          3.12
+        ],
+        [
+          15.36,
+          3.12
+        ],
+        [
+          17.24,
+          3.22
+        ],
+        [
+          18.77,
+          3.71
+        ]
+      ],
+      "thickness": 0.23,
+      "front": [
+        {
+          "kind": "dark",
+          "span": [
+            5.05,
+            6.38,
+            0.65,
+            2.27
+          ]
+        },
+        {
+          "kind": "dark",
+          "span": [
+            6.67,
+            8.74,
+            2.37,
+            2.96
+          ]
+        },
+        {
+          "kind": "glass",
+          "span": [
+            9.65,
+            11.39,
+            1.13,
+            2.01
+          ]
+        },
+        {
+          "kind": "dark",
+          "span": [
+            14.95,
+            16.86,
+            2.49,
+            2.98
+          ]
+        }
+      ],
+      "end": [
+        {
+          "kind": "dark",
+          "span": [
+            -2.67,
+            -1.24,
+            2.54,
+            2.94
+          ]
+        },
+        {
+          "kind": "dark",
+          "span": [
+            -0.45,
+            1.33,
+            2.54,
+            2.94
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "The February 2026 street-facing entrance photos support a pale slab, grey wall panels, dark high transoms and a small north-side window. The photographs crop the hidden sides and the roof lengths.",
+    "The August 2024 east view establishes the historical upturned south eave and two dark end vents. The game uses a folded estimate, with a neutral unphotographed rear.",
+    "Aerial capture date and camera datum are unknown. Footprints are estimated supplemental sections and do not reassign either native building. No signs, event wraps, tenants, interior, doors or access were inferred.",
+    "The existing entrance canopy, driveway, tree island, lower walk and memorial viewing point are preserved. Only fence sections that the new wall replaces are clipped."
+  ],
+  "nativeAudit": {
+    "shards": {
+      "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+      "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+      "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+      "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+      "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+      "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+      "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+      "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+      "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+      "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+      "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+      "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+      "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+      "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+      "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+    },
+    "buildingCandidates": 4,
+    "roadSegments": 6,
+    "checks": [
+      {
+        "id": "stadium-presidential-north-wing",
+        "clearanceMetres": {
+          "11155713": 23.148,
+          "169135203": 31.923,
+          "169135212": 1.767,
+          "352410323": 30.129
+        },
+        "addedNativeOwnership": false,
+        "bodyOverlap": false
+      },
+      {
+        "id": "stadium-presidential-south-wing",
+        "clearanceMetres": {
+          "11155713": 4.056,
+          "169135203": 40.285,
+          "169135212": 1.516,
+          "352410323": 11.078
+        },
+        "addedNativeOwnership": false,
+        "bodyOverlap": false
+      }
+    ],
+    "fenceCuts": [
+      {
+        "a": [
+          -0.19362169429359746,
+          5.550876514578244
+        ],
+        "b": [
+          -0.1936499163032973,
+          5.550885888865711
+        ],
+        "parts": [
+          {
+            "a": [
+              -0.19362169429359746,
+              5.550876514578244
+            ],
+            "b": [
+              -0.1936470322931124,
+              5.550884930906274
+            ]
+          }
+        ]
+      },
+      {
+        "a": [
+          -0.1936499163032973,
+          5.550885888865711
+        ],
+        "b": [
+          -0.19365591762403728,
+          5.550912534374772
+        ],
+        "parts": []
+      },
+      {
+        "a": [
+          -0.19365591762403728,
+          5.550912534374772
+        ],
+        "b": [
+          -0.19366191894477724,
+          5.550939179883834
+        ],
+        "parts": []
+      },
+      {
+        "a": [
+          -0.19370188372779593,
+          5.551105617027692
+        ],
+        "b": [
+          -0.19370986347782534,
+          5.5511355445814985
+        ],
+        "parts": []
+      },
+      {
+        "a": [
+          -0.19370986347782534,
+          5.5511355445814985
+        ],
+        "b": [
+          -0.19371784322785474,
+          5.551165472135305
+        ],
+        "parts": [
+          {
+            "a": [
+              -0.1937100504171188,
+              5.551136245685636
+            ],
+            "b": [
+              -0.19371784322785474,
+              5.551165472135305
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

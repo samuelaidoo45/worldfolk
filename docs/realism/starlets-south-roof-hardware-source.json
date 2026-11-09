@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceId": 314034328,
+  "osmType": "way",
+  "osmId": 157017164,
+  "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fnvq55i0NZxi8xDHDR2KcA&heading=155&pitch=0",
+  "cameraPosition": [
+    -0.1983185,
+    5.5511651
+  ],
+  "heading": 155,
+  "captureMonth": "2024-08",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "credit": "Google Street View; wide and zoomed view re-inspected2November2026",
+  "rights": "Research only; no source pixels redistributed or used as textures.",
+  "constructed": "Two selected small dark oval roof dishes and mounts. Original bounded geometry; dimensions, tilt, exact mounting and concealed wiring are estimates.",
+  "roofHardware": {
+    "sourceId": 314034328,
+    "referenceId": "starlets-south-stepped-2024",
+    "poleRadius": 0.035,
+    "poleHeight": 0.38,
+    "centreAboveRoof": 0.5,
+    "bowlDepth": 0.05,
+    "axisOut": 0.35,
+    "axisTangent": 0.75,
+    "axisUp": 0.5612486080160912,
+    "placementEstimated": true,
+    "dimensionsEstimated": true,
+    "currentAppearanceAccepted": false,
+    "items": [
+      {
+        "id": "selected-west-dish",
+        "u": 0.78,
+        "inset": 1.3,
+        "radius": 0.28
+      },
+      {
+        "id": "selected-east-dish",
+        "u": 0.49,
+        "inset": 1.3,
+        "radius": 0.42
+      }
+    ]
+  },
+  "operatorOrActiveServiceVerified": false,
+  "wall": {
+    "candidateFile": "docs/realism/starlets-south-boundary.seed.json",
+    "constructed": false,
+    "conflictingRoad": 1096884134,
+    "roadWidthSurveyed": false,
+    "translatedOrClipped": false,
+    "note": "Whole selected wall candidate is held against the mapped southern carriageway/default-width margin; independent wall/road-edge registration needed. No road edit, gate/admission or ground fill."
+  },
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "rawReferenceSha256": "a3f6b06a8e2035e6501bf5fee7997ae6cc9b47fe4bbcc77583d0267369c52fb5",
+  "sourceFacingOrder": "Smaller eastern dish appears left of the larger dish from the northern photo. Oblique axis remains a visual estimate, not operator/orbital/service evidence."
+}

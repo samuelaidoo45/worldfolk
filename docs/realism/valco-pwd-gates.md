@@ -1,0 +1,11 @@
+# Public Works Department gates on Valco Drive
+
+6 November 2026. Osu OSU-01, ACC-287.
+
+January 2016 Street View shows two separate vehicle openings at the PWD head office, with the IN gate south of the OUT gate. Three camera positions and four added headings supplement the earlier north-origin view. Separate estimates place the piers 6.96 m apart at the IN gate and 7.00 m apart at the OUT gate. The inner piers are about 11.07 m apart. The largest ray-fit residual is 0.26 m. It describes agreement between selected rays. The OUT southern pier relies on two rays, and absolute survey accuracy is unknown. The earlier comparison paired different openings and used three incorrect viewport heights. Capture, publication, upload, review and rights records are kept separately. [Sources and rights](valco-pwd-gate-source.json) · [Geometry review](valco-pwd-gate-review.json)
+
+The game shows two open sets of leaves, black pier bands with original lettering at close range, a low perforated boundary, a clipped grass strip and the existing head office board at the estimated position. The visual and collision geometry share the same pier and leaf locations, with both open passages tested. The existing public activity position is retained. No interior admission or present-day public access is inferred. The booth, small pedestrian gate, main entrance tree and opposite yellow frontage still need footprint and access verification. January 2016 establishes historical appearance only.
+
+Correcting the viewport heights also changed the western drain estimate to 7 covers over 5.19 m, with up to 1.27 m of adjustment for road clearance. The existing public route remains 45.8 m long. [Walking route review](valco-pwd-link-review.json)
+
+Chrome rendered the street, packed and overhead views. 610 connected, 837 smoke and 5 signed-in disposable D1 tests passed. The signed-in route test walked from the public pavement to the viewing spot, started the activity, signed out and in, stopped the activity and returned without losing belongings. All 144 public arrival results match the prior build. Connected models use 499,035 / 500,000 near vertices and 6,496,953 / 6,500,000 gzip bytes. Full signed-in browser gameplay and physical-device checks remain open.

@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "id": "starlets-drain-and-fence-review",
+  "reviewed": "2026-11-04T21:02:05.780Z",
+  "referenceId": "starlets-west-office-2024",
+  "ownerId": "independence-west-south",
+  "sourceIds": [
+    23967999,
+    1762890724,
+    1762890726,
+    1762890730
+  ],
+  "sources": [
+    {
+      "id": "b",
+      "url": "https://www.google.com/maps/@5.551131,-0.1972174,26a,90y,213h,90t/data=!3m7!1e1!3m5!1sNmjowFWSSjV6WbYAAD7PWw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DNmjowFWSSjV6WbYAAD7PWw%26yaw%3D213!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research only. No redistribution or runtime texture rights granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T17:31:23.626Z",
+      "offeredCaptureMonths": null,
+      "file": ".cache/city-starlets-arched-rail/source-b.jpg",
+      "sha256": "9766f495195687b9ac8ac2524b416202240cf4673a05ca35d5641ff2607d356a",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "pixelControlsUsed": true,
+      "qualitativeOnly": false
+    },
+    {
+      "id": "b-detail",
+      "url": "https://www.google.com/maps/@5.551131,-0.1972174,26a,30.6y,217h,80t/data=!3m7!1e1!3m5!1sNmjowFWSSjV6WbYAAD7PWw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D10%26panoid%3DNmjowFWSSjV6WbYAAD7PWw%26yaw%3D217!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research only. No redistribution or runtime texture rights granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T17:36:17.898Z",
+      "offeredCaptureMonths": null,
+      "file": ".cache/city-starlets-arched-rail/source-b-detail.jpg",
+      "sha256": "00377cb202bfdd13e416f7916b25e251491190c5038dc7fc48ff8953064a8080",
+      "format": "jpeg",
+      "width": 1728,
+      "height": 902,
+      "frameMatches": false,
+      "error": "Ground correspondence: capture/viewport mismatch; do not rescale observations",
+      "pixelControlsAllowed": false,
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "pixelControlsUsed": false,
+      "qualitativeOnly": true
+    },
+    {
+      "id": "d",
+      "url": "https://www.google.com/maps/@5.5511348,-0.1971253,26a,90y,235h,90t/data=!3m7!1e1!3m5!1sL61NOoPJViXXGyZXaeMRzA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DL61NOoPJViXXGyZXaeMRzA%26yaw%3D235!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research only. No redistribution or runtime texture rights granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T17:39:09.980Z",
+      "offeredCaptureMonths": null,
+      "file": ".cache/city-starlets-arched-rail/source-d.jpg",
+      "sha256": "e8d3ea91493907be59ebef44895aafdfade15b398e72062c5451a6561fb59bcc",
+      "format": "jpeg",
+      "width": 1728,
+      "height": 902,
+      "frameMatches": false,
+      "error": "Ground correspondence: capture/viewport mismatch; do not rescale observations",
+      "pixelControlsAllowed": false,
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "pixelControlsUsed": false,
+      "qualitativeOnly": false
+    },
+    {
+      "id": "c",
+      "url": "https://www.google.com/maps/@5.551119,-0.1973145,26a,90y,110h,90t/data=!3m7!1e1!3m5!1sRsZmCHs5D56Kva5iYfcL_Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DRsZmCHs5D56Kva5iYfcL_Q%26yaw%3D110!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research only. No redistribution or runtime texture rights granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T20:48:57.492Z",
+      "offeredCaptureMonths": [
+        "2024-08",
+        "2016-02"
+      ],
+      "file": ".cache/city-starlets-arched-rail/source-c.jpg",
+      "sha256": "27b3ee92f8f0156edf58c4c335db60502d61b47358d2509d884e6f44317115b8",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "pixelControlsUsed": true,
+      "qualitativeOnly": false
+    },
+    {
+      "id": "c-history",
+      "url": "https://www.google.com/maps/@5.551119,-0.1973145,26a,90y,110h,90t/data=!3m8!1e1!3m6!1sRsZmCHs5D56Kva5iYfcL_Q!2e0!5s20240801T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DRsZmCHs5D56Kva5iYfcL_Q%26yaw%3D110!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research only. No redistribution or runtime texture rights granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T20:51:41.998Z",
+      "offeredCaptureMonths": [
+        "2024-08",
+        "2016-02"
+      ],
+      "file": ".cache/city-starlets-arched-rail/source-c-history.jpg",
+      "sha256": "fd1c9f6d49020f2610c7701646d9a061140feb14f64a4e8f4778ef36b7e138b0",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 958,
+        "width": 1728
+      },
+      "pixelControlsUsed": false,
+      "qualitativeOnly": true
+    }
+  ],
+  "observations": [
+    "August2024 B/C reverse-angle views identify the same selected white/blue frontage and shallow arched upper rails between pale posts, rather than the existing continuous straight upper bar.",
+    "The rectangular road-edge opening has a concrete rim and a central divider with dark recesses. The detail does not show a complete intact multi-bar grate; the existing covered-drain helper must not be used as its replica.",
+    "D shows several different openings. Their identity cannot be inferred from their similar dark rectangular appearance.",
+    "The apron is plain concrete with slab joints outside the narrow raised walk. Complete extents, levels and the connection to native asphalt are unresolved; it is not uniform lawn.",
+    "No current-date imagery, full compound returns, measured dimensions, roof completion or private admission are established."
+  ],
+  "archConstruction": {
+    "scope": "Only replace the existing selected panels’ straight upper rail with a shallow arch; retain every panel/post/picket/plinth and collider envelope.",
+    "panels": 11,
+    "topCenterMetres": 1.7,
+    "riseMetresEstimated": 0.28,
+    "thicknessMetresEstimated": 0.055,
+    "depthMetresEstimated": 0.06,
+    "segmentsNear": 8,
+    "segmentsMedium": 4,
+    "dimensionsEstimated": true,
+    "completeBoundaryAccepted": false
+  },
+  "drainRegistration": {
+    "cameras": [
+      {
+        "viewport": [
+          1728,
+          958
+        ],
+        "pitchDegrees": 0,
+        "verticalFovDegreesEstimated": 90,
+        "id": "B",
+        "position": [
+          -0.1972174,
+          5.551131
+        ],
+        "headingDegrees": 213,
+        "pano": "NmjowFWSSjV6WbYAAD7PWw"
+      },
+      {
+        "viewport": [
+          1728,
+          958
+        ],
+        "pitchDegrees": 0,
+        "verticalFovDegreesEstimated": 90,
+        "id": "D",
+        "position": [
+          -0.1971253,
+          5.5511348
+        ],
+        "headingDegrees": 235,
+        "pano": "L61NOoPJViXXGyZXaeMRzA"
+      },
+      {
+        "viewport": [
+          1728,
+          958
+        ],
+        "pitchDegrees": 0,
+        "verticalFovDegreesEstimated": 90,
+        "id": "C",
+        "position": [
+          -0.1973145,
+          5.551119
+        ],
+        "headingDegrees": 110,
+        "pano": "RsZmCHs5D56Kva5iYfcL_Q"
+      }
+    ],
+    "pixels": [
+      [
+        930,
+        634
+      ],
+      null,
+      [
+        1035,
+        643
+      ]
+    ],
+    "selectionStatus": "tentative visual centres; correspondence and optics not accepted",
+    "optics": "90y treated as an estimated vertical FOV for conditional consistency only; no optical or camera-level calibration.",
+    "maximumHorizontalResidualMetres": 0.2,
+    "maximumRelativeHeightSpreadMetres": 0.25,
+    "pairBC": {
+      "position": [
+        -0.1972640009652833,
+        5.5510773511061
+      ],
+      "horizontalResidualsMetres": [
+        0,
+        8.881784197001252e-16
+      ],
+      "maxHorizontalResidualMetres": 8.881784197001252e-16,
+      "independentThirdRay": false,
+      "perCamera": [
+        {
+          "cameraId": "B",
+          "forwardMetres": 7.820833843953519,
+          "relativeHeightMetres": -2.5307499912584452
+        },
+        {
+          "cameraId": "C",
+          "forwardMetres": 6.843484548140987,
+          "relativeHeightMetres": -2.3430719538520286
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.18767803740641664,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    },
+    "threeView": {
+      "status": "not-run-invalid-third-capture-frame",
+      "error": "D image is 1728×902 while its recorded before/after viewport is 1728×958: excluded before any three-view fit. The earlier provisional B/D and B/D/C calculations are invalid and confer no placement acceptance.",
+      "runtimeActivationAllowed": false
+    },
+    "nativeRoadCheck": {
+      "roadId": 514454853,
+      "distanceToNativeCenterlineMetres": 2.4940731939363894,
+      "estimatedHalfWidthMetres": 4.5,
+      "candidateInsideNativeRoad": true
+    },
+    "decision": "Do not activate a pit, surveyed kerb or full concrete apron from these tentative controls. Resolve correspondence, image optics/levels and source/native carriageway disagreement; retain the rejected match and unmodified 0.2m/0.25m gates."
+  },
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "wholeAreaAccepted": false,
+  "newGroundGeometry": false,
+  "newPrivateAdmission": false
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-tree-kerb-cover-study",
+  "reviewed": "2026-11-03",
+  "area": "Osu / OSU-01",
+  "parentSource": "docs/realism/liberia-verge-tree-source.json",
+  "parentSourceSha256": "ab242d6b783be6c279eee20b5cf0957920c764634a8d28a8aa34d7e7cf8bc9db",
+  "referenceIds": [
+    "liberia-pruned-tree-four-camera-2024"
+  ],
+  "object": "Rectangular pavement/kerb-side recess or cover beside the pruned tree; inlet function is provisional.",
+  "selectedPixels": [
+    [
+      424,
+      554
+    ],
+    null,
+    null,
+    [
+      370,
+      649
+    ]
+  ],
+  "sourcePixelSelectionUncertaintyEstimated": 3,
+  "meaning": "Provisional centre of the visible rectangular cover/recess, not any of its four corners or a physical road edge.",
+  "selectionReview": "A and D show the rectangle near the same tree. B/C remain unselected until an independent counterpart can be identified; predicted ray locations are not observations.",
+  "rejectedCorrespondences": [
+    {
+      "id": "wrong-third-curb-feature",
+      "pixels": [
+        [
+          424,
+          554
+        ],
+        null,
+        [
+          596,
+          529
+        ],
+        [
+          370,
+          649
+        ]
+      ],
+      "reason": "The initial C selection does not provide a consistent counterpart; its identity remains unconfirmed. Preserve the discrepancy instead of forcing or averaging an activation polygon."
+    }
+  ],
+  "captureMonth": "2024-09",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "reviewDate": "2026-11-03",
+  "rights": "Google Street View research only; parent register retains exact panorama URLs and image hashes. No research pixels redistributed or used in runtime textures.",
+  "maximumResidualMetres": 0.2,
+  "maximumHeightSpreadMetres": 0.25,
+  "nativeCoverId": null,
+  "nativeDrainId": null,
+  "sourceIds": [],
+  "nativeRoadContextIds": [
+    514875713
+  ],
+  "dimensionsMeasured": false,
+  "physicalLevelMeasured": false,
+  "drainNetworkConnectionKnown": false,
+  "constructed": false,
+  "runtimeActivationAllowed": false,
+  "currentAppearanceAccepted": false,
+  "wholeVergeAccepted": false
+}

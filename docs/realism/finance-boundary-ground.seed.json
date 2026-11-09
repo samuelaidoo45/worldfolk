@@ -1,0 +1,298 @@
+{
+  "id": "finance-boundary-ground",
+  "zone": "finance",
+  "sourceId": 1215731864,
+  "ownerSourceId": 16546541,
+  "roadIds": [
+    11691142
+  ],
+  "referenceId": "finance-compound-ground-2016",
+  "maxVertices": 650,
+  "weathering": true,
+  "pieces": [
+    {
+      "id": "shade-cover-east",
+      "role": "loose-cover",
+      "kind": "paving",
+      "height": 0.14,
+      "colour": "#aaa79b",
+      "whole": true,
+      "localRing": [
+        [
+          26.35,
+          1.32
+        ],
+        [
+          27.4,
+          1.32
+        ],
+        [
+          27.4,
+          2.28
+        ],
+        [
+          26.35,
+          2.28
+        ],
+        [
+          26.35,
+          1.32
+        ]
+      ]
+    },
+    {
+      "id": "shade-cover-west",
+      "role": "loose-cover",
+      "kind": "paving",
+      "height": 0.14,
+      "colour": "#a4a195",
+      "whole": true,
+      "localRing": [
+        [
+          27.52,
+          1.32
+        ],
+        [
+          28.55,
+          1.32
+        ],
+        [
+          28.55,
+          2.12
+        ],
+        [
+          28.42,
+          2.28
+        ],
+        [
+          27.52,
+          2.28
+        ],
+        [
+          27.52,
+          1.32
+        ]
+      ]
+    },
+    {
+      "id": "loose-fragment-east",
+      "role": "loose-cover",
+      "kind": "paving",
+      "height": 0.17,
+      "colour": "#aaa79b",
+      "whole": true,
+      "localRing": [
+        [
+          18.55,
+          0.62
+        ],
+        [
+          19.05,
+          0.69
+        ],
+        [
+          18.97,
+          1.07
+        ],
+        [
+          18.45,
+          1.0
+        ],
+        [
+          18.55,
+          0.62
+        ]
+      ]
+    },
+    {
+      "id": "whole-cover-west",
+      "role": "loose-cover",
+      "kind": "paving",
+      "height": 0.14,
+      "colour": "#aaa79b",
+      "whole": true,
+      "localRing": [
+        [
+          23.0,
+          1.47
+        ],
+        [
+          24.1,
+          1.47
+        ],
+        [
+          24.1,
+          2.13
+        ],
+        [
+          23.0,
+          2.13
+        ],
+        [
+          23.0,
+          1.47
+        ]
+      ]
+    },
+    {
+      "id": "inner-lip",
+      "role": "drain-lip",
+      "kind": "paving",
+      "height": 0.14,
+      "colour": "#a49d8e",
+      "localRing": [
+        [
+          7,
+          1.35
+        ],
+        [
+          29,
+          1.35
+        ],
+        [
+          29,
+          1.49
+        ],
+        [
+          7,
+          1.49
+        ],
+        [
+          7,
+          1.35
+        ]
+      ]
+    },
+    {
+      "id": "outer-lip",
+      "role": "drain-lip",
+      "kind": "paving",
+      "height": 0.14,
+      "colour": "#a49d8e",
+      "localRing": [
+        [
+          7,
+          2.11
+        ],
+        [
+          29,
+          2.11
+        ],
+        [
+          29,
+          2.25
+        ],
+        [
+          7,
+          2.25
+        ],
+        [
+          7,
+          2.11
+        ]
+      ]
+    },
+    {
+      "id": "exposed-channel",
+      "role": "channel-floor",
+      "kind": "earth",
+      "height": 0.022,
+      "colour": "#786d58",
+      "localRing": [
+        [
+          7,
+          1.49
+        ],
+        [
+          29,
+          1.49
+        ],
+        [
+          29,
+          2.11
+        ],
+        [
+          7,
+          2.11
+        ],
+        [
+          7,
+          1.49
+        ]
+      ]
+    },
+    {
+      "id": "bare-strip",
+      "role": "bare-apron",
+      "kind": "earth",
+      "height": 0.018,
+      "colour": "#a4987e",
+      "localRing": [
+        [
+          7,
+          0.28
+        ],
+        [
+          29,
+          0.28
+        ],
+        [
+          29,
+          1.35
+        ],
+        [
+          7,
+          1.35
+        ],
+        [
+          7,
+          0.28
+        ]
+      ]
+    }
+  ],
+  "sourceLimits": [
+    "Selected January2016 visible ground only; not current condition or complete drain network.",
+    "Local distances, heights and fragment orientation are estimates from street images, anchored to the retained wall/native guardhouse.",
+    "Do not duplicate leaning upright slabs, root locations, buried invert, underground flow, opposite-side paving or hidden downstream connections.",
+    "Whole loose fragments/cover remain held if a retained native road/building/solid conflicts; existing active map and terrain datum unchanged.",
+    "29October2026 re-inspection of saved Jan2016 O6qAs-QTug0IZSai9O7lhg western rotation shows adjacent covers west of the shade tree. Two selected covers at localu26.35..28.55are estimates; spacing/chipped corner/top and present condition unmeasured. They are held whole on collision and do not certify every cover or a continuous footway.",
+    "Selected covers overhang the estimated lip edges by3cm, rather than sharing an artificial exactly coincident lip outline. Span/local placement remain unmeasured source estimates; lower surfaces are cut once from their actual full footprints."
+  ],
+  "supersededPieces": [
+    {
+      "piece": {
+        "id": "loose-fragment-west",
+        "role": "loose-cover",
+        "kind": "paving",
+        "height": 0.19,
+        "colour": "#aaa79b",
+        "whole": true,
+        "localRing": [
+          [
+            20.4,
+            0.65
+          ],
+          [
+            21.1,
+            0.75
+          ],
+          [
+            20.9,
+            1.2
+          ],
+          [
+            20.3,
+            1.08
+          ],
+          [
+            20.4,
+            0.65
+          ]
+        ]
+      },
+      "replacedBy": "finance-cover-relief-tilted-broken-cover",
+      "reason": "Close historical Street View resolves an inclined broad cover, not the old constant-height block estimate."
+    }
+  ]
+}

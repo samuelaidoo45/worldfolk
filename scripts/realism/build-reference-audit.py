@@ -6,7 +6,7 @@ mark models complete, or turn a website check date into a photo capture date.
 import csv
 import json
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
@@ -15,6 +15,8 @@ DOC = ROOT / 'docs/realism'
 registry = json.loads((DOC / 'reference-images.json').read_text())
 review_date = date.fromisoformat(registry['as_of'])
 threshold = date.fromisoformat(registry['recent_capture_threshold'])
+source_policy = json.loads((DOC / 'city-source-policy.json').read_text())
+assert threshold == review_date - timedelta(days=source_policy['images']['preferCaptureWithinDays']), 'Reference cutoff must follow the recorded current-source age policy'
 refs = registry['references']
 ids = {r['id'] for r in refs}
 assert len(ids) == len(refs), 'Duplicate reference ID'
@@ -32,7 +34,8 @@ for r in refs:
     if r.get('captured_month'):
         assert len(r['captured_month']) == 7, r['id']
         assert date.fromisoformat(r['captured_month'] + '-01') <= review_date, r['id']
-        assert not r.get('captured_on'), 'Do not invent a capture day from month-only evidence'
+        if r.get('captured_on'):
+            assert r['captured_on'].startswith(r['captured_month'] + '-'), 'Exact capture date conflicts with its recorded month'
     if r['kind'] == 'recent_photo':
         # Preserve month-only capture evidence without inventing a day. The
         # first day provides a conservative comparison against the threshold.
@@ -83,7 +86,7 @@ with (DOC / 'reference-coverage.csv').open('w', newline='') as f:
 
 lines = ['# Current image reference register', '', f"Reviewed {registry['as_of']}. This is the active source register for every reconstruction brief.", '',
          'Photo capture, source publication, upload and review dates are different. A 2026 website footer, filename or recent repost does not prove a 2026 photograph. Unknown dates stay unknown. Current-source links identify maintained galleries; they do not certify current physical condition.', '',
-         'Dated 2025–2026 photographs replace older primary images where verified. Historical photographs and concepts are archived below and must not establish current paint, tenants, furniture, kiosks, road works or access. Models still need to be compared with the new photographs; changing this register does not change geometry or mark locations complete.', '',
+         f'Dated captures on or after {threshold.isoformat()} qualify for the current {source_policy["images"]["preferCaptureWithinDays"]}-day research window when their metadata is verified. Historical photographs and concepts remain below and must not establish current paint, tenants, furniture, kiosks, road works or access. Changing the register does not change geometry or mark locations complete.', '',
          f'[Structured source records](reference-images.json) · [All {len(items)} inventory items and capture gaps](reference-coverage.csv) · [Archived implementation references](historical-references.md)', '',
          '## Capture checklist', '',
          'For each named place record its exact map/entrance identity, capture date, creator and source URL. Collect front, sides/rear, roof/massing, ground/kerbs and entry views. Interiors require photographs of the actual room type and furnishings. Capture street-level views for paving, bare earth, grass, markings, drainage and signs. Use dated local vehicle photos for generation, livery, wear and passenger layout; manufacturer images only establish the selected product.', '',
@@ -96,11 +99,11 @@ for kind,title in sections:
         date_text = ('Captured '+r['captured_on']) if r.get('captured_on') else ('Captured '+r['captured_month']+' (month only)') if r.get('captured_month') else ('Published '+r['published_on']+'; capture unknown') if r.get('published_on') else 'Capture date unknown'
         lines += [f"### {r['id']}", '', f"**{r['title']}** — {date_text}. Applies to: {', '.join(r['subjects'])}.", '',
                   f"[Source]({r['source_url']})"+(f" · [Image]({r['image_url']})" if r.get('image_url') else ''), '',
-                  r['notes'], '', *(([f"Uploaded {r['uploaded_on']}. {r.get('date_evidence', '')}", '']) if r.get('uploaded_on') else []), f"Review: {r['review']}. Credit: {r['credit'] or 'See source'}. Rights: {r['license']}.", '']
+                  r.get('notes', ''), '', *(([f"Uploaded {r['uploaded_on']}. {r.get('date_evidence', '')}", '']) if r.get('uploaded_on') else []), f"Review: {r['review']}. Credit: {r['credit'] or 'See source'}. Rights: {r['license']}.", '']
 counts = Counter(q['reference_status'] for q in queue)
 lines += ['## Remaining coverage', '', '| Reference state | Inventory items |', '|---|---:|']
 lines += [f'| {state} | {count} |' for state,count in counts.items()]
 lines += ['', 'These counts describe evidence availability, not building implementation or acceptance. All unmatched inventory locations remain visible in the CSV instead of receiving a generic photo.', '']
-(DOC / 'current-reference-images.md').write_text('\n'.join(lines))
+(DOC / 'current-reference-images.md').write_text('\n'.join(line.rstrip() for line in lines))
 (DOC / 'reference-summary.json').write_text(json.dumps(dict(as_of=registry['as_of'],source_records=len(refs),source_kinds=dict(Counter(r['kind'] for r in refs)),inventory_items=len(queue),reference_status=dict(counts)),indent=2)+'\n')
 print(json.dumps(dict(source_records=len(refs),inventory_items=len(queue),reference_status=dict(counts)),indent=2))

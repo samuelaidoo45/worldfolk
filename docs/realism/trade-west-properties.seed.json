@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceFile": "public/maps/accra-v1/source-building-1.geojson.gz",
+  "sourceSha256": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+  "sites": [
+    {
+      "id": "osu-trade-west-east-annex",
+      "name": "Liberia Road west \u00b7 east annex",
+      "sourceId": 1275502146,
+      "osmType": "way",
+      "osmId": 637751073,
+      "position": [
+        -0.19859475,
+        5.5502968500000005
+      ],
+      "eaves": 4.5,
+      "height": 4.75,
+      "parapetWidth": 0.18,
+      "wallColor": "#d7d3bc",
+      "roofColor": "#b7ad91",
+      "geometrySha256": "3c36bd4788b35f1e56f8feb0b3758f4edd3e065fd7b0d2ca5f1fbc6b8134f950",
+      "dimensionsEstimated": true,
+      "heightEstimated": true,
+      "roofAssemblyEstimated": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false,
+      "referenceIds": [
+        "trade-west-flat-roofs-2025"
+      ]
+    },
+    {
+      "id": "osu-trade-west-west-link",
+      "name": "Liberia Road west \u00b7 west link",
+      "sourceId": 1275502148,
+      "osmType": "way",
+      "osmId": 637751074,
+      "position": [
+        -0.198702775,
+        5.550244775
+      ],
+      "eaves": 4.5,
+      "height": 4.75,
+      "parapetWidth": 0.18,
+      "wallColor": "#d7d3bc",
+      "roofColor": "#b7ad91",
+      "geometrySha256": "eb22d22f72985757ed097f4b4d236f802b6fa7e177d5e5779dcd83cbdfacea99",
+      "dimensionsEstimated": true,
+      "heightEstimated": true,
+      "roofAssemblyEstimated": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false,
+      "referenceIds": [
+        "trade-west-flat-roofs-2025"
+      ]
+    },
+    {
+      "id": "osu-trade-west-north-slab",
+      "name": "Liberia Road west \u00b7 north slab",
+      "sourceId": 1275502150,
+      "osmType": "way",
+      "osmId": 637751075,
+      "position": [
+        -0.198704575,
+        5.55032765
+      ],
+      "eaves": 4.5,
+      "height": 4.75,
+      "parapetWidth": 0.18,
+      "wallColor": "#d7d3bc",
+      "roofColor": "#b7ad91",
+      "geometrySha256": "dd6a8153be46208896275891252c2a0da62d9db15c09697bc4aa6040557c17e4",
+      "dimensionsEstimated": true,
+      "heightEstimated": true,
+      "roofAssemblyEstimated": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false,
+      "referenceIds": [
+        "trade-west-flat-roofs-2025"
+      ]
+    },
+    {
+      "id": "osu-trade-west-south-office",
+      "name": "Liberia Road west \u00b7 south office",
+      "sourceId": 1275502152,
+      "osmType": "way",
+      "osmId": 637751076,
+      "position": [
+        -0.1986299,
+        5.55018455
+      ],
+      "eaves": 10.2,
+      "height": 10.45,
+      "parapetWidth": 0.18,
+      "wallColor": "#d7d3bc",
+      "roofColor": "#b7ad91",
+      "geometrySha256": "92da4008ce8eb0d8d78c934797e35862047330d09ac07278bdafc25020f2aa6e",
+      "dimensionsEstimated": true,
+      "heightEstimated": true,
+      "roofAssemblyEstimated": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false,
+      "referenceIds": [
+        "trade-west-flat-roofs-2025",
+        "trade-west-south-frontage-2024"
+      ]
+    }
+  ],
+  "facade": {
+    "sourceId": 1275502152,
+    "edge": [
+      0,
+      1
+    ],
+    "floors": [
+      1,
+      2
+    ],
+    "floorHeight": 3.4,
+    "bays": [
+      0.14,
+      0.37,
+      0.6,
+      0.83
+    ],
+    "redStrip": [
+      0.94,
+      1
+    ],
+    "openingCountsEstimated": true,
+    "groundFloorObscured": true
+  }
+}

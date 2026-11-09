@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "status": "historical-estimate",
+  "reference": {
+    "id": "finance-west-tree-tank-2024",
+    "capturedOn": null,
+    "capturedMonth": "2024-09",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "reviewedOn": "2026-10-28",
+    "sourceCurrent": false,
+    "rights": "Google Maps / Google Street View, research only; no source pixels in runtime assets.",
+    "urls": [
+      "https://www.google.com/maps/@?api=1&map_action=pano&pano=MMrSYQ_RQyCGsn2sqRKNaA&heading=135&pitch=-15&fov=27.5",
+      "https://www.google.com/maps/@?api=1&map_action=pano&pano=MMrSYQ_RQyCGsn2sqRKNaA&heading=135&pitch=0&fov=55",
+      "https://www.google.com/maps/@?api=1&map_action=pano&pano=vwOr6KMF4M_rcJGxzf1IWA&heading=105&pitch=0"
+    ]
+  },
+  "id": "finance-west-nature",
+  "zone": "west-south",
+  "referenceId": "finance-west-tree-tank-2024",
+  "tree": {
+    "id": "finance-west-root-tree",
+    "zone": "west-south",
+    "position": [
+      -0.19767696966686127,
+      5.5488161436384
+    ],
+    "height": 10,
+    "referenceId": "finance-west-tree-tank-2024",
+    "nearClusters": 8,
+    "clusterWidth": 3.6,
+    "clusterHeight": 1.35,
+    "branches": [
+      {
+        "a": [
+          0,
+          0,
+          0
+        ],
+        "b": [
+          -0.2,
+          2.9,
+          0.1
+        ],
+        "radius": 0.5,
+        "tipRadius": 0.36
+      },
+      {
+        "a": [
+          -0.2,
+          2.9,
+          0.1
+        ],
+        "b": [
+          -3.8,
+          6.1,
+          -0.4
+        ],
+        "radius": 0.35,
+        "tipRadius": 0.16
+      },
+      {
+        "a": [
+          -3.8,
+          6.1,
+          -0.4
+        ],
+        "b": [
+          -6.6,
+          7.8,
+          -0.4
+        ],
+        "radius": 0.16,
+        "tipRadius": 0.06
+      },
+      {
+        "a": [
+          -0.2,
+          2.9,
+          0.1
+        ],
+        "b": [
+          2.7,
+          6.4,
+          -1.8
+        ],
+        "radius": 0.32,
+        "tipRadius": 0.14
+      },
+      {
+        "a": [
+          2.7,
+          6.4,
+          -1.8
+        ],
+        "b": [
+          5.8,
+          8.4,
+          -2.1
+        ],
+        "radius": 0.14,
+        "tipRadius": 0.05
+      },
+      {
+        "a": [
+          0,
+          3.2,
+          0
+        ],
+        "b": [
+          -0.6,
+          6.8,
+          -3.4
+        ],
+        "radius": 0.3,
+        "tipRadius": 0.14
+      },
+      {
+        "a": [
+          -0.6,
+          6.8,
+          -3.4
+        ],
+        "b": [
+          -1.1,
+          8.7,
+          -6.1
+        ],
+        "radius": 0.14,
+        "tipRadius": 0.05
+      },
+      {
+        "a": [
+          0,
+          3.4,
+          0
+        ],
+        "b": [
+          0.3,
+          6.3,
+          3
+        ],
+        "radius": 0.25,
+        "tipRadius": 0.12
+      },
+      {
+        "a": [
+          0.3,
+          6.3,
+          3
+        ],
+        "b": [
+          1.8,
+          7.8,
+          5
+        ],
+        "radius": 0.12,
+        "tipRadius": 0.05
+      },
+      {
+        "a": [
+          0,
+          1.7,
+          0.1
+        ],
+        "b": [
+          1.1,
+          3.9,
+          1
+        ],
+        "radius": 0.26,
+        "tipRadius": 0.18
+      }
+    ],
+    "crowns": [
+      {
+        "center": [
+          0,
+          8.5,
+          0
+        ],
+        "scale": [
+          5.6,
+          0.9,
+          5.2
+        ]
+      },
+      {
+        "center": [
+          -4.2,
+          7.9,
+          1
+        ],
+        "scale": [
+          3.5,
+          0.8,
+          3.3
+        ]
+      },
+      {
+        "center": [
+          4.2,
+          8.2,
+          -1.6
+        ],
+        "scale": [
+          3.5,
+          0.9,
+          3.2
+        ]
+      }
+    ]
+  },
+  "tank": {
+    "id": "finance-west-front-tank",
+    "position": [
+      -0.19759925,
+      5.54869257
+    ],
+    "radius": 1.5,
+    "height": 3.1,
+    "colour": "#262b28",
+    "baseHeight": 0,
+    "baseObserved": false,
+    "referenceId": "finance-west-tree-tank-2024"
+  },
+  "binding": {
+    "treeVisibleRootProxy": [
+      -0.1976807406742426,
+      5.548818610728765
+    ],
+    "treeFrontRootPixelApprox": [
+      493,
+      319
+    ],
+    "treeCentreAdjustmentMetres": 0.5,
+    "treeNote": "Front basal surface rather than shadow; centre estimated half a metre farther along the horizontal camera ray. Crown/branches and ground datum are estimated. Old two-camera trunk-centre intersection disagreed by about 1\u20132m and is not a survey.",
+    "tankNote": "Independent older/closer panorama centre-ray intersection; nominal radius1.5m, visible top3.1m under assumed2.5m camera height. Hidden base is estimated at shared ground zero; no plinth, brand, capacity or plumbing inferred.",
+    "nativeMapCheck": {
+      "source": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+      "sha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+      "dataThrough": "2026-10-22T20:21:33Z",
+      "checkedOn": "2026-10-28",
+      "result": "No individual western tree or fence record in the checked bounds. Three mapped eastern tree nodes8218148674/675/676 are different trees and are not rebound. Candidate map remains disabled."
+    }
+  },
+  "held": [
+    "Current condition, exact GPS/height/species and whole-property tree census.",
+    "Second/rear tank location, hidden base/plinth, total tank count, brand/capacity, plumbing and service.",
+    "Other visible trees lack independent positions; no automatically repeated tree row.",
+    "Private admission, terrain changes and whole-block connected save/resume acceptance."
+  ]
+}

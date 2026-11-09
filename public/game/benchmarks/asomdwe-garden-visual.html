@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asomdwe memorial approach · construction review</title>
+<style>body{margin:0;background:#bed1d9;color:white;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;top:16px;left:16px;max-width:390px;padding:16px;background:#173b36ed;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{line-height:1.5;margin:6px 0}button{padding:9px;margin:6px 4px 0 0;cursor:pointer}output{display:block;margin-top:10px;font-size:12px;white-space:pre-wrap}</style>
+<canvas aria-label="Asomdwe memorial approach"></canvas>
+<header><h1>Asomdwe memorial approach</h1><p>Fluted urns, planted crowns, shaped dedication markers and white approach edging.</p><p>July 2026 Presidency photo reference. Dimensions and placement remain estimates; fixture lighting differs from gameplay.</p><button data-view="approach">Approach</button><button data-view="urns">Urns &amp; topiary</button><button data-view="markers">Dedication markers</button><output>Preparing model…</output></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {CASTLE_SITES,asomPoint} from '../castle-asomdwe-data.js';
+import {areaLocal} from '../mahama-neighbourhood-data.js';
+import {createCityLandmark} from '../city-landmarks.js';
+import {createStaticLandmarkLoader} from '../static-landmark-loader.js';
+import {modelCost} from '../world-streaming.js';
+const site=CASTLE_SITES.find(s=>s.zone==='asomdwe'),scene=new T.Scene();scene.background=new T.Color('#bed1d9');
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+scene.add(new T.HemisphereLight(0xe6f0ff,0x9b8c73,2));const sun=new T.DirectionalLight(0xfff2d9,2.2);sun.position.set(-45,85,-35);scene.add(sun);
+const loader=createStaticLandmarkLoader(),worker=loader.canLoad(site.id),model=worker?await loader.load(site.id):createCityLandmark(site);loader.close();scene.add(model.group);
+const camera=new T.PerspectiveCamera(52,innerWidth/innerHeight,.05,700),point=([x,y,z])=>{const [X,Z]=areaLocal(site,asomPoint(x,z));return [X,y,Z];};
+const views={approach:{from:[0,2.3,-48],to:[0,2.8,-4]},urns:{from:[11.3,1.8,-46],to:[8.7,1.1,-42]},markers:{from:[25.8,1.8,-17],to:[23,.8,-12]}};
+let current='approach';
+function draw(view=current){current=view;camera.position.set(...point(views[view].from));camera.lookAt(...point(views[view].to));renderer.render(scene,camera);const cost=modelCost(model.group),output=document.querySelector('output');output.dataset.metrics=JSON.stringify({view,model:cost,worker,draws:renderer.info.render.calls,triangles:renderer.info.render.triangles});output.textContent=`${cost.vertices.toLocaleString()} vertices · ${cost.draws} batched model draws · ${worker?'Worker':'Main-thread fixture'}\nOriginal meshes; no photograph textures or permanent event carpet.`;}
+document.querySelectorAll('button').forEach(button=>button.onclick=()=>draw(button.dataset.view));
+let frames=0;function warm(){draw();if(++frames<3)requestAnimationFrame(warm)}requestAnimationFrame(warm);
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw()});
+</script></html>

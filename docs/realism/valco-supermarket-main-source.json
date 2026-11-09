@@ -1,0 +1,166 @@
+{
+  "reviewed": "2026-11-08",
+  "sourceId": 1762890730,
+  "fragmentIds": [
+    1762890730,
+    1762890722
+  ],
+  "nativeWayIds": [
+    881445365,
+    881445361
+  ],
+  "neutralRearSourceId": 1762890728,
+  "nativeFile": "public/maps/accra-v1/source-building-2.geojson.gz",
+  "candidateFile": ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz",
+  "parentFiles": [
+    "docs/realism/valco-low-shops-source.json",
+    "docs/realism/valco-yellow-frontage-source.json",
+    "docs/realism/valco-supermarket-entrance-source.json"
+  ],
+  "overhead": {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19682%2C5.55088&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+    "attributes": [
+      {
+        "OBJECTID": 4596062,
+        "SRC_DATE": 20250411,
+        "SRC_RES": 0.31,
+        "SRC_ACC": 8.47,
+        "SAMP_RES": 0.3,
+        "SRC_DESC": "WV03",
+        "MinMapLevel": 19,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1744329600000,
+        "NICE_DESC": "Vantor",
+        "Shape_Length": 115891.86027783684,
+        "Shape_Area": 130154989,
+        "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      }
+    ],
+    "tile": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261857",
+      "file": ".cache/city-valco-low/254047-261857.jpg",
+      "x": 261857,
+      "y": 254047,
+      "sha256": "effd54fa3cf94f922a003c1990d79e674ea070e58f9efd4fb248755af9eed7ba"
+    },
+    "reviewed": "2026-11-07",
+    "frame": {
+      "kind": "web-mercator-cached-display-tiles",
+      "level": 19,
+      "tileSize": 256,
+      "originTile": [
+        261857,
+        254047
+      ],
+      "viewport": [
+        256,
+        256
+      ]
+    },
+    "file": ".cache/city-valco-main/roof-tile.jpg",
+    "sha256": "effd54fa3cf94f922a003c1990d79e674ea070e58f9efd4fb248755af9eed7ba",
+    "reviewImage": ".cache/city-valco-main/roof-outline-review.jpg",
+    "reviewImageSha256": "169c4bf1fb343269e83149104b93887ed8fcf52c580d2ed316385f09336b09d2",
+    "publicationDate": null,
+    "uploadDate": null,
+    "rights": "Esri / Vantor. Reference only. No source pixels in runtime."
+  },
+  "roofPixels": [
+    [
+      84,
+      35
+    ],
+    [
+      113,
+      55
+    ],
+    [
+      133,
+      78
+    ],
+    [
+      136,
+      97
+    ],
+    [
+      132,
+      105
+    ],
+    [
+      101,
+      99
+    ],
+    [
+      82,
+      80
+    ],
+    [
+      77,
+      65
+    ]
+  ],
+  "eaveInsetMetresEstimated": 0.25,
+  "wallHeightEstimated": 3.45,
+  "roofRiseEstimated": 0.9,
+  "roofColour": "#9c4e42",
+  "wallColour": "#ecebe3",
+  "northEdgeIndex": 1,
+  "frontControl": {
+    "cameraIds": [
+      "east-south",
+      "west-southeast"
+    ],
+    "pixelsX": [
+      960,
+      743
+    ],
+    "description": "Easternmost visible northern fin in the August2024 views. This is an estimated correspondence, not a survey."
+  },
+  "fins": {
+    "fractions": [
+      0.4375,
+      0.54,
+      0.6425
+    ],
+    "width": 0.21,
+    "projection": 0.18,
+    "height": 3.18,
+    "windowLow": 0.5,
+    "windowHigh": 2.68,
+    "bandLow": 2.82,
+    "bandHigh": 3.22,
+    "bandProjection": 0.23,
+    "windowBounds": [
+      0.335,
+      0.745
+    ],
+    "transoms": [
+      1.23,
+      1.96
+    ],
+    "transomHeight": 0.055,
+    "sign": {
+      "leftFraction": 0.335,
+      "rightFraction": 0.715,
+      "low": 2.2,
+      "high": 3.25
+    }
+  },
+  "construction": "Native raw rings, IDs and holes stay unchanged. The visible unmapped wing is a separately identified historical authored supplement, never a new native feature. Unknown rear outline remains neutral. Closed private envelope and prepared roof use the same union.",
+  "gaps": [
+    "Current2026 condition, admission and occupants",
+    "Ground-level wall inset and hidden rear boundaries beneath canopy",
+    "Exact roof levels, internal valley construction and facade dimensions",
+    "Main southern entrance/canopy, stairs and complete connected exterior access",
+    "November2018 entrance canopy and flared stairs are visible; their ground-wall/covered-landing registration against the estimated aerial body remains unresolved. Keep admission and walking floors closed until reconciled."
+  ],
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "status": "prepared-not-gameplay-enabled",
+  "frontageSource": "docs/realism/valco-supermarket-frontage-source.json",
+  "eastFrontageSource": "docs/realism/valco-supermarket-east-source.json"
+}

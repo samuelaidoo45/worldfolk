@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "url": "https://www.google.com/maps/@5.55084,-0.1985259,71m/data=!3m1!1e3",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "reviewDate": "2026-11-03",
+  "credit": "Google Maps satellite display; enlarged view displayed Map data2026, not a verified imagery producer/date.",
+  "rights": "Research only; ignored local screenshot, no pixels redistributed or used as textures.",
+  "imageSha256": "923e3cda128ae7ebeb707231122323b971d6d49d42337555c46bec0d0a4b489f",
+  "viewport": [
+    1106,
+    958
+  ],
+  "pixelFrame": {
+    "imageWidth": 1106,
+    "imageHeight": 958,
+    "beforeViewport": [
+      1106,
+      958
+    ],
+    "afterViewport": [
+      1106,
+      958
+    ],
+    "beforeAfterObserved": true
+  },
+  "coordinateControls": [
+    {
+      "pixel": [
+        300,
+        300
+      ],
+      "position": [
+        -0.198696,
+        5.550959
+      ]
+    },
+    {
+      "pixel": [
+        800,
+        200
+      ],
+      "position": [
+        -0.19836,
+        5.551026
+      ]
+    },
+    {
+      "pixel": [
+        900,
+        750
+      ],
+      "position": [
+        -0.198293,
+        5.550659
+      ]
+    },
+    {
+      "pixel": [
+        250,
+        700
+      ],
+      "position": [
+        -0.198729,
+        5.550693
+      ]
+    }
+  ],
+  "registration": {
+    "imageSize": [
+      1106,
+      958
+    ],
+    "origin": [
+      -0.198696,
+      5.550959
+    ],
+    "originPixel": [
+      300,
+      300
+    ],
+    "xAxisMetres": [
+      0.07444846152163109,
+      0.00005858947376178357
+    ],
+    "yAxisMetres": [
+      -0.000038876481210236465,
+      -0.07429145263172914
+    ],
+    "longitudeScale": 110797.9714551674,
+    "metresPerPixel": [
+      0.07444848457600882,
+      0.074291462803698
+    ],
+    "maximumMetresPerPixel": 0.074462358222107,
+    "anisotropy": 0.0021135910693497184,
+    "orthogonality": 0.0013102765546501327,
+    "withheld": [
+      {
+        "pixel": [
+          250,
+          700
+        ],
+        "position": [
+          -0.198729,
+          5.550693
+        ],
+        "residualMetres": 0.13569707256393984
+      }
+    ],
+    "maxWithheldResidualMetres": 0.13569707256393984,
+    "absoluteAccuracyMetres": null,
+    "independentSurvey": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "northStreetContext": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uXgeYwdZPiJdXzRu1HTDKg&heading=0&pitch=-8",
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "observation": "Paved kerbed median with black/yellow bollards, green pedestrian sign pole and traffic signal. Its tip/corner remains a registration task; pale aerial objects/labels and canopy are not a complete kerb outline."
+  },
+  "northernMedianPolygonCreated": false,
+  "physicalKerbsFullyRegistered": false,
+  "constructed": false,
+  "currentConditionAccepted": false,
+  "runtimeActivationAllowed": false
+}

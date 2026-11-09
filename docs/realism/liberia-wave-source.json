@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1985121,
+        5.5508167
+      ],
+      "headingDegrees": 270,
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PSDcKfrbcwdjmZwc2-Jvwg&heading=270&pitch=0",
+      "imageSha256": "3eb9fc1203c2653685698e22c9fe6660401b4e7ffa33774c0c853bd6fc5099cf"
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1985474,
+        5.5509078
+      ],
+      "headingDegrees": 250,
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mepjaLZgnNEtJqV2oknsYw&heading=250&pitch=0",
+      "imageSha256": "22498e6904842b9ccf7ea4fde60ab371be248202a529b8f7d59024cec0fbd697"
+    },
+    {
+      "id": "c",
+      "position": [
+        -0.1984667,
+        5.5507123
+      ],
+      "headingDegrees": 285,
+      "pano": "95ZYe_BunESKzAYJpqioGg",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=95ZYe_BunESKzAYJpqioGg&heading=285&pitch=0",
+      "imageSha256": "3abbcb7cf5fd68c428695a66fa8c9913cad8833bb627c952c6df2cbb7e19d026"
+    }
+  ],
+  "controls": [
+    {
+      "id": "joint-south",
+      "meaning": "Visible southern end joint of the selected complete three-panel run",
+      "pixelsX": [
+        918,
+        805,
+        987
+      ]
+    },
+    {
+      "id": "joint-inner-south",
+      "meaning": "Joint between first and second panel; A obscured, only two independent camera origins",
+      "pixelsX": [
+        null,
+        890,
+        1025
+      ]
+    },
+    {
+      "id": "joint-inner-north",
+      "meaning": "Joint between second and third panel",
+      "pixelsX": [
+        1048,
+        984,
+        1055
+      ]
+    },
+    {
+      "id": "joint-north",
+      "meaning": "Visible northern end joint; not the end of the entire property boundary",
+      "pixelsX": [
+        1102,
+        1071,
+        1084
+      ]
+    },
+    {
+      "id": "opening-south",
+      "meaning": "First selected round opening centre",
+      "pixelsX": [
+        957,
+        847,
+        1008
+      ]
+    },
+    {
+      "id": "opening-middle",
+      "meaning": "Middle selected opening; A obscured by tree",
+      "pixelsX": [
+        null,
+        938,
+        1039
+      ]
+    },
+    {
+      "id": "opening-north",
+      "meaning": "Last selected opening centre",
+      "pixelsX": [
+        1077,
+        1028,
+        1071
+      ]
+    }
+  ],
+  "maximumResidualMetres": 0.2,
+  "projection": "Estimated upright local pinhole sightlines. Vertical FOV90 is an optical hypothesis, not vendor camera calibration. Maps URL fov is documented horizontal; desktop90y is not independently calibrated here. Keep absolute position/optics uncertainty explicit; low residuals only show relative consistency.",
+  "lensDocumentation": {
+    "url": "https://developers.google.com/maps/documentation/urls/get-started#street-view-action",
+    "reviewDate": "2026-11-03",
+    "documentedFovAxis": "horizontal",
+    "desktopVerticalHypothesisVerified": false
+  },
+  "latestDateMenu": [
+    "2024-09",
+    "2016-01"
+  ],
+  "currentSourceSearch": {
+    "queries": [
+      "\"Liberia Avenue\" Accra wall 2025 2026 photo",
+      "\"North Liberia Road\" Accra 2025 photo"
+    ],
+    "reviewDate": "2026-11-03",
+    "usableCurrentSiteCaptureFound": false,
+    "rejectedContext": [
+      "https://commons.wikimedia.org/wiki/Category:Liberia_Road_(Accra)",
+      "https://gh.geoview.info/liberia_avenue,125989143w"
+    ],
+    "reason": "Different northern road sections/institutions and map edit dates do not establish this boundary or its current capture."
+  },
+  "rejectedCorrespondences": [
+    {
+      "meaning": "Hole selected relative to foreground signal pole was not the same hole across cameras",
+      "pixelsX": [
+        1073,
+        847,
+        1070
+      ],
+      "reason": "Three rays inconsistent; pole parallax cannot identify a wall panel."
+    },
+    {
+      "meaning": "Attempted farther southern hole/joint correspondence",
+      "pixelsX": [
+        [
+          815,
+          675,
+          893
+        ],
+        [
+          770,
+          631,
+          864
+        ]
+      ],
+      "reason": "Inconsistent third-ray correspondence; southern continuation remains unregistered, not removed or tuned."
+    }
+  ],
+  "nativeSnapshot": "docs/realism/liberia-wave-native.json",
+  "nativeSnapshotSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "sourceIds": [],
+  "nativeBoundaryId": null,
+  "associatedBuildingSourceIds": [
+    1275502116,
+    1275502132
+  ],
+  "scope": "Only the three complete visible northern panels between explicitly registered joints. The longer boundary, corner return, private compound, remaining pavement/verge/drain and individual trees are not completed or silently dropped. Existing held walls stay whole and inactive.",
+  "observations": [
+    "Three adjacent weathered cream wave-top masonry panels, each with a small circular opening and narrow dark vertical bars.",
+    "Dense street trees obscure parts of the joints and facade. Foreground traffic signal moves relative to wall across cameras.",
+    "Paved public approach, bare tree verge, kerb and drainage openings are visible but their full edges/widths remain unregistered."
+  ],
+  "hiddenFacadesInferred": false,
+  "dimensionsMeasured": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "id": "osu-liberia-north-median-signal",
+  "area": "Osu / OSU-01",
+  "parentSource": "docs/realism/liberia-kerb-cover-perimeter-source.json",
+  "parentSourceSha256": "2fd0090d45932d4da4f2597a90c310baa737040963b64da7353ee35ea60d07fa",
+  "sourceIds": [],
+  "nativeSignalId": null,
+  "nativeRoadContextIds": [
+    514875713,
+    521717607,
+    522486267
+  ],
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1985121,
+        5.5508167
+      ],
+      "headingDegrees": 330,
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5508167,-0.1985121,27a,45y,330h,90t/data=!3m7!1e1!3m5!1sPSDcKfrbcwdjmZwc2-Jvwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DPSDcKfrbcwdjmZwc2-Jvwg%26yaw%3D330!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "93d8c6b1c007ca0637faf85433f1930ed739c2569386c713bf1a02c344841bcb",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-median-signal/camera-a.jpg",
+      "frameMetadataFile": ".cache/city-liberia-median-signal/camera-a-frame.json"
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1985474,
+        5.5509078
+      ],
+      "headingDegrees": 315,
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5509078,-0.1985474,27a,45y,315h,90t/data=!3m7!1e1!3m5!1smepjaLZgnNEtJqV2oknsYw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DmepjaLZgnNEtJqV2oknsYw%26yaw%3D315!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "0313afe184ae4054e3e1a9e4596cab25d0ed926e819f97f0e48dd621f5bf168e",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-median-signal/camera-b.jpg",
+      "frameMetadataFile": ".cache/city-liberia-median-signal/camera-b-frame.json"
+    },
+    {
+      "id": "d",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "position": [
+        -0.1985924,
+        5.5508389
+      ],
+      "headingDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels redistributed/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5508389,-0.1985924,27a,90y,90t/data=!3m7!1e1!3m5!1suXgeYwdZPiJdXzRu1HTDKg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DuXgeYwdZPiJdXzRu1HTDKg%26yaw%3D0!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "dc2973f5e36d5302c651adb642be92b240beb73a84469db9c13d95da5ab4f50b",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-median-signal/camera-d.jpg",
+      "frameMetadataFile": ".cache/city-liberia-median-signal/camera-d-frame.json"
+    }
+  ],
+  "signalBasePixels": [
+    [
+      865,
+      603
+    ],
+    [
+      914,
+      731
+    ],
+    [
+      861,
+      549
+    ]
+  ],
+  "headTopPixels": [
+    [
+      870,
+      414
+    ],
+    [
+      914,
+      302
+    ],
+    [
+      866,
+      439
+    ]
+  ],
+  "maximumResidualMetres": 0.2,
+  "maximumHeightSpreadMetres": 0.25,
+  "sourcePixelSelectionUncertaintyEstimated": 3,
+  "rejectedBollardControl": {
+    "pixels": [
+      [
+        818,
+        689
+      ],
+      [
+        753,
+        808
+      ],
+      [
+        865,
+        574
+      ]
+    ],
+    "reason": "Low horizontal residual alone is insufficient. Relative level spread is inconsistent; keep this candidate unregistered rather than tuning pixels."
+  },
+  "plan": {
+    "url": "https://www.google.com/maps/@5.55084,-0.1985018,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+    "imageFile": ".cache/city-liberia-median-signal/plan-final.jpg",
+    "imageSha256": "97251d9c1645d9a79523ee0de7d911839071da1e9b98c59283fc199ed7b3a53c",
+    "frameMetadataFile": ".cache/city-liberia-median-signal/plan-final-frame.json",
+    "viewport": [
+      1728,
+      902
+    ],
+    "pixelFrame": {
+      "imageWidth": 1728,
+      "imageHeight": 902,
+      "beforeViewport": [
+        1728,
+        902
+      ],
+      "afterViewport": [
+        1728,
+        902
+      ],
+      "beforeAfterObserved": true
+    },
+    "coordinateControls": [
+      {
+        "pixel": [
+          600,
+          250
+        ],
+        "position": [
+          -0.198679,
+          5.550974
+        ]
+      },
+      {
+        "pixel": [
+          1100,
+          230
+        ],
+        "position": [
+          -0.198344,
+          5.550987
+        ]
+      },
+      {
+        "pixel": [
+          1200,
+          750
+        ],
+        "position": [
+          -0.198276,
+          5.55064
+        ]
+      },
+      {
+        "pixel": [
+          500,
+          700
+        ],
+        "position": [
+          -0.198746,
+          5.550674
+        ]
+      }
+    ],
+    "coordinateProofFiles": [
+      ".cache/city-liberia-median-signal/coordinate-1.jpg",
+      ".cache/city-liberia-median-signal/coordinate-2.jpg",
+      ".cache/city-liberia-median-signal/coordinate-3.jpg",
+      ".cache/city-liberia-median-signal/coordinate-4.jpg"
+    ],
+    "provisionalBrightMoundPixel": [
+      735,
+      286
+    ],
+    "provisionalMoundIdentityAccepted": false,
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "credit": "Google Maps satellite display; Airbus/Maxar attribution observed before labels were hidden. The final footer shows Map data2026, not an acquisition date.",
+    "rights": "Research only; source pixels remain ignored and are never runtime textures.",
+    "completeMedianKerbOutlineRegistered": false,
+    "noSourceTranslationOrAveragingAllowed": true
+  },
+  "captureMonth": "2024-09",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "rights": "Google Street View research only; complete native frames and coordinate-menu evidence stay in ignored cache.",
+  "referenceIds": [
+    "liberia-north-signal-three-origin-2024",
+    "liberia-median-unlabelled-plan-undated"
+  ],
+  "worldGroundHeightAssigned": null,
+  "medianPolygonCreated": false,
+  "publicTrafficControlEnabled": false,
+  "currentAppearanceAccepted": false,
+  "runtimeActivationAllowed": false
+}

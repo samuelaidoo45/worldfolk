@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-05",
+  "scope": "Osu OSU-01 / ACC-163 / ACC-287",
+  "status": "historical-reference-based-partial-construction",
+  "currentConditionVerified": false,
+  "frames": [
+    {
+      "key": "photo1",
+      "url": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-entrance-2744633457?dd_referrer=",
+      "imageUrl": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-600w-2744633457.jpg",
+      "credit": "Delali Adogla-Bessa / Shutterstock",
+      "captureDate": "2026-02-27",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.175Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Oblique public facade: pale fascia, gray cheeks and heavy horizontal canopy.",
+      "file": ".cache/city-stadium-presidential-entrance/photo1.jpg",
+      "sha256": "374046745fc2e23506a0a8243f82048138e499f5725240d5cdac623d164ec058",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "photo2",
+      "url": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-entrance-2744633455",
+      "imageUrl": "https://www.shutterstock.com/shutterstock/photos/2744633455/display_1500/stock-photo-accra-ghana-february-the-entrance-to-the-accra-sports-stadium-2744633455.jpg",
+      "credit": "Delali Adogla-Bessa / Shutterstock",
+      "captureDate": "2026-02-27",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.244Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Front view confirms two piers, gray soffit and upper venue-name lettering. Temporary tournament graphics are excluded.",
+      "file": ".cache/city-stadium-presidential-entrance/photo2.jpg",
+      "sha256": "51dbc0b58e9a4bced7a7ca1007dee8bbd2e1050dac00b881bb4a4e1e8e556055",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "street",
+      "url": "https://www.google.com/maps/@5.5508392,-0.1938111,23a,90y,29h,95t/data=!3m7!1e1!3m5!1sWquk8iWA2b4I210ACFpogQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DWquk8iWA2b4I210ACFpogQ%26yaw%3D29!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "credit": "Google Street View",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.091Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Roadside context identifies the portal beyond the planted island. The May 9 memorial is visible to the west. Gate state and historical road surface are context only.",
+      "file": ".cache/city-stadium-presidential-entrance/street.jpg",
+      "sha256": "4185ac0420c88d09d80769a3f479352e75c96ca0a7f887cc8be5b519c1760c49",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "aerial",
+      "url": "https://www.google.com/maps/@5.5510424,-0.1936981,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "credit": "Google Maps",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:08:13.775Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "North-up overhead, showing the roof line crossing the mapped approach, adjoining roofs and the forecourt. Capture date and roof parallax are unknown.",
+      "file": ".cache/city-stadium-presidential-entrance/aerial.jpg",
+      "sha256": "e63cd6b19208e0e6a73098f64258c246bc0fd6d2c512c539e84fd2d76b9eea27",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "street-east",
+      "url": "https://www.google.com/maps/@5.5508392,-0.1938111,23a,90y,345h,92t/data=!3m7!1e1!3m5!1sWquk8iWA2b4I210ACFpogQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DWquk8iWA2b4I210ACFpogQ%26yaw%3D345!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.810Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "The sculpture and low front wall are visible north of the driveway; the public apron is across the drive.",
+      "file": ".cache/city-stadium-may-nine/street-east.jpg",
+      "sha256": "04a23a186112dd23fe4199f87f3fa574b878309b3ebf4d7a15c16092a2906cff",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "street-west",
+      "url": "https://www.google.com/maps/@5.5509415,-0.1940887,24a,90y,29h,93t/data=!3m7!1e1!3m5!1scndyGRY4eUD3g2Wsnz62PQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DcndyGRY4eUD3g2Wsnz62PQ%26yaw%3D29!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.961Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "Independent west viewpoint confirms the boundary and approach context. Occlusion prevents an independent precise sculpture fit.",
+      "file": ".cache/city-stadium-may-nine/street-west.jpg",
+      "sha256": "90c3bc4f0d2fdf43fd4adbafe8916ca7354250a9e2d7d54e2ca5b2899b14cb8d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "streetViewHistory": {
+    "panoId": "Wquk8iWA2b4I210ACFpogQ",
+    "availableCaptureMonths": [
+      "2024-08",
+      "2016-02"
+    ],
+    "reviewed": "2026-11-05"
+  },
+  "projection": {
+    "controls": [
+      {
+        "pixel": [
+          1220,
+          600
+        ],
+        "longitudeLatitude": [
+          -0.193459,
+          5.550943
+        ]
+      },
+      {
+        "pixel": [
+          600,
+          520
+        ],
+        "longitudeLatitude": [
+          -0.193875,
+          5.550996
+        ]
+      },
+      {
+        "pixel": [
+          990,
+          300
+        ],
+        "longitudeLatitude": [
+          -0.193614,
+          5.551143
+        ]
+      }
+    ],
+    "patchPixels": [
+      [
+        720,
+        615
+      ],
+      [
+        735,
+        600
+      ],
+      [
+        760,
+        589
+      ],
+      [
+        790,
+        585
+      ],
+      [
+        829,
+        585
+      ],
+      [
+        857,
+        599
+      ],
+      [
+        868,
+        625
+      ],
+      [
+        857,
+        665
+      ],
+      [
+        820,
+        683
+      ],
+      [
+        771,
+        671
+      ],
+      [
+        733,
+        653
+      ],
+      [
+        720,
+        615
+      ]
+    ],
+    "treeBaseApproximatePixel": [
+      776,
+      635
+    ],
+    "selectedRing": [
+      [
+        -0.193794484,
+        5.550933063
+      ],
+      [
+        -0.193784419,
+        5.550943
+      ],
+      [
+        -0.193767645,
+        5.550950288
+      ],
+      [
+        -0.193747516,
+        5.550952937
+      ],
+      [
+        -0.193721348,
+        5.550952937
+      ],
+      [
+        -0.193702561,
+        5.550943662
+      ],
+      [
+        -0.193695181,
+        5.550926438
+      ],
+      [
+        -0.193702561,
+        5.550899938
+      ],
+      [
+        -0.193727387,
+        5.550888012
+      ],
+      [
+        -0.193760265,
+        5.550895963
+      ],
+      [
+        -0.193785761,
+        5.550907888
+      ],
+      [
+        -0.193794484,
+        5.550933063
+      ]
+    ],
+    "treePosition": [
+      -0.19375691,
+      5.550919813
+    ],
+    "notes": "The undated aerial locates the inner island. The August 2024 front and oblique views distinguish a low raised inner paved area, large spreading tree with a whitewashed base, and a lower perimeter walk. The polygon is inset from the visible extents and kept apart from the existing viewing anchor. The trunk is aligned approximately with the 29° panorama ray to its base and the aerial canopy, without a calibrated range fit. Height, spread and paving level are estimates."
+  },
+  "nativeRoads": [
+    169135212,
+    11155713
+  ],
+  "releasedMap": "public/maps/accra-v1",
+  "candidateMap": "docs/realism/map-source-candidate.json",
+  "adjoiningPlates": [
+    {
+      "sourceId": 1810179374,
+      "osmType": "way",
+      "osmId": 905089687,
+      "roofPixelBounds": [
+        710,
+        54,
+        826,
+        302
+      ],
+      "review": "The long roof immediately west of the courts aligns approximately with the northern native plate. Its southern end does not isolate the short portal-facing wing in the 2026 photos. Full roofing, facade assignment, heights, use and access are open.",
+      "candidateVersion": 1,
+      "candidateUpdated": "2021-02-08 15:14:33+00:00",
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "sourceId": 1759525656,
+      "osmType": "way",
+      "osmId": 879762828,
+      "roofPixelBounds": [
+        964,
+        435,
+        1289,
+        711
+      ],
+      "review": "The L-shaped native footprint lies mostly east of the narrow gate-side roof band, on dark aerial surface that may include a yard or shadow. The photo shows a building beside the portal, but the frames do not establish its complete footprint or match it to this ID.",
+      "candidateVersion": 1,
+      "candidateUpdated": "2020-12-01 11:28:34+00:00",
+      "tags": {
+        "building": "yes"
+      }
+    }
+  ],
+  "holds": [
+    "Outer curb and perimeter walk limits are open where the overhead is occluded or the apparent curb approaches the released road-width envelope.",
+    "The street images show curbside drainage openings and a lid. Exact locations, depth, connected drainage and level datum are open.",
+    "The current tree condition, species and full island limits are unverified. Temporary objects and paint, grass and drainage outside the selected section were excluded.",
+    "No tenant, admission, route or activity record was inferred from the photos."
+  ],
+  "nativeAudit": {
+    "buildingCandidates": 2,
+    "roadSegments": 13,
+    "shardSha256": {
+      "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+      "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+      "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+      "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+      "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+      "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+      "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+      "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+      "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+      "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+      "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+      "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+      "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+      "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+      "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+    },
+    "nearestRoadWidthClearanceMetres": {
+      "11155713": 2.862,
+      "169135203": 34.102,
+      "169135212": 4.512,
+      "352410323": 9.821,
+      "448517114": 20.783,
+      "1443683128": 29.908
+    },
+    "trunkBearingFromStreetDegrees": 33.79,
+    "arcSampleSpacingMetres": 0.05,
+    "apronOverlap": false,
+    "civicSolidOverlap": false
+  }
+}

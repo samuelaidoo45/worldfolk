@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-28",
+  "status": "source-targeting-review-not-appearance-binding",
+  "rights": "Google Maps aerial / Google Street View; research only. Original pixel-coordinate masks and native diagnostics; no source pixels redistributed.",
+  "frames": [
+    {
+      "referenceId": "finance-close-west-roofs-overhead",
+      "reviewExclusions": [
+        {
+          "reason": "Saved Maps filter controls; conservative research-view exclusion, not physical geography",
+          "ring": [
+            [
+              475,
+              12
+            ],
+            [
+              1140,
+              12
+            ],
+            [
+              1140,
+              60
+            ],
+            [
+              475,
+              60
+            ],
+            [
+              475,
+              12
+            ]
+          ]
+        },
+        {
+          "reason": "Conservative tree-canopy review mask in saved western aerial; exact roof/physical canopy extent and image capture unknown",
+          "ring": [
+            [
+              749,
+              278
+            ],
+            [
+              850,
+              280
+            ],
+            [
+              866,
+              384
+            ],
+            [
+              755,
+              397
+            ],
+            [
+              749,
+              278
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "referenceId": "finance-close-rear-roofs-overhead",
+      "reviewExclusions": [
+        {
+          "reason": "Saved Maps filter controls; conservative research-view exclusion, not physical geography",
+          "ring": [
+            [
+              475,
+              12
+            ],
+            [
+              1140,
+              12
+            ],
+            [
+              1140,
+              60
+            ],
+            [
+              475,
+              60
+            ],
+            [
+              475,
+              12
+            ]
+          ]
+        },
+        {
+          "reason": "Conservative tree-canopy review mask in saved rear aerial; image capture and hidden roof remain unknown",
+          "ring": [
+            [
+              396,
+              385
+            ],
+            [
+              509,
+              391
+            ],
+            [
+              514,
+              481
+            ],
+            [
+              395,
+              488
+            ],
+            [
+              396,
+              385
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Masks are conservative review exclusions for existing saved1280x720 research views, not measured vegetation or blanked runtime surfaces.",
+    "A northern pan file exists but its exact viewer URL and independent geographic controls were not retained; it is not a registered construction reference.",
+    "Live browser visual comparison remains open. No target obtains roof/facade/current-condition acceptance from this report."
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "origin": [
+    -0.1967161,
+    5.5506481
+  ],
+  "cameraHeightEstimate": 2.55,
+  "bounds": [
+    -0.19694,
+    5.55048,
+    -0.19647,
+    5.55101
+  ],
+  "captures": [
+    {
+      "id": "pwd-north",
+      "url": "https://www.google.com/maps/@5.5504951,-0.1968091,26a,90y,20h,90t/data=!3m7!1e1!3m5!1slgj7gyDFTdmker7rLqxOKg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dlgj7gyDFTdmker7rLqxOKg%26yaw%3D20!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd/pwd-north.jpg",
+      "sha256": "04f6526989117e73fd368383ed930ff16f451f16fc4735ed9a9abb522a729335",
+      "position": [
+        -0.1968091,
+        5.5504951
+      ],
+      "headingDegrees": 20,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Visual reference only. No provider pixels or textures included.",
+      "observation": "Valco Drive viewed north from the southern PWD approach. Bare ground, broken and intact concrete drain covers, a pale perforated west wall and the PWD entrance are visible."
+    },
+    {
+      "id": "mid-north",
+      "url": "https://www.google.com/maps/@5.5506481,-0.1967161,26a,75y,20h,90t/data=!3m7!1e1!3m5!1stqqgKcsvrdWjZ-H8rf4zUA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DtqqgKcsvrdWjZ-H8rf4zUA%26yaw%3D20!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd/mid-north.jpg",
+      "sha256": "81d8c3a5066404362c6b88aaa45799e23c650f60b966cb269b7d162b42f63bc4",
+      "position": [
+        -0.1967161,
+        5.5506481
+      ],
+      "headingDegrees": 20,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Visual reference only. No provider pixels or textures included.",
+      "observation": "Looking north from the middle camera. The east entrance wall, worn shoulders, mature trees and the short yellow wing opposite are visible."
+    },
+    {
+      "id": "north-south",
+      "url": "https://www.google.com/maps/@5.5508811,-0.1965781,26a,90y,211h,90t/data=!3m7!1e1!3m5!1sBpuRRQD6UDEAM78azvBxWQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DBpuRRQD6UDEAM78azvBxWQ%26yaw%3D211!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd/north-south.jpg",
+      "sha256": "f5162a77fb76973849cdcc9b744b10e7efc8d54bd88913a34cfea2454eccdbe6",
+      "position": [
+        -0.1965781,
+        5.5508811
+      ],
+      "headingDegrees": 211,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Visual reference only. No provider pixels or textures included.",
+      "observation": "Looking south from the northern camera. Interlocking paving gives way to a worn shoulder on the left. The opposite edge has drainage beside the yellow wall."
+    },
+    {
+      "id": "mid-east",
+      "url": "https://www.google.com/maps/@5.5506481,-0.1967161,26a,90y,113h,90t/data=!3m7!1e1!3m5!1stqqgKcsvrdWjZ-H8rf4zUA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DtqqgKcsvrdWjZ-H8rf4zUA%26yaw%3D113!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd/mid-east.jpg",
+      "sha256": "1de6db310093a1c2ae88838c8988a712b08ee943f9173a3b3b6a41ac9ac08a9d",
+      "position": [
+        -0.1967161,
+        5.5506481
+      ],
+      "headingDegrees": 113,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Visual reference only. No provider pixels or textures included.",
+      "observation": "Looking across the PWD entrance. The pale screen, labelled piers, gate leaves, narrow lawn and low roof are visible. This is the same camera origin as mid-north."
+    },
+    {
+      "id": "mid-west",
+      "url": "https://www.google.com/maps/@5.5506481,-0.1967161,26a,90y,310h,90t/data=!3m7!1e1!3m5!1stqqgKcsvrdWjZ-H8rf4zUA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DtqqgKcsvrdWjZ-H8rf4zUA%26yaw%3D310!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd/mid-west.jpg",
+      "sha256": "ebae88b7dd50795ca20cd352cfc8762c4242d55c0fe0957ada72d5bf6d44168e",
+      "position": [
+        -0.1967161,
+        5.5506481
+      ],
+      "headingDegrees": 310,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Visual reference only. No provider pixels or textures included.",
+      "observation": "Opposite the PWD entrance, showing worn ground, two trees, the punctured pale compound wall and the concrete drain-cover line."
+    }
+  ],
+  "sourceNote": "Three distinct January 2016 camera origins. Middle camera headings provide different views from one origin. The road-facing materials are historical appearance estimates. Coordinates of hidden or conflicting details remain held.",
+  "official": {
+    "url": "https://www.ghaneps.gov.gh/epps/prepareViewCAOrganisation.do?id=24012",
+    "publisher": "Ghana Electronic Procurement System",
+    "listingUpdated": "2026-09-03",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewedAt": "2026-11-06",
+    "rights": "Text reference only.",
+    "observation": "The organisation listing places the PWD head office on Valco Drive in Ministries. It does not show the gate or establish present admission."
+  },
+  "trace": {
+    "paving": [
+      [
+        20.1,
+        26.3
+      ],
+      [
+        24.3,
+        26.6
+      ],
+      [
+        24.1,
+        18.1
+      ],
+      [
+        19.4,
+        14.3
+      ],
+      [
+        14.1,
+        12.2
+      ],
+      [
+        12.4,
+        14.5
+      ],
+      [
+        16.5,
+        22
+      ]
+    ],
+    "eastEarth": [
+      [
+        15.1,
+        20
+      ],
+      [
+        23,
+        18
+      ],
+      [
+        17,
+        11
+      ],
+      [
+        12.3,
+        5.8
+      ],
+      [
+        9.1,
+        0.5
+      ],
+      [
+        6.5,
+        -5.3
+      ],
+      [
+        -0.7,
+        -9.1
+      ],
+      [
+        -2.8,
+        -15
+      ],
+      [
+        -5.7,
+        -15.7
+      ],
+      [
+        -3.2,
+        -8.6
+      ],
+      [
+        2.4,
+        1.3
+      ],
+      [
+        7.2,
+        10.8
+      ]
+    ],
+    "westEarth": [
+      [
+        -23,
+        -14.8
+      ],
+      [
+        -14.9,
+        -15.9
+      ],
+      [
+        -9,
+        -6
+      ],
+      [
+        -4.6,
+        2.9
+      ],
+      [
+        -1.7,
+        8.4
+      ],
+      [
+        -4.9,
+        15.6
+      ],
+      [
+        -11.4,
+        14.4
+      ],
+      [
+        -15.4,
+        5.8
+      ],
+      [
+        -18.4,
+        -3.4
+      ]
+    ],
+    "route": [
+      [
+        16.9,
+        19.8
+      ],
+      [
+        12.3,
+        11.3
+      ],
+      [
+        7.7,
+        3.1
+      ],
+      [
+        1,
+        -5
+      ],
+      [
+        -1.85,
+        -9.4
+      ],
+      [
+        -2.9,
+        -12.5
+      ]
+    ]
+  },
+  "wallPixels": [
+    [
+      215,
+      626
+    ],
+    [
+      772,
+      572
+    ]
+  ],
+  "treePixels": [
+    [
+      627,
+      618
+    ],
+    [
+      1021,
+      607
+    ]
+  ],
+  "drainPixels": [
+    [
+      420,
+      757
+    ],
+    [
+      1015,
+      714
+    ]
+  ],
+  "unresolved": {
+    "gateSouthPixels": [
+      [
+        "mid-east",
+        828
+      ],
+      [
+        "pwd-north",
+        1296
+      ]
+    ],
+    "yellowFace": 1762890722,
+    "notes": "Two possible PWD pier correspondences do not agree with the released gate. Yellow frontage and stairs may span a different or incomplete plate. Keep existing geometry until both align with independent controls."
+  }
+}

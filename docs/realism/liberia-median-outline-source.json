@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-median-north-cap-plan",
+  "reviewed": "2026-11-03",
+  "sourceIds": [],
+  "nativeRoadContextIds": [
+    514875713,
+    521717607,
+    522486267
+  ],
+  "referenceId": "liberia-median-cap-plan-undated",
+  "title": "Northern Liberia median cap and bounded adjoining flanks",
+  "url": "https://www.google.com/maps/@5.55084,-0.1985018,71m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+  "captureDate": null,
+  "captureMonth": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "reviewDate": "2026-11-03",
+  "credit": "Google Maps satellite display / Airbus / Maxar Technologies",
+  "rights": "Research and original modelling only. Source pixels remain ignored; no Git/runtime texture redistribution.",
+  "imageFile": ".cache/city-liberia-median-outline/source.jpg",
+  "imageSha256": "65d19f4bfad227654c0f38bd9d9146263e24a07cdf789c0f5cec5c6476bf03ac",
+  "viewport": [
+    1728,
+    958
+  ],
+  "pixelFrame": {
+    "imageWidth": 1728,
+    "imageHeight": 958,
+    "beforeViewport": [
+      1728,
+      958
+    ],
+    "afterViewport": [
+      1728,
+      958
+    ]
+  },
+  "coordinateMethod": "Native map right-click coordinates at recorded pixels, rounded to six decimal places. First three fit; fourth withheld. Display registration is not surveyed accuracy.",
+  "controls": [
+    {
+      "pixel": [
+        700,
+        420
+      ],
+      "position": [
+        -0.198612,
+        5.550879
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control1.jpg",
+      "imageSha256": "41903d8d99391f9df87e3afe6513408bebcd1c623c8b256bfdb0aaa7d834029b"
+    },
+    {
+      "pixel": [
+        1000,
+        300
+      ],
+      "position": [
+        -0.198411,
+        5.550959
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control2.jpg",
+      "imageSha256": "132a24172501b1382e283883799e0ddc3fc579f0fb4f4e291a6d71f56adb6659"
+    },
+    {
+      "pixel": [
+        1100,
+        700
+      ],
+      "position": [
+        -0.198344,
+        5.550693
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control3.jpg",
+      "imageSha256": "e2c5ce5788625468541e7ac1911458a7196d31537475071eb3697c7ce952fd04"
+    },
+    {
+      "pixel": [
+        500,
+        650
+      ],
+      "position": [
+        -0.198746,
+        5.550726
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control4.jpg",
+      "imageSha256": "baf1fab403bca0fdc0f29a11846d62210146392dfcd55a11b9ab8936423b963f"
+    }
+  ],
+  "maximumResidualMetres": 0.2,
+  "pixelSelectionUncertainty": 4,
+  "capAndFlankPixels": [
+    [
+      719,
+      319
+    ],
+    [
+      719,
+      310
+    ],
+    [
+      722,
+      304
+    ],
+    [
+      729,
+      299
+    ],
+    [
+      736,
+      298
+    ],
+    [
+      742,
+      301
+    ],
+    [
+      747,
+      307
+    ],
+    [
+      751,
+      319
+    ],
+    [
+      772,
+      370
+    ],
+    [
+      796,
+      427
+    ],
+    [
+      816,
+      476
+    ],
+    [
+      792,
+      484
+    ],
+    [
+      772,
+      431
+    ],
+    [
+      752,
+      381
+    ],
+    [
+      733,
+      339
+    ],
+    [
+      725,
+      326
+    ]
+  ],
+  "workLimitEdgeIndex": 10,
+  "workLimitMeaning": "The straight join from [816,476] to [792,484] is an artificial southern review cut, never a physical kerb/end-cap. Median continues beyond it.",
+  "identityStatus": "selected-pale-rounded-cap-and-adjoining-flanks; conditional on imagery interpretation",
+  "selectionCaveat": "Blur, painted/light surfaces and shadows limit edge identification;4pixel radius is selection allowance only, not total geospatial error. Closed ring is a bounded review section, not the whole median.",
+  "streetContext": "docs/realism/liberia-median-ground-source.json",
+  "streetContextSha256": "1b66c7bbd5eafce2b52489fd69654e7a87140674a96575e072af3e3ffe52a448",
+  "nativeSource": "docs/realism/liberia-wave-native.json",
+  "nativeSourceSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "groundHeights": null,
+  "loweredCrossingProfile": null,
+  "wholeMedianTraced": false,
+  "nativeOwnershipAssigned": false,
+  "physicalMedianConstructed": false,
+  "currentAppearanceAccepted": false,
+  "runtimeActivationAllowed": false
+}

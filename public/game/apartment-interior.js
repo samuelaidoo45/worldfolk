@@ -47,7 +47,7 @@ export function createApartmentInterior({kind,avatar,identity,outfit}){
   look.set(x+Math.sin(angle)*2,1.35,z-Math.cos(angle)*2);camera.lookAt(look);actor.group.visible=mode!=='first'&&distance>.8;renderer.render(scene,camera);
  }
  renderer.shadowMap.needsUpdate=true;
- return {move,nearby,interact,render,look(a,b=0){yaw+=a;pitch=Math.max(-.5,Math.min(.5,pitch+b*.03))},setOutfit(id){actor.outfit(id)},playAction(){},
+ return {get entryStatus(){return renderer.entryStatus},move,nearby,interact,render,look(a,b=0){yaw+=a;pitch=Math.max(-.5,Math.min(.5,pitch+b*.03))},setOutfit(id){actor.outfit(id)},playAction(){},
   get bearing(){return yaw},get position(){return [x,z]},get name(){return layout.name},get isActing(){return activity.active},get resting(){return activity.resting},
   get description(){return activity.active?activity.resting==='sleep'?'Sleeping · choose Wake up when ready':activity.resting==='relax'?'Seated · choose Stand up when ready':activity.resting==='shower'?'Showering · choose Finish shower when ready':'Cooking · choose Finish cooking when ready':'Bedroom · bathroom · kitchen · lounge · garden terrace'},
   debug:{model,physics},destroy(){disposeScene(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove()}};

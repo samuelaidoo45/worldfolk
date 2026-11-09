@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceId": 10518689,
+  "osmType": "relation",
+  "osmId": 5259344,
+  "ownerId": "osu-ministries-raised-courtyard",
+  "sources": [
+    {
+      "referenceId": "ministries-courtyard-west-2024",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wpz8UpA7vE59UpTeEczRzg&heading=80&pitch=0",
+      "cameraPosition": [
+        -0.1987187,
+        5.5514678
+      ],
+      "requestedHeading": 80,
+      "captureMonth": "2024-09",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "inspected": "Wide and zoomed west/southwest frontage; pale piers/open understory and timber-coloured shaded upper walls visible, tree occlusion retained as a gap.",
+      "rights": "Google Street View research only; no source pixels shipped."
+    },
+    {
+      "referenceId": "ministries-courtyard-overhead-unbound-date",
+      "url": "https://www.google.com/maps/@5.55165,-0.19829,214m/data=!3m1!1e3",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "inspected": "Courtyard outer/hole shape and Liberia/Starlets road relations align with released native plate. Label not current tenant verification.",
+      "rights": "Google imagery Airbus/CNES/Maxar as displayed; research only, not runtime textures."
+    },
+    {
+      "referenceId": "starlets-west-approach-context-2024",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fnvq55i0NZxi8xDHDR2KcA&heading=0&pitch=0",
+      "cameraPosition": [
+        -0.1983185,
+        5.5511651
+      ],
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "inspected": "Southern view is tree-obscured. Date carousel exposed August2024 and March2016; no newer capture inferred. Chainlink/lawn/earth/walk visible but exact extents unassigned.",
+      "rights": "Google Street View research only."
+    }
+  ],
+  "nativeBinding": "New west-side dated pose plus overhead correspondence binds only native structure/selected western facade; the 2022 Department of Children photo remains independently unbound.",
+  "dimensions": "Released exact native rings and courtyard hole. Vertical body2.1\u20135.6m, six selected .26m square piers and a bounded original timber-louver treatment are illustrative historical estimates, not measured support/louver counts.",
+  "roof": "Neutral flat closure around native hole; actual pitch/assembly remains unverified.",
+  "publicAdmissionGranted": false,
+  "newInteriorOrWalkableFloor": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "constructionStatus": "partial-historical-exterior-estimate",
+  "proofSha256": {
+    ".cache/city-ministries-raised/west-source.jpg": "9e0bac1f2e536f60ea415962cad729f8b77f8ab6db163231cdd7e9baafe588dd",
+    ".cache/city-ministries-raised/overhead-source.jpg": "e2524eb74bdf403fcd5e12f0cb1f10cedb41138c44f4e266557c965f6c860b2e",
+    ".cache/city-ministries-raised/southern-source-dates.jpg": "aa18aa70882d433240018c7f087e0b2c15ccb4ae73f14d9048609752334b117b"
+  }
+}

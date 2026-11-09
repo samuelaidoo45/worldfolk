@@ -1,0 +1,276 @@
+{
+  "origin": [
+    -0.19527,
+    5.55123
+  ],
+  "auditBounds": [
+    -0.19616,
+    5.55108,
+    -0.19551,
+    5.55152
+  ],
+  "captures": [
+    {
+      "id": "east",
+      "file": ".cache/city-starlets-west/east.jpg",
+      "sha256": "5b789fba8fe9eb9b76d21aa6551e429c9cab2cbc0861352674deb34200c66680",
+      "position": [
+        -0.1953915,
+        5.5513286
+      ],
+      "headingDegrees": 278,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "viewport": [
+        1224,
+        861
+      ],
+      "pano": "CFKWOtDoaTeRSk6EZkvb_g",
+      "url": "https://www.google.com/maps/@5.5513286,-0.1953915,25a,75y,278h,90t/data=!3m7!1e1!3m5!1sCFKWOtDoaTeRSk6EZkvb_g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DCFKWOtDoaTeRSk6EZkvb_g%26yaw%3D278!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original meshes and materials. No provider pixels shipped.",
+      "description": "Westbound overview showing the bend, near kerb and the distant south wall."
+    },
+    {
+      "id": "mid",
+      "file": ".cache/city-starlets-west/mid.jpg",
+      "sha256": "671125c351e3f8fcfc5a91ab41626ea166b68f060f8de9d1447942c205121560",
+      "position": [
+        -0.1955824,
+        5.5513116
+      ],
+      "headingDegrees": 196,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "viewport": [
+        1712,
+        813
+      ],
+      "pano": "zia_thSCwUP1mkRFoHp8Bw",
+      "url": "https://www.google.com/maps/@5.5513116,-0.1955824,25a,75y,196h,90t/data=!3m7!1e1!3m5!1szia_thSCwUP1mkRFoHp8Bw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dzia_thSCwUP1mkRFoHp8Bw%26yaw%3D196!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original meshes and materials. No provider pixels shipped.",
+      "description": "South view showing paving, adjoining low wing and the wall transition."
+    },
+    {
+      "id": "office",
+      "file": ".cache/city-starlets-west/office.jpg",
+      "sha256": "04ba32db55f1c6057e93dbf45f4790062315bb023b2d9b7987508e913a3452e6",
+      "position": [
+        -0.1957007,
+        5.5512971
+      ],
+      "headingDegrees": 196,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "viewport": [
+        1712,
+        813
+      ],
+      "pano": "rrO15uFNh080yR6LjwWi1g",
+      "url": "https://www.google.com/maps/@5.5512971,-0.1957007,25a,75y,196h,90t/data=!3m7!1e1!3m5!1srrO15uFNh080yR6LjwWi1g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DrrO15uFNh080yR6LjwWi1g%26yaw%3D196!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original meshes and materials. No provider pixels shipped.",
+      "description": "South view separating the main grate and the first picket bays."
+    },
+    {
+      "id": "west",
+      "file": ".cache/city-starlets-west/west.jpg",
+      "sha256": "d23e3adb41619628a7e84eef50ce364c9faeb7eb039f1e2f19286349be20e365",
+      "position": [
+        -0.1958622,
+        5.551275
+      ],
+      "headingDegrees": 125,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "viewport": [
+        1712,
+        813
+      ],
+      "pano": "nPudDL7OWYV8ck0NP7sArw",
+      "url": "https://www.google.com/maps/@5.551275,-0.1958622,25a,75y,125h,90t/data=!3m7!1e1!3m5!1snPudDL7OWYV8ck0NP7sArw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DnPudDL7OWYV8ck0NP7sArw%26yaw%3D125!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original meshes and materials. No provider pixels shipped.",
+      "description": "Eastward return showing the same three wall controls, large grate and the office frontage."
+    }
+  ],
+  "controls": {
+    "wallEnd": [
+      1139,
+      492,
+      686
+    ],
+    "firstPoster": [
+      1304,
+      935,
+      808
+    ],
+    "secondPoster": [
+      1400,
+      1136,
+      998
+    ],
+    "largeGrate": [
+      1313,
+      705,
+      663
+    ]
+  },
+  "curb": [
+    [
+      -38,
+      0.76
+    ],
+    [
+      -45,
+      0.19
+    ],
+    [
+      -48,
+      -0.34
+    ],
+    [
+      -58,
+      -1.71
+    ],
+    [
+      -70,
+      -3.36
+    ],
+    [
+      -80,
+      -4.83
+    ]
+  ],
+  "back": [
+    [
+      -80,
+      -7.95
+    ],
+    [
+      -74,
+      -8.16
+    ],
+    [
+      -68,
+      -7.42
+    ],
+    [
+      -64,
+      -5.7
+    ],
+    [
+      -60,
+      -3.62
+    ],
+    [
+      -52,
+      -2.45
+    ],
+    [
+      -45,
+      -1.11
+    ],
+    [
+      -39,
+      -0.82
+    ],
+    [
+      -34.4,
+      -0.66
+    ]
+  ],
+  "route": [
+    [
+      -34,
+      0.58
+    ],
+    [
+      -40,
+      -0.13
+    ],
+    [
+      -47,
+      -0.72
+    ],
+    [
+      -53,
+      -1.68
+    ],
+    [
+      -59,
+      -2.78
+    ],
+    [
+      -65,
+      -4.15
+    ],
+    [
+      -71,
+      -5.04
+    ],
+    [
+      -75,
+      -5.75
+    ],
+    [
+      -77,
+      -6.32
+    ]
+  ],
+  "masonryStart": [
+    -34.6,
+    -1.04
+  ],
+  "tree": [
+    -53.5,
+    -4.95
+  ],
+  "treeHeight": 8.8,
+  "crownRadius": 3.3,
+  "currentContext": [
+    {
+      "url": "https://www.graphic.com.gh/news/general-news/ghana-news-call-off-strike-lets-dialogue-labour-minister-appeals-to-clogsag.html",
+      "publisher": "Daily Graphic",
+      "captureDate": null,
+      "publicationDate": "2026-03-11",
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "rights": "Text reference only",
+      "use": "Confirms a headquarters in the Ministries enclave and a reported entrance. Gives no survey tie between this dated south frontage and the headquarters."
+    },
+    {
+      "url": "https://psc.gov.gh/seminar-explores-security-and-safety-issues-in-digitalization/",
+      "publisher": "Public Services Commission, Ghana",
+      "captureDate": null,
+      "publicationDate": "2023-09-15",
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "rights": "Text reference only",
+      "use": "Names Nathan Quao Hall. Interior event evidence does not locate any roadside property line."
+    }
+  ],
+  "gaps": [
+    "Historical imagery only. Current frontage, access and facility identity unresolved.",
+    "The pavement extents and heights are bounded reconstructions; the join to the older clipped path is adapted to released geometry.",
+    "Only the grate matched from three angles is placed; other covers and below-ground drainage are unresolved.",
+    "Tree root, species, canopy dimensions and hidden compound surfaces remain estimated or withheld."
+  ]
+}

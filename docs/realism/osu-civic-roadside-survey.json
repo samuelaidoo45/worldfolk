@@ -1,0 +1,5430 @@
+{
+  "schemaVersion": 1,
+  "batch": "OSU-01",
+  "reviewed": "2026-10-27",
+  "status": "dated-reference-construction-current-condition-open",
+  "referenceIds": [
+    "starlets-civic-roadside-2024",
+    "luspa-ministries-office-undated"
+  ],
+  "referenceGap": "Newest Street View offered at this road mouth was August2024; the official LUSPA image is undated and has not been bound to a native plate. No current-condition acceptance.",
+  "buildings": [
+    {
+      "sourceId": 413669984,
+      "family": "civic-courtyard-west",
+      "wallHeight": 10.2,
+      "roofRise": 0.9,
+      "roof": "hip",
+      "observedIdentity": "Lottery Authority entrance visible at west courtyard in August2024; whole-plate occupant not established",
+      "identityStatus": "conflicts-with-source-label",
+      "appearanceEvidence": "August2024 Starlets road-mouth panorama: three tiers, pale walls, dark louvres, slab bands, low pitched roof; unseen rear estimated"
+    },
+    {
+      "sourceId": 413669902,
+      "family": "civic-screen-annex",
+      "wallHeight": 3.1,
+      "roofRise": 0.65,
+      "roof": "gable",
+      "observedIdentity": "Low screened roadside annex; native LUSPA label not visually established for this plate",
+      "identityStatus": "source-label-unconfirmed",
+      "appearanceEvidence": "August2024 road-mouth panorama: one low tier, continuous pale breeze-block screen and weathered low pitched roof; hidden elevations estimated"
+    },
+    {
+      "sourceId": 413670080,
+      "family": "civic-employment-wing",
+      "wallHeight": 10.5,
+      "roofRise": 0.6,
+      "roof": "mono",
+      "observedIdentity": "Employment frontage sign visible at the east road mouth in August2024",
+      "identityStatus": "dated-frontage-sign-only",
+      "appearanceEvidence": "August2024 road-mouth panorama: pale multi-tier wing, blue upper ribbon, screened end and flat / shallow roof; hidden elevations estimated"
+    },
+    {
+      "sourceId": 878693884,
+      "family": "civic-south-office",
+      "wallHeight": 6.4,
+      "roofRise": 0.65,
+      "roof": "hip",
+      "observedIdentity": "Hedge Pensions Trust sign visible on the two-tier Starlets frontage in August2024; clinic/co-tenancy and current occupant unresolved",
+      "identityStatus": "dated-sign-conflicts-with-source-label",
+      "appearanceEvidence": "August2024 panorama5NBWGjwcy6Pe2eLVhJ0DyQ: pale two-tier facade, red piers/text, dark louvres, broad shallow red roof, boundary plinth/pickets and closed west gate; rear estimated",
+      "referenceIds": [
+        "starlets-south-office-2024"
+      ]
+    },
+    {
+      "sourceId": 1759472888,
+      "family": "civic-parking-shade",
+      "wallHeight": 2.85,
+      "roofRise": 0.18,
+      "roof": "flat",
+      "observedIdentity": "Small road-end parking shade interpreted from overhead view; no occupant assigned",
+      "identityStatus": "overhead-roof-role-estimate",
+      "appearanceEvidence": "Overhead view inspected24October2026: small brown/grey parking shelter at road-end parcel, open sides inferred from visible parking rows; imagery capture date and exact supports unverified",
+      "referenceIds": [
+        "ministries-north-roofs-overhead"
+      ]
+    },
+    {
+      "sourceId": 1759472886,
+      "family": "civic-interior-ministry",
+      "wallHeight": 4.5,
+      "roofRise": 1.2,
+      "roof": "hip",
+      "observedIdentity": "Ministry of the Interior: native label, current official Starlets address and mapped gallery pin agree; precise facade age/extent remains open",
+      "identityStatus": "institution-bound-current-address-historical-facade",
+      "appearanceEvidence": "Official 2019 post reuses facade photograph dated Jan2017 by Maps gallery: pale single tall tier, grey paired/pilaster columns and entablature, white balustrades, inset doorway, front steps and shallow roof; July2026 photo story partially shows compound facade only",
+      "referenceIds": [
+        "interior-official-facade-2019",
+        "interior-gallery-facade-2017",
+        "interior-working-visit-2026",
+        "interior-official-address-2026"
+      ]
+    },
+    {
+      "sourceId": 413669986,
+      "family": "civic-service-east",
+      "wallHeight": 6.5,
+      "roofRise": 0.35,
+      "roof": "mono",
+      "observedIdentity": "Pale two-tier service wing and grey vertical stair/facade strip visible beyond the employment frontage; board text and present tenant unverified",
+      "identityStatus": "unnamed-source-dated-massing-only",
+      "appearanceEvidence": "August2024 panorama5NBWGjwcy6Pe2eLVhJ0DyQ heading65: two pale window tiers, dark openings/rail and grey end strip; hidden elevations estimated",
+      "referenceIds": [
+        "starlets-east-service-2024"
+      ]
+    },
+    {
+      "sourceId": 23967999,
+      "family": "starlets-blue-office",
+      "wallHeight": 13.6,
+      "roofRise": 0,
+      "roof": "flat",
+      "observedIdentity": null,
+      "identityStatus": "native-label-not-current-tenant-acceptance",
+      "appearanceEvidence": "August2024 bound Starlets frontage: four storeys, white horizontal bands, dark window strips, blue patches and wall-mounted cooling units. Native courtyard hole retained. Main frontage is north edge11; hidden facades, roof details, exact heights and current occupant unverified.",
+      "referenceIds": [
+        "starlets-west-office-2024"
+      ]
+    },
+    {
+      "sourceId": 1762890724,
+      "family": "starlets-gatehouse",
+      "wallHeight": 2.65,
+      "roofRise": 0.25,
+      "roof": "mono",
+      "observedIdentity": null,
+      "identityStatus": "native-label-not-current-tenant-acceptance",
+      "appearanceEvidence": "August2024 small pale booth beside the long white/blue frontage: dark road window, pale trim and shallow blue-edged roof. Native footprint retained; detailed roof form/hidden faces and present use estimated.",
+      "referenceIds": [
+        "starlets-west-office-2024"
+      ]
+    },
+    {
+      "sourceId": 1762890726,
+      "family": "starlets-kiosk",
+      "wallHeight": 2.75,
+      "roofRise": 0,
+      "roof": "flat",
+      "observedIdentity": null,
+      "identityStatus": "phone-shop-attribution-held;dated-white-entrance-annex",
+      "appearanceEvidence": "Aug2024 east190/west150 panoramas place the white glazed supermarket entrance annex and low red awning behind the independently mapped phone container. Native contour and2.75m estimate retained. Three photo-estimated exterior steps share visible surfaces and navigation. Complete connected roof/body, current admission, hidden faces and precise dimensions remain unverified.",
+      "referenceIds": [
+        "starlets-west-office-2024",
+        "valco-low-close-west-south",
+        "valco-low-close-east-southwest",
+        "valco-supermarket-east-south-2024",
+        "valco-supermarket-west-southeast-2024"
+      ]
+    },
+    {
+      "sourceId": 1762890730,
+      "family": "starlets-low-shop",
+      "wallHeight": 3.45,
+      "roofRise": 0.9,
+      "roof": "hip",
+      "observedIdentity": "CLOGSAG supermarket (dated frontage only)",
+      "identityStatus": "dated-sign-only;current-occupancy-unverified",
+      "appearanceEvidence": "Dated2024 north-fin views and2025-04-11 red roof guide connected body estimate. Raw native contour remains intact; separately identified supplement extends to1762890722. Rear canopy/levels and current conditions remain unverified.",
+      "referenceIds": [
+        "valco-main-roof-20250411",
+        "valco-supermarket-east-south-2024",
+        "valco-supermarket-west-southeast-2024"
+      ]
+    },
+    {
+      "sourceId": 1762890744,
+      "family": "valco-low-office",
+      "wallHeight": 3.1,
+      "roofRise": 0.45,
+      "roof": "mono",
+      "observedIdentity": null,
+      "identityStatus": "PWD-dated-compound-context;individual-current-tenant-unverified",
+      "appearanceEvidence": "Bound Jan2016 PWD entrance: pale yellow low service wing with barred/louvred openings, green roof fascia and shallow grey sheet roof. Undated aerial confirms native rectangle. Dimensions and present condition unverified.",
+      "referenceIds": [
+        "valco-pwd-compound-2016"
+      ]
+    },
+    {
+      "sourceId": 878693900,
+      "family": "valco-low-office",
+      "wallHeight": 3.1,
+      "roofRise": 0.45,
+      "roof": "mono",
+      "observedIdentity": null,
+      "identityStatus": "PWD-dated-compound-context;individual-current-tenant-unverified",
+      "appearanceEvidence": "Northern adjoining low service rectangle seen beyond the PWD entrance and in calibrated aerial. Pale walls, green fascia and shallow grey roof follow dated approach; hidden elevations and current occupant unverified.",
+      "referenceIds": [
+        "valco-pwd-compound-2016"
+      ]
+    },
+    {
+      "sourceId": 1764985646,
+      "family": "valco-yard-wing",
+      "wallHeight": 3.15,
+      "roofRise": 0,
+      "roof": "flat",
+      "observedIdentity": null,
+      "identityStatus": "PWD-dated-compound-context;individual-current-tenant-unverified",
+      "appearanceEvidence": "Long native L-shaped compound wing: low pale wall and regular barred windows from Jan2016 entrance; calibrated aerial supports grey roof outline, not a present-condition or hidden-facade survey. Retain courtyard opening and native notch. North outer face3 uses separately observed three openings and caged cooling unit from the same Jan2016 panorama; positions/dimensions and hidden span remain estimated.",
+      "referenceIds": [
+        "valco-pwd-compound-2016",
+        "valco-north-wing-cooling-2016"
+      ]
+    },
+    {
+      "sourceId": 1215731858,
+      "family": "valco-south-wing",
+      "wallHeight": 3.1,
+      "roofRise": 0.7,
+      "roof": "hip",
+      "preparedHip": true,
+      "roofColor": "#b3a58a",
+      "observedIdentity": null,
+      "identityStatus": "unnamed-native-wing-historical-frontage-context;current-tenant-unverified",
+      "appearanceEvidence": "BoundJan2016 publicValco panorama JZqrmQ0i9SCbhLWTj7fyYg at140degrees shows long pale north frontage,dark louvred openings and wall cooling units behind gate. Calibrated undated overhead supports native long rectangle and shallow tan roof context. Original4.5m source value retained separately; model wall3.1m photo-estimated; ridge rise, openings/equipment dimensions and hidden elevations estimated. No current occupant/admission assertion.",
+      "referenceIds": [
+        "valco-south-wing-frontage-2016",
+        "valco-south-wing-overhead"
+      ],
+      "heightEvidence": "Photo-estimated one-storey wall/eave proportion; pinned22Oct2026OSMway607865929 has no height/levels and explicitly estimated-default4.5m. Preserve sourceWallHeight4.5,not a measured mapped height."
+    },
+    {
+      "sourceId": 1215731860,
+      "family": "valco-finance-wing",
+      "wallHeight": 3.1,
+      "roofRise": 0.6,
+      "roof": "hip",
+      "preparedHip": true,
+      "roofColor": "#b5aa91",
+      "observedIdentity": null,
+      "identityStatus": "unnamed-native-finance-drive-wing;current-tenant-unverified",
+      "appearanceEvidence": "Bound Jan2016 Finance Drive panorama shows western roof/eaves above eastern section, pale walls, dark grouped openings and one visible cooling box. Roof step bound near bearing28degrees,estimated55percent along native west-east axis. Undated calibrated aerial supports tan long native footprint; hidden faces neutral. No current tenant/service/interior/admission inferred.",
+      "referenceIds": [
+        "valco-finance-stepped-frontage-2016",
+        "valco-finance-interwing-overhead"
+      ],
+      "heightEvidence": "Pinned22Oct2026way607865930 has estimated-default4.5m,no height/levels. Original retained as sourceWallHeight. West3.1m/east2.65m wall and .6/.45m rises are historical photo estimates,not surveyed heights.",
+      "roofSections": {
+        "faceIndex": 0,
+        "splitBasis": "Estimated roof step at bearing28degrees from[-.19702,5.5492952],native west-east fraction.55;not surveyed",
+        "sections": [
+          {
+            "endFraction": 0.55,
+            "wallHeight": 3.1,
+            "roofRise": 0.6
+          },
+          {
+            "endFraction": 1,
+            "wallHeight": 2.65,
+            "roofRise": 0.45
+          }
+        ]
+      }
+    },
+    {
+      "sourceId": 585974960,
+      "family": "finance-opposite-hip-office",
+      "wallHeight": 12.8,
+      "roofRise": 4.4,
+      "roof": "hip",
+      "observedIdentity": "unnamed pale multi-storey office opposite Finance Drive",
+      "identityStatus": "appearance-only; native name retained; current tenant unverified",
+      "appearanceEvidence": "Jan2016 north/east pale upper elevations,blue glazing,uncaged cooling and dark hip; calibrated undated aerial roof context. All dimensions/floor grouping estimated; lower obscured frontage/hidden sides/current condition unverified.",
+      "referenceIds": [
+        "finance-opposite-hip-office-2016"
+      ],
+      "preparedHip": true,
+      "roofColor": "#5a6265",
+      "roofColorMode": "reference-estimate",
+      "heightEvidence": "Original4.5m source value retained;12.8m wall/4.4m hip rise estimated from four-level mass and bound Jan2016 views; not surveyed.",
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1275502162,
+      "family": "finance-eastern-flat-office",
+      "wallHeight": 14.4,
+      "roofRise": 0,
+      "roof": "flat",
+      "observedIdentity": "unnamed flat-roof eastern office mass behind Finance Drive",
+      "identityStatus": "appearance-only; current tenant and hidden rear height unresolved",
+      "appearanceEvidence": "Jan2016 partial north upper elevation behind tree/low sheds: pale weathered flat-roof mass, narrow dark upper windows. Undated calibrated overhead binds native concave roof. Uniform14.4m mass/upper row positions estimated; lower,other elevations and rear height remain neutral/unverified.",
+      "referenceIds": [
+        "finance-eastern-upper-wing-2016",
+        "finance-rear-east-roofs-overhead"
+      ],
+      "preparedRoof": true,
+      "roofColor": "#777970",
+      "roofColorMode": "reference-estimate",
+      "heightEvidence": "Original4.5m map value retained;14.4m uniform body is a photo-estimated massing assumption,not a measured all-wing height or floor census.",
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1764985636,
+      "family": "finance-low-frontage",
+      "wallHeight": 2.7,
+      "roofRise": 0.65,
+      "roof": "gable",
+      "observedIdentity": "low frontage with historical PHARMACY inscription",
+      "identityStatus": "Jan2016 appearance only; current business/service and roof change unverified",
+      "appearanceEvidence": "Jan2016 low pale north frontage/brown shallow gable and PHARMACY inscription; square native plate bound by undated overhead. Exact roof form/height and photo-to-native fit estimated; pale overhead roof may differ in date/appearance. Hidden faces neutral; no current medical service/admission.",
+      "referenceIds": [
+        "finance-low-frontage-2016",
+        "finance-low-overhead"
+      ],
+      "preparedRoof": true,
+      "roofColor": "#8f8073",
+      "roofColorMode": "reference-estimate",
+      "heightEvidence": "Source4.5m value retained;2.7m wall/.65m gable historical estimates,not measured.",
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1764985638,
+      "family": "finance-close-open-shelter",
+      "wallHeight": 2.7,
+      "roofRise": 0.55,
+      "roof": "mono",
+      "roofAxis": "longest-edge",
+      "roofSlopeSign": 1,
+      "roofColor": "#8b8f89",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "heightBoundedCollision": true,
+      "observedIdentity": "Unnamed open-sided low sheet-roof shelter behind a pale plinth and metal street boundary in January 2016; current role and occupant unknown",
+      "identityStatus": "historical-appearance-only-no-tenant-assigned",
+      "appearanceEvidence": "Nearest bound panorama -PAy9puVDvcMeDPl2FEweA at [-0.1966668, 5.549269], January 2016, headings 135/180/225: low grey corrugated-looking roof, open dark sides/supports, pale plinth/posts and slender metal rails. Heights, slope, support count, hidden portions and current conditions are estimated. Earlier undated overhead colour is context only.",
+      "referenceIds": [
+        "finance-close-shelter-2016",
+        "finance-low-overhead"
+      ]
+    },
+    {
+      "sourceId": 1275502168,
+      "family": "finance-close-screen-office",
+      "wallHeight": 10.8,
+      "roofRise": 0,
+      "roof": "flat",
+      "roofColor": "#92948c",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "heightBoundedCollision": true,
+      "observedIdentity": "Unnamed three-tier screened wing behind the low Finance Drive shelter in January2016; no institution or current tenant assigned",
+      "identityStatus": "native-bearing-and-partial-historical-facade-estimate",
+      "appearanceEvidence": "Bound panorama -PAy9puVDvcMeDPl2FEweA, heading 135, January 2016: short north end at bearing 126.79 degrees and west upper face at 152.16 degrees match native 1275502168, not western 1275502162. Pale three-tier mass, small louvres and deep screen bays above the foreground roof. The 10.8 m all-wing height and panel counts are estimates; lower/southern/hidden elevations remain neutral. Exact roof pitch is held; the flat top is context, not surveyed form.",
+      "heightEvidence": "Original 4.5 m map default is preserved separately. The 10.8 m model height is a three-tier photo estimate, not a survey; the southern extent remains unverified.",
+      "referenceIds": [
+        "finance-close-screen-office-2016"
+      ]
+    },
+    {
+      "sourceId": 585974964,
+      "family": "finance-west-five-tier",
+      "wallHeight": 15.2,
+      "roofRise": 0,
+      "roof": "flat",
+      "preparedRoof": true,
+      "heightBoundedCollision": true,
+      "roofColor": "#738495",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Historically observed pale five-tier western elevation with blue ground/corner context; native original name remains separate",
+      "identityStatus": "partial-native-and-September2024-source-binding-estimate",
+      "appearanceEvidence": "ClosestSep2024pano MMrSYQ_RQyCGsn2sqRKNaA,heading90fov55: five localtiers,pale slab/pier grid,darkpairedwindows,redbrowninsets andbluecorner. Source4.5m preserved separately;15.2mmodelisphotoestimate,hiddenelevations/roofpitch/currentconditionunverified.",
+      "referenceIds": [
+        "finance-western-bodies-near-2024"
+      ],
+      "heightEvidence": "Original4.5msourcevalue remains separate. High15.2mphotoestimate uses five visiblelocaltiers and approximatepano projection;camheight2.5m/groundgradeunknown. Low966crossbar retains4.5m; no wholeheight/roof survey."
+    },
+    {
+      "sourceId": 585974966,
+      "family": "finance-west-stepped",
+      "wallHeight": 15.2,
+      "roofRise": 0,
+      "roof": "flat",
+      "preparedRoof": true,
+      "heightBoundedCollision": true,
+      "roofColor": "#b0a78f",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Historically observed tall north spur and low western shop crossbar; no present business/admission assigned",
+      "identityStatus": "partial-native-and-September2024-source-binding-estimate",
+      "appearanceEvidence": "CloserSep2024heading135 separates the tall northern native spur(face2smallslits) from LOWcrossbar/shopfaces8/9. Native clipped north section estimated15.2m;low remains4.5m. Forecourt ribbed blackobjects arewatertanks;side9hiddennotstamped. No currentservice or unrestrictedentry.",
+      "referenceIds": [
+        "finance-western-bodies-near-2024"
+      ],
+      "heightEvidence": "Original4.5msourcevalue remains separate. High15.2mphotoestimate uses five visiblelocaltiers and approximatepano projection;camheight2.5m/groundgradeunknown. Low966crossbar retains4.5m; no wholeheight/roof survey."
+    },
+    {
+      "sourceId": 1215731864,
+      "family": "finance-north-guardhouse",
+      "wallHeight": 3,
+      "roofRise": 0,
+      "roof": "flat",
+      "observedIdentity": "historical Finance Ministry entrance guardhouse",
+      "identityStatus": "historical-sign-not-current-tenant-or-public-admission",
+      "appearanceEvidence": "January2016 panorama b3tMpFUmKsPwIcMgO7f6vg; pale guardhouse, thick fascia, front three-pane window and narrow east window; native3m retained, dimensions/current/hidden elevations estimated.",
+      "referenceIds": [
+        "finance-north-guardhouse-2016"
+      ],
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true,
+      "roofColor": "#c5bead",
+      "roofColorMode": "reference-estimate"
+    },
+    {
+      "sourceId": 1215731844,
+      "family": "finance-north-entry-canopy",
+      "wallHeight": 3,
+      "roofRise": 0,
+      "roof": "flat",
+      "roofColor": "#d4d1c7",
+      "observedIdentity": "historical open entrance canopy; separate parent office behind",
+      "identityStatus": "partial-historical-structure-not-current-use-or-admission",
+      "appearanceEvidence": "January2016 two road baselines show a low open canopy attached to parent16546541face18. Original4m source remains separate; model3m/3.1mcap follows relative ground-floor proportions, not a surveyed height. Brown supports/slab dimensions and hidden structure estimated.",
+      "referenceIds": [
+        "finance-north-entry-canopy-2016"
+      ],
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true,
+      "roofColorMode": "reference-estimate"
+    },
+    {
+      "sourceId": 1767274390,
+      "family": "malam-awudu-street-wing",
+      "wallHeight": 9,
+      "roofRise": 0.14,
+      "roof": "flat",
+      "observedIdentity": "Three-storey civic frontage; tenancy unresolved",
+      "identityStatus": "native-unnamed-visible-exterior",
+      "appearanceEvidence": "August 2024 street-facing walls; undated overhead roof; estimated height, hidden elevations neutral",
+      "referenceIds": [
+        "malam-awudu-street-2024-a",
+        "malam-awudu-street-2024-b",
+        "malam-awudu-plan-undated"
+      ],
+      "heightEvidence": "Three photographed storeys; estimated 9 m",
+      "roofColor": "#865750",
+      "roofColorMode": "reference-estimate",
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1219844190,
+      "family": "malam-awudu-court-link",
+      "wallHeight": 9,
+      "roofRise": 0.14,
+      "roof": "flat",
+      "observedIdentity": "Civic compound connector; use unresolved",
+      "identityStatus": "native-unnamed-visible-exterior",
+      "appearanceEvidence": "Undated overhead connector and native three-level tag; hidden elevations neutral",
+      "referenceIds": [
+        "malam-awudu-plan-undated"
+      ],
+      "heightEvidence": "Native three-level tag and existing 9 m massing",
+      "roofColor": "#b2a286",
+      "roofColorMode": "reference-estimate",
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 878693890,
+      "family": "kinbu-starlets-louvre-front",
+      "wallHeight": 3.18,
+      "roofRise": 1.32,
+      "roof": "hip",
+      "roofColor": "#8c9a80",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Low louvred civic frontage on the native Ghana Revenue Authority Kinbu record",
+      "identityStatus": "native-label-retained-precinct-address-context-only",
+      "appearanceEvidence": "August 2024 visible front and short east return. Shallow green hip estimate, neutral rear; current appearance and access open.",
+      "heightEvidence": "Wall and shallow hip proportions estimated from August 2024. The maximum remains 4.5 m.",
+      "referenceIds": [
+        "malam-boundary-opposite",
+        "kinbu-starlets-2024-corner",
+        "kinbu-starlets-2024-middle",
+        "kinbu-starlets-2024-west",
+        "kinbu-starlets-2024-west-end",
+        "malam-awudu-plan-undated"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1215631824,
+      "family": "kinbu-adjoining-louvred-wing",
+      "wallHeight": 2.85,
+      "roofRise": 1.65,
+      "roof": "hip",
+      "roofColor": "#726d62",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Unnamed mapped roadside property",
+      "identityStatus": "native-unnamed-no-tenant-assigned",
+      "appearanceEvidence": "Weathered corrugated hip, one broad cream louvre band and a deep brown plinth visible from Starlets Road.",
+      "heightEvidence": "Estimated within the native 4.5 m envelope. No surveyed height.",
+      "referenceIds": [
+        "kinbu-neighbour-east",
+        "kinbu-neighbour-middle",
+        "kinbu-neighbour-west",
+        "kinbu-neighbour-west-roof",
+        "kinbu-neighbour-end",
+        "kinbu-neighbour-overhead"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1767274384,
+      "family": "kinbu-adjoining-rear-wing",
+      "wallHeight": 3.25,
+      "roofRise": 1.25,
+      "roof": "hip",
+      "roofColor": "#a58d68",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Unnamed mapped roadside property",
+      "identityStatus": "native-unnamed-no-tenant-assigned",
+      "appearanceEvidence": "Overhead context shows a separate pale ochre service roof. Elevations remain neutral.",
+      "heightEvidence": "Estimated within the native 4.5 m envelope. No surveyed height.",
+      "referenceIds": [
+        "kinbu-neighbour-overhead"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1215631826,
+      "family": "kinbu-bend-department-gable",
+      "wallHeight": 4.72,
+      "roofRise": 1.17,
+      "roof": "gable",
+      "roofColor": "#827e70",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Department of Community Development plaque on the cream gable in August 2024",
+      "identityStatus": "dated-sign-bound-to-native-face",
+      "appearanceEvidence": "Dated signed cream front, raised dark grilles and a pale perforated side panel. Rear elevations are neutral estimates.",
+      "heightEvidence": "Reference-informed height estimate. No measured height.",
+      "referenceIds": [
+        "kinbu-bend-middle",
+        "kinbu-bend-west",
+        "kinbu-bend-overhead"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1767274386,
+      "family": "kinbu-bend-screened-wing",
+      "wallHeight": 3.05,
+      "roofRise": 0.63,
+      "roof": "mono",
+      "roofColor": "#746752",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Unnamed roadside screened wing",
+      "identityStatus": "native-unnamed-no-tenant-assigned",
+      "appearanceEvidence": "Long shallow roof, a low overhang and screened bays along the paved edge. Occupancy unverified.",
+      "heightEvidence": "Reference-informed height estimate. No measured height.",
+      "referenceIds": [
+        "kinbu-bend-middle",
+        "kinbu-bend-end",
+        "kinbu-bend-return",
+        "kinbu-bend-overhead"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1215631832,
+      "family": "kinbu-bend-rear-wing",
+      "wallHeight": 3.27,
+      "roofRise": 1.23,
+      "roof": "hip",
+      "roofColor": "#ad9470",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Unnamed rear service roof",
+      "identityStatus": "native-unnamed-no-tenant-assigned",
+      "appearanceEvidence": "Undated overhead shows a separate sandy corrugated roof. Hidden walls, occupancy and roof pitch are estimates.",
+      "heightEvidence": "Reference-informed height estimate. No measured height.",
+      "referenceIds": [
+        "kinbu-bend-overhead"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1215781784,
+      "family": "clogsag-headquarters",
+      "wallHeight": 13.7,
+      "roofRise": 0.16,
+      "roof": "flat",
+      "roofColor": "#a8a097",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "CLOGSAG National Headquarters, August 2024 sign",
+      "identityStatus": "dated-sign-bound-to-native-face",
+      "appearanceEvidence": "Pale four-tier facade with grouped vertical bays, dark recesses, segmented roof and raised western canopy. Rear openings withheld.",
+      "heightEvidence": "Projective historical estimate from two camera origins, not a measured elevation.",
+      "referenceIds": [
+        "valco-clogsag-head-on",
+        "valco-clogsag-valco-mouth",
+        "valco-clogsag-plan"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1762890742,
+      "family": "clogsag-roadside-wing",
+      "wallHeight": 2.95,
+      "roofRise": 0.81,
+      "roof": "gable",
+      "roofColor": "#817568",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Unnamed low street-front wing",
+      "identityStatus": "native-unnamed-auditorium-identity-held",
+      "appearanceEvidence": "Cream street-facing frontage, dark window openings and tiled gable estimated from January 2016 with partial August 2024 context. The nearby auditorium marker does not establish this plate’s identity.",
+      "heightEvidence": "Historical relative height estimate.",
+      "referenceIds": [
+        "valco-clogsag-valco-mouth",
+        "valco-clogsag-valco-side",
+        "valco-clogsag-west-2024",
+        "valco-clogsag-plan"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1767274380,
+      "family": "clogsag-southern-roof",
+      "wallHeight": 4.5,
+      "roofRise": 0.68,
+      "roof": "mono",
+      "roofColor": "#77756b",
+      "roofColorMode": "reference-estimate",
+      "observedIdentity": "Unnamed southern wing",
+      "identityStatus": "native-unnamed-no-tenant-assigned",
+      "appearanceEvidence": "Shallow dark roof from undated overhead. Hidden walls use a neutral treatment.",
+      "heightEvidence": "Native height default retained; roof pitch estimated.",
+      "referenceIds": [
+        "valco-clogsag-plan"
+      ],
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1762890732,
+      "family": "mapped-context",
+      "wallHeight": 2.75,
+      "roofRise": 0,
+      "roof": "flat",
+      "observedIdentity": "CLOGSAG phone-accessories shop (August2024 frontage only)",
+      "identityStatus": "dated-sign-only;current-occupancy-unverified",
+      "appearanceEvidence": "Single low container and fascia in Aug2024 views, below the supermarket eaves and similar to the adjoining low gate booth.2.75m is a photo estimate, not a surveyed dimension. Original4.5m native default retained separately. Shared civic collision uses this same model height.",
+      "referenceIds": [
+        "valco-low-close-west-south",
+        "valco-low-close-east-southwest"
+      ]
+    },
+    {
+      "sourceId": 1762890722,
+      "family": "mapped-context",
+      "wallHeight": 3.45,
+      "roofRise": 0.9,
+      "roof": "hip",
+      "observedIdentity": "CLOGSAG supermarket historical body fragment",
+      "identityStatus": "dated-body-fragment;current-occupancy-unverified",
+      "appearanceEvidence": "Original native plate retained as an owned fragment of the separately authored connected supermarket.2024 white finish and2025 roof; dimensions and current condition estimated.",
+      "referenceIds": [
+        "valco-main-roof-20250411",
+        "valco-supermarket-east-south-2024",
+        "valco-supermarket-west-southeast-2024"
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "west-footpath",
+      "kind": "paving",
+      "a": [
+        -0.19635,
+        5.551355
+      ],
+      "b": [
+        -0.196152,
+        5.55174
+      ],
+      "width": 2.2
+    },
+    {
+      "id": "west-grass-verge",
+      "kind": "grass",
+      "a": [
+        -0.196383,
+        5.551355
+      ],
+      "b": [
+        -0.196185,
+        5.55174
+      ],
+      "width": 3
+    },
+    {
+      "id": "east-footpath",
+      "kind": "paving",
+      "a": [
+        -0.196206,
+        5.551345
+      ],
+      "b": [
+        -0.196016,
+        5.551727
+      ],
+      "width": 1.8
+    },
+    {
+      "id": "east-bare-verge",
+      "kind": "earth",
+      "a": [
+        -0.196187,
+        5.551351
+      ],
+      "b": [
+        -0.195997,
+        5.551733
+      ],
+      "width": 1.4
+    }
+  ],
+  "drainInlets": [
+    {
+      "id": "road-mouth-west",
+      "position": [
+        -0.196311,
+        5.551331
+      ],
+      "width": 0.8,
+      "depth": 0.6,
+      "heading": -25
+    },
+    {
+      "id": "road-mouth-east",
+      "position": [
+        -0.196247,
+        5.551332
+      ],
+      "width": 0.75,
+      "depth": 0.55,
+      "heading": -25
+    }
+  ],
+  "exteriorTree": {
+    "position": [
+      -0.196174,
+      5.551367
+    ],
+    "height": 10.5,
+    "radius": 5.2,
+    "trunkRadius": 0.35
+  },
+  "dimensionsEstimated": true,
+  "publicInteriorsAdded": false,
+  "notes": "Street-only reconstruction. Native rings, holes and owner packages unchanged. Surface extents, tree/inlet placement and heights are estimates clipped against mapped obstacles; current photos and fuller survey remain needed.",
+  "stairTurret": {
+    "sourceId": 413669984,
+    "faceIndex": 11,
+    "radius": 1.8,
+    "height": 10.1,
+    "centerInset": 0.8,
+    "evidence": "Rounded screened stair at the west courtyard road-facing end in August2024; dimensions estimated",
+    "screenBands": [
+      {
+        "base": 3.55,
+        "height": 2.3
+      },
+      {
+        "base": 6.95,
+        "height": 2.3
+      }
+    ],
+    "screenEvidence": "Two separate screened tiers with a broad pale slab/spandrel band in the bound Aug2024 panorama; tier heights are estimates within the existing closed turret envelope."
+  },
+  "roofOnlyBuildings": [
+    {
+      "sourceId": 413669908,
+      "roof": "gable",
+      "roofRise": 1.4,
+      "roofColor": "#985d54",
+      "roofAxis": "longest-edge",
+      "referenceIds": [
+        "ministries-north-roofs-overhead"
+      ],
+      "roofEvidence": "Overhead roof silhouette/colour reviewed24October2026; capture date, height, material and hidden facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 413670028,
+      "roof": "gable",
+      "roofRise": 1.3,
+      "roofColor": "#985d54",
+      "roofAxis": "longest-edge",
+      "referenceIds": [
+        "ministries-north-roofs-overhead"
+      ],
+      "roofEvidence": "Overhead roof silhouette/colour reviewed24October2026; capture date, height, material and hidden facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 413670036,
+      "roof": "hip",
+      "roofRise": 1.1,
+      "roofColor": "#b3a58a",
+      "roofAxis": "longest-edge",
+      "referenceIds": [
+        "ministries-north-roofs-overhead"
+      ],
+      "roofEvidence": "Overhead roof silhouette/colour reviewed24October2026; capture date, height, material and hidden facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 413670094,
+      "roof": "gable",
+      "roofRise": 1.1,
+      "roofColor": "#797b72",
+      "roofAxis": "longest-edge",
+      "referenceIds": [
+        "ministries-north-roofs-overhead"
+      ],
+      "roofEvidence": "Overhead roof silhouette/colour reviewed24October2026; capture date, height, material and hidden facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 1759472894,
+      "roof": "hip",
+      "roofRise": 1.2,
+      "roofColor": "#985d54",
+      "roofAxis": "longest-edge",
+      "referenceIds": [
+        "ministries-north-roofs-overhead"
+      ],
+      "roofEvidence": "Overhead roof silhouette/colour reviewed24October2026; capture date, height, material and hidden facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 1759472882,
+      "roof": "hip",
+      "roofRise": 1.1,
+      "roofColor": "#b2a78e",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedHip": true,
+      "referenceIds": [
+        "interior-rear-overhead-undated"
+      ],
+      "roofEvidence": "Beige hipped rear service roof, native notch retained; overhead reviewed24October2026, capture date/material/height/facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 1759472884,
+      "roof": "hip",
+      "roofRise": 0.9,
+      "roofColor": "#959b82",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedHip": true,
+      "referenceIds": [
+        "interior-rear-overhead-undated"
+      ],
+      "roofEvidence": "Pale green long hipped service roof, native end notches retained; overhead reviewed24October2026, capture date/material/height/facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 413670074,
+      "roof": "hip",
+      "roofRise": 0.45,
+      "roofColor": "#777b73",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedHip": true,
+      "referenceIds": [
+        "interior-rear-overhead-undated"
+      ],
+      "roofEvidence": "Weathered grey shallow northern service roof; nearby National Population Council map label is context only, no tenant assigned; overhead capture date/height/facades unverified",
+      "preparedRoof": true
+    },
+    {
+      "sourceId": 1762890730,
+      "roof": "hip",
+      "roofRise": 0.9,
+      "roofColor": "#9c4e42",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedHip": true,
+      "roofEvidence": "Dated2025 roof has a separately prepared two-wing upper envelope; legacy native-only roof is superseded in live rendering.",
+      "referenceIds": [
+        "valco-main-roof-20250411",
+        "valco-supermarket-east-south-2024",
+        "valco-supermarket-west-southeast-2024"
+      ]
+    },
+    {
+      "sourceId": 1762890744,
+      "roof": "mono",
+      "roofRise": 0.45,
+      "roofColor": "#797b72",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Bound Jan2016 approach and calibrated aerial with unknown capture date. Native contour/notches retained. Shallow sheet or flat roof approximation; exact assembly, equipment and current condition unverified. The inner rectangle remains roof-context-only.",
+      "referenceIds": [
+        "valco-pwd-compound-2016"
+      ]
+    },
+    {
+      "sourceId": 878693900,
+      "roof": "mono",
+      "roofRise": 0.45,
+      "roofColor": "#93958a",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Bound Jan2016 approach and calibrated aerial with unknown capture date. Native contour/notches retained. Shallow sheet or flat roof approximation; exact assembly, equipment and current condition unverified. The inner rectangle remains roof-context-only.",
+      "referenceIds": [
+        "valco-pwd-compound-2016"
+      ]
+    },
+    {
+      "sourceId": 1764985646,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#909389",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Bound Jan2016 approach and calibrated aerial with unknown capture date. Native contour/notches retained. Shallow sheet or flat roof approximation; exact assembly, equipment and current condition unverified. The inner rectangle remains roof-context-only.",
+      "referenceIds": [
+        "valco-pwd-compound-2016"
+      ]
+    },
+    {
+      "sourceId": 878693886,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#979588",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Bound Jan2016 approach and calibrated aerial with unknown capture date. Native contour/notches retained. Shallow sheet or flat roof approximation; exact assembly, equipment and current condition unverified. The inner rectangle remains roof-context-only.",
+      "referenceIds": [
+        "valco-pwd-compound-2016"
+      ],
+      "facadesNeutral": true,
+      "facadeConstructionNote": "9November2026: no facade observation establishes generated openings on this roof-only native context. Neutral walls preserve native contour/height, authored roof and identity; detailed current elevations remain open. Replaced unsupported openings fund the historical supermarket tree within existing resource gates."
+    },
+    {
+      "sourceId": 1215781788,
+      "roof": "mono",
+      "roofRise": 0.35,
+      "roofColor": "#b6ad90",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Long pale tan roof at calibrated pixels574..747,289..364. Shallow single-plane approximation; precise pitch/drain direction unresolved. Undated overhead reviewed26Oct2026; native height and geometry retained, current condition/private facades/access/tenant unknown.",
+      "referenceIds": [
+        "valco-east-service-roofs-overhead"
+      ],
+      "facadesNeutral": true,
+      "facadeConstructionNote": "9November2026: no facade observation establishes generated openings on this roof-only native context. Neutral walls preserve native contour/height, authored roof and identity; detailed current elevations remain open. Replaced unsupported openings fund the historical supermarket tree within existing resource gates."
+    },
+    {
+      "sourceId": 1215781790,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#7c7e74",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Eastern small grey service roof at calibrated pixels658..715,220..291. Flat approximation; raised objects and hidden assembly unmeasured. Undated overhead reviewed26Oct2026; native height and geometry retained, current condition/private facades/access/tenant unknown.",
+      "referenceIds": [
+        "valco-east-service-roofs-overhead"
+      ],
+      "facadesNeutral": true,
+      "facadeConstructionNote": "9November2026: no facade observation establishes generated openings on this roof-only native context. Neutral walls preserve native contour/height, authored roof and identity; detailed current elevations remain open. Replaced unsupported openings fund the historical supermarket tree within existing resource gates."
+    },
+    {
+      "sourceId": 1215781792,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#666d65",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Western small dark-grey service roof at calibrated pixels594..655,211..282. Flat approximation; fine seams and any roof fixtures unverified. Undated overhead reviewed26Oct2026; native height and geometry retained, current condition/private facades/access/tenant unknown.",
+      "referenceIds": [
+        "valco-east-service-roofs-overhead"
+      ]
+    },
+    {
+      "sourceId": 1215781786,
+      "roof": "hip",
+      "roofRise": 1,
+      "roofColor": "#996f68",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Muted red pitched roof on a concave native plate; roof junction/inner pale area conflicts with simple native coverage remain unresolved. Calibrated overhead capture unknown; native4.5m map height/contours retained. No hidden facade,current tenant,interior or private admission inferred.",
+      "referenceIds": [
+        "valco-south-roofs-yard-overhead"
+      ],
+      "facadesNeutral": true,
+      "facadeConstructionNote": "9November2026: no facade observation establishes generated openings on this roof-only native context. Neutral walls preserve native contour/height, authored roof and identity; detailed current elevations remain open. Replaced unsupported openings fund the historical supermarket tree within existing resource gates."
+    },
+    {
+      "sourceId": 1215731848,
+      "roof": "mono",
+      "roofRise": 0.35,
+      "roofColor": "#b6ad90",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "roofSlopeSign": -1,
+      "roofEvidence": "Long pale-tan shallow roof south of the red wing; native small top-edge return retained; precise sheet/plane/drainage assembly unverified. Calibrated overhead capture unknown; native4.5m map height/contours retained. No hidden facade,current tenant,interior or private admission inferred.",
+      "referenceIds": [
+        "valco-south-roofs-yard-overhead"
+      ]
+    },
+    {
+      "sourceId": 1764985652,
+      "roof": "mono",
+      "roofRise": 0.25,
+      "roofColor": "#a79777",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "roofEvidence": "Long pale tan western service rectangle at calibrated pixels558..673,275..333; shallow plane approximation. Adjacent darker roof patch lies outside retained native plate; do not extend source footprint. Overhead capture/publication/upload unknown,review26Oct2026;native4.5m height preserved. Dimensions,pitch,colour,hidden facades,occupants and admission remain unverified.",
+      "referenceIds": [
+        "valco-southwest-service-roofs-overhead",
+        "valco-southwest-roadside-2016"
+      ],
+      "preparedRoof": true,
+      "roofSlopeSign": -1
+    },
+    {
+      "sourceId": 1764985650,
+      "roof": "mono",
+      "roofRise": 0.2,
+      "roofColor": "#b7a78b",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "roofEvidence": "Small tan notched service roof at calibrated pixels672..726,331..379; shallow plane approximation under palm/parallax; adjoining apparent extensions not silently added. Overhead capture/publication/upload unknown,review26Oct2026;native4.5m height preserved. Dimensions,pitch,colour,hidden facades,occupants and admission remain unverified.",
+      "referenceIds": [
+        "valco-southwest-service-roofs-overhead",
+        "valco-southwest-roadside-2016"
+      ],
+      "preparedRoof": true,
+      "roofSlopeSign": -1
+    },
+    {
+      "sourceId": 1215731852,
+      "roof": "hip",
+      "roofRise": 0.65,
+      "roofColor": "#9c8e71",
+      "roofAxis": "longest-edge",
+      "roofColorMode": "reference-estimate",
+      "roofEvidence": "Tan/brown southern L-shaped low wing at calibrated pixels594..683,421..525; native return/notch retained. Exposed pitched silhouette supports estimated hip treatment; canopy obscures northwestern part. BoundJan2016Valco roadside shows darker weathered roof, not current paint/material certification. Overhead capture/publication/upload unknown,review26Oct2026;native4.5m height preserved. Dimensions,pitch,colour,hidden facades,occupants and admission remain unverified.",
+      "referenceIds": [
+        "valco-southwest-service-roofs-overhead",
+        "valco-southwest-roadside-2016"
+      ],
+      "preparedHip": true
+    },
+    {
+      "sourceId": 585974962,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#a6977e",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Calibrated undated overhead tan roof context only. Low pitch/ridge form unresolved; retain a neutral flat context plane/native4.5m height rather than invent a hip/gable or assign the adjoining tall facade. Hidden walls neutral, current condition/access open.",
+      "referenceIds": [
+        "finance-rear-east-roofs-overhead"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1764985634,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#b0a58b",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Undated calibrated overhead roof colour/contour context. Pitch/hidden facade/current condition unresolved;retain4.5m and neutral flat plane,not a tenant/complete facade.",
+      "referenceIds": [
+        "finance-low-overhead"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 585974964,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#738495",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Blue-grey long western roof with native L return; seams visible, ridge/pitch and height unresolved. Calibrated undated aerial/native-contour binding only; neutral flat plane is explicitly unresolved context. Existing native source/model height retained; no new tenant/admission/facade or current certification. Superseded27October2026: source height4.5m retained, while a separate closerSep2024body treatment estimates15.2mhigh;966has4.5mlowcrossbar. This roof-colour context does not certify the new height or exact pitch.",
+      "referenceIds": [
+        "finance-close-west-roofs-overhead",
+        "finance-western-bodies-near-2024"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 585974966,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#b0a78f",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Pale tan stepped southern wing roof; source shows a roof platform and small fixtures but exact equipment/height/layout not assigned. Calibrated undated aerial/native-contour binding only; neutral flat plane is explicitly unresolved context. Existing native source/model height retained; no new tenant/admission/facade or current certification. Superseded27October2026: source height4.5m retained, while a separate closerSep2024body treatment estimates15.2mhigh;966has4.5mlowcrossbar. This roof-colour context does not certify the new height or exact pitch.",
+      "referenceIds": [
+        "finance-close-west-roofs-overhead",
+        "finance-western-bodies-near-2024"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1017661994,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#bdb08d",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "11April2025Esri/Vantor0.31m imagery: selected buff/cream roof-area context,8.47m source accuracy; review29October2026. Native contour/default body height retained; neutral flat plane is unresolved pitch, not proof of physical flatness. 2016gable/hidden facade/tenant/admission/current state remain unverified.",
+      "referenceIds": [
+        "finance-close-west-roofs-overhead",
+        "finance-dated-aerial-roofs-2025"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1275496628,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#7b7972",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Dark grey eastern L-shaped roof context; native return retained, pitch unresolved. Calibrated undated aerial/native-contour binding only; neutral flat plane is explicitly unresolved context. Existing native source/model height retained; no new tenant/admission/facade or current certification.",
+      "referenceIds": [
+        "finance-close-rear-roofs-overhead"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1275502164,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#858075",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Muted grey-brown southern notched/L roof; small bright roof rectangles remain unmodelled because their use/dimensions are unverified. Calibrated undated aerial/native-contour binding only; neutral flat plane is explicitly unresolved context. Existing native source/model height retained; no new tenant/admission/facade or current certification.",
+      "referenceIds": [
+        "finance-close-rear-roofs-overhead"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1275502166,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#747b7e",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Dark grey short rear connector west of the screened wing; footprint distinct from adjoining higher roof and trees. Calibrated undated aerial/native-contour binding only; neutral flat plane is explicitly unresolved context. Existing native source/model height retained; no new tenant/admission/facade or current certification.",
+      "referenceIds": [
+        "finance-close-rear-roofs-overhead"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1215731864,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#c5bead",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Historical fascia/parapet outline; neutral flat cap is unresolved roof context, not a measured roof assembly. Native3m retained.",
+      "referenceIds": [
+        "finance-north-guardhouse-2016"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1215731844,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#d4d1c7",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Pale canopy fascia visible Jan2016; native-clipped neutral flat top, exact pitch/curvature hidden. Native4m retained.",
+      "referenceIds": [
+        "finance-north-entry-canopy-2016"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    },
+    {
+      "sourceId": 1275502160,
+      "roof": "flat",
+      "roofRise": 0,
+      "roofColor": "#b5a17b",
+      "roofAxis": "longest-edge",
+      "roofEvidence": "Selected tan/brown rear roof-area context, independently located with adjoining blue/white compound roof groups. Blue patch immediately south is outside this native context and remains unassigned; no extension or tenant is invented. Capture11April2025is older than365days on29October2026; historical/context estimate, not current-condition certification. Native contour/default4.5m height retained; flat plane is unresolved pitch context, not measured roof form.",
+      "referenceIds": [
+        "finance-dated-aerial-roofs-2025"
+      ],
+      "roofColorMode": "reference-estimate",
+      "preparedRoof": true,
+      "facadesNeutral": true,
+      "heightBoundedCollision": true
+    }
+  ],
+  "northReferenceReview": {
+    "reviewed": "2026-10-24",
+    "streetViewAt": [
+      5.55216,
+      -0.19662
+    ],
+    "streetViewResult": "No Street View imagery available here",
+    "overheadCaptureDate": null,
+    "retainedUnresolvedNativePlates": [
+      1759472890,
+      1759472892
+    ],
+    "note": "Parking/roof interpretation behind vegetation remains ambiguous for these two long thin records. Keep source plates and facade work open; do not call them demolished or remove them from saved geography.",
+    "candidateMetadataNote": "Pinned22October candidate retains all selected source IDs; its roof-bar heights4.5m are estimated defaults, not surveyed elevations. The south plate has mapped2levels. No regional candidate activation."
+  },
+  "southFrontage": {
+    "sourceId": 878693884,
+    "frontEdgeIndex": 0,
+    "outset": 5,
+    "plinthHeight": 0.7,
+    "fenceHeight": 1.75,
+    "gateWidth": 2,
+    "gateFraction": 0.045,
+    "publicPathWidth": 1.8,
+    "publicPhotoFraction": 0.55,
+    "signText": "HEDGE PENSIONS TRUST",
+    "referenceId": "starlets-south-office-2024",
+    "dimensionsEstimated": true,
+    "postHeight": 1.9,
+    "postWidth": 0.38,
+    "postFractions": [
+      0,
+      0.13,
+      0.4,
+      0.67,
+      1
+    ]
+  },
+  "interiorFrontage": {
+    "sourceId": 1759472886,
+    "frontEdgeIndex": 10,
+    "recess": 1.55,
+    "frontInset": 0.26,
+    "porchHeight": 0.36,
+    "columnCount": 16,
+    "columnRadius": 0.27,
+    "columnBaseRadius": 0.36,
+    "columnHeight": 4.15,
+    "railHeight": 1,
+    "entryWidth": 4.2,
+    "stairRun": 1.4,
+    "stairCount": 2,
+    "referenceIds": [
+      "interior-gallery-facade-2017",
+      "interior-working-visit-2026"
+    ],
+    "dimensionsEstimated": true,
+    "admissionVerified": false,
+    "columnPairFractions": [
+      0.03,
+      0.18,
+      0.32,
+      0.45,
+      0.55,
+      0.68,
+      0.82,
+      0.97
+    ],
+    "pairSeparation": 0.56
+  },
+  "rearBlock": {
+    "referenceId": "interior-rear-overhead-undated",
+    "captureDate": null,
+    "dimensionsEstimated": true,
+    "admissionVerified": false,
+    "unidentifiedNativeRecordsRetained": [
+      1759472896,
+      1759472890,
+      1759472892
+    ],
+    "trees": [
+      {
+        "id": "interior-northwest-canopy",
+        "position": [
+          -0.195645,
+          5.552185
+        ],
+        "height": 9.5,
+        "radius": 4.2,
+        "trunkRadius": 0.3,
+        "zone": "east-north"
+      },
+      {
+        "id": "interior-south-approach-canopy",
+        "position": [
+          -0.195179,
+          5.551805
+        ],
+        "height": 10,
+        "radius": 5,
+        "trunkRadius": 0.32,
+        "zone": "east-north"
+      },
+      {
+        "id": "civic-northern-garden-west-canopy",
+        "position": [
+          -0.1948388,
+          5.5524781
+        ],
+        "height": 10.5,
+        "radius": 5.8,
+        "trunkRadius": 0.34,
+        "zone": "east-north",
+        "referenceId": "civic-north-garden-overhead-undated",
+        "evidence": "Broad crown west of curving walk, map canopy centre estimate; species/trunk/height unverified"
+      },
+      {
+        "id": "civic-northern-garden-east-canopy",
+        "position": [
+          -0.1942864,
+          5.5525275
+        ],
+        "height": 11,
+        "radius": 6.6,
+        "trunkRadius": 0.35,
+        "zone": "east-north",
+        "referenceId": "civic-north-garden-overhead-undated",
+        "evidence": "Broad eastern crown near road-facing lawn; map canopy centre estimate, not surveyed trunk"
+      }
+    ],
+    "surfaceSeeds": [
+      {
+        "id": "interior-rear-mixed-court",
+        "kind": "earth",
+        "zone": "east-north",
+        "rings": [
+          [
+            [
+              -0.19547,
+              5.5523
+            ],
+            [
+              -0.19492,
+              5.5523
+            ],
+            [
+              -0.19491,
+              5.55196
+            ],
+            [
+              -0.19528,
+              5.55182
+            ],
+            [
+              -0.19545,
+              5.55196
+            ],
+            [
+              -0.19547,
+              5.5523
+            ]
+          ]
+        ],
+        "evidence": "Mixed bare/compacted courtyard context, exact paving/material and boundary unverified; native roofs and mapped roads excluded"
+      },
+      {
+        "id": "civic-north-garden-bare-patch",
+        "kind": "earth",
+        "zone": "east-north",
+        "rings": [
+          [
+            [
+              -0.1947745,
+              5.5527119
+            ],
+            [
+              -0.1946337,
+              5.5526438
+            ],
+            [
+              -0.1947021,
+              5.5525636
+            ],
+            [
+              -0.1947905,
+              5.5525917
+            ],
+            [
+              -0.1947745,
+              5.5527119
+            ]
+          ]
+        ],
+        "referenceId": "civic-north-garden-overhead-undated",
+        "evidence": "Visible worn/bare patch on the northwestern lawn; extent/soil mix approximate, not an inferred drain or public route"
+      },
+      {
+        "id": "civic-northeast-lawn",
+        "kind": "grass",
+        "zone": "east-north",
+        "rings": [
+          [
+            [
+              -0.1947999,
+              5.552752
+            ],
+            [
+              -0.1939566,
+              5.5524661
+            ],
+            [
+              -0.1939338,
+              5.5523753
+            ],
+            [
+              -0.1947155,
+              5.5523766
+            ],
+            [
+              -0.1947624,
+              5.5524006
+            ],
+            [
+              -0.1948804,
+              5.552422
+            ],
+            [
+              -0.1948442,
+              5.5525436
+            ],
+            [
+              -0.1948281,
+              5.5526317
+            ],
+            [
+              -0.1948267,
+              5.5526825
+            ],
+            [
+              -0.1947999,
+              5.552752
+            ]
+          ]
+        ],
+        "evidence": "Visible road-facing northern garden extended to its eastern edge from calibrated20z trace; mixed grass condition, exact boundary and admission unverified. Bare patch/path/native obstacles excluded offline.",
+        "referenceId": "civic-north-garden-overhead-undated"
+      }
+    ],
+    "pathSeeds": [
+      {
+        "id": "civic-northeast-walk",
+        "kind": "paving",
+        "zone": "east-north",
+        "coordinates": [
+          [
+            -0.194812,
+            5.552764
+          ],
+          [
+            -0.1948093,
+            5.5527172
+          ],
+          [
+            -0.1947718,
+            5.5526879
+          ],
+          [
+            -0.1946645,
+            5.5526358
+          ],
+          [
+            -0.1946149,
+            5.5525863
+          ],
+          [
+            -0.1945586,
+            5.5525596
+          ],
+          [
+            -0.1945344,
+            5.5525275
+          ],
+          [
+            -0.1945344,
+            5.5524594
+          ],
+          [
+            -0.1944902,
+            5.5524327
+          ],
+          [
+            -0.194454,
+            5.552418
+          ]
+        ],
+        "width": 1.15,
+        "evidence": "Curving light path traced from north roadside corner through the lawn to its southeast stub. Corrects earlier coarse3point bend; width/material/kerb height and public access unverified.",
+        "referenceId": "civic-north-garden-overhead-undated"
+      }
+    ],
+    "groundTruthLimits": "No ground-level view establishes hidden rear elevations or full present-day material/access. Tree coordinates are canopy picks, not surveyed trunks. No unseen drain route or government interior is invented.",
+    "northGardenReview": {
+      "reviewed": "2026-10-25",
+      "referenceId": "civic-north-garden-overhead-undated",
+      "captureDate": null,
+      "mapAnchors": [
+        {
+          "pixel": [
+            1040,
+            139
+          ],
+          "position": [
+            -0.194812,
+            5.552764
+          ]
+        },
+        {
+          "pixel": [
+            1307,
+            398
+          ],
+          "position": [
+            -0.194454,
+            5.552418
+          ]
+        }
+      ],
+      "coordinateMethod": "North-up20z screen trace calibrated by two visible Google Maps coordinate menus; dimensions/centres estimated, not a ground survey.",
+      "streetViewRequestedAt": [
+        -0.1951,
+        5.552527
+      ],
+      "streetViewResult": "No Street View imagery available here",
+      "unboundPhotoLead": "National Population Council gallery Sep2021 shows screened tower/wing; place pin alone does not bind these photos to northern bar413670074 or small1759472896. No facade/occupant added from this lead."
+    }
+  },
+  "raisedPavements": {
+    "referenceId": "starlets-pavement-solar-2024",
+    "height": 0.14,
+    "surfaceIds": [
+      "west-footpath-0",
+      "east-footpath-0"
+    ],
+    "dimensionsEstimated": true,
+    "evidence": "Raised interlocking-block pavement and low kerb visible at both road-mouth margins in Aug2024; exact rise/boundaries and current condition unverified. No invented ramp or underground drain run."
+  },
+  "solarStreetlights": [
+    {
+      "id": "starlets-west-verge",
+      "position": [
+        -0.196333,
+        5.551451
+      ],
+      "heading": 112,
+      "height": 7.4,
+      "radius": 0.065,
+      "armHeight": 6,
+      "armLength": 1.25,
+      "panelWidth": 1.3,
+      "panelDepth": 0.85,
+      "panelTilt": 18,
+      "referenceId": "starlets-pavement-solar-2024",
+      "dimensionsEstimated": true
+    },
+    {
+      "id": "starlets-east-verge",
+      "position": [
+        -0.19615,
+        5.551399
+      ],
+      "heading": 292,
+      "height": 7.4,
+      "radius": 0.065,
+      "armHeight": 6,
+      "armLength": 1.25,
+      "panelWidth": 1.3,
+      "panelDepth": 0.85,
+      "panelTilt": 18,
+      "referenceId": "starlets-pavement-solar-2024",
+      "dimensionsEstimated": true
+    }
+  ],
+  "cornerReview": {
+    "referenceId": "starlets-corner-map-reconciliation-20261025",
+    "reviewedAt": "2026-10-25",
+    "streetCaptureDate": "2024-08",
+    "aerialCaptureDate": null,
+    "mapAnchors": [
+      {
+        "pixel": [
+          752,
+          503
+        ],
+        "position": [
+          -0.196275,
+          5.551335
+        ]
+      },
+      {
+        "pixel": [
+          1060,
+          410
+        ],
+        "position": [
+          -0.196069,
+          5.551397
+        ]
+      }
+    ],
+    "coordinateMethod": "North-up21z overhead trace calibrated with two visible Maps coordinate menus. Rear boundary partly occluded; estimated, not a surveyed parcel.",
+    "pavingTracePixels": [
+      [
+        733,
+        438
+      ],
+      [
+        740,
+        471
+      ],
+      [
+        752,
+        493
+      ],
+      [
+        785,
+        506
+      ],
+      [
+        839,
+        509
+      ],
+      [
+        905,
+        503
+      ],
+      [
+        1044,
+        484
+      ],
+      [
+        1044,
+        454
+      ],
+      [
+        905,
+        473
+      ],
+      [
+        839,
+        479
+      ],
+      [
+        785,
+        476
+      ],
+      [
+        782,
+        463
+      ],
+      [
+        775,
+        433
+      ],
+      [
+        733,
+        438
+      ]
+    ],
+    "pavingTraceRings": [
+      [
+        [
+          -0.1962877078,
+          5.5513783333
+        ],
+        [
+          -0.196283026,
+          5.5513563333
+        ],
+        [
+          -0.196275,
+          5.5513416667
+        ],
+        [
+          -0.1962529286,
+          5.551333
+        ],
+        [
+          -0.1962168117,
+          5.551331
+        ],
+        [
+          -0.1961726688,
+          5.551335
+        ],
+        [
+          -0.1960797013,
+          5.5513476667
+        ],
+        [
+          -0.1960797013,
+          5.5513676667
+        ],
+        [
+          -0.1961726688,
+          5.551355
+        ],
+        [
+          -0.1962168117,
+          5.551351
+        ],
+        [
+          -0.1962529286,
+          5.551353
+        ],
+        [
+          -0.1962549351,
+          5.5513616667
+        ],
+        [
+          -0.1962596169,
+          5.5513816667
+        ],
+        [
+          -0.1962877078,
+          5.5513783333
+        ]
+      ]
+    ],
+    "pavingStatus": "Held: almost all traced paving overlaps the retained native road/building envelopes. No displaced road, forced raised slab or invented connector.",
+    "bareVerge": {
+      "id": "starlets-corner-earth",
+      "kind": "earth",
+      "zone": "west-north",
+      "rings": [
+        [
+          [
+            -0.1962596169,
+            5.5513816667
+          ],
+          [
+            -0.1962549351,
+            5.5513616667
+          ],
+          [
+            -0.1962529286,
+            5.551353
+          ],
+          [
+            -0.1962168117,
+            5.551351
+          ],
+          [
+            -0.1961726688,
+            5.551355
+          ],
+          [
+            -0.1960797013,
+            5.5513676667
+          ],
+          [
+            -0.1961091299,
+            5.5513876667
+          ],
+          [
+            -0.1961559481,
+            5.5514023333
+          ],
+          [
+            -0.1962094545,
+            5.5514183333
+          ],
+          [
+            -0.1962428961,
+            5.551417
+          ],
+          [
+            -0.1962596169,
+            5.5513816667
+          ]
+        ]
+      ],
+      "dimensionsEstimated": true
+    },
+    "limitations": [
+      "Rear edge, trunk centres and current condition unverified. Existing tree placement retained; crown/shadow parallax is not a trunk survey.",
+      "Bare area remains open behind the pavement in the source; no invented enclosed tree pit.",
+      "Native roads11155713/447598493/448570479 and building413670080 remain unchanged."
+    ]
+  },
+  "accessBoards": [
+    {
+      "id": "starlets-west-notice",
+      "position": [
+        -0.196344,
+        5.55143
+      ],
+      "heading": 175,
+      "width": 1.55,
+      "height": 0.75,
+      "centerHeight": 2.35,
+      "poleRadius": 0.04,
+      "poleHeight": 2.8,
+      "referenceId": "starlets-pavement-solar-2024",
+      "captureDate": "2024-08",
+      "dimensionsEstimated": true,
+      "lines": [
+        "NO COMMERCIAL",
+        "VEHICLE",
+        "NO PARKING",
+        "BEYOND THIS POINT"
+      ],
+      "routeRestrictionApplied": false,
+      "readPosition": [
+        -0.196319,
+        5.551415
+      ],
+      "readElevation": 0.14,
+      "evidence": "Blue notice with a white border on a black/white post visible west of the service mouth. Text verified by panning and zooming the dated panorama. Location, angle and dimensions estimated; historic wording does not grant current admission or change routing."
+    }
+  ],
+  "westCompound": {
+    "referenceId": "starlets-west-compound-2024",
+    "reviewedAt": "2026-10-25",
+    "streetCaptureMonth": "2024-08",
+    "aerialCaptureDate": null,
+    "mapAnchors": [
+      {
+        "pixel": [
+          780,
+          610
+        ],
+        "position": [
+          -0.196763,
+          5.551358
+        ]
+      },
+      {
+        "pixel": [
+          1100,
+          430
+        ],
+        "position": [
+          -0.196333,
+          5.551598
+        ]
+      }
+    ],
+    "coordinateMethod": "North-up20z overhead trace calibrated from two visible coordinate menus; road-mouth path visible, rear foliage/grounds partly occluded. Widths, heights and placements remain estimates.",
+    "annex": {
+      "sourceId": 413669902,
+      "roadFaceIndex": 1,
+      "endFaceIndex": 2,
+      "endDoorFraction": 0.65,
+      "endDoorWidth": 1.1,
+      "endDoorHeight": 2.05,
+      "preparedGable": true,
+      "evidence": "Dated street view: road-facing screen/grille under low pitched roof; short south end mostly solid plaster with a closed grey door. Hidden elevations unverified. Overhead long ridge follows native long axis, not world x/z."
+    },
+    "path": {
+      "id": "west-return-walk",
+      "connectTo": "west-footpath-0",
+      "coordinates": [
+        [
+          -0.196462,
+          5.5513566667
+        ],
+        [
+          -0.196435125,
+          5.5513446667
+        ],
+        [
+          -0.1964001875,
+          5.5513446667
+        ],
+        [
+          -0.1963679375,
+          5.551362
+        ],
+        [
+          -0.1963504688,
+          5.5513846667
+        ],
+        [
+          -0.1963343438,
+          5.5513846667
+        ]
+      ],
+      "tracePixels": [
+        [
+          1004,
+          611
+        ],
+        [
+          1024,
+          620
+        ],
+        [
+          1050,
+          620
+        ],
+        [
+          1074,
+          607
+        ],
+        [
+          1087,
+          590
+        ],
+        [
+          1099,
+          590
+        ]
+      ],
+      "width": 1.3,
+      "height": 0.14,
+      "dimensionsEstimated": true,
+      "connectionEvidence": "Final short tie is an estimated pavement-centre connection inside the visible flared corner, tied to the retained native-clipped western walk. It is not a surveyed boundary. No road is moved."
+    },
+    "plantingGround": {
+      "id": "west-entrance-planting",
+      "kind": "grass",
+      "zone": "west-north",
+      "rings": [
+        [
+          [
+            -0.19649,
+            5.551365
+          ],
+          [
+            -0.19646,
+            5.5514424
+          ],
+          [
+            -0.1964449,
+            5.5514458
+          ],
+          [
+            -0.1963689,
+            5.5514028
+          ],
+          [
+            -0.19635,
+            5.551355
+          ],
+          [
+            -0.19649,
+            5.551365
+          ]
+        ]
+      ],
+      "evidence": "Grass/low growth between the public corner path and the photographed entrance/low annex; exact patch boundary estimated and clipped against all native/ground surfaces."
+    },
+    "plants": [
+      {
+        "id": "west-banana-clump",
+        "kind": "banana",
+        "position": [
+          -0.196429,
+          5.551412
+        ],
+        "height": 3.8,
+        "radius": 2.1,
+        "trunkRadius": 0.12,
+        "stems": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "height": 2.6,
+            "angle": 15
+          },
+          {
+            "offset": [
+              0.5,
+              0.2
+            ],
+            "height": 2.9,
+            "angle": 120
+          },
+          {
+            "offset": [
+              -0.4,
+              0.35
+            ],
+            "height": 2.35,
+            "angle": 245
+          }
+        ],
+        "evidence": "Several fibrous banana-like pseudostems and broad arching leaves visible beside the entrance rail; species/scale/centres estimated, no fruit or vendor prop."
+      },
+      {
+        "id": "west-small-palm",
+        "kind": "palm",
+        "position": [
+          -0.196361,
+          5.551389
+        ],
+        "height": 2.7,
+        "radius": 1.5,
+        "trunkRadius": 0.1,
+        "evidence": "Low palm-like plant on the annex-side verge near the blue notice; centre/species/height estimated."
+      }
+    ],
+    "rail": {
+      "id": "west-red-entrance-rail",
+      "a": [
+        -0.19646,
+        5.5514424
+      ],
+      "b": [
+        -0.1964449,
+        5.5514458
+      ],
+      "height": 1.05,
+      "barHeights": [
+        0.27,
+        0.65,
+        1
+      ],
+      "width": 0.075,
+      "evidence": "Small red horizontal rail visible near the entrance. Ends bound to the small native gap as an estimate; not a new public gate/route or evidence of present access."
+    },
+    "limitations": [
+      "August2024 is historical, overhead capture date unknown. No current condition or full-compound acceptance.",
+      "Only native faces bound to the inspected view receive facade detail. Remaining screened/fenced boundaries need further trace.",
+      "Official NLA contact page places its headquarters on Atta Mills High Street, not this Starlets plate. Preserve the source-label/sign conflict; no headquarters/tenant assignment from the sign.",
+      "New leaves are permeable flexible scenery; stem collision is solid. No extra crowd, shadow pass, light or per-frame survey."
+    ],
+    "entrance": {
+      "referenceId": "starlets-west-entrance-2024",
+      "id": "civic-west-entrance-booth",
+      "outwardFromTurret": 2.53,
+      "width": 2.2,
+      "depth": 1.7,
+      "bodyHeight": 2.03,
+      "sill": 0.95,
+      "windowTop": 1.77,
+      "jambWidth": 0.14,
+      "windowRecess": 0.35,
+      "canopyWidth": 2.9,
+      "canopyDepth": 2.1,
+      "canopyThickness": 0.16,
+      "historicSign": "NATIONAL LOTTERY AUTHORITY",
+      "dimensionsEstimated": true,
+      "captureDate": "2024-08",
+      "evidence": "Two August2024 panoramas show a small pale booth in front of the screened turret, recessed dark front window/divider, closed side shutter, shallow projecting canopy and green/yellow low base. Position derives from native turret/face11; dimensions/precise attachment estimated. Logos omitted, present tenant and admission unverified."
+    },
+    "fence": {
+      "referenceId": "starlets-west-street-2024",
+      "id": "civic-west-near-fence",
+      "sourceId": 413669984,
+      "faceIndex": 12,
+      "fractions": [
+        0.06,
+        0.28
+      ],
+      "outset": 0.75,
+      "width": 0.25,
+      "plinthHeight": 0.45,
+      "height": 1.65,
+      "barSpacing": 0.23,
+      "postSpacing": 3.8,
+      "postWidth": 0.24,
+      "dimensionsEstimated": true,
+      "evidence": "August2024 wider street view shows green bars/pale piers across the compound front, roughly parallel to Starlets rather than following the angled building wall. Endpoints are estimated from the dated street view and undated calibrated overhead view; tree-obscured runs and precise boundary remain unverified. No gate/admission inferred.",
+      "coordinates": [
+        [
+          -0.196527,
+          5.551375
+        ],
+        [
+          -0.197,
+          5.551365
+        ]
+      ],
+      "previousPlacement": "Prior near11.7m section used native face12 fractions.06-.28 and.75m outset; superseded by the street/overhead-informed compound-front estimate. Native building itself is unchanged."
+    },
+    "entranceGround": {
+      "id": "west-booth-bare-apron",
+      "kind": "earth",
+      "outlineLocalMetres": [
+        [
+          -1.65,
+          -1.1
+        ],
+        [
+          1.75,
+          -1.1
+        ],
+        [
+          2,
+          1.5
+        ],
+        [
+          1.5,
+          3.3
+        ],
+        [
+          -2.2,
+          3
+        ],
+        [
+          -2.5,
+          1.4
+        ],
+        [
+          -1.65,
+          -1.1
+        ]
+      ],
+      "evidence": "Bare gravel/worn ground around the booth and its short approach, visible in both August2024 viewpoints. Boundary is an estimated booth-frame trace, clipped to native structures, roads and existing paving. Grass remains farther to the right; no unseen steps or underground utility function inferred."
+    }
+  },
+  "westStreet": {
+    "referenceId": "starlets-west-street-2024",
+    "streetCaptureMonth": "2024-08",
+    "aerialCaptureDate": null,
+    "reviewed": "2026-10-25",
+    "calibration": {
+      "northUp": true,
+      "imagePixels": [
+        [
+          1000,
+          700
+        ],
+        [
+          700,
+          500
+        ]
+      ],
+      "coordinates": [
+        [
+          -0.196688,
+          5.551255
+        ],
+        [
+          -0.19709,
+          5.551522
+        ]
+      ],
+      "sourceUrl": "https://www.google.com/maps/@5.55155,-0.19687,20z/data=!3m1!1e3"
+    },
+    "walk": {
+      "id": "west-concrete-walk",
+      "coordinates": [
+        [
+          -0.196462,
+          5.5513566667
+        ],
+        [
+          -0.19655,
+          5.551351
+        ],
+        [
+          -0.1967,
+          5.551345
+        ],
+        [
+          -0.19685,
+          5.551337
+        ],
+        [
+          -0.197,
+          5.55133
+        ]
+      ],
+      "width": 1.8,
+      "height": 0.14,
+      "pavingPattern": "plain",
+      "evidence": "Plain concrete public footpath visible in street view behind a bare tree verge. Trees hide much of the aerial run: these are estimated/interpolated centres constrained to native road/building clearance, not a surveyed full trace. Joins the existing western corner walk; source/current exact edges still open."
+    },
+    "verge": {
+      "id": "west-street-earth",
+      "kind": "earth",
+      "rings": [
+        [
+          [
+            -0.19651,
+            5.55136
+          ],
+          [
+            -0.19651,
+            5.5513
+          ],
+          [
+            -0.19704,
+            5.551245
+          ],
+          [
+            -0.19704,
+            5.551366
+          ],
+          [
+            -0.196527,
+            5.551375
+          ],
+          [
+            -0.19651,
+            5.55136
+          ]
+        ]
+      ],
+      "evidence": "Brown bare ground/tree beds between concrete path and road; estimated under canopy and clipped against native lanes, buildings and existing ground/pavement. No generic lawn across this public verge."
+    },
+    "plants": [
+      {
+        "id": "west-street-tree-east",
+        "kind": "broadleaf",
+        "position": [
+          -0.19656,
+          5.551332
+        ],
+        "height": 7.4,
+        "radius": 3.4,
+        "trunkRadius": 0.22
+      },
+      {
+        "id": "west-street-tree-middle",
+        "kind": "broadleaf",
+        "position": [
+          -0.19674,
+          5.551317
+        ],
+        "height": 9,
+        "radius": 4,
+        "trunkRadius": 0.28
+      },
+      {
+        "id": "west-street-tree-west",
+        "kind": "broadleaf",
+        "position": [
+          -0.19694,
+          5.551305
+        ],
+        "height": 7.8,
+        "radius": 3.5,
+        "trunkRadius": 0.23
+      },
+      {
+        "id": "west-street-palm-east",
+        "kind": "palm",
+        "position": [
+          -0.19663,
+          5.551327
+        ],
+        "height": 5,
+        "trunkHeight": 3.1,
+        "radius": 2.2,
+        "trunkRadius": 0.12,
+        "leafletCount": 9,
+        "bladeReach": 0.6
+      },
+      {
+        "id": "west-street-palm-west",
+        "kind": "palm",
+        "position": [
+          -0.19684,
+          5.551305
+        ],
+        "height": 5.3,
+        "trunkHeight": 3.5,
+        "radius": 2.3,
+        "trunkRadius": 0.13,
+        "leafletCount": 9,
+        "bladeReach": 0.6
+      }
+    ],
+    "plantsEvidence": "Street view shows multiple leafy tree trunks and palms in the bare verge. Positions, species, heights and crown extents are estimates cross-checked against overhead canopy context; not a tree census. Stems are solid, foliage permeable; no fruit/vendor props.",
+    "photo": {
+      "position": [
+        -0.19685,
+        5.551337
+      ],
+      "target": [
+        -0.19675,
+        5.55163
+      ],
+      "elevation": 0.14
+    },
+    "limitations": [
+      "No independently dated current capture; overhead copyright is not capture date.",
+      "Far tree-obscured fence/walk/ground boundaries and exact extent remain open; no area acceptance.",
+      "Native roads/contours retained. No private compound admission or current tenant invented."
+    ]
+  },
+  "northRoofConstruction": {
+    "reviewed": "2026-10-25",
+    "sourceIds": [
+      413669908,
+      413670028,
+      413670036,
+      413670094,
+      1759472894
+    ],
+    "captureDate": null,
+    "referenceId": "ministries-north-roofs-overhead",
+    "scope": "Replace generic sampled roof peaks with offline native-long-edge hip/gable planes, preserving every notch and source ownership. Retain estimated heights, bounded palette and unverified facades/current condition.",
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false
+  },
+  "northCourt": {
+    "id": "civic-north-service-court",
+    "zone": "west-north",
+    "referenceId": "civic-north-court-overhead-20261025",
+    "captureDate": null,
+    "dimensionsEstimated": true,
+    "publicAdmissionVerified": false,
+    "sourceTracePixels": [
+      [
+        515,
+        525
+      ],
+      [
+        1220,
+        770
+      ],
+      [
+        1160,
+        1010
+      ],
+      [
+        405,
+        835
+      ],
+      [
+        515,
+        525
+      ]
+    ],
+    "rings": [
+      [
+        [
+          -0.19676395,
+          5.551989375
+        ],
+        [
+          -0.1962916,
+          5.551826449999999
+        ],
+        [
+          -0.1963318,
+          5.551666849999999
+        ],
+        [
+          -0.19683765,
+          5.551783224999999
+        ],
+        [
+          -0.19676395,
+          5.551989375
+        ]
+      ]
+    ],
+    "calibration": {
+      "projection": "north-up screenshot; separate exposed coordinate menus",
+      "anchors": [
+        {
+          "pixel": [
+            1100,
+            900
+          ],
+          "coordinate": [
+            -0.196372,
+            5.55174
+          ]
+        },
+        {
+          "pixel": [
+            500,
+            700
+          ],
+          "coordinate": [
+            -0.196774,
+            5.551873
+          ]
+        }
+      ],
+      "screenshotDimensions": [
+        1728,
+        1080
+      ]
+    },
+    "rows": [
+      {
+        "id": "north-covered-edge-row",
+        "a": [
+          -0.19673112,
+          5.5519674299999995
+        ],
+        "b": [
+          -0.1963653,
+          5.551841745
+        ],
+        "bayCount": 15,
+        "depth": 4.8,
+        "lineWidth": 0.09,
+        "side": 1,
+        "evidence": "Upper court row below the long grey roof. Bay count, spacing and painted-line extents are estimates; all complete bays must fit native-clipped paving."
+      }
+    ],
+    "lowerRowStatus": "Held: the lower image parking row crosses native413669984. Do not put paving/markings over a retained building, move native records or infer demolition.",
+    "note": "Overhead reviewed25October2026; source capture unknown. Paving/paint geometry only, not official admission, surveyed bay count or public parking services."
+  },
+  "waterTower": {
+    "id": "civic-west-turret-water-tower",
+    "sourceId": 413669984,
+    "zone": "west-north",
+    "referenceId": "starlets-turret-water-tower-2024",
+    "tangentFromTurret": 3,
+    "outwardFromTurret": 2.4,
+    "frameWidth": 1.35,
+    "frameDepth": 1.35,
+    "frameHeight": 10.3,
+    "postWidth": 0.055,
+    "footWidth": 0.16,
+    "footHeight": 0.04,
+    "railWidth": 0.045,
+    "railHeights": [
+      3.4,
+      6.8,
+      10.3
+    ],
+    "braceWidth": 0.035,
+    "deckWidth": 1.45,
+    "deckDepth": 1.45,
+    "deckThickness": 0.075,
+    "tankRadius": 0.65,
+    "tankHeight": 1.55,
+    "dimensionsEstimated": true,
+    "captureMonth": "2024-08",
+    "currentAppearanceVerified": false,
+    "evidence": "Panorama jmnbEY586LEWJo6tScSnFQ, zoomed toward332degrees: black ribbed tank, full-height slender support legs/bands/cross bracing beside the rounded screened stair. Supports descend toward ground beside the booth, not a roof-only stand. Farther tank/mast remain unbound.",
+    "placementNote": "Approximately3m along the native frontage places the tank/frame left of the screened turret in the bound street view. Estimated from its projected separation, with2.23m minimum tangent offset needed to clear the existing booth canopy; centre/dimensions remain unmeasured.",
+    "groundMargin": 0.45,
+    "groundEvidence": "Aug2024 panorama shows bare ground around the supports. A small estimated apron is clipped around the feet, excluding native buildings, roads and existing public paving; surrounding planting is partitioned rather than covered by coplanar ground."
+  },
+  "westOffice": {
+    "id": "starlets-west-office-frontage",
+    "zone": "west-south",
+    "sourceId": 23967999,
+    "sourceIds": [
+      23967999,
+      1762890724,
+      1762890726,
+      1762890730
+    ],
+    "referenceId": "starlets-west-office-2024",
+    "frontEdgeIndex": 11,
+    "floorCount": 4,
+    "floorStep": 3.2,
+    "firstWindowCenter": 1.85,
+    "windowHeight": 1.7,
+    "bayWidth": 3.7,
+    "unitWidth": 0.64,
+    "unitHeight": 0.48,
+    "unitDepth": 0.36,
+    "unitBase": 0.9,
+    "unitOutset": 0.27,
+    "ground": {
+      "a": [
+        -0.19738,
+        5.550973
+      ],
+      "b": [
+        -0.197047,
+        5.551002
+      ],
+      "width": 2,
+      "kind": "paving",
+      "surfaceExtentEstimated": true
+    },
+    "verge": {
+      "a": [
+        -0.19737880353973145,
+        5.55095957805733
+      ],
+      "b": [
+        -0.19704580353967258,
+        5.55098857805733
+      ],
+      "width": 0.8,
+      "kind": "earth",
+      "surfaceExtentEstimated": true,
+      "placementNote": "Fence-side bare/patchily planted margin observed from August2024 panoramas KEj2StYl1HV8PtWikUke0g and NmjowFWSSjV6WbYAAD7PWw. The selected 0.8m strip is estimated, not the full verge or uniform lawn; public paving and ground datum retained."
+    },
+    "fence": {
+      "frontOutset": 2.6,
+      "plinthHeight": 0.55,
+      "height": 1.8,
+      "postWidth": 0.27,
+      "postHeight": 2,
+      "bayWidth": 3.7,
+      "gateFraction": 0.87,
+      "gateWidth": 2.2
+    },
+    "photo": {
+      "position": [
+        -0.19722,
+        5.550995
+      ],
+      "target": [
+        -0.19722,
+        5.55094
+      ]
+    },
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "sourceNote": "Four connected native records bound using pano KEj2StYl1HV8PtWikUke0g at5.5511481,-.1970122,heading205 and calibrated north-up overhead. Newest offered capture Aug2024; Feb2016 also offered. Native label Ministry of Communications conflicts with official current Ridge address; no current tenant reassignment. Roof displacement/parallax and hidden elevations remain estimated.",
+    "groundReview": "docs/realism/starlets-public-ground-review.json",
+    "parkingCanopies": {
+      "id": "starlets-west-office-parking-canopy",
+      "zone": "west-south",
+      "ownerSourceId": 23967999,
+      "referenceId": "starlets-west-office-2024",
+      "centerFractions": [
+        0.125,
+        0.375,
+        0.625,
+        0.875
+      ],
+      "width": 7,
+      "depth": 2,
+      "outset": 1.3,
+      "eaves": 2.45,
+      "rise": 0.42,
+      "skinThickness": 0.035,
+      "postWidth": 0.055,
+      "colour": "#357ec0",
+      "undersideColour": "#456a88",
+      "postColour": "#aaa79b",
+      "sourceReview": "docs/realism/starlets-parking-canopies-source.json",
+      "selectedSpansOnly": true,
+      "quantityEstimated": true,
+      "dimensionsEstimated": true,
+      "currentAppearanceVerified": false
+    }
+  },
+  "valcoCompound": {
+    "id": "valco-pwd-service-compound",
+    "zone": "west-south",
+    "referenceId": "valco-pwd-compound-2016",
+    "sourceIds": [
+      1762890744,
+      878693900,
+      1764985646,
+      878693886,
+      1215731858,
+      1215731860
+    ],
+    "facades": [
+      {
+        "sourceId": 1762890744,
+        "observedFaces": [
+          3,
+          0
+        ],
+        "unobservedFacesNeutral": true,
+        "unobservedFacesNote": "Hidden openings/fascia have no source observation; keep the native body/roof neutral. Jan2016 visible faces and unresolved tree/native registration retained."
+      },
+      {
+        "sourceId": 878693900,
+        "observedFaces": [
+          0,
+          3
+        ],
+        "unobservedFacesNeutral": true,
+        "unobservedFacesNote": "Unseen faces have no observed windows or fascia. Retain body/roof, observed0/3 frontages, solar arrays, native IDs and collision; neutral paint replaces speculative hidden strips."
+      },
+      {
+        "sourceId": 1764985646,
+        "observedFaces": [
+          0,
+          1,
+          3
+        ],
+        "frontage": {
+          "faceIndex": 3,
+          "referenceId": "valco-north-wing-cooling-2016",
+          "windowFractions": [
+            0.15,
+            0.35,
+            0.61
+          ],
+          "windowWidth": 1.85,
+          "windowHeight": 1.35,
+          "windowCenter": 1.6,
+          "unitFraction": 0.48,
+          "unitWidth": 0.85,
+          "unitHeight": 0.55,
+          "unitDepth": 0.4,
+          "unitBase": 1.63,
+          "cageWidth": 1.05,
+          "cageHeight": 0.74,
+          "cageDepth": 0.54,
+          "dimensionsEstimated": true,
+          "currentAppearanceVerified": false,
+          "evidence": "Jan2016 bound entrance pano, panned east/southeast (headings90..146): three visible dark grilled/louvred openings and one caged wall unit on native1764985646 north outer face3, pale wall and green fascia. Canopy/perspective obscure exact opening layout; fractions, dimensions and box/cage projection estimated. Farther hidden faces remain unchanged; no current tenant/admission claim."
+        },
+        "unobservedFacesNeutral": true,
+        "unobservedFacesNote": "Unobserved elevations retain only native closed body/roof. Remove speculative hidden window/fascia strips while keeping all observed frontages, cooling units, source identity and collision."
+      },
+      {
+        "sourceId": 1215731858,
+        "observedFaces": [
+          0
+        ],
+        "hiddenFacesNeutral": true,
+        "neutralFascia": true,
+        "frontage": {
+          "faceIndex": 0,
+          "referenceId": "valco-south-wing-frontage-2016",
+          "windowFractions": [
+            0.12,
+            0.27,
+            0.42,
+            0.57,
+            0.72,
+            0.87
+          ],
+          "windowWidth": 2.1,
+          "windowHeight": 1.25,
+          "windowCenter": 1.75,
+          "units": [
+            {
+              "id": "valco-south-wing-west-cooling",
+              "unitFraction": 0.31,
+              "unitWidth": 0.7,
+              "unitHeight": 0.5,
+              "unitDepth": 0.32,
+              "unitBase": 0.8,
+              "cage": false
+            },
+            {
+              "id": "valco-south-wing-east-cooling",
+              "unitFraction": 0.7,
+              "unitWidth": 0.7,
+              "unitHeight": 0.5,
+              "unitDepth": 0.32,
+              "unitBase": 0.8,
+              "cage": false
+            }
+          ],
+          "dimensionsEstimated": true,
+          "currentAppearanceVerified": false,
+          "evidence": "Historical dark louvred frontage/cooling boxes visible across car-occluded forecourt. Six grouped openings and two units are bounded estimated representation,not a surveyed bay/equipment census; retain source-map height and neutral hidden elevations."
+        },
+        "unobservedFacesNeutral": true,
+        "unobservedFacesNote": "Unobserved elevations retain only native closed body/roof. Remove speculative hidden window/fascia strips while keeping all observed frontages, cooling units, source identity and collision."
+      },
+      {
+        "sourceId": 1215731860,
+        "observedFaces": [
+          2
+        ],
+        "hiddenFacesNeutral": true,
+        "neutralFascia": true,
+        "frontage": {
+          "faceIndex": 2,
+          "referenceId": "valco-finance-stepped-frontage-2016",
+          "windowFractions": [
+            0.035,
+            0.105,
+            0.175,
+            0.245,
+            0.315,
+            0.385,
+            0.455,
+            0.525,
+            0.595,
+            0.665,
+            0.735,
+            0.805,
+            0.875,
+            0.945
+          ],
+          "windowWidth": 3.4,
+          "windowHeight": 1.1,
+          "windowCenter": 1.65,
+          "units": [
+            {
+              "id": "valco-finance-west-cooling",
+              "unitFraction": 0.57,
+              "unitWidth": 0.65,
+              "unitHeight": 0.48,
+              "unitDepth": 0.3,
+              "unitBase": 1,
+              "cage": false
+            }
+          ],
+          "dimensionsEstimated": true,
+          "currentAppearanceVerified": false,
+          "evidence": "Historical Fourteen opening groups/one visible cooling box are bounded estimates,not a bay or equipment census. Lattice boundary obscures lower wall. Hidden elevations neutral; current state unknown."
+        },
+        "unobservedFacesNeutral": true,
+        "unobservedFacesNote": "Unobserved elevations retain only native closed body/roof. Remove speculative hidden window/fascia strips while keeping all observed frontages, cooling units, source identity and collision."
+      }
+    ],
+    "groundRings": [
+      [
+        [
+          -0.19681697777777776,
+          5.55047135
+        ],
+        [
+          -0.19667604444444442,
+          5.5504046
+        ],
+        [
+          -0.19665926666666667,
+          5.550064175
+        ],
+        [
+          -0.1968673111111111,
+          5.5500541624999995
+        ],
+        [
+          -0.19691764444444443,
+          5.5501309249999995
+        ],
+        [
+          -0.19687737777777778,
+          5.55025775
+        ],
+        [
+          -0.19681697777777776,
+          5.55047135
+        ]
+      ]
+    ],
+    "materialKind": "asphalt",
+    "groundColour": "#a4a597",
+    "tree": {
+      "id": "valco-entry-shade-tree",
+      "kind": "broadleaf",
+      "position": [
+        -0.196735,
+        5.550455
+      ],
+      "height": 12,
+      "radius": 6.5,
+      "trunkRadius": 0.5,
+      "bedRadius": 1.8
+    },
+    "photo": {
+      "position": [
+        -0.19675,
+        5.55052
+      ],
+      "target": [
+        -0.19668,
+        5.55039
+      ]
+    },
+    "windowHeight": 1.35,
+    "windowCenter": 1.6,
+    "bayWidth": 2.7,
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "sourceNote": "Jan2016 pano lgj7gyDFTdmker7rLqxOKg at[-.1968091,5.5504951],heading110. No newer date selector offered at this point. Aerial calibrated at pixel985,200=(-.196619,5.550458),760,600=(-.196770,5.550191); capture unknown. Tree/ground extents and hidden faces estimated. Official2026gallery article found, photos not inspectable; no current visual acceptance.",
+    "boundary": {
+      "position": [
+        -0.196758,
+        5.550477
+      ],
+      "heading": 110,
+      "gateWidth": 6.4,
+      "leafLength": 2.95,
+      "leafAngle": 65,
+      "gateBase": 0.16,
+      "gateHeight": 1.4,
+      "postWidth": 0.4,
+      "postHeight": 1.75,
+      "wallLength": 7.5,
+      "wallHeight": 1.4,
+      "wallWidth": 0.16,
+      "dimensionsEstimated": true,
+      "evidence": "Open dark gate leaves, pale piers and perforated boundary visible in Jan2016 approach; dimensions, heading, gate angle and obscured ends are estimates. Not a current admission/access policy.",
+      "extentGap": "Estimated southern boundary end overlaps retained native L-wing; clip its footprint at the native wall rather than moving either source. Exact boundary ends/current gate remain unverified."
+    },
+    "entranceSign": {
+      "id": "valco-pwd-historical-entrance-sign",
+      "zone": "west-south",
+      "referenceId": "valco-entrance-name-board-2016",
+      "position": [
+        -0.1967386,
+        5.5505197
+      ],
+      "heading": 290,
+      "width": 1.65,
+      "height": 1,
+      "depth": 0.055,
+      "centerHeight": 2.2,
+      "postWidth": 0.13,
+      "postHeight": 2.7,
+      "postSpacing": 1.35,
+      "colour": "#50745f",
+      "lines": [
+        "PUBLIC WORKS DEPARTMENT",
+        "HEAD OFFICE"
+      ],
+      "textureFreeColour": "#50745f",
+      "dimensionsEstimated": true,
+      "currentAppearanceVerified": false,
+      "evidence": "Green rectangular two-post entrance board north of open gate, read from boundJan2016pano90degrees. Only legible main lines reconstructed; small address/telephone lines omitted. Dimensions,post spacing and geographic centre/heading estimated relative to retained native gateway/wing. Dated sign is not current tenant or admission policy."
+    },
+    "southernWing": {
+      "id": "valco-southern-wing",
+      "sourceId": 1215731858,
+      "frontFaceIndex": 0,
+      "referenceIds": [
+        "valco-south-wing-frontage-2016",
+        "valco-south-wing-overhead"
+      ],
+      "forecourtWidth": 3,
+      "forecourtOutset": 1.65,
+      "materialKind": "asphalt",
+      "groundColour": "#a4a597",
+      "surfaceHeight": 0.035,
+      "dimensionsEstimated": true,
+      "currentConditionAccepted": false,
+      "publicAdmissionVerified": false,
+      "evidence": "Small selected north-front paved forecourt strip visible under parked vehicles in Jan2016, cross-checked against undated overhead. Width/outer edge estimated; clip native lanes/buildings and earlier surfaces. Not a parking allocation,public service or private interior.",
+      "overheadBinding": {
+        "viewpoint": [
+          -0.19705,
+          5.54954
+        ],
+        "zoom": 21,
+        "captureDate": null,
+        "viewportPixels": [
+          1280,
+          720
+        ],
+        "controlPoints": [
+          {
+            "pixel": [
+              600,
+              400
+            ],
+            "coordinate": [
+              -0.197077,
+              5.549513
+            ]
+          },
+          {
+            "pixel": [
+              800,
+              250
+            ],
+            "coordinate": [
+              -0.196943,
+              5.549613
+            ]
+          }
+        ],
+        "nativeProjectedOuterPixels": [
+          [
+            326.3,
+            243.9
+          ],
+          [
+            954.8,
+            366.1
+          ],
+          [
+            936.1,
+            462.7
+          ],
+          [
+            307.5,
+            340.6
+          ]
+        ],
+        "limits": "Approximate UI-coordinate calibration, imagery parallax/canopy/parking occlusion. Tan roof bound to native rectangle; blue apparent array/raised strip overlaps native northern edge and is not assigned as verified roof equipment. Capture/publication/upload unknown."
+      },
+      "heightBasis": {
+        "osmType": "way",
+        "osmId": 607865929,
+        "encodedAreaId": 1215731858,
+        "sourceUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+        "dataSnapshot": "2026-10-22",
+        "sourcePbfSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+        "preparedSourceChunkSha256": "5a8d1bdd488de42f55c1282c2fe52d4972c28ff48c931a29eb47e0cd32334ae5",
+        "nativeFootprintMatchesActive": true,
+        "heightSource": "estimated default",
+        "heightTag": null,
+        "levelsTag": null,
+        "sourceDefaultHeightM": 4.5,
+        "modelWallHeightM": 3.1,
+        "modelHeightBasis": "Historical photo proportion estimate,not surveyed or current acceptance",
+        "mapActivated": false
+      }
+    }
+  },
+  "valcoRoadside": {
+    "id": "valco-west-roadside",
+    "zone": "west-south",
+    "referenceId": "valco-roadside-drain-2016",
+    "roadId": 123266665,
+    "captureMonth": "2016-01",
+    "currentConditionAccepted": false,
+    "groundRings": [
+      [
+        [
+          -0.19685566492146597,
+          5.550510574404762
+        ],
+        [
+          -0.1968852670157068,
+          5.550459794642856
+        ],
+        [
+          -0.19692294240837696,
+          5.550396988095238
+        ],
+        [
+          -0.1969592722513089,
+          5.550336854166666
+        ],
+        [
+          -0.19701578534031414,
+          5.550219258928571
+        ],
+        [
+          -0.19706960732984294,
+          5.550248657738095
+        ],
+        [
+          -0.19700232984293192,
+          5.550383624999999
+        ],
+        [
+          -0.1969525445026178,
+          5.550470485119047
+        ],
+        [
+          -0.19692294240837696,
+          5.5505239374999995
+        ],
+        [
+          -0.19685566492146597,
+          5.550510574404762
+        ]
+      ]
+    ],
+    "surfaceHeight": 0.1,
+    "pavingPattern": "block",
+    "roadIntervalLatitude": [
+      5.5502,
+      5.55049
+    ],
+    "drainOffsetMetres": 4.15,
+    "drainWidth": 0.48,
+    "gratePitch": 0.25,
+    "grateBarWidth": 0.035,
+    "grateBase": 0.072,
+    "grateTop": 0.1,
+    "photo": {
+      "position": [
+        -0.196909,
+        5.55049
+      ],
+      "target": [
+        -0.19696,
+        5.55035
+      ],
+      "elevation": 0.1
+    },
+    "calibration": {
+      "imageSize": [
+        1280,
+        720
+      ],
+      "pixels": [
+        [
+          651,
+          164
+        ],
+        [
+          460,
+          500
+        ]
+      ],
+      "positions": [
+        [
+          -0.196709,
+          5.550552
+        ],
+        [
+          -0.196966,
+          5.550103
+        ]
+      ]
+    },
+    "limits": "Historical Jan2016 street view shows interlocking paved roadside apron, kerb and covered drain. Calibrated aerial capture unknown; canopy-obscured limits estimated and native/road exclusions retained. Widths/heights/grate rhythm are estimates, not engineering drainage dimensions. No parking allocation, official access or hydrological simulation inferred. Street-level paving visibly meets the covered drain; a1.3m estimated native-aligned tie closes the canopy-obscured overhead-edge gap, with all exclusions retained.",
+    "apronTieWidth": 1.3
+  },
+  "valcoRoofArray": {
+    "id": "valco-east-wing-roof-array",
+    "zone": "west-south",
+    "sourceId": 878693900,
+    "referenceId": "valco-roof-array-overhead",
+    "anchorFractions": [
+      0.75,
+      0.56
+    ],
+    "rows": 2,
+    "columns": 6,
+    "width": 5.1,
+    "panelDepth": 1.2,
+    "rowGap": 0.26,
+    "panelGap": 0.08,
+    "mountHeight": 0.035,
+    "topHeight": 0.115,
+    "captureDate": null,
+    "currentConditionAccepted": false,
+    "limits": "Undated calibrated overhead shows a dark two-row panel-like array near the eastern end of the low wing. Module count and dimensions,roof-parallax correction,native-relative placement and mounting details estimated; installation date,current use and electrical specification/output unverified. Native footprint and prepared mono roof retained."
+  },
+  "valcoSouthGround": {
+    "id": "valco-south-service-yard",
+    "zone": "west-south",
+    "referenceId": "valco-south-roofs-yard-overhead",
+    "sourceIds": [
+      1215781786,
+      1215731848
+    ],
+    "groundTracePixels": [
+      [
+        620,
+        477
+      ],
+      [
+        942,
+        480
+      ],
+      [
+        952,
+        550
+      ],
+      [
+        570,
+        577
+      ],
+      [
+        535,
+        554
+      ],
+      [
+        540,
+        506
+      ],
+      [
+        605,
+        501
+      ],
+      [
+        620,
+        477
+      ]
+    ],
+    "groundRings": [
+      [
+        [
+          -0.1963469,
+          5.549963728
+        ],
+        [
+          -0.195914615,
+          5.5499597199999995
+        ],
+        [
+          -0.19590118999999998,
+          5.549866199999999
+        ],
+        [
+          -0.196414025,
+          5.549830128
+        ],
+        [
+          -0.19646101249999998,
+          5.549860856
+        ],
+        [
+          -0.1964543,
+          5.549924984
+        ],
+        [
+          -0.19636703749999998,
+          5.549931664
+        ],
+        [
+          -0.1963469,
+          5.549963728
+        ]
+      ]
+    ],
+    "materialKind": "asphalt",
+    "groundColour": "#a4a597",
+    "plants": [
+      {
+        "id": "valco-south-palm-1",
+        "kind": "palm",
+        "position": [
+          -0.1964905475,
+          5.5499423519999995
+        ],
+        "height": 11.5,
+        "trunkHeight": 9.5,
+        "radius": 3.3,
+        "trunkRadius": 0.22,
+        "leafletCount": 8,
+        "dimensionsEstimated": true,
+        "frondCount": 10,
+        "bladeReach": 1,
+        "mediumFrondCount": 6,
+        "mediumBladeReach": 1.1
+      },
+      {
+        "id": "valco-south-palm-2",
+        "kind": "palm",
+        "position": [
+          -0.19643147749999998,
+          5.549947696
+        ],
+        "height": 11.5,
+        "trunkHeight": 9.5,
+        "radius": 3.3,
+        "trunkRadius": 0.22,
+        "leafletCount": 8,
+        "dimensionsEstimated": true,
+        "frondCount": 10,
+        "bladeReach": 1,
+        "mediumFrondCount": 6,
+        "mediumBladeReach": 1.1
+      },
+      {
+        "id": "valco-south-palm-3",
+        "kind": "palm",
+        "position": [
+          -0.1963804625,
+          5.5499450239999994
+        ],
+        "height": 11.5,
+        "trunkHeight": 9.5,
+        "radius": 3.3,
+        "trunkRadius": 0.22,
+        "leafletCount": 8,
+        "dimensionsEstimated": true,
+        "frondCount": 10,
+        "bladeReach": 1,
+        "mediumFrondCount": 6,
+        "mediumBladeReach": 1.1
+      }
+    ],
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "sourceNote": "Calibrated unknown-capture overhead reviewed26Oct2026. Visible southern grey service/parking court and three palm-like crowns. Canopy centres/trunks,height,radius,species,ground edges/surface assembly estimated. Native buildings/service roads/earlier ground remain exclusions. No current parking operation,public admission,spaces or private routines inferred.",
+    "publicAdmissionVerified": false
+  },
+  "valcoSouthwestReview": {
+    "referenceId": "valco-southwest-service-roofs-overhead",
+    "sourceIds": [
+      1764985652,
+      1764985650,
+      1215731852
+    ],
+    "heldSourceIds": [
+      1764985648
+    ],
+    "heldReason": "Tiny native rectangle at calibrated703..733,433..457 is largely obscured by canopy/shadow; do not fabricate a roof colour/assembly or current tenant.",
+    "currentAppearanceVerified": false,
+    "calibration": {
+      "viewport": [
+        1280,
+        720
+      ],
+      "controls": [
+        {
+          "pixel": [
+            900,
+            500
+          ],
+          "position": [
+            -0.196521,
+            5.549663
+          ]
+        },
+        {
+          "pixel": [
+            500,
+            250
+          ],
+          "position": [
+            -0.197058,
+            5.549997
+          ]
+        }
+      ]
+    },
+    "streetView": {
+      "pano": "O7IWgeCu68l23OD11KDCWA",
+      "position": [
+        -0.1971849,
+        5.5498517
+      ],
+      "captureMonth": "2016-01",
+      "heading": 90,
+      "review": "Public Valco roadside with low weathered roof wings behind pale diamond-lattice boundary, parking apron/covered drain; native-boundary/ground trace and current conditions remain to reconcile."
+    }
+  },
+  "valcoSouthwestRoadside": {
+    "id": "valco-southwest-public-frontage",
+    "zone": "west-south",
+    "referenceId": "valco-southwest-roadside-2016",
+    "referenceIds": [
+      "valco-southwest-roadside-2016",
+      "valco-southwest-frontage-overhead"
+    ],
+    "roadId": 123266665,
+    "captureMonth": "2016-01",
+    "currentConditionAccepted": false,
+    "groundRings": [
+      [
+        [
+          -0.19717653783868846,
+          5.549800016812775
+        ],
+        [
+          -0.19715794195042594,
+          5.549832416812774
+        ],
+        [
+          -0.19707144194197987,
+          5.549978216812774
+        ],
+        [
+          -0.1970407147563168,
+          5.550030016812774
+        ],
+        [
+          -0.19698539270304602,
+          5.5499976522430305
+        ],
+        [
+          -0.19701611989356915,
+          5.549945852243031
+        ],
+        [
+          -0.19710261991569436,
+          5.549800052243031
+        ],
+        [
+          -0.19712121580699662,
+          5.549767652243031
+        ],
+        [
+          -0.19717653783868846,
+          5.549800016812775
+        ]
+      ]
+    ],
+    "surfaceHeight": 0.1,
+    "roadIntervalLatitude": [
+      5.54982,
+      5.55005
+    ],
+    "drainOffsetMetres": -4.15,
+    "drainWidth": 0.48,
+    "gratePitch": 0.28,
+    "grateBarWidth": 0.035,
+    "grateBase": 0.072,
+    "grateTop": 0.1,
+    "apronTieWidth": 1.3,
+    "photo": {
+      "position": [
+        -0.1970915954457801,
+        5.549898136147932
+      ],
+      "target": [
+        -0.19705658149513955,
+        5.549877652243031
+      ],
+      "elevation": 0.1
+    },
+    "boundary": {
+      "id": "valco-southwest-lattice-wall",
+      "a": [
+        -0.19712121580699662,
+        5.549767652243031
+      ],
+      "b": [
+        -0.19698539270304602,
+        5.5499976522430305
+      ],
+      "width": 0.18,
+      "height": 1.65,
+      "latticeBase": 0.9,
+      "latticeTop": 1.55,
+      "bayWidth": 3,
+      "postWidth": 0.28,
+      "postHeight": 1.75,
+      "colour": "#ddd3ac"
+    },
+    "dimensionsEstimated": true,
+    "publicAdmissionVerified": false,
+    "extentBasis": "BoundJan2016publicpanoO7IWgeCu68l23OD11KDCWA shows east-side interlocking apron/covered drain and pale diamond-lattice compound wall. Selected native-road latitude interval and road-relative offsets are estimates under canopy/parking occlusion in undated aerial,not a current surveyed extent. Preserve all native lane/building and earlier-surface exclusions;hold whole conflicting wall bays instead of moving native sources.",
+    "limits": "No current tenant,official/private admission,parking allocation,drain engineering/capacity or subterranean void is inferred. Cosmetic dark diamond recesses and grate gaps are closed walk/obstacle geometry. Roof/context hold1764985648 remains. Fine grates/ornament only near;medium retains shared lid and closed boundary.",
+    "utilityPole": {
+      "id": "valco-southwest-utility",
+      "position": [
+        -0.19714673434734095,
+        5.549813713251567
+      ],
+      "base": 0.1,
+      "height": 9.2,
+      "radius": 0.1,
+      "topRadius": 0.065,
+      "clampHeights": [
+        2.2,
+        5.5
+      ],
+      "case": {
+        "width": 0.19,
+        "depth": 0.1,
+        "bottom": 1.8,
+        "top": 2.25
+      },
+      "referenceIds": [
+        "valco-southwest-roadside-2016",
+        "valco-southwest-southern-approach-2016"
+      ],
+      "dimensionsEstimated": true,
+      "currentConditionAccepted": false,
+      "binding": {
+        "method": "Intersection of approximate centred bearings in two public panoramas; not survey accuracy",
+        "origins": [
+          [
+            -0.1971849,
+            5.5498517
+          ],
+          [
+            -0.1972419,
+            5.5497568
+          ]
+        ],
+        "headingsDegrees": [
+          135,
+          59
+        ],
+        "estimatedBearingUncertaintyDegrees": 1,
+        "panoramaPositionErrorUnknown": true
+      },
+      "limits": "Jan2016 grey tapered utility mast with two pale clamp bands and small attached case. Height/radii/hardware dimensions estimated; no long cables, lamp, power status, provider, transformer or underground service inferred. Nearby tree/gate binding remains open."
+    },
+    "shadeTree": {
+      "id": "valco-southwest-gate-tree",
+      "kind": "branching-broadleaf",
+      "position": [
+        -0.19716316928184432,
+        5.549749944242895
+      ],
+      "height": 15.5,
+      "radius": 7.5,
+      "trunkRadius": 0.6,
+      "base": 0.035,
+      "referenceIds": [
+        "valco-southwest-roadside-2016",
+        "valco-southwest-southern-approach-2016"
+      ],
+      "binding": {
+        "origins": [
+          [
+            -0.1971849,
+            5.5498517
+          ],
+          [
+            -0.1972419,
+            5.5497568
+          ]
+        ],
+        "headingsDegrees": [
+          168,
+          95
+        ],
+        "method": "Approximate root-centred panorama bearing intersection; GPS/heading error unknown"
+      },
+      "dimensionsEstimated": true,
+      "currentConditionAccepted": false,
+      "branches": [
+        {
+          "a": [
+            0,
+            0.035,
+            0
+          ],
+          "b": [
+            0.15,
+            3.5,
+            -0.8
+          ],
+          "radius": 0.6,
+          "tipRadius": 0.46
+        },
+        {
+          "a": [
+            0.15,
+            3.5,
+            -0.8
+          ],
+          "b": [
+            0.5,
+            7.3,
+            -2.7
+          ],
+          "radius": 0.46,
+          "tipRadius": 0.28
+        },
+        {
+          "a": [
+            0.5,
+            7.3,
+            -2.7
+          ],
+          "b": [
+            2.2,
+            10,
+            -4.1
+          ],
+          "radius": 0.28,
+          "tipRadius": 0.12
+        },
+        {
+          "a": [
+            0.5,
+            7.3,
+            -2.7
+          ],
+          "b": [
+            -3.2,
+            9.6,
+            -2.9
+          ],
+          "radius": 0.25,
+          "tipRadius": 0.11
+        },
+        {
+          "a": [
+            0.15,
+            3.5,
+            -0.8
+          ],
+          "b": [
+            1.7,
+            9.7,
+            1.2
+          ],
+          "radius": 0.24,
+          "tipRadius": 0.1
+        }
+      ],
+      "crowns": [
+        {
+          "center": [
+            2.1,
+            11,
+            -3.9
+          ],
+          "scale": [
+            4.5,
+            3.8,
+            4.1
+          ]
+        },
+        {
+          "center": [
+            -3.1,
+            10.6,
+            -2.8
+          ],
+          "scale": [
+            4.4,
+            3.8,
+            4.2
+          ]
+        },
+        {
+          "center": [
+            1.6,
+            10.7,
+            1.3
+          ],
+          "scale": [
+            4.5,
+            3.9,
+            4.4
+          ]
+        }
+      ],
+      "evidence": "Jan2016 two public viewpoints show a thick leaning trunk inside the pedestrian gate, branching above low roofs into a broad irregular crown. Root centre bound by approximate bearings; path/lean, dimensions, species and lobes estimated. No unverified current tree census."
+    },
+    "southGate": {
+      "id": "valco-southwest-south-gate",
+      "zone": "west-south",
+      "posts": [
+        [
+          -0.1971663664312339,
+          5.5497568
+        ],
+        [
+          -0.19716971093322955,
+          5.549744130787352
+        ],
+        [
+          -0.19718839716032519,
+          5.549652286984329
+        ]
+      ],
+      "postWidth": 0.3,
+      "postHeight": 1.8,
+      "postColour": "#ddd3ac",
+      "colour": "#783f36",
+      "depth": 0.05,
+      "bottom": 0.08,
+      "height": 1.65,
+      "leaves": [
+        {
+          "id": "pedestrian-leaf",
+          "a": [
+            -0.1971663664312339,
+            5.5497568
+          ],
+          "b": [
+            -0.19716971093322955,
+            5.549744130787352
+          ]
+        },
+        {
+          "id": "vehicle-leaf",
+          "a": [
+            -0.19716971093322955,
+            5.549744130787352
+          ],
+          "b": [
+            -0.19718839716032519,
+            5.549652286984329
+          ]
+        }
+      ],
+      "referenceIds": [
+        "valco-southwest-roadside-2016",
+        "valco-southwest-southern-approach-2016"
+      ],
+      "dimensionsEstimated": true,
+      "currentConditionAccepted": false,
+      "binding": "Approximate two-view gate-post rays; northern/left and right pillar positions partly occluded by parked cars, with several-degree uncertainty. Closed vehicle span intersects native1383913405 and must be held; do not move native road or infer present admission. No complete gate or current access-state acceptance."
+    }
+  },
+  "valcoInterwingGround": {
+    "id": "valco-interwing",
+    "zone": "west-south",
+    "referenceId": "valco-finance-interwing-overhead",
+    "sourceIds": [
+      1215731858,
+      1215731860
+    ],
+    "calibration": {
+      "viewport": [
+        1280,
+        720
+      ],
+      "northUp": true,
+      "tiePoints": [
+        {
+          "pixel": [
+            600,
+            400
+          ],
+          "position": [
+            -0.197077,
+            5.549513
+          ]
+        },
+        {
+          "pixel": [
+            800,
+            250
+          ],
+          "position": [
+            -0.196943,
+            5.549613
+          ]
+        }
+      ],
+      "geographicUnits": "longitude,latitude; metre geometry prepared offline",
+      "pixelSelectionEstimated": true
+    },
+    "surfaceSeeds": [
+      {
+        "id": "valco-interwing-west-path",
+        "kind": "paving",
+        "color": "#b3ada1",
+        "floorHeight": 0.035,
+        "pixelRing": [
+          [
+            596,
+            426
+          ],
+          [
+            626,
+            432
+          ],
+          [
+            610,
+            501
+          ],
+          [
+            585,
+            497
+          ]
+        ],
+        "rings": [
+          [
+            [
+              -0.19707968,
+              5.54949566667
+            ],
+            [
+              -0.19705958,
+              5.54949166667
+            ],
+            [
+              -0.1970703,
+              5.54944566667
+            ],
+            [
+              -0.19708705,
+              5.54944833333
+            ],
+            [
+              -0.19707968,
+              5.54949566667
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "valco-interwing-east-path",
+        "kind": "paving",
+        "color": "#b3ada1",
+        "floorHeight": 0.035,
+        "pixelRing": [
+          [
+            881,
+            478
+          ],
+          [
+            906,
+            484
+          ],
+          [
+            899,
+            531
+          ],
+          [
+            872,
+            527
+          ]
+        ],
+        "rings": [
+          [
+            [
+              -0.19688873,
+              5.549461
+            ],
+            [
+              -0.19687198,
+              5.549457
+            ],
+            [
+              -0.19687667,
+              5.54942566667
+            ],
+            [
+              -0.19689476,
+              5.54942833333
+            ],
+            [
+              -0.19688873,
+              5.549461
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "valco-interwing-west-worn-patch",
+        "kind": "earth",
+        "color": "#9d937c",
+        "floorHeight": 0.018,
+        "pixelRing": [
+          [
+            405,
+            415
+          ],
+          [
+            482,
+            428
+          ],
+          [
+            476,
+            466
+          ],
+          [
+            410,
+            454
+          ]
+        ],
+        "rings": [
+          [
+            [
+              -0.19720765,
+              5.549503
+            ],
+            [
+              -0.19715606,
+              5.54949433333
+            ],
+            [
+              -0.19716008,
+              5.549469
+            ],
+            [
+              -0.1972043,
+              5.549477
+            ],
+            [
+              -0.19720765,
+              5.549503
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "valco-interwing-middle-bare",
+        "kind": "earth",
+        "color": "#9d937c",
+        "floorHeight": 0.018,
+        "pixelRing": [
+          [
+            632,
+            441
+          ],
+          [
+            730,
+            457
+          ],
+          [
+            720,
+            505
+          ],
+          [
+            617,
+            489
+          ]
+        ],
+        "rings": [
+          [
+            [
+              -0.19705556,
+              5.54948566667
+            ],
+            [
+              -0.1969899,
+              5.549475
+            ],
+            [
+              -0.1969966,
+              5.549443
+            ],
+            [
+              -0.19706561,
+              5.54945366667
+            ],
+            [
+              -0.19705556,
+              5.54948566667
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "valco-interwing-west-planting",
+        "kind": "planting",
+        "color": "#858665",
+        "floorHeight": 0.018,
+        "pixelRing": [
+          [
+            355,
+            387
+          ],
+          [
+            590,
+            429
+          ],
+          [
+            580,
+            497
+          ],
+          [
+            378,
+            481
+          ],
+          [
+            367,
+            457
+          ]
+        ],
+        "rings": [
+          [
+            [
+              -0.19724115,
+              5.54952166667
+            ],
+            [
+              -0.1970837,
+              5.54949366667
+            ],
+            [
+              -0.1970904,
+              5.54944833333
+            ],
+            [
+              -0.19722574,
+              5.549459
+            ],
+            [
+              -0.19723311,
+              5.549475
+            ],
+            [
+              -0.19724115,
+              5.54952166667
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "valco-interwing-east-planting-fringe",
+        "kind": "planting",
+        "color": "#858665",
+        "floorHeight": 0.018,
+        "pixelRing": [
+          [
+            758,
+            464
+          ],
+          [
+            874,
+            483
+          ],
+          [
+            863,
+            526
+          ],
+          [
+            741,
+            509
+          ]
+        ],
+        "rings": [
+          [
+            [
+              -0.19697114,
+              5.54947033333
+            ],
+            [
+              -0.19689342,
+              5.54945766667
+            ],
+            [
+              -0.19690079,
+              5.549429
+            ],
+            [
+              -0.19698253,
+              5.54944033333
+            ],
+            [
+              -0.19697114,
+              5.54947033333
+            ]
+          ]
+        ]
+      }
+    ],
+    "heldCanopyGround": {
+      "id": "valco-interwing-east-canopy",
+      "pixelRing": [
+        [
+          744,
+          411
+        ],
+        [
+          855,
+          435
+        ],
+        [
+          883,
+          498
+        ],
+        [
+          822,
+          524
+        ],
+        [
+          741,
+          505
+        ]
+      ],
+      "rings": [
+        [
+          [
+            -0.19698052,
+            5.54950566667
+          ],
+          [
+            -0.19690615,
+            5.54948966667
+          ],
+          [
+            -0.19688739,
+            5.54944766667
+          ],
+          [
+            -0.19692826,
+            5.54943033333
+          ],
+          [
+            -0.19698253,
+            5.549443
+          ],
+          [
+            -0.19698052,
+            5.54950566667
+          ]
+        ]
+      ],
+      "reason": "Crown/shadows obscure exact ground and trunks; exclude from ground fill instead of certifying grass or placing invented trees."
+    },
+    "appearanceEvidence": "Calibrated north-up undated aerial shows separate mixed western planting/worn patch, bare middle, narrow pale dividers and small exposed eastern fringe. Native contours override parallax conflicts. Patch boundaries/surface identity/heights estimated; no uniform lawn, species/trunk census, private access or current condition inferred.",
+    "currentAppearanceVerified": false,
+    "publicAdmissionVerified": false
+  },
+  "financeDriveFrontage": {
+    "id": "finance-drive-low-wing-frontage",
+    "zone": "west-south",
+    "sourceId": 1215731860,
+    "roadId": 11691142,
+    "faceIndex": 2,
+    "referenceId": "finance-drive-lattice-drain-2016",
+    "boundaryOutset": 1,
+    "wallWidth": 0.18,
+    "wallHeight": 1.85,
+    "bayWidth": 2.4,
+    "pierWidth": 0.2,
+    "latticeBase": 1.18,
+    "latticeTop": 1.73,
+    "colour": "#ddd3ac",
+    "trimColour": "#e8dfc3",
+    "walkHeight": 0.12,
+    "invertHeight": 0.004,
+    "innerKerb": 2.25,
+    "channelInner": 2.33,
+    "channelOuter": 2.91,
+    "outerKerb": 3.01,
+    "footwayColour": "#9b998f",
+    "concreteColour": "#b3afa2",
+    "channelColour": "#53554a",
+    "coveredFractions": [
+      [
+        0,
+        0.4
+      ],
+      [
+        0.46,
+        0.53
+      ],
+      [
+        0.6,
+        1
+      ]
+    ],
+    "looseSlabs": [
+      {
+        "fraction": 0.43,
+        "length": 0.9,
+        "width": 0.55,
+        "outset": 1.85,
+        "rise": 0.025
+      },
+      {
+        "fraction": 0.565,
+        "length": 0.85,
+        "width": 0.6,
+        "outset": 1.85,
+        "rise": 0.02
+      }
+    ],
+    "watchFraction": 0.52,
+    "currentAppearanceVerified": false,
+    "dimensionsEstimated": true,
+    "sourceLimits": "Bound public Jan2016 panorama5AfUqo-W4OTxtecKUx4hvQ at0/300/60degrees: continuous pale lattice wall, narrow grey pavement, damaged concrete covers and exposed upper channel. Native face/road retained. Full span,piers as shallow applied finish,dimensions/cover fractions/loose slab positions/heights estimated,not a measured census. Modelled above-datum visible recess only; unobserved below-road invert,drainage network,capacity,water/current damage held. No private entrance/tenant inferred."
+  },
+  "financeOppositeOffice": {
+    "id": "finance-opposite-hip-office",
+    "sourceId": 585974960,
+    "zone": "west-south",
+    "referenceId": "finance-opposite-hip-office-2016",
+    "wallColor": "#ded9c5",
+    "windowRows": [
+      5,
+      8.2,
+      11.4
+    ],
+    "windowHeight": 1.75,
+    "lowerFrontageObscured": true,
+    "unit": {
+      "width": 0.85,
+      "height": 0.58,
+      "depth": 0.38
+    },
+    "faces": [
+      {
+        "faceIndex": 3,
+        "units": [
+          {
+            "fraction": 0.37,
+            "base": 3.9
+          },
+          {
+            "fraction": 0.84,
+            "base": 3.9
+          },
+          {
+            "fraction": 0.37,
+            "base": 7.1
+          },
+          {
+            "fraction": 0.84,
+            "base": 7.1
+          },
+          {
+            "fraction": 0.37,
+            "base": 10.3
+          },
+          {
+            "fraction": 0.84,
+            "base": 10.3
+          }
+        ]
+      },
+      {
+        "faceIndex": 0,
+        "units": [
+          {
+            "fraction": 0.68,
+            "base": 3.9
+          },
+          {
+            "fraction": 0.68,
+            "base": 7.1
+          },
+          {
+            "fraction": 0.68,
+            "base": 10.3
+          }
+        ]
+      }
+    ],
+    "calibration": {
+      "northUp": true,
+      "viewport": [
+        1280,
+        720
+      ],
+      "tiePoints": [
+        {
+          "pixel": [
+            400,
+            250
+          ],
+          "position": [
+            -0.197281,
+            5.549153
+          ]
+        },
+        {
+          "pixel": [
+            900,
+            400
+          ],
+          "position": [
+            -0.196946,
+            5.549053
+          ]
+        }
+      ]
+    },
+    "sourceLimits": "Jan2016 pano5AfUqo-W4OTxtecKUx4hvQ at[-.19702,5.5492952],headings180/240; native centerbearing245.2deg,distance37.4m,undated overhead tiepoints bind blue hip north of tan rear roof. Recent search results do not bind current tenant. Four-level mass,9cooling units and observed upper groups estimated; lower/hidden faces neutral.1275502162 roof remains separate context lead. No old retail/admissions/crowd census reproduced.",
+    "boundary": {
+      "id": "finance-opposite-street-boundary",
+      "sourceId": 585974960,
+      "zone": "west-south",
+      "a": [
+        -0.19742,
+        5.549252
+      ],
+      "b": [
+        -0.197255,
+        5.549247
+      ],
+      "bayWidth": 2.8,
+      "width": 0.18,
+      "height": 1.45,
+      "colour": "#cabb96",
+      "postColour": "#824a3f",
+      "postWidth": 0.2,
+      "postHeight": 1.52,
+      "latticeBase": 0.6,
+      "latticeTop": 1.35,
+      "atlasRegion": "lowPerforation",
+      "referenceId": "finance-opposite-hip-office-2016",
+      "currentAppearanceVerified": false,
+      "publicAdmissionVerified": false,
+      "dimensionsEstimated": true,
+      "sourceLimits": "Selected north roadside cream perforated boundary/red piers visible in saved Jan2016 panorama5AfUqo-W4OTxtecKUx4hvQ. Endpoints/height/bay count/offset are conservative estimates within the native road-to-building gap,not surveyed frontage or full parcel. No gate,opening,tenant,private admission,new paving or hidden ground inferred; Apr2025 aerial roof context does not certify wall condition."
+    },
+    "apron": {
+      "id": "finance-opposite-apron",
+      "sourceId": 585974960,
+      "referenceId": "finance-opposite-hip-office-2016",
+      "maxVertices": 96,
+      "currentAppearanceVerified": false,
+      "publicAdmissionVerified": false,
+      "sourceLimits": "Three selected weathered concrete slab estimates beside the already selected cream/red wall,visible in Jan2016 panorama5AfUqo-W4OTxtecKUx4hvQ. Positions,extents,individual chips and heights are illustrative estimates,not measured slab census,current condition or actual drain invert/network. Rest of road-to-wall ground and opening/private access remain unbound; no blanket paving/grass/soil fill.",
+      "pieces": [
+        {
+          "id": "west-a",
+          "height": 0.1,
+          "colour": "#aaa79b",
+          "localRing": [
+            [
+              3.4,
+              0.24
+            ],
+            [
+              5.3,
+              0.24
+            ],
+            [
+              5.3,
+              1.08
+            ],
+            [
+              5.18,
+              1.2
+            ],
+            [
+              3.52,
+              1.2
+            ],
+            [
+              3.4,
+              1.12
+            ],
+            [
+              3.4,
+              0.24
+            ]
+          ]
+        },
+        {
+          "id": "west-b",
+          "height": 0.1,
+          "colour": "#a9a69b",
+          "localRing": [
+            [
+              5.42,
+              0.24
+            ],
+            [
+              7.31,
+              0.24
+            ],
+            [
+              7.31,
+              1.2
+            ],
+            [
+              5.42,
+              1.2
+            ],
+            [
+              5.42,
+              0.24
+            ]
+          ]
+        },
+        {
+          "id": "east-a",
+          "height": 0.09,
+          "colour": "#b1aea2",
+          "localRing": [
+            [
+              12.1,
+              0.24
+            ],
+            [
+              14.2,
+              0.24
+            ],
+            [
+              14.2,
+              1.05
+            ],
+            [
+              14.04,
+              1.17
+            ],
+            [
+              12.1,
+              1.17
+            ],
+            [
+              12.1,
+              0.24
+            ]
+          ]
+        }
+      ]
+    },
+    "roadsideCanopy": {
+      "id": "finance-opposite-low-canopy",
+      "sourceId": 585974960,
+      "referenceId": "finance-opposite-hip-office-2016",
+      "faceIndices": [
+        3,
+        0
+      ],
+      "depths": [
+        1.6,
+        1.4
+      ],
+      "innerHeight": 3.55,
+      "outerHeight": 2.95,
+      "thickness": 0.08,
+      "bandRise": 0.075,
+      "maxVertices": 96,
+      "colour": "#aeb6b4",
+      "currentAppearanceVerified": false,
+      "publicAdmissionVerified": false,
+      "sourceLimits": "Selected low grey roof projecting from source-visible north/east office faces in Jan2016 panorama5AfUqo-W4OTxtecKUx4hvQ. Native face binding retained; wrap corner,slope,span,depth and height are estimates,not a roof survey or current condition. Foreground shops/sheds remain separately unbound; no columns,door,hidden facade,roof walking or private admission inferred."
+    }
+  },
+  "financeEasternOffice": {
+    "id": "finance-eastern-flat-office",
+    "sourceId": 1275502162,
+    "zone": "west-south",
+    "referenceId": "finance-eastern-upper-wing-2016",
+    "atlasRegion": "financeEastOffice",
+    "windowRows": [
+      4.6,
+      7.5,
+      10.4,
+      13.3
+    ],
+    "windowHeight": 1.5,
+    "windowFractions": [
+      0.07142857142857142,
+      0.21428571428571427,
+      0.35714285714285715,
+      0.5,
+      0.6428571428571429,
+      0.7857142857142857,
+      0.9285714285714286
+    ],
+    "windowWidthFraction": 0.055,
+    "lowerFrontageObscured": true,
+    "faces": [
+      {
+        "faceIndex": 3,
+        "units": []
+      }
+    ],
+    "unit": {
+      "width": 0.85,
+      "height": 0.58,
+      "depth": 0.38
+    },
+    "sourceLimits": "Only estimated north upper face3 applied. Four upper window rows/7bays and uniform14.4m native mass estimated from partly hidden Jan2016 views,not a complete measured floor census/all-wing roofline. Native concavity/empty name and source4.5m value retained; lower/other facades neutral. Current appearance,tenant,private admission,precise window count and rear height unverified.",
+    "windowColor": "#3e4c4e"
+  },
+  "financeRearEastReview": {
+    "referenceIds": [
+      "finance-eastern-upper-wing-2016",
+      "finance-rear-east-roofs-overhead"
+    ],
+    "nativeIds": [
+      585974962,
+      1275502162
+    ],
+    "streetCaptureMonth": "2016-01",
+    "aerialCaptureDate": null,
+    "reviewed": "2026-10-27",
+    "calibration": {
+      "northUp": true,
+      "viewport": [
+        1280,
+        720
+      ],
+      "tiePoints": [
+        {
+          "pixel": [
+            380,
+            300
+          ],
+          "position": [
+            -0.197274,
+            5.54902
+          ]
+        },
+        {
+          "pixel": [
+            950,
+            450
+          ],
+          "position": [
+            -0.196892,
+            5.54892
+          ]
+        }
+      ]
+    },
+    "currentConditionVerified": false,
+    "rearPitchHeld": true,
+    "sourceLimits": "Tan rear585974962 roof remains context-only; no hidden facade/height/pitch inferred. Eastern1275502162 flat mass/one upper west elevation estimated separately. Source pixel/footprint parallax retained; native IDs/contours prevail. Google current map label and GRA office lists do not establish either occupant or a present-day image."
+  },
+  "financeLowFrontage": {
+    "id": "finance-low-frontage",
+    "zone": "west-south",
+    "referenceId": "finance-low-frontage-2016",
+    "sourceId": 1764985636,
+    "currentConditionVerified": false,
+    "sourceLimits": "Historical Jan2016 frontage/inscription/perforated wall/red posts/broken concrete/forked tree. Dimensions,wall/opening/slabs/trunk position estimated. Crown control is not a trunk survey. Undated pale square roof conflicts with brown gable; dates unresolved. Current tenants/admission/invert/under-canopy ground unverified.",
+    "boundary": {
+      "id": "finance-low-perforated-wall",
+      "zone": "west-south",
+      "a": [
+        -0.19714,
+        5.549235
+      ],
+      "b": [
+        -0.196872,
+        5.549222
+      ],
+      "bayWidth": 2.8,
+      "width": 0.18,
+      "height": 1.45,
+      "colour": "#cabb96",
+      "postColour": "#824a3f",
+      "postWidth": 0.2,
+      "postHeight": 1.52,
+      "latticeBase": 0.6,
+      "latticeTop": 1.35,
+      "atlasRegion": "lowPerforation",
+      "openPanels": [
+        4
+      ],
+      "referenceId": "finance-low-frontage-2016"
+    },
+    "walk": {
+      "inner": 0.22,
+      "outer": 1.17,
+      "height": 0.1,
+      "colour": "#aaa79b"
+    },
+    "missingSlabPanels": [
+      2,
+      7
+    ],
+    "patch": {
+      "height": 0.035,
+      "colour": "#8e8c82"
+    },
+    "sign": {
+      "faceIndex": 0,
+      "text": "PHARMACY",
+      "width": 3.75,
+      "height": 0.48,
+      "centerHeight": 2.35
+    },
+    "tree": {
+      "id": "finance-low-forked-shade",
+      "kind": "branching-broadleaf",
+      "zone": "west-south",
+      "position": [
+        -0.196973,
+        5.549167
+      ],
+      "nearClusters": 12,
+      "referenceId": "finance-low-frontage-2016",
+      "dimensionsEstimated": true,
+      "trunkPositionEstimatedFromCrownContext": true,
+      "branches": [
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0.2,
+            3.3,
+            0
+          ],
+          "radius": 0.4,
+          "tipRadius": 0.3
+        },
+        {
+          "a": [
+            0.2,
+            3.3,
+            0
+          ],
+          "b": [
+            -3.3,
+            6.5,
+            0.2
+          ],
+          "radius": 0.3,
+          "tipRadius": 0.17
+        },
+        {
+          "a": [
+            0.2,
+            3.3,
+            0
+          ],
+          "b": [
+            0.8,
+            9,
+            -0.1
+          ],
+          "radius": 0.28,
+          "tipRadius": 0.13
+        },
+        {
+          "a": [
+            -3.3,
+            6.5,
+            0.2
+          ],
+          "b": [
+            -4.5,
+            9.5,
+            0.5
+          ],
+          "radius": 0.16,
+          "tipRadius": 0.08
+        },
+        {
+          "a": [
+            0.8,
+            6.5,
+            -0.1
+          ],
+          "b": [
+            3.8,
+            9.5,
+            -1
+          ],
+          "radius": 0.17,
+          "tipRadius": 0.07
+        }
+      ],
+      "crowns": [
+        {
+          "center": [
+            -3.8,
+            10,
+            0.4
+          ],
+          "scale": [
+            4.5,
+            3.5,
+            4.2
+          ]
+        },
+        {
+          "center": [
+            1.1,
+            11,
+            -0.2
+          ],
+          "scale": [
+            4,
+            3.6,
+            4
+          ]
+        },
+        {
+          "center": [
+            4,
+            10.7,
+            -1.2
+          ],
+          "scale": [
+            3.5,
+            3,
+            3.5
+          ]
+        }
+      ]
+    },
+    "calibration": {
+      "northUp": true,
+      "viewport": [
+        1280,
+        720
+      ],
+      "tiePoints": [
+        {
+          "pixel": [
+            850,
+            330
+          ],
+          "position": [
+            -0.196819,
+            5.54918
+          ]
+        },
+        {
+          "pixel": [
+            620,
+            350
+          ],
+          "position": [
+            -0.196973,
+            5.549167
+          ]
+        }
+      ]
+    }
+  },
+  "financeCloseShelter": {
+    "id": "finance-close-shelter",
+    "sourceId": 1764985638,
+    "zone": "west-south",
+    "referenceId": "finance-close-shelter-2016",
+    "postWidth": 0.12,
+    "postHeight": 2.7,
+    "roofLow": 2.7,
+    "roofRise": 0.55,
+    "roofSlopeSign": 1,
+    "frontEdgeIndex": 0,
+    "boundaryOutset": 0.45,
+    "boundaryDepth": 0.16,
+    "plinthHeight": 1.05,
+    "railTop": 1.95,
+    "boundaryPostHeight": 2.05,
+    "bays": 5,
+    "boundaryColour": "#b9b5a6",
+    "railColour": "#9a8c65",
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "hiddenBoundaryReturns": "Not constructed from this view; gate/side spans and present access remain unverified."
+  },
+  "financeCloseScreenOffice": {
+    "id": "finance-close-screen-office",
+    "sourceId": 1275502168,
+    "zone": "west-south",
+    "referenceId": "finance-close-screen-office-2016",
+    "screenFaceIndex": 0,
+    "northFaceIndex": 1,
+    "wallHeight": 10.8,
+    "roofRise": 0,
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "sourceBinding": {
+      "panorama": "-PAy9puVDvcMeDPl2FEweA",
+      "position": [
+        -0.1966668,
+        5.549269
+      ],
+      "northFaceBearingDeg": 126.79,
+      "screenFaceBearingDeg": 152.16,
+      "foregroundOccluder": 1764985638,
+      "notWesternOfficeId": 1275502162
+    },
+    "hiddenExtent": "Lower elevations,full southern continuation,exact height/roof profile and current condition unverified;neutral walls/top retained without generic openings."
+  },
+  "financeCloseGround": {
+    "id": "finance-close-ground",
+    "zone": "west-south",
+    "referenceId": "finance-close-junction-ground-2016",
+    "sourceId": 1764985638,
+    "roadIds": [
+      439346944,
+      11691142
+    ],
+    "nativeJunction": [
+      -0.1967736,
+      5.549262
+    ],
+    "sourceFrames": {
+      "west": {
+        "a": [
+          -0.1967174,
+          5.5491613
+        ],
+        "b": [
+          -0.1967132,
+          5.5492139
+        ],
+        "edgeIndex": 3
+      },
+      "north": {
+        "a": [
+          -0.1967132,
+          5.5492139
+        ],
+        "b": [
+          -0.1965778,
+          5.5492033
+        ],
+        "edgeIndex": 0
+      }
+    },
+    "pieces": [
+      {
+        "id": "west-cover-a",
+        "role": "loose-cover",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.19673086217647381,
+              5.549167321165004
+            ],
+            [
+              -0.19673057853274145,
+              5.549175409020897
+            ],
+            [
+              -0.1967363723898991,
+              5.549175416750512
+            ],
+            [
+              -0.1967372971437529,
+              5.549168370865207
+            ],
+            [
+              -0.19673086217647381,
+              5.549167321165004
+            ]
+          ]
+        ],
+        "height": 0.11,
+        "colour": "#aaa89c",
+        "whole": true,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "west-cover-b",
+        "role": "loose-cover",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.19673066788741628,
+              5.5491810932936945
+            ],
+            [
+              -0.19672971453243618,
+              5.5491884973740575
+            ],
+            [
+              -0.19673563112814593,
+              5.549189235727333
+            ],
+            [
+              -0.19673652249812246,
+              5.549187143491165
+            ],
+            [
+              -0.19673641169260292,
+              5.549181727864661
+            ],
+            [
+              -0.19673066788741628,
+              5.5491810932936945
+            ]
+          ]
+        ],
+        "height": 0.14,
+        "colour": "#b4b0a2",
+        "whole": true,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "west-cover-c",
+        "role": "loose-cover",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.19672902692163968,
+              5.549194841102791
+            ],
+            [
+              -0.19672883324830964,
+              5.549202936075457
+            ],
+            [
+              -0.1967344328640995,
+              5.549203108669055
+            ],
+            [
+              -0.19673492443403534,
+              5.549200354007674
+            ],
+            [
+              -0.1967341176836724,
+              5.549199118706011
+            ],
+            [
+              -0.19673475642626317,
+              5.549195654771286
+            ],
+            [
+              -0.19672902692163968,
+              5.549194841102791
+            ]
+          ]
+        ],
+        "height": 0.12,
+        "colour": "#a8a69a",
+        "whole": true,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "north-cover-a",
+        "role": "loose-cover",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.1967063921154749,
+              5.549219854850851
+            ],
+            [
+              -0.1966987441387312,
+              5.549219256117073
+            ],
+            [
+              -0.19669826289636924,
+              5.549225345824705
+            ],
+            [
+              -0.19670591087311293,
+              5.549225944558482
+            ],
+            [
+              -0.1967063921154749,
+              5.549219854850851
+            ]
+          ]
+        ],
+        "height": 0.11,
+        "colour": "#b0ad9f",
+        "whole": true,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "north-cover-b",
+        "role": "loose-cover",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.19669334556691215,
+              5.549218833481466
+            ],
+            [
+              -0.19668551763777448,
+              5.549218220659835
+            ],
+            [
+              -0.19668505054959964,
+              5.549224131258418
+            ],
+            [
+              -0.1966928784787373,
+              5.549224744080049
+            ],
+            [
+              -0.19669334556691215,
+              5.549218833481466
+            ]
+          ]
+        ],
+        "height": 0.12,
+        "colour": "#aaa89d",
+        "whole": true,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "west-visible-channel",
+        "role": "channel-floor",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.19673287609296788,
+              5.549164777037518
+            ],
+            [
+              -0.19672937245499617,
+              5.549208655932117
+            ],
+            [
+              -0.19673279133028512,
+              5.54920892636947
+            ],
+            [
+              -0.19673629496825681,
+              5.5491650474748715
+            ],
+            [
+              -0.19673287609296788,
+              5.549164777037518
+            ]
+          ]
+        ],
+        "height": 0.015,
+        "colour": "#5e6158",
+        "whole": false,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "west-inner-lip",
+        "role": "drain-lip",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.1967317964481398,
+              5.549164691636249
+            ],
+            [
+              -0.1967282928101681,
+              5.549208570530848
+            ],
+            [
+              -0.19672937245499617,
+              5.549208655932117
+            ],
+            [
+              -0.19673287609296788,
+              5.549164777037518
+            ],
+            [
+              -0.1967317964481398,
+              5.549164691636249
+            ]
+          ]
+        ],
+        "height": 0.1,
+        "colour": "#b9b5a5",
+        "whole": false,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "west-outer-lip",
+        "role": "drain-lip",
+        "kind": "paving",
+        "rings": [
+          [
+            [
+              -0.19673629496825681,
+              5.5491650474748715
+            ],
+            [
+              -0.19673279133028512,
+              5.54920892636947
+            ],
+            [
+              -0.19673369103430852,
+              5.549208997537194
+            ],
+            [
+              -0.19673719467228024,
+              5.549165118642596
+            ],
+            [
+              -0.19673629496825681,
+              5.5491650474748715
+            ]
+          ]
+        ],
+        "height": 0.08,
+        "colour": "#aaa89b",
+        "whole": false,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "west-bare-apron",
+        "role": "bare-apron",
+        "kind": "earth",
+        "rings": [
+          [
+            [
+              -0.1967181566983919,
+              5.549163162143014
+            ],
+            [
+              -0.19671442425140978,
+              5.549209906598076
+            ],
+            [
+              -0.19672827969337026,
+              5.549211002581033
+            ],
+            [
+              -0.19672903885467222,
+              5.5491901560999475
+            ],
+            [
+              -0.19673183219954768,
+              5.5491642438924265
+            ],
+            [
+              -0.1967181566983919,
+              5.549163162143014
+            ]
+          ]
+        ],
+        "height": 0.018,
+        "colour": "#9b9384",
+        "whole": false,
+        "dimensionsEstimated": true
+      },
+      {
+        "id": "north-bare-strip",
+        "role": "bare-apron",
+        "kind": "earth",
+        "rings": [
+          [
+            [
+              -0.1967111699570279,
+              5.549218967371709
+            ],
+            [
+              -0.19657900910011933,
+              5.549208620953074
+            ],
+            [
+              -0.19657857032031872,
+              5.549214173333561
+            ],
+            [
+              -0.1967107311772273,
+              5.549224519752196
+            ],
+            [
+              -0.1967111699570279,
+              5.549218967371709
+            ]
+          ]
+        ],
+        "height": 0.018,
+        "colour": "#9c9587",
+        "whole": false,
+        "dimensionsEstimated": true
+      }
+    ],
+    "maxVertices": 700,
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "actualInvertBelowRoadVerified": false,
+    "sourceLimit": "January2016 panorama shows bare ground, disconnected concrete covers and partly exposed road edge. These are selected estimated extents, not a full cover census or verified current works. Native road masks, buildings, existing floors and solids win. No below-road invert, drainage network/capacity or continuous new pavement inferred.",
+    "weathering": true
+  },
+  "financeCloseStreetSign": {
+    "id": "finance-close-name-sign",
+    "zone": "west-south",
+    "referenceId": "finance-close-junction-ground-2016",
+    "position": [
+      -0.1968026687,
+      5.5492055079
+    ],
+    "axisBearingDeg": 174.66,
+    "width": 1.35,
+    "height": 0.28,
+    "centerHeight": 2.05,
+    "poleWidth": 0.06,
+    "poleHeight": 2.1,
+    "text": "FINANCE CL",
+    "dimensionsEstimated": true,
+    "currentAppearanceVerified": false,
+    "sourceBinding": {
+      "oldPanorama": "5AfUqo-W4OTxtecKUx4hvQ",
+      "oldPosition": [
+        -0.19702,
+        5.5492952
+      ],
+      "oldApproximateBearingDeg": 112.742,
+      "newPanorama": "-PAy9puVDvcMeDPl2FEweA",
+      "newPosition": [
+        -0.1966668,
+        5.549269
+      ],
+      "newApproximateBearingDeg": 244.85
+    },
+    "placementLimit": "West-bank midgap estimate reconciled to exact native road/building masks, not surveyed post GPS or official present sign."
+  },
+  "financeCloseRearRoofContext": {
+    "id": "finance-close-rear-roof-context",
+    "zone": "west-south",
+    "reviewedOn": "2026-10-29",
+    "roofs": [
+      {
+        "id": "finance-rear-roof-585974964",
+        "sourceId": 585974964,
+        "kind": "flat",
+        "colour": "#738495",
+        "referenceId": "finance-close-west-roofs-overhead",
+        "pitchUnresolved": true
+      },
+      {
+        "id": "finance-rear-roof-585974966",
+        "sourceId": 585974966,
+        "kind": "flat",
+        "colour": "#b0a78f",
+        "referenceId": "finance-close-west-roofs-overhead",
+        "pitchUnresolved": true
+      },
+      {
+        "id": "finance-rear-roof-1017661994",
+        "sourceId": 1017661994,
+        "kind": "flat",
+        "colour": "#bdb08d",
+        "referenceId": "finance-dated-aerial-roofs-2025",
+        "pitchUnresolved": true
+      },
+      {
+        "id": "finance-rear-roof-1275496628",
+        "sourceId": 1275496628,
+        "kind": "flat",
+        "colour": "#7b7972",
+        "referenceId": "finance-close-rear-roofs-overhead",
+        "pitchUnresolved": true
+      },
+      {
+        "id": "finance-rear-roof-1275502164",
+        "sourceId": 1275502164,
+        "kind": "flat",
+        "colour": "#858075",
+        "referenceId": "finance-close-rear-roofs-overhead",
+        "pitchUnresolved": true
+      },
+      {
+        "id": "finance-rear-roof-1275502166",
+        "sourceId": 1275502166,
+        "kind": "flat",
+        "colour": "#747b7e",
+        "referenceId": "finance-close-rear-roofs-overhead",
+        "pitchUnresolved": true
+      },
+      {
+        "id": "finance-rear-roof-1275502160",
+        "sourceId": 1275502160,
+        "kind": "flat",
+        "colour": "#b5a17b",
+        "referenceId": "finance-dated-aerial-roofs-2025",
+        "pitchUnresolved": true
+      }
+    ],
+    "heldSourceIds": [],
+    "sourceFrames": [
+      {
+        "id": "finance-close-west-roofs-overhead",
+        "url": "https://www.google.com/maps/@5.54872,-0.19720,20z/data=!3m1!1e3",
+        "viewport": [
+          1280,
+          720
+        ],
+        "controls": [
+          {
+            "pixel": [
+              500,
+              340
+            ],
+            "position": [
+              -0.197388,
+              5.548747
+            ]
+          },
+          {
+            "pixel": [
+              1050,
+              550
+            ],
+            "position": [
+              -0.19665,
+              5.548466
+            ]
+          }
+        ]
+      },
+      {
+        "id": "finance-close-rear-roofs-overhead",
+        "url": "https://www.google.com/maps/@5.54885,-0.19675,20z/data=!3m1!1e3",
+        "viewport": [
+          1280,
+          720
+        ],
+        "controls": [
+          {
+            "pixel": [
+              500,
+              340
+            ],
+            "position": [
+              -0.196938,
+              5.548877
+            ]
+          },
+          {
+            "pixel": [
+              1050,
+              550
+            ],
+            "position": [
+              -0.1962,
+              5.548596
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceLimit": "Overhead capture/publication/upload unknown;review27October2026. Six selected roof colour/contour contexts only, not pitch/height/current-condition acceptance. Three other ordinary roofs remain unbound/obscured. StreetSep2024 suggests multi-level western bodies but exact native/body levels/facades remain separate pending reconstruction. 28October: a separate January2016 street panorama binds1864as the immediate entrance guardhouse; its roof metadata is separate from this six-roof batch.1844/2160remain unbound. 29October supersession:11April2025dated public aerial context adds only2160roof colour/contour and refreshes1017661994colour. Seven context roofs now;2160facades/height/pitch/tenant remain unbound. Older notes describing2160as wholly unbound remain historical; no2016gable identity or current condition accepted.",
+    "heldPitchSourceIds": [
+      1017661994,
+      1275502160
+    ],
+    "datedSourceReview": "docs/realism/finance-aerial-roofs.json"
+  },
+  "financeWesternBodies": {
+    "id": "finance-western-bodies",
+    "zone": "west-south",
+    "referenceId": "finance-western-bodies-near-2024",
+    "modelHeightMetres": 15.2,
+    "sourceHeightMetres": 4.5,
+    "sourceIds": [
+      585974964,
+      585974966
+    ],
+    "step": {
+      "id": "finance-west-north-spur",
+      "sourceId": 585974966,
+      "referenceId": "finance-western-bodies-near-2024",
+      "highRings": [
+        [
+          [
+            -0.1975085,
+            5.5486896
+          ],
+          [
+            -0.1974987,
+            5.5486112
+          ],
+          [
+            -0.1974647,
+            5.5486154
+          ],
+          [
+            -0.1974644716598439,
+            5.548613469487771
+          ],
+          [
+            -0.1974067,
+            5.5486173
+          ],
+          [
+            -0.1974171,
+            5.5487008
+          ],
+          [
+            -0.1975085,
+            5.5486896
+          ]
+        ]
+      ],
+      "highWallHeight": 15.2,
+      "lowWallHeight": 4.5,
+      "roofColour": "#b0a78f"
+    },
+    "facades": {
+      "id": "finance-west-observed-facades",
+      "referenceId": "finance-western-bodies-near-2024",
+      "zone": "west-south",
+      "faceHeights": {
+        "585974964": {
+          "0": 15.2,
+          "4": 15.2,
+          "5": 15.2
+        },
+        "585974966": {
+          "2": 15.2,
+          "8": 4.5,
+          "9": 4.5
+        }
+      },
+      "grid": {
+        "sourceId": 585974964,
+        "faceIndex": 0,
+        "bays": 6,
+        "startFraction": 0.04,
+        "endFraction": 0.96,
+        "rows": [
+          {
+            "bottom": 3.8,
+            "top": 5.2
+          },
+          {
+            "bottom": 6.7,
+            "top": 8.1
+          },
+          {
+            "bottom": 9.600000000000001,
+            "top": 11
+          },
+          {
+            "bottom": 12.5,
+            "top": 13.899999999999999
+          }
+        ],
+        "groundInserts": [
+          {
+            "startFraction": 0.13,
+            "endFraction": 0.28,
+            "bottom": 0.25,
+            "top": 2.35
+          },
+          {
+            "startFraction": 0.5,
+            "endFraction": 0.68,
+            "bottom": 0.25,
+            "top": 2.35
+          }
+        ],
+        "pierWidth": 0.75,
+        "insetWidth": 0.65,
+        "bandHeight": 0.28
+      },
+      "blueCorner": {
+        "sourceId": 585974964,
+        "faceIndex": 5,
+        "startFraction": 0.04,
+        "endFraction": 0.35,
+        "bottom": 0.2,
+        "top": 14.6
+      },
+      "longSlits": {
+        "sourceId": 585974964,
+        "faceIndex": 4,
+        "startFraction": 0.1,
+        "endFraction": 0.9,
+        "rows": [
+          {
+            "bottom": 4.37,
+            "top": 4.63
+          },
+          {
+            "bottom": 7.2700000000000005,
+            "top": 7.53
+          },
+          {
+            "bottom": 10.17,
+            "top": 10.430000000000001
+          },
+          {
+            "bottom": 13.069999999999999,
+            "top": 13.33
+          }
+        ]
+      },
+      "smallSlits": {
+        "sourceId": 585974966,
+        "faceIndex": 2,
+        "centerFraction": 0.5,
+        "width": 0.85,
+        "rows": [
+          {
+            "bottom": 1.37,
+            "top": 1.63
+          },
+          {
+            "bottom": 4.2700000000000005,
+            "top": 4.53
+          },
+          {
+            "bottom": 7.17,
+            "top": 7.43
+          },
+          {
+            "bottom": 10.069999999999999,
+            "top": 10.33
+          },
+          {
+            "bottom": 12.969999999999999,
+            "top": 13.23
+          }
+        ]
+      },
+      "shop": {
+        "sourceId": 585974966,
+        "faceIndex": 8,
+        "sideFaceIndex": 9,
+        "sideObserved": false,
+        "bottom": 0.18,
+        "top": 4.3,
+        "frontStartFraction": 0.04,
+        "frontEndFraction": 0.96,
+        "sideStartFraction": 0.04,
+        "sideEndFraction": 0.96,
+        "slatCount": 8,
+        "text": "CUSTOMS SHOP",
+        "textCenterFraction": 0.5,
+        "textCenterHeight": 3.65,
+        "textWidth": 3,
+        "textHeight": 0.27
+      },
+      "insetColour": "#744346"
+    },
+    "sourceCameras": [
+      {
+        "panorama": "vwOr6KMF4M_rcJGxzf1IWA",
+        "position": [
+          -0.19782,
+          5.5486861
+        ],
+        "headings": [
+          75,
+          90,
+          105,
+          120
+        ],
+        "requestedFov": null,
+        "estimatedFocalPixels": 360.26,
+        "estimatedVerticalFov": 89.96
+      },
+      {
+        "panorama": "MMrSYQ_RQyCGsn2sqRKNaA",
+        "position": [
+          -0.1977732,
+          5.5488791
+        ],
+        "headings": [
+          90,
+          135
+        ],
+        "requestedFov": 55,
+        "estimatedFocalPixels": 725,
+        "estimatedVerticalFov": 52.8
+      }
+    ],
+    "assumptions": {
+      "modelHeightPhotoEstimate": true,
+      "cameraHeightAssumedMetres": 2.5,
+      "groundGradeUnknown": true,
+      "allWingHeightSurveyed": false,
+      "currentAppearanceVerified": false,
+      "forecourtTanksPlacementHeld": true,
+      "oldTallFaces8And9InterpretationSuperseded": true,
+      "originalSourceHeightRetained": true
+    },
+    "sourceLimit": "September2024closestpanorama/undatednativeaerial only. Model15.2mhigh/4.5mlow are photo estimates,not absoluteheight survey/current tenant or access. Five visible964tiers, partialslits966face2, lowfront8;9hiddenbyseparatewatertanks,no copied ribs. Exactsourcecontours and original4.5m defaults retained."
+  },
+  "financeNorthGuardhouse": {
+    "id": "finance-north-guardhouse",
+    "sourceId": 1215731864,
+    "zone": "west-south",
+    "frontFace": 2,
+    "sideFace": 1,
+    "referenceId": "finance-north-guardhouse-2016",
+    "historicSign": "MINISTRY OF FINANCE"
+  },
+  "financeNorthCanopy": {
+    "id": "finance-north-entry-canopy",
+    "sourceId": 1215731844,
+    "zone": "west-south",
+    "referenceId": "finance-north-entry-canopy-2016",
+    "frontFace": 1,
+    "parentSourceId": 16546541,
+    "parentFace": 18
+  }
+}

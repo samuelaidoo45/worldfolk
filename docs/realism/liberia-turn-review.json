@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-04",
+  "status": "prepared-coupled-surfaces-physical-route-playback-pass-not-activated",
+  "presentationFeatures": 85,
+  "presentationVertices": 1000,
+  "maximumPresentationVertices": 1024,
+  "exteriorWorkReachMetres": 16.225075825053693,
+  "changedSourceRoadIds": [
+    521717607,
+    515937845,
+    521717608
+  ],
+  "remainingOverlapSquareMetres": 3.722702146546908e-10,
+  "remainingCapOverlapSquareMetres": 2.0321522242738865e-12,
+  "retainedRoads": [
+    {
+      "id": 514875713,
+      "vertices": 13
+    },
+    {
+      "id": 521717607,
+      "vertices": 2
+    },
+    {
+      "id": 522486267,
+      "vertices": 5
+    },
+    {
+      "id": 515937845,
+      "vertices": 4
+    },
+    {
+      "id": 521717608,
+      "vertices": 2
+    }
+  ],
+  "guideSamples": 193,
+  "centreGuideLengthMetres": 43.16688081500378,
+  "rawCursorLength": 40.33003753525067,
+  "nativeCoordinatesChanged": false,
+  "rawRouteTotal": 424.4490964789296,
+  "runtimeActivated": false,
+  "physicalKerbConstructed": false,
+  "currentAppearanceAccepted": false,
+  "packetBytes": 88160,
+  "bodies": {
+    "lanes": [
+      {
+        "lane": -1.6,
+        "samples": 404,
+        "failedCorners": 0,
+        "minMetresPerCursor": 1.036442368763004,
+        "maxMetresPerCursor": 1.1808495581900713,
+        "maximumStepMetres": 0.1180849558183287
+      },
+      {
+        "lane": -0.8,
+        "samples": 404,
+        "failedCorners": 0,
+        "minMetresPerCursor": 1.0533915288922675,
+        "maxMetresPerCursor": 1.125568864085173,
+        "maximumStepMetres": 0.11255688641173263
+      },
+      {
+        "lane": 0,
+        "samples": 404,
+        "failedCorners": 0,
+        "minMetresPerCursor": 1.0703406858668578,
+        "maxMetresPerCursor": 1.0703407454023461,
+        "maximumStepMetres": 0.10703407452196549
+      },
+      {
+        "lane": 1.25,
+        "samples": 404,
+        "failedCorners": 0,
+        "minMetresPerCursor": 0.9841728461268298,
+        "maxMetresPerCursor": 1.0968237556772962,
+        "maximumStepMetres": 0.10968237557561741
+      },
+      {
+        "lane": 1.6,
+        "samples": 404,
+        "failedCorners": 0,
+        "minMetresPerCursor": 0.9600781735668162,
+        "maxMetresPerCursor": 1.1042390144796694,
+        "maximumStepMetres": 0.11042390145417147
+      },
+      {
+        "lane": 2.53,
+        "samples": 404,
+        "failedCorners": 0,
+        "minMetresPerCursor": 0.8961372565152148,
+        "maxMetresPerCursor": 1.123942417128935,
+        "maximumStepMetres": 0.11239424171978035
+      }
+    ],
+    "failures": [],
+    "sampledOnly": true,
+    "liveRouteIntegrationAccepted": false,
+    "npcTraversalAccepted": false
+  },
+  "motion": {
+    "cases": [
+      {
+        "lane": -1.6,
+        "dt": 0.016666666666666666,
+        "frames": 572,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 5.3290705182007514e-14
+      },
+      {
+        "lane": -1.6,
+        "dt": 0.05,
+        "frames": 191,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 0
+      },
+      {
+        "lane": -1.6,
+        "dt": 0.1,
+        "frames": 95,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.7763568394002505e-14
+      },
+      {
+        "lane": -0.8,
+        "dt": 0.016666666666666666,
+        "frames": 567,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 4.973799150320701e-14
+      },
+      {
+        "lane": -0.8,
+        "dt": 0.05,
+        "frames": 189,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.7763568394002505e-15
+      },
+      {
+        "lane": -0.8,
+        "dt": 0.1,
+        "frames": 94,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.7763568394002505e-14
+      },
+      {
+        "lane": 0,
+        "dt": 0.016666666666666666,
+        "frames": 527,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.5987211554602254e-14
+      },
+      {
+        "lane": 0,
+        "dt": 0.05,
+        "frames": 176,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.0658141036401503e-14
+      },
+      {
+        "lane": 0,
+        "dt": 0.1,
+        "frames": 87,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.5987211554602254e-14
+      },
+      {
+        "lane": 1.25,
+        "dt": 0.016666666666666666,
+        "frames": 519,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 8.881784197001252e-15
+      },
+      {
+        "lane": 1.25,
+        "dt": 0.05,
+        "frames": 173,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.2434497875801753e-14
+      },
+      {
+        "lane": 1.25,
+        "dt": 0.1,
+        "frames": 86,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.4210854715202004e-14
+      },
+      {
+        "lane": 1.6,
+        "dt": 0.016666666666666666,
+        "frames": 518,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 8.881784197001252e-15
+      },
+      {
+        "lane": 1.6,
+        "dt": 0.05,
+        "frames": 172,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.2434497875801753e-14
+      },
+      {
+        "lane": 1.6,
+        "dt": 0.1,
+        "frames": 86,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.4210854715202004e-14
+      },
+      {
+        "lane": 2.53,
+        "dt": 0.016666666666666666,
+        "frames": 512,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 3.552713678800501e-15
+      },
+      {
+        "lane": 2.53,
+        "dt": 0.05,
+        "frames": 171,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.4210854715202004e-14
+      },
+      {
+        "lane": 2.53,
+        "dt": 0.1,
+        "frames": 85,
+        "completed": true,
+        "blocked": false,
+        "maximumSpeedExcessMetres": 0,
+        "clockErrorSeconds": 1.4210854715202004e-14
+      }
+    ],
+    "failures": [],
+    "physicalFrameUnitsVerified": true,
+    "usesExistingTrafficContactEngine": true,
+    "rawRouteDistancePreserved": true,
+    "liveRouteIntegrationAccepted": false,
+    "npcTraversalAccepted": false
+  },
+  "inputSha256": {
+    "docs/realism/liberia-turn.seed.json": "072154eaa5b6910af90368b3c1309f0b796114c02353c76f8da29502ea7c956a",
+    "docs/realism/liberia-incoming-outer-source.json": "1d20706a7ad1264fca2161b35cf104cb1deb39171b70103f1fbd97f9d37acb0d",
+    "docs/realism/liberia-incoming-outer-review.json": "2b01a7cda39d20db9b719e20693c7354f634f55ab69ecd21b0cbb027d2656653",
+    "docs/realism/liberia-entry-source.json": "59509a785625bae236774a34207d1f2c8ea01e65bd684ec2d4aa09ae55477554",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    ".cache/city-liberia-entry/source.jpg": "466042ef5f5e2624c69be31c333574159f44da4529a8a2d1566ef7069869d5ea",
+    "docs/realism/liberia-north-signal-source.json": "f621881343f34100da7ee179410c414bb2810aff83c5ab223fc62cac8066c20e",
+    "docs/realism/liberia-median-ground-source.json": "1b66c7bbd5eafce2b52489fd69654e7a87140674a96575e072af3e3ffe52a448",
+    ".cache/city-liberia-median-signal/camera-a.jpg": "93d8c6b1c007ca0637faf85433f1930ed739c2569386c713bf1a02c344841bcb",
+    ".cache/city-liberia-median-signal/camera-a-frame.json": "d45f6c076dae39b24f9d2cfc6e7128a71cbc877729b2ce29c8966726a7e2d0e6",
+    ".cache/city-liberia-median-signal/camera-b.jpg": "0313afe184ae4054e3e1a9e4596cab25d0ed926e819f97f0e48dd621f5bf168e",
+    ".cache/city-liberia-median-signal/camera-b-frame.json": "4ca638e624a043076c15f462dccf1a495bc7ce3631a869aabe43105788150459",
+    ".cache/city-liberia-median-signal/camera-d.jpg": "dc2973f5e36d5302c651adb642be92b240beb73a84469db9c13d95da5ab4f50b",
+    ".cache/city-liberia-median-signal/camera-d-frame.json": "4c77d2e468bd3a8b89f82189a12c901f29863a503f1c0889591caf1a846ffe5a",
+    ".cache/city-liberia-median-ground/nw150.jpg": "8f506bc197a4db6102c10293295763c5e10624baf4500e55f98b86fe1fe77657",
+    ".cache/city-liberia-median-ground/nw150-frame.json": "9fe3212e09ec6da2f0d7f72b1e11c086895dcb4d56ed31ee77d7265c4049c05a",
+    "scripts/realism/build-liberia-turn.mjs": "8ecb5a1dcd5dd9780846daa24fc59e61f9a16416a0fd8bd6c0b4d38cab6235c4",
+    "public/game/liberia-road-exclusion-data.js": "bc55b467f339a0494b22e03e3b11fc41f17b69af0b2a0b40748655aff5ff5186",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/traffic-routing.js": "a4f143770a044f9bb7fa5c000b8ba35c8beeb6ab591916e1f6f8a1346d6ef6ec",
+    "public/game/reference-road-guide.js": "153684cde0b51788e9e6756b67e221b73fa9c36479b164255ec0a0f6a61020fc",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  }
+}

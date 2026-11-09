@@ -1,0 +1,417 @@
+{
+  "batch": "OSU-01",
+  "reviewed": "2026-11-05",
+  "status": "historical-frontage-estimate",
+  "currentAppearanceAccepted": false,
+  "owner": 878693890,
+  "osmWay": 439346945,
+  "roadIds": [
+    352410323,
+    11155713,
+    630245164,
+    169135203
+  ],
+  "captures": [
+    {
+      "url": "https://www.google.com/maps/@5.5509415,-0.1940887,24a,90y,235h,90t/data=!3m7!1e1!3m5!1scndyGRY4eUD3g2Wsnz62PQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DcndyGRY4eUD3g2Wsnz62PQ%26yaw%3D235!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T13:43:02.069Z",
+      "id": "malam-boundary-opposite",
+      "file": ".cache/city-malam-awudu-boundary/opposite.jpg",
+      "sha256": "4dfbd2b4f9b9beb3f09000440b7b9f161a66d20605754b074947dab07e20e3c7",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signs or labels reproduced in the game.",
+      "observation": "The low cream front and its louvred east return turn at the side road. The corrugated green roof has a shallow pitch, and the raised pavement abuts the building.",
+      "pano": "cndyGRY4eUD3g2Wsnz62PQ",
+      "position": [
+        -0.1940887,
+        5.5509415
+      ],
+      "headingDegrees": 235,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 90
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5510036,-0.1942507,24a,75y,164h,90t/data=!3m7!1e1!3m5!1skKBkOdz4KpqcUHUS4LOPzw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DkKBkOdz4KpqcUHUS4LOPzw%26yaw%3D164!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T14:12:07.369Z",
+      "id": "kinbu-starlets-2024-corner",
+      "file": ".cache/city-kinbu-starlets/corner.jpg",
+      "sha256": "7f6f8654f91716fb246574ee4a5b04f0764b5f78616690f98fe13cdde82aa4b3",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signage or logos reproduced.",
+      "observation": "The eastern end is beside the opening to the side road. Tall dark louvre bays alternate with narrow cream pilasters. The road edge is partly obscured by vehicles and temporary works.",
+      "pano": "kKBkOdz4KpqcUHUS4LOPzw",
+      "position": [
+        -0.1942507,
+        5.5510036
+      ],
+      "headingDegrees": 164,
+      "pitchDegrees": 0,
+      "viewport": [
+        1240,
+        894
+      ],
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5510036,-0.1942507,24a,75y,212h,90t/data=!3m7!1e1!3m5!1skKBkOdz4KpqcUHUS4LOPzw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DkKBkOdz4KpqcUHUS4LOPzw%26yaw%3D212!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T14:10:32.903Z",
+      "id": "kinbu-starlets-2024-middle",
+      "file": ".cache/city-kinbu-starlets/middle.jpg",
+      "sha256": "484be8e76dab67c9377fa730ca96c8f7f3480b1e5801d5fd90661910b5bd502a",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signage or logos reproduced.",
+      "observation": "The central roof face shows pale green weathered corrugation. One narrow louvred panel interrupts the broad bays. The concrete apron has a low curb.",
+      "pano": "kKBkOdz4KpqcUHUS4LOPzw",
+      "position": [
+        -0.1942507,
+        5.5510036
+      ],
+      "headingDegrees": 212,
+      "pitchDegrees": 0,
+      "viewport": [
+        1240,
+        894
+      ],
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5511148,-0.1945102,24a,90y,193h,90t/data=!3m7!1e1!3m5!1sOHSYa2bWYRM3OW6Glb_AHw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DOHSYa2bWYRM3OW6Glb_AHw%26yaw%3D193!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T14:09:15.457Z",
+      "id": "kinbu-starlets-2024-west",
+      "file": ".cache/city-kinbu-starlets/west.jpg",
+      "sha256": "3a1d343015bc4cd0b1b24cc67d1ba88289b04c1d8c3481d63c654dcc4812d3ef",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signage or logos reproduced.",
+      "observation": "The repeated broad openings run west under one continuous eave. Trees and vehicles cover some bay edges. The western pavement returns beside a service road.",
+      "pano": "OHSYa2bWYRM3OW6Glb_AHw",
+      "position": [
+        -0.1945102,
+        5.5511148
+      ],
+      "headingDegrees": 193,
+      "pitchDegrees": 0,
+      "viewport": [
+        1240,
+        894
+      ],
+      "verticalFovDegreesEstimated": 90
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5511477,-0.1945888,24a,75y,182h,90t/data=!3m7!1e1!3m5!1sX5iXYcMHA7KUlJ6d_MOn9Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DX5iXYcMHA7KUlJ6d_MOn9Q%26yaw%3D182!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T14:17:16.846Z",
+      "id": "kinbu-starlets-2024-west-end",
+      "file": ".cache/city-kinbu-starlets/west-end.jpg",
+      "sha256": "fb9e2ff352d9004083311d90b5cc4e862ab8058c200c30b6afb8e8dfc1cc1bfb",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signage or logos reproduced.",
+      "observation": "The western roof tapers toward the rear. The raised apron and its curved end, roadside trees, grates and bollards are visible. Their exact extent and placement remain open.",
+      "pano": "X5iXYcMHA7KUlJ6d_MOn9Q",
+      "position": [
+        -0.1945888,
+        5.5511477
+      ],
+      "headingDegrees": 182,
+      "pitchDegrees": 0,
+      "viewport": [
+        1240,
+        894
+      ],
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5512118,-0.1948377,24a,75y,156h,90t/data=!3m7!1e1!3m5!1sHoCwVzl-yAXYEVv0togjUQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DHoCwVzl-yAXYEVv0togjUQ%26yaw%3D156!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T14:47:44.411Z",
+      "pano": "HoCwVzl-yAXYEVv0togjUQ",
+      "position": [
+        -0.1948377,
+        5.5512118
+      ],
+      "headingDegrees": 156,
+      "pitchDegrees": 0,
+      "viewport": [
+        1920,
+        958
+      ],
+      "verticalFovDegreesEstimated": 75,
+      "id": "kinbu-starlets-2024-west-adjacent",
+      "file": ".cache/city-kinbu-starlets/west-adjacent.jpg",
+      "sha256": "ac582b53ef237e735e3e89cf79eb0c510f5fdc803a9537a230d2446b0c786dac",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signage or logos reproduced.",
+      "observation": "Separate louvred frontage west of the service entrance, with trees and a curb drain of its own. This distinct apron and drain were excluded from the corner fit."
+    }
+  ],
+  "candidateMap": "docs/realism/map-source-candidate.json",
+  "aerialContext": "docs/realism/malam-awudu-source.json",
+  "addressContext": {
+    "url": "https://www.ghaneps.gov.gh/epps/prepareViewCAOrganisation.do?id=19143",
+    "lastUpdatedOn": "2026-06-21",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "capturedOn": null,
+    "reviewedOn": "2026-11-05",
+    "credit": "Ghana Electronic Procurement System",
+    "rights": "Public address context only. No source media used.",
+    "scope": "Lists the organisation off Starlets ’91 Road near the stadium. The directory does not identify an individual building facade or an entrance."
+  },
+  "controls": {
+    "eastCorner": [
+      644,
+      439
+    ],
+    "permittedNativeOffsetMetres": 2.6
+  },
+  "dimensions": {
+    "wallHeight": 3.18,
+    "roofRise": 1.32,
+    "roofColor": "#8c9a80",
+    "frontFace": 0,
+    "returnFace": 1
+  },
+  "streetBays": [
+    [
+      1.1,
+      3.55
+    ],
+    [
+      4.18,
+      6.48
+    ],
+    [
+      7.05,
+      9.35
+    ],
+    [
+      9.98,
+      12.14
+    ],
+    [
+      12.48,
+      14.56
+    ],
+    [
+      14.88,
+      16.89
+    ],
+    [
+      17.19,
+      19.07
+    ],
+    [
+      19.42,
+      21.89
+    ],
+    [
+      22.55,
+      25.22
+    ],
+    [
+      25.86,
+      29.32
+    ],
+    [
+      30.09,
+      32.01
+    ],
+    [
+      32.58,
+      35.82
+    ],
+    [
+      36.1,
+      36.92
+    ],
+    [
+      37.32,
+      40.15
+    ],
+    [
+      40.61,
+      42.52
+    ],
+    [
+      43.02,
+      46.52
+    ],
+    [
+      47.08,
+      49.97
+    ],
+    [
+      50.46,
+      53.05
+    ]
+  ],
+  "shortReturnBays": [
+    [
+      0.44,
+      2.51
+    ],
+    [
+      2.93,
+      5.62
+    ]
+  ],
+  "walk": {
+    "start": 1.85,
+    "end": 52.05,
+    "inside": 0.12,
+    "outside": 1.45,
+    "elevation": 0.09
+  },
+  "limits": [
+    "August 2024 was the latest Street View offered at the reviewed corner. The undated overhead is shape context and the June 2026 directory is address context. Neither verifies modern facade conditions.",
+    "The near corner has a two-ray correspondence within the permitted native offset. Building contours, courtyard opening and canonical identity remain those of the released native record.",
+    "Selected bays use photographed proportions and native-axis positions, with a repeated rhythm across occluded portions. The return details stop after the first two bays. Rear faces are neutral, and the rear caps are simplified.",
+    "The walk is a bounded part of the visible apron. Its revised western return and surface grate are historical estimates. Full apron width, current trees, parking and private access remain open. No gate, business service, logo or interior inferred."
+  ],
+  "westGround": {
+    "frameIds": [
+      "kinbu-starlets-2024-west",
+      "kinbu-starlets-2024-west-end"
+    ],
+    "axes": "Metres from the northwest native vertex, u along the front wall eastward, v toward Starlets ’91 Road.",
+    "turnPixels": [
+      [
+        1121,
+        569
+      ],
+      [
+        797,
+        570
+      ]
+    ],
+    "returnPixels": [
+      [
+        1124,
+        562
+      ],
+      [
+        831,
+        548
+      ]
+    ],
+    "drainPixels": [
+      [
+        1104,
+        597
+      ],
+      [
+        614,
+        608
+      ]
+    ],
+    "outsideEdge": [
+      [
+        0.12,
+        2.1
+      ],
+      [
+        -1.35,
+        2.11
+      ],
+      [
+        -2.75,
+        2.16
+      ],
+      [
+        -3.5,
+        2.17
+      ],
+      [
+        -4.08,
+        1.72
+      ],
+      [
+        -3.95,
+        0.58
+      ],
+      [
+        -3.78,
+        -0.64
+      ],
+      [
+        -3.66,
+        -4.4
+      ],
+      [
+        -3.59,
+        -6.6
+      ]
+    ],
+    "insideEdge": [
+      [
+        -0.32,
+        -6.6
+      ],
+      [
+        -0.26,
+        -0.34
+      ],
+      [
+        -0.11,
+        0.12
+      ]
+    ],
+    "walkCentres": [
+      [
+        -0.42,
+        1.05
+      ],
+      [
+        -1.25,
+        0.61
+      ],
+      [
+        -1.65,
+        -0.2
+      ],
+      [
+        -1.64,
+        -3.15
+      ],
+      [
+        -1.64,
+        -6.1
+      ]
+    ],
+    "grate": {
+      "width": 0.68,
+      "depth": 0.42
+    },
+    "limits": [
+      "The outer curve uses the visible bend and a bounded straight return. Its width is an estimate inside the adjoining released road edges. The actual parking and full apron extents are still open.",
+      "The visually corresponding grate centres give two independent yaw rays with the recorded image widths. No third same-feature control, underground survey or current-condition sign-off.",
+      "The original western tree trunk is obscured in one of the two views. The adjacent frontage trees do not establish the corner tree position. No trunks, bollards, parking or admission added."
+    ]
+  },
+  "calibration": "Recalibrated in the Starlets bend review by matching the same root in two rotations from one panorama. The URL angle is the vertical field of view for these screenshots."
+}

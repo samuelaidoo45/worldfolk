@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-starlets-l-annex",
+  "name": "Starlets Road \u00b7 L-shaped annex exterior",
+  "sourceId": 1202583874,
+  "osmType": "way",
+  "osmId": 601291937,
+  "sourceFile": "public/maps/accra-v1/source-building-0.geojson.gz",
+  "sourceSha256": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+  "geometrySha256": "8ec23e65803de7a4d15a2fd7e1610e17430fb116977570ea165de54480974c43",
+  "reviewed": "2026-11-03",
+  "position": [
+    -0.19820135,
+    5.5509257
+  ],
+  "width": 20,
+  "depth": 16,
+  "height": 4.5,
+  "wallHeight": 3.2,
+  "roofRise": 1.2,
+  "wallColor": "#bbb8aa",
+  "roofColor": "#98685a",
+  "referenceIds": [
+    "starlets-l-annex-aerial-2025"
+  ],
+  "heightEstimated": true,
+  "roofSilhouetteEstimated": true,
+  "hiddenFacadesNeutral": true,
+  "publicAdmissionGranted": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false
+}

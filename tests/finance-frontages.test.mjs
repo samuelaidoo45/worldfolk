@@ -3,6 +3,8 @@ import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
 import {FINANCE_FRONTAGE_IDS,FINANCE_BOUNDARIES,FINANCE_PAVING,FINANCE_GATES,FINANCE_PARKING,FINANCE_ACTIVITIES,financeColliders} from '../public/game/finance-frontage-data.js';
 import {FINANCE_LAYOUT_SOURCES} from '../public/game/finance-frontage-map.js';
 import {CIVIC_BUILDINGS,CIVIC_SITES,CIVIC_VISITS,civicInside,civicRoadClear,civicBuildingClear,civicColliders,civicForPlace} from '../public/game/independence-neighbourhood-data.js';
+import {createBuildingPhysics} from '../public/game/building-physics.js';
+import {floorHeight,validatedElevation} from '../public/game/precinct-navigation.js';
 import {distanceMetres,offsetMetres,projectOnSegment} from '../public/game/motion.js';
 import {createCityLandmark} from '../public/game/city-landmarks.js';import {modelCost} from '../public/game/world-streaming.js';import {disposeScene} from '../public/game/render-utils.js';
 test('Finance Drive retains five exact native plates and both mapped courtyard holes',()=>{
@@ -22,8 +24,11 @@ test('fences and paved drains clear native roads, mapped buildings and entrance 
  for(const g of FINANCE_GATES)for(const dz of [-1,0,1])assert.ok(!financeColliders(g.zone).some(c=>civicInside(offsetMetres(g.position,0,dz),c.rings)),'open gate');
 });
 test('new photo activity has a clear route from the saved Finance Drive arrival',()=>{
- const a=CIVIC_VISITS.find(v=>v.site==='finance').position,b=FINANCE_ACTIVITIES[0].position,shapes=civicColliders(CIVIC_SITES.find(s=>s.zone==='finance'));
- const count=Math.ceil(distanceMetres(a,b)/.25);for(let i=0;i<=count;i++){const p=a.map((n,k)=>n+(b[k]-n)*i/count);assert.ok(civicRoadClear(p,.32));assert.ok(civicBuildingClear(p,.32));assert.ok(!shapes.some(c=>civicInside(p,c.rings)));}
+ const a=CIVIC_VISITS.find(v=>v.site==='finance').position,b=FINANCE_ACTIVITIES[0].position;
+ const native=JSON.parse(readFileSync(new URL('./fixtures/independence-neighbourhood-context.json',import.meta.url)));
+ const physics=createBuildingPhysics({project:()=>({x:0,y:0}),queryRenderedFeatures:()=>native.buildings,isSourceLoaded:()=>true});
+ let position=a,height=floorHeight(a,0);
+ const count=Math.ceil(distanceMetres(a,b)/.25);for(let i=0;i<=count;i++){const p=a.map((n,k)=>n+(b[k]-n)*i/count);assert.ok(civicRoadClear(p,.32));assert.ok(civicBuildingClear(p,.32));physics.refresh(position,true);const moved=physics.moveWalker(position,p,height);assert.ok(distanceMetres(p,moved.position)<.025,'photo route remains walkable across exact floor geometry');assert.equal(validatedElevation(position,p,height,moved.elevation),moved.elevation);position=moved.position;height=moved.elevation;}
  assert.match(CIVIC_VISITS.find(v=>v.site==='finance').text,/moved.*Kanda.*2026/);
  assert.ok(CIVIC_VISITS.find(v=>v.site==='commission'));
  assert.equal(civicForPlace({name:'Ministry of Finance',lng:-.19,lat:5.60}),undefined,'Kanda must not resolve to the old Finance Drive visit');

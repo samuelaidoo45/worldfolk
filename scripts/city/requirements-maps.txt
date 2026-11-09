@@ -1,0 +1,4 @@
+# Offline data preparation/reconciliation only; never browser/runtime imports.
+osmium==4.3.1
+shapely==2.2.0
+pyshp==3.1.6

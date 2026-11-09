@@ -47,11 +47,15 @@ export function removeSubpixelComponents(source,threshold=.12){
  const g=source.clone();g.setIndex(kept);g.clearGroups();return g;
 }
 
-export function packGeometry(geometry,chunks){
+export function packGeometry(geometry,chunks,{prefer16=true}={}){
  const attributes={};
  for(const [name,attribute] of Object.entries(geometry.attributes)){
   const bytes=Buffer.from(attribute.array.buffer,attribute.array.byteOffset,attribute.array.byteLength),offset=chunks.reduce((n,b)=>n+b.length,0);chunks.push(bytes);if(bytes.length%4)chunks.push(Buffer.alloc(4-bytes.length%4));attributes[name]={offset,length:attribute.array.length,itemSize:attribute.itemSize,type:attribute.array.constructor.name,normalized:attribute.normalized};
  }
- const array=Uint32Array.from(geometry.index?.array||Array.from({length:geometry.attributes.position.count},(_,i)=>i)),offset=chunks.reduce((n,b)=>n+b.length,0);chunks.push(Buffer.from(array.buffer));
- return {attributes,index:{offset,length:array.length,type:'Uint32Array'},groups:geometry.groups};
+ // Lossless index narrowing. Preserve every triangle and use the existing
+ // decoder's 16-bit path only when the maximum index fits. Pad between meshes
+ // so subsequent Float32 attributes retain the format's 4-byte alignment.
+ const source=geometry.index?.array||Array.from({length:geometry.attributes.position.count},(_,i)=>i),Index=prefer16&&source.every(i=>i<=65535)?Uint16Array:Uint32Array,array=Index.from(source),offset=chunks.reduce((n,b)=>n+b.length,0),bytes=Buffer.from(array.buffer);
+ chunks.push(bytes);if(bytes.length%4)chunks.push(Buffer.alloc(4-bytes.length%4));
+ return {attributes,index:{offset,length:array.length,type:array.constructor.name},groups:geometry.groups};
 }

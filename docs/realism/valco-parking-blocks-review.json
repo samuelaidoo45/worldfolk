@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "docs/realism/valco-parking-blocks-source.json",
+  "inputs": {
+    "docs/realism/valco-parking-blocks-source.json": "77239b4b9aa06ddeb15a33ae5c005ec5357d92e2e976b893fdf69d941b52e3be",
+    "scripts/realism/build-valco-parking-blocks.mjs": "d789d3c9bb0e3fefa94a540144bce9faa0a8879b829911ece245895155666a23",
+    "scripts/city/panorama-intervals.mjs": "a9133d21cea663ef532bc9359ac24a19efd45b40741220f21e4a8e3bff1b80cd",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "public/game/road-elevation.js": "03f7039b6dfef0c464dad6621ff96c94fe147c7f8daf7d2804cb20d732912336",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/game/civic-street-style.js": "b6af4fafddee7f47125e7b14197fb99327e04581cbea692c4f3937eea419db17",
+    "public/game/motion.js": "1da47d552091a166ef666e92c7cd100f0804697c57f98cfc9593237b3bd116e4",
+    "package-lock.json": "59238d077396c0cab932135844abb5613e97f299107b07ae0a80b02a3bc1c78c",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416",
+    ".cache/city-valco-parking-blocks-review/reference-east.html": "3a3bf8e0fc242a8c900b7d8fd71eaced84a757a89b4b55732841dc648f7782a7",
+    ".cache/city-valco-parking-blocks-review/east.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-parking-blocks-review/reference-west.html": "d44009a21f97ddf28b1dbb2c676b2664348b7ec93f1660dd0c1b4c5b1261051c",
+    ".cache/city-valco-parking-blocks-review/west.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-parking-blocks-review/reference-middle.html": "b96864fbbe74ec0eedcec39ab79c9d2de08b3e31b0d611e7d6432512e01c5712",
+    ".cache/city-valco-parking-blocks-review/middle.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416"
+  },
+  "reviewed": "2026-11-09",
+  "support": {
+    "rings": [
+      [
+        [
+          -0.19685062055160107,
+          5.551101015909922
+        ],
+        [
+          -0.19684584061027985,
+          5.551107012575254
+        ],
+        [
+          -0.19684732237538505,
+          5.551108228325487
+        ],
+        [
+          -0.19685230053323818,
+          5.551109432172826
+        ],
+        [
+          -0.19685558108145873,
+          5.551105967959456
+        ],
+        [
+          -0.19685062055160107,
+          5.551101015909922
+        ]
+      ]
+    ],
+    "diagnosticCentroid": [
+      -0.1968507672995706,
+      5.55110580455314
+    ],
+    "areaMetres2": 0.542707493627983,
+    "diameterMetres": 1.0854709453911862,
+    "centroidRadiusMetres": 0.5621875472474275,
+    "independentOrigins": 3,
+    "perCamera": [
+      {
+        "cameraId": "east-south",
+        "rectangle": [
+          1271,
+          638,
+          1358,
+          704
+        ],
+        "relativeRootHeightRangeMetres": [
+          -2.407691869399552,
+          -1.5131548488262843
+        ]
+      },
+      {
+        "cameraId": "west-southeast",
+        "rectangle": [
+          76,
+          580,
+          146,
+          630
+        ],
+        "relativeRootHeightRangeMetres": [
+          -2.7093023931874933,
+          -1.6906879735410592
+        ]
+      },
+      {
+        "cameraId": "middle-south",
+        "rectangle": [
+          151,
+          622,
+          278,
+          705
+        ],
+        "relativeRootHeightRangeMetres": [
+          -2.6788103791891515,
+          -1.5308719949450684
+        ]
+      }
+    ],
+    "status": "conditional-silhouette-support-only",
+    "calibratedOptics": false,
+    "absoluteAccuracyMetres": null,
+    "groundHeightAssigned": null,
+    "acceptedTreePosition": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "verticalRangeInterpretation": "Rectangles span the visible body; helper height ranges are not common root heights, measured object height or road datum.",
+  "selectedPosition": [
+    -0.1968507672995706,
+    5.55110580455314
+  ],
+  "selectedPositionEstimated": true,
+  "absoluteAccuracyMetres": null,
+  "totalPhysicalBlockCount": null,
+  "selectedPreparedBlocks": 1,
+  "otherCorrespondencesAccepted": false,
+  "nearVertices": 52,
+  "mediumVertices": 20,
+  "nativeConflicts": [],
+  "roadConflict": {
+    "id": 514454853,
+    "retainedWidthMetres": 9,
+    "widthIsSurveyed": false,
+    "nativeCentrelineDistanceMetres": 3.6092787397374195,
+    "minimumFootprintClearanceMetres": -1.2907212605123743,
+    "requiredRoadMarginMetres": 0.32,
+    "maximumConditionalSupportCentreDistanceMetres": 4.1410823161616515,
+    "requiredCentreDistanceMetres": 5.220000000000001,
+    "anyConditionalPoseClearsRetainedRoad": false,
+    "footprintOverlapsCarriageway": true,
+    "reason": "Reconcile camera registration, native alignment and reference-bounded road/pavement extent. This alone does not prove which datum/width is wrong; do not narrow a road or move a solid merely to pass the mask."
+  },
+  "output": ".cache/city-valco-parking-blocks/prepared.json",
+  "outputSha256": "0c3cd30b58685fd49be4a4825fb84506c6b4b1ae9a213a28d8661d9cd857bec9",
+  "activationAllowed": false,
+  "activationHold": "The historical estimated footprint conflicts with retained game carriageway; shared road/ground rules must agree before a solid is introduced.",
+  "currentConditionAccepted": false,
+  "sourcePixelsShipped": false,
+  "runtimeChanged": false
+}

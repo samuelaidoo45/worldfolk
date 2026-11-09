@@ -1,0 +1,1711 @@
+{
+  "schemaVersion": 1,
+  "status": "source-differences-classified-not-accepted",
+  "mapActivationAccepted": false,
+  "activeSourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c",
+  "candidateSourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "candidateDataThrough": "2026-10-22T20:21:33Z",
+  "comparisonBounds": [
+    -0.4,
+    5.4,
+    0.12,
+    5.83
+  ],
+  "geometryComparison": "Both snapshots clipped to legacy envelope; exact normalized contours/holes, no tolerance rounding. Line orientation tracked separately.",
+  "activeRecordCounts": {
+    "building": 664218,
+    "road": 99969,
+    "landuse": 2744,
+    "water": 682,
+    "waterway": 2638,
+    "poi": 11587,
+    "place": 451
+  },
+  "candidateRecordCounts": {
+    "building": 692178,
+    "road": 110178,
+    "landuse": 4212,
+    "water": 816,
+    "waterway": 2849,
+    "vegetation": 7218,
+    "surface": 290,
+    "poi": 11888,
+    "place": 580
+  },
+  "legacyStatusCounts": {
+    "building": {
+      "legacy-baseline-compatible": 663860,
+      "geometry-differs": 275,
+      "missing-published-id": 60,
+      "legacy-properties-differ": 21,
+      "geometry-and-properties-differ": 2
+    },
+    "road": {
+      "legacy-baseline-compatible": 11799,
+      "legacy-properties-differ": 84260,
+      "geometry-differs": 179,
+      "geometry-and-properties-differ": 3025,
+      "missing-published-id": 706
+    },
+    "landuse": {
+      "legacy-baseline-compatible": 2728,
+      "geometry-differs": 13,
+      "missing-published-id": 1,
+      "geometry-and-properties-differ": 1,
+      "legacy-properties-differ": 1
+    },
+    "water": {
+      "legacy-baseline-compatible": 680,
+      "missing-published-id": 1,
+      "geometry-differs": 1
+    },
+    "waterway": {
+      "legacy-baseline-compatible": 2634,
+      "geometry-differs": 4
+    },
+    "poi": {
+      "legacy-baseline-compatible": 11567,
+      "missing-published-id": 5,
+      "legacy-properties-differ": 6,
+      "geometry-differs": 7,
+      "geometry-and-properties-differ": 2
+    },
+    "place": {
+      "legacy-baseline-compatible": 451
+    }
+  },
+  "changedLegacyFields": {
+    "building": {
+      "class": 11,
+      "name": 13,
+      "religion": 3,
+      "amenity": 1,
+      "height": 1
+    },
+    "road": {
+      "surface": 87259,
+      "name": 25,
+      "class": 120,
+      "oneway": 1
+    },
+    "landuse": {
+      "class": 2,
+      "name": 2
+    },
+    "water": {},
+    "waterway": {},
+    "poi": {
+      "name": 8,
+      "class": 1,
+      "type": 1
+    },
+    "place": {}
+  },
+  "lineOrientationChangeCounts": {
+    "building": 0,
+    "road": 0,
+    "landuse": 0,
+    "water": 0,
+    "waterway": 0,
+    "poi": 0,
+    "place": 0
+  },
+  "additionalCandidateFields": {
+    "building": {
+      "height_source": 692178,
+      "building:material": 21083,
+      "building:levels": 30987,
+      "roof:material": 20728,
+      "roof:shape": 7660,
+      "roof:colour": 79,
+      "building:colour": 10
+    },
+    "road": {
+      "surface_source": 110178,
+      "surface_raw": 13435,
+      "lanes": 2361,
+      "sidewalk": 963,
+      "sidewalk:left": 21,
+      "sidewalk:right": 31,
+      "sidewalk:both": 38,
+      "width": 67
+    },
+    "landuse": {
+      "surface": 228
+    },
+    "water": {
+      "source": 1
+    },
+    "waterway": {},
+    "vegetation": {
+      "class": 7218,
+      "source": 7218,
+      "species": 34,
+      "genus": 36,
+      "height": 38
+    },
+    "surface": {
+      "class": 290,
+      "surface": 290,
+      "name": 73,
+      "source": 290
+    },
+    "poi": {},
+    "place": {}
+  },
+  "candidateRecordsWithNoLegacyPublishedKey": [
+    {
+      "layer": "building",
+      "accountingScope": "crosses-region",
+      "withinLegacyEnvelope": 0,
+      "records": 14
+    },
+    {
+      "layer": "building",
+      "accountingScope": "legacy-support",
+      "withinLegacyEnvelope": 1,
+      "records": 2
+    },
+    {
+      "layer": "building",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 26455
+    },
+    {
+      "layer": "building",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 1549
+    },
+    {
+      "layer": "landuse",
+      "accountingScope": "crosses-region",
+      "withinLegacyEnvelope": 0,
+      "records": 28
+    },
+    {
+      "layer": "landuse",
+      "accountingScope": "legacy-support",
+      "withinLegacyEnvelope": 1,
+      "records": 4
+    },
+    {
+      "layer": "landuse",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 892
+    },
+    {
+      "layer": "landuse",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 545
+    },
+    {
+      "layer": "place",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 129
+    },
+    {
+      "layer": "poi",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 290
+    },
+    {
+      "layer": "poi",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 16
+    },
+    {
+      "layer": "road",
+      "accountingScope": "connector-context",
+      "withinLegacyEnvelope": 0,
+      "records": 1102
+    },
+    {
+      "layer": "road",
+      "accountingScope": "crosses-region",
+      "withinLegacyEnvelope": 0,
+      "records": 155
+    },
+    {
+      "layer": "road",
+      "accountingScope": "crosses-region",
+      "withinLegacyEnvelope": 1,
+      "records": 3
+    },
+    {
+      "layer": "road",
+      "accountingScope": "legacy-support",
+      "withinLegacyEnvelope": 1,
+      "records": 23
+    },
+    {
+      "layer": "road",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 8691
+    },
+    {
+      "layer": "road",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 941
+    },
+    {
+      "layer": "surface",
+      "accountingScope": "legacy-support",
+      "withinLegacyEnvelope": 1,
+      "records": 7
+    },
+    {
+      "layer": "surface",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 7
+    },
+    {
+      "layer": "surface",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 276
+    },
+    {
+      "layer": "vegetation",
+      "accountingScope": "legacy-support",
+      "withinLegacyEnvelope": 1,
+      "records": 3
+    },
+    {
+      "layer": "vegetation",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 183
+    },
+    {
+      "layer": "vegetation",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 7032
+    },
+    {
+      "layer": "water",
+      "accountingScope": "crosses-region",
+      "withinLegacyEnvelope": 0,
+      "records": 4
+    },
+    {
+      "layer": "water",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 131
+    },
+    {
+      "layer": "waterway",
+      "accountingScope": "crosses-region",
+      "withinLegacyEnvelope": 0,
+      "records": 7
+    },
+    {
+      "layer": "waterway",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 0,
+      "records": 182
+    },
+    {
+      "layer": "waterway",
+      "accountingScope": "region",
+      "withinLegacyEnvelope": 1,
+      "records": 22
+    }
+  ],
+  "duplicateLegacyPublishedKeys": {},
+  "duplicateCandidatePublishedKeys": {},
+  "legacyPointNamespaceUnresolvedRecords": 12038,
+  "inputSha256": {
+    "activeManifest": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+    "activeDownloads": "b35be99c13b1f9e259a7bf040e63b6d111f474f7dcd300b3f32e01d793a49aa1",
+    "candidateMetadata": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55",
+    "candidateLayers": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5",
+    "sourcePin": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "comparisonRecipe": "043a0091dddc7a7fe3e85fa364ba34d692b5ffd26c7d8dfaedd8cecac660350a",
+    "geometryRecipe": "2eeaa41877e53e05fb06b227f7150fecb0bec5eb4c52e7aff9f7607110af6b6d",
+    "decoderRecipe": "2b4cd8251e73583cf57abd242bf9258ea6337ed6b5304a6415f39862843162ca"
+  },
+  "sourceArchivesSha256": {
+    "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    "source-landuse-0.geojson.gz": "7495f4bce47555cc01e1950b37215adbc36205e90e7e43e1a95d93b6620c0135",
+    "source-water-0.geojson.gz": "fe4a14932a5b51a8c6dac84243f4e103dd2fccc595444787c9214412cc0c7048",
+    "source-waterway-0.geojson.gz": "6aa79b2dcac3b49650c9a846754de9ebf7be9b19905bb045417885cf220aa787",
+    "source-poi-0.geojson.gz": "4d580b90f100ddea5f7c7cf30bd38bbbd748a406d0bfdedd4536dcae83cc044f",
+    "source-place-0.geojson.gz": "1325e48e492d4270ca7df24a6247e3413231da69cad8b4534615c5fe4ecf7ef9"
+  },
+  "examples": {
+    "building:geometry-differs": [
+      {
+        "publishedId": 606325522,
+        "name": "Radiotherapy Department Korle Bu Teaching Hospital",
+        "candidateNativeIds": [
+          "way:303162761"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2257315,
+          5.537802,
+          -0.2251876,
+          5.5383007
+        ]
+      },
+      {
+        "publishedId": 606325526,
+        "name": "",
+        "candidateNativeIds": [
+          "way:303162763"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.227611,
+          5.5379624,
+          -0.2262918,
+          5.5391939
+        ]
+      },
+      {
+        "publishedId": 606325534,
+        "name": "",
+        "candidateNativeIds": [
+          "way:303162767"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2267077,
+          5.5391396,
+          -0.226124,
+          5.5395816
+        ]
+      },
+      {
+        "publishedId": 752829262,
+        "name": "The Church of Pentecost: Calvary Central & English Assemblies",
+        "candidateNativeIds": [
+          "way:376414631"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.0944647,
+          5.6137456,
+          -0.0942163,
+          5.6140423
+        ]
+      },
+      {
+        "publishedId": 753344550,
+        "name": "",
+        "candidateNativeIds": [
+          "way:376672275"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2720722,
+          5.5928562,
+          -0.2718135,
+          5.5931192
+        ]
+      },
+      {
+        "publishedId": 1041178434,
+        "name": "",
+        "candidateNativeIds": [
+          "way:520589217"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.0943156,
+          5.6138573,
+          -0.0941248,
+          5.6140747
+        ]
+      }
+    ],
+    "building:missing-published-id": [
+      {
+        "publishedId": 1181728560,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2996054,
+          5.6987055,
+          -0.2994159,
+          5.6988561
+        ]
+      },
+      {
+        "publishedId": 1274267136,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.1327916,
+          5.5817052,
+          -0.1317407,
+          5.5824452
+        ]
+      },
+      {
+        "publishedId": 1333973694,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          0.0114316,
+          5.6444349,
+          0.0116568,
+          5.6448437
+        ]
+      },
+      {
+        "publishedId": 1671081158,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2245098,
+          5.5378633,
+          -0.224365,
+          5.537958
+        ]
+      },
+      {
+        "publishedId": 1671081162,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2245005,
+          5.5379896,
+          -0.2243998,
+          5.5380655
+        ]
+      },
+      {
+        "publishedId": 1775645468,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2898898,
+          5.6898329,
+          -0.2897987,
+          5.6899221
+        ]
+      }
+    ],
+    "building:legacy-properties-differ": [
+      {
+        "publishedId": 1411428670,
+        "name": "Isoprinsco Enterprise",
+        "candidateNativeIds": [
+          "way:705714335"
+        ],
+        "changedFields": [
+          "class"
+        ],
+        "bounds": [
+          -0.2039575,
+          5.5800791,
+          -0.2039273,
+          5.5801089
+        ]
+      },
+      {
+        "publishedId": 1415647404,
+        "name": "",
+        "candidateNativeIds": [
+          "way:707823702"
+        ],
+        "changedFields": [
+          "class"
+        ],
+        "bounds": [
+          -0.2035341,
+          5.581142,
+          -0.2034455,
+          5.581263
+        ]
+      },
+      {
+        "publishedId": 1429026548,
+        "name": "",
+        "candidateNativeIds": [
+          "way:714513274"
+        ],
+        "changedFields": [
+          "class"
+        ],
+        "bounds": [
+          -0.1970835,
+          5.5883732,
+          -0.1970335,
+          5.5884148
+        ]
+      },
+      {
+        "publishedId": 1621753840,
+        "name": "Christ Exploit Ministry (CEM-GOCEM)",
+        "candidateNativeIds": [
+          "way:810876920"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.2011117,
+          5.6898573,
+          -0.2009745,
+          5.6899657
+        ]
+      },
+      {
+        "publishedId": 1949703728,
+        "name": "BNARI",
+        "candidateNativeIds": [
+          "way:974851864"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.2175381,
+          5.6756774,
+          -0.2172347,
+          5.6758046
+        ]
+      },
+      {
+        "publishedId": 28475283,
+        "name": "Electricity Company of Ghana, c12",
+        "candidateNativeIds": [
+          "relation:14237641"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.0214814,
+          5.6711538,
+          -0.0212138,
+          5.6713914
+        ]
+      }
+    ],
+    "building:geometry-and-properties-differ": [
+      {
+        "publishedId": 2576871926,
+        "name": "",
+        "candidateNativeIds": [
+          "way:1288435963"
+        ],
+        "changedFields": [
+          "religion"
+        ],
+        "bounds": [
+          -0.3449309,
+          5.5038347,
+          -0.344435,
+          5.5042776
+        ]
+      },
+      {
+        "publishedId": 2934058638,
+        "name": "",
+        "candidateNativeIds": [
+          "way:1467029319"
+        ],
+        "changedFields": [
+          "class"
+        ],
+        "bounds": [
+          -0.3508657,
+          5.5027205,
+          -0.350602,
+          5.5030253
+        ]
+      }
+    ],
+    "road:legacy-properties-differ": [
+      {
+        "publishedId": 4790603,
+        "name": "",
+        "candidateNativeIds": [
+          "way:4790603"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1762799,
+          5.6034844,
+          -0.1756867,
+          5.6035952
+        ]
+      },
+      {
+        "publishedId": 4790610,
+        "name": "",
+        "candidateNativeIds": [
+          "way:4790610"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1669064,
+          5.5815723,
+          -0.1664783,
+          5.5816378
+        ]
+      },
+      {
+        "publishedId": 4790622,
+        "name": "Prestige Link",
+        "candidateNativeIds": [
+          "way:4790622"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1673503,
+          5.5779527,
+          -0.16555,
+          5.5805104
+        ]
+      },
+      {
+        "publishedId": 4790627,
+        "name": "Kakramadu Road",
+        "candidateNativeIds": [
+          "way:4790627"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1660379,
+          5.5809778,
+          -0.163376,
+          5.5834683
+        ]
+      },
+      {
+        "publishedId": 4790628,
+        "name": "Violet Road",
+        "candidateNativeIds": [
+          "way:4790628"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1819308,
+          5.6162018,
+          -0.1814482,
+          5.61693
+        ]
+      },
+      {
+        "publishedId": 4790630,
+        "name": "1st Circular Road",
+        "candidateNativeIds": [
+          "way:4790630"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1748948,
+          5.5816071,
+          -0.1707628,
+          5.5854091
+        ]
+      }
+    ],
+    "road:geometry-differs": [
+      {
+        "publishedId": 4845628,
+        "name": "",
+        "candidateNativeIds": [
+          "way:4845628"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1725552,
+          5.6040439,
+          -0.1719169,
+          5.6048772
+        ]
+      },
+      {
+        "publishedId": 13286035,
+        "name": "St. Johns - Dome - Kwabenya - Brekusu Road",
+        "candidateNativeIds": [
+          "way:13286035"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2298988,
+          5.7531894,
+          -0.1867877,
+          5.8140458
+        ]
+      },
+      {
+        "publishedId": 20395092,
+        "name": "Adjangote Road",
+        "candidateNativeIds": [
+          "way:20395092"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.241543,
+          5.7220441,
+          -0.2049683,
+          5.730557
+        ]
+      },
+      {
+        "publishedId": 20395171,
+        "name": "Ga East Road",
+        "candidateNativeIds": [
+          "way:20395171"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2051863,
+          5.7352654,
+          -0.1773369,
+          5.751169
+        ]
+      },
+      {
+        "publishedId": 29512728,
+        "name": "Kwashieman-Ofankor Road",
+        "candidateNativeIds": [
+          "way:29512728"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2755069,
+          5.6457402,
+          -0.2704847,
+          5.6565663
+        ]
+      },
+      {
+        "publishedId": 31090945,
+        "name": "Nii Amateifio Street",
+        "candidateNativeIds": [
+          "way:31090945"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2612937,
+          5.6308673,
+          -0.2529946,
+          5.6374128
+        ]
+      }
+    ],
+    "road:geometry-and-properties-differ": [
+      {
+        "publishedId": 13073490,
+        "name": "",
+        "candidateNativeIds": [
+          "way:13073490"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.1492202,
+          5.5660698,
+          -0.1449654,
+          5.572561
+        ]
+      },
+      {
+        "publishedId": 13956961,
+        "name": "Prof. J.E.A. Mills Bypass",
+        "candidateNativeIds": [
+          "way:13956961"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.3881063,
+          5.4978027,
+          -0.3247337,
+          5.5511548
+        ]
+      },
+      {
+        "publishedId": 15801499,
+        "name": "Guggisberg Circle",
+        "candidateNativeIds": [
+          "way:15801499"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.2152017,
+          5.6248319,
+          -0.2099297,
+          5.6290414
+        ]
+      },
+      {
+        "publishedId": 20394133,
+        "name": "",
+        "candidateNativeIds": [
+          "way:20394133"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.2718767,
+          5.7356477,
+          -0.2585287,
+          5.7584186
+        ]
+      },
+      {
+        "publishedId": 28035929,
+        "name": "Achimota Club Road",
+        "candidateNativeIds": [
+          "way:28035929"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.2178914,
+          5.6265914,
+          -0.2099452,
+          5.6283174
+        ]
+      },
+      {
+        "publishedId": 28035932,
+        "name": "",
+        "candidateNativeIds": [
+          "way:28035932"
+        ],
+        "changedFields": [
+          "surface"
+        ],
+        "bounds": [
+          -0.2134607,
+          5.62708,
+          -0.2121952,
+          5.6281232
+        ]
+      }
+    ],
+    "road:missing-published-id": [
+      {
+        "publishedId": 42825194,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2605482,
+          5.642327,
+          -0.2596303,
+          5.6444236
+        ]
+      },
+      {
+        "publishedId": 205113422,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          0.0326492,
+          5.6694951,
+          0.0354286,
+          5.6762449
+        ]
+      },
+      {
+        "publishedId": 205115897,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.0129716,
+          5.7113928,
+          -0.0087239,
+          5.7160772
+        ]
+      },
+      {
+        "publishedId": 236174683,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.3453655,
+          5.6313735,
+          -0.3433874,
+          5.6354601
+        ]
+      },
+      {
+        "publishedId": 236174693,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.3461336,
+          5.6347207,
+          -0.3457923,
+          5.6352048
+        ]
+      },
+      {
+        "publishedId": 247296400,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.303942,
+          5.6009279,
+          -0.3031158,
+          5.6014868
+        ]
+      }
+    ],
+    "landuse:geometry-differs": [
+      {
+        "publishedId": 382596642,
+        "name": "",
+        "candidateNativeIds": [
+          "way:191298321"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.4,
+          5.477499151916933,
+          -0.3444532,
+          5.5525937
+        ]
+      },
+      {
+        "publishedId": 484412932,
+        "name": "",
+        "candidateNativeIds": [
+          "way:242206466"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.3489634,
+          5.5004617,
+          -0.2960676,
+          5.5155115
+        ]
+      },
+      {
+        "publishedId": 1101798524,
+        "name": "Mantse Park",
+        "candidateNativeIds": [
+          "way:550899262"
+        ],
+        "changedFields": [],
+        "bounds": [
+          0.0265257,
+          5.6585415,
+          0.0271956,
+          5.6595018
+        ]
+      },
+      {
+        "publishedId": 1583900668,
+        "name": "Heavy Industrial Area",
+        "candidateNativeIds": [
+          "way:791950334"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.0138332,
+          5.6499592,
+          0.0515545,
+          5.71594
+        ]
+      },
+      {
+        "publishedId": 1908052272,
+        "name": "",
+        "candidateNativeIds": [
+          "way:954026136"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.0131098,
+          5.7018509,
+          -0.0024488,
+          5.7214225
+        ]
+      },
+      {
+        "publishedId": 1908052274,
+        "name": "",
+        "candidateNativeIds": [
+          "way:954026137"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.0152601,
+          5.6984647,
+          -0.0101777,
+          5.7196748
+        ]
+      }
+    ],
+    "landuse:missing-published-id": [
+      {
+        "publishedId": 2492011120,
+        "name": "Agape taxi rank",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.3150668,
+          5.6125506,
+          -0.314955,
+          5.6126548
+        ]
+      }
+    ],
+    "landuse:geometry-and-properties-differ": [
+      {
+        "publishedId": 2586897116,
+        "name": "PRESBY PARK",
+        "candidateNativeIds": [
+          "way:1293448558"
+        ],
+        "changedFields": [
+          "class",
+          "name"
+        ],
+        "bounds": [
+          -0.3573816,
+          5.735481,
+          -0.3564977,
+          5.7364832
+        ]
+      }
+    ],
+    "landuse:legacy-properties-differ": [
+      {
+        "publishedId": 2592813364,
+        "name": "SCHOOL\u2019S PARK",
+        "candidateNativeIds": [
+          "way:1296406682"
+        ],
+        "changedFields": [
+          "class",
+          "name"
+        ],
+        "bounds": [
+          -0.3528029,
+          5.7403315,
+          -0.3526371,
+          5.7405119
+        ]
+      }
+    ],
+    "water:missing-published-id": [
+      {
+        "publishedId": 35464775,
+        "name": "",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.3516152,
+          5.6142706,
+          -0.3498652,
+          5.6162391
+        ]
+      }
+    ],
+    "water:geometry-differs": [
+      {
+        "publishedId": 0,
+        "name": "Gulf of Guinea",
+        "candidateNativeIds": [
+          "None:None"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.4,
+          5.4,
+          0.12,
+          5.705950444283079
+        ]
+      }
+    ],
+    "waterway:geometry-differs": [
+      {
+        "publishedId": 743186687,
+        "name": "Nsaki River",
+        "candidateNativeIds": [
+          "way:743186687"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.3573963,
+          5.6090269,
+          -0.2886094,
+          5.6855961
+        ]
+      },
+      {
+        "publishedId": 1223486378,
+        "name": "Oshiu Stream",
+        "candidateNativeIds": [
+          "way:1223486378"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.3062762,
+          5.6396728,
+          -0.29145,
+          5.6509876
+        ]
+      },
+      {
+        "publishedId": 1314813192,
+        "name": "",
+        "candidateNativeIds": [
+          "way:1314813192"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.3229474,
+          5.6408869,
+          -0.319652,
+          5.6421668
+        ]
+      },
+      {
+        "publishedId": 1535062289,
+        "name": "",
+        "candidateNativeIds": [
+          "way:1535062289"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2755442,
+          5.5924552,
+          -0.268345,
+          5.6025482
+        ]
+      }
+    ],
+    "poi:legacy-baseline-compatible": [
+      {
+        "publishedId": 30729986,
+        "name": "Airport Police Station",
+        "candidateNativeIds": [
+          "node:30729986"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1766364,
+          5.6074516,
+          -0.1766364,
+          5.6074516
+        ]
+      },
+      {
+        "publishedId": 30730004,
+        "name": "DHL",
+        "candidateNativeIds": [
+          "node:30730004"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1753089,
+          5.5946584,
+          -0.1753089,
+          5.5946584
+        ]
+      },
+      {
+        "publishedId": 30730082,
+        "name": "Eastoment Guest Lodge",
+        "candidateNativeIds": [
+          "node:30730082"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1639296,
+          5.5778575,
+          -0.1639296,
+          5.5778575
+        ]
+      },
+      {
+        "publishedId": 30730090,
+        "name": "Home Touch",
+        "candidateNativeIds": [
+          "node:30730090"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1678679,
+          5.5876131,
+          -0.1678679,
+          5.5876131
+        ]
+      },
+      {
+        "publishedId": 30775717,
+        "name": "Airport View",
+        "candidateNativeIds": [
+          "node:30775717"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1781342,
+          5.6050835,
+          -0.1781342,
+          5.6050835
+        ]
+      },
+      {
+        "publishedId": 30776330,
+        "name": "Accu Computers",
+        "candidateNativeIds": [
+          "node:30776330"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2103323,
+          5.6039216,
+          -0.2103323,
+          5.6039216
+        ]
+      }
+    ],
+    "poi:missing-published-id": [
+      {
+        "publishedId": 2600944507,
+        "name": "Pinocchio",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.183033,
+          5.5655722,
+          -0.183033,
+          5.5655722
+        ]
+      },
+      {
+        "publishedId": 5955276880,
+        "name": "??? City",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2320133,
+          5.5893968,
+          -0.2320133,
+          5.5893968
+        ]
+      },
+      {
+        "publishedId": 7018339261,
+        "name": "no",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.2012515,
+          5.5863448,
+          -0.2012515,
+          5.5863448
+        ]
+      },
+      {
+        "publishedId": 1253767736,
+        "name": "Terminal 3 Car Park",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.17392559193917134,
+          5.6024176,
+          -0.17392559193917134,
+          5.6024176
+        ]
+      },
+      {
+        "publishedId": 2592813364,
+        "name": "SCHOOL\u2019S PARK",
+        "candidateNativeIds": [],
+        "changedFields": [],
+        "bounds": [
+          -0.35272000000000037,
+          5.740421700000001,
+          -0.35272000000000037,
+          5.740421700000001
+        ]
+      }
+    ],
+    "poi:legacy-properties-differ": [
+      {
+        "publishedId": 3830300484,
+        "name": "New Convent Academy",
+        "candidateNativeIds": [
+          "node:3830300484"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.3868225,
+          5.5306536,
+          -0.3868225,
+          5.5306536
+        ]
+      },
+      {
+        "publishedId": 10933460834,
+        "name": "Library Of Africa and The African Diaspora (LOATAD)",
+        "candidateNativeIds": [
+          "node:10933460834"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.1513911,
+          5.7236258,
+          -0.1513911,
+          5.7236258
+        ]
+      },
+      {
+        "publishedId": 1621753840,
+        "name": "Christ Exploit Ministry (CEM-GOCEM)",
+        "candidateNativeIds": [
+          "way:810876920"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.2010431024327899,
+          5.68991145,
+          -0.2010431024327899,
+          5.68991145
+        ]
+      },
+      {
+        "publishedId": 2586900030,
+        "name": "ADJEN KOTOKU PRESBY CHURCH",
+        "candidateNativeIds": [
+          "way:1293450015"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.3563193237595419,
+          5.7358404499999995,
+          -0.3563193237595419,
+          5.7358404499999995
+        ]
+      },
+      {
+        "publishedId": 2586918246,
+        "name": "THE CHURCH OF THE LIVING GOD",
+        "candidateNativeIds": [
+          "way:1293459123"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.3570431333486609,
+          5.736630549999999,
+          -0.3570431333486609,
+          5.736630549999999
+        ]
+      },
+      {
+        "publishedId": 2617385654,
+        "name": "ASEYE CRAFT",
+        "candidateNativeIds": [
+          "way:1308692827"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.2370922,
+          5.675308749999999,
+          -0.2370922,
+          5.675308749999999
+        ]
+      }
+    ],
+    "poi:geometry-differs": [
+      {
+        "publishedId": 5815609755,
+        "name": "Israel Police Station",
+        "candidateNativeIds": [
+          "node:5815609755"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.322183,
+          5.6308973,
+          -0.322183,
+          5.6308973
+        ]
+      },
+      {
+        "publishedId": 5815630554,
+        "name": "Petrosol",
+        "candidateNativeIds": [
+          "node:5815630554"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.3223211,
+          5.6309597,
+          -0.3223211,
+          5.6309597
+        ]
+      },
+      {
+        "publishedId": 752829262,
+        "name": "The Church of Pentecost: Calvary Central & English Assemblies",
+        "candidateNativeIds": [
+          "way:376414631"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.09433066590084668,
+          5.6138931,
+          -0.09433066590084668,
+          5.6138931
+        ]
+      },
+      {
+        "publishedId": 1101798524,
+        "name": "Mantse Park",
+        "candidateNativeIds": [
+          "way:550899262"
+        ],
+        "changedFields": [],
+        "bounds": [
+          0.026860650000000014,
+          5.65902165,
+          0.026860650000000014,
+          5.65902165
+        ]
+      },
+      {
+        "publishedId": 1244496496,
+        "name": "Galilea Market",
+        "candidateNativeIds": [
+          "way:622248248"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.3998809000000001,
+          5.5374567500000005,
+          -0.3998809000000001,
+          5.5374567500000005
+        ]
+      },
+      {
+        "publishedId": 2179389460,
+        "name": "House of Mercy Assemblies of God Church",
+        "candidateNativeIds": [
+          "way:1089694730"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.31498349999999997,
+          5.61095245,
+          -0.31498349999999997,
+          5.61095245
+        ]
+      }
+    ],
+    "poi:geometry-and-properties-differ": [
+      {
+        "publishedId": 6891100616,
+        "name": "Ayikai Siadlo M/A Junior High School",
+        "candidateNativeIds": [
+          "node:6891100616"
+        ],
+        "changedFields": [
+          "name"
+        ],
+        "bounds": [
+          -0.3521654,
+          5.6792125,
+          -0.3521654,
+          5.6792125
+        ]
+      },
+      {
+        "publishedId": 2586897116,
+        "name": "PRESBY PARK",
+        "candidateNativeIds": [
+          "way:1293448558"
+        ],
+        "changedFields": [
+          "name",
+          "class",
+          "type"
+        ],
+        "bounds": [
+          -0.35693964999999966,
+          5.735982099999999,
+          -0.35693964999999966,
+          5.735982099999999
+        ]
+      }
+    ],
+    "place:legacy-baseline-compatible": [
+      {
+        "publishedId": 27565080,
+        "name": "Accra",
+        "candidateNativeIds": [
+          "node:27565080"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2012376,
+          5.5571096,
+          -0.2012376,
+          5.5571096
+        ]
+      },
+      {
+        "publishedId": 30748407,
+        "name": "Airport Residential Area",
+        "candidateNativeIds": [
+          "node:30748407"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1833141,
+          5.6053664,
+          -0.1833141,
+          5.6053664
+        ]
+      },
+      {
+        "publishedId": 30748419,
+        "name": "Cantonments",
+        "candidateNativeIds": [
+          "node:30748419"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.1692489,
+          5.5841563,
+          -0.1692489,
+          5.5841563
+        ]
+      },
+      {
+        "publishedId": 30748429,
+        "name": "Dzorwulu",
+        "candidateNativeIds": [
+          "node:30748429"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.203837,
+          5.6123073,
+          -0.203837,
+          5.6123073
+        ]
+      },
+      {
+        "publishedId": 30748442,
+        "name": "Abelenkpe",
+        "candidateNativeIds": [
+          "node:30748442"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2173342,
+          5.6080036,
+          -0.2173342,
+          5.6080036
+        ]
+      },
+      {
+        "publishedId": 99490875,
+        "name": "Kokomlemle",
+        "candidateNativeIds": [
+          "node:99490875"
+        ],
+        "changedFields": [],
+        "bounds": [
+          -0.2088731,
+          5.5755147,
+          -0.2088731,
+          5.5755147
+        ]
+      }
+    ]
+  },
+  "detailRows": 100588,
+  "detailsSha256": "33dc3f2912460d71b9e3fd6bc7a6e853ceeead2acad6f39672ea7ed7e6f68332",
+  "boundedResources": {
+    "legacyChunkLimit": 50000,
+    "candidateDecoderPeakCharacters": 120748,
+    "sqliteCacheBytes": 8388608,
+    "sqlitePageLimit": 131072,
+    "sqliteBytes": 225001472,
+    "processPeakRssBytes": 504283136
+  },
+  "limitations": [
+    "Published-key matches are not photographic or gameplay acceptance.",
+    "A missing ID is not demolition evidence; retain explicit dispositions.",
+    "Point-label numeric IDs lack legacy native namespace evidence.",
+    "Surface/default/tag differences may reflect extractor changes, not physical works.",
+    "Native routing edge/coast witness and authored ownership audits remain separate.",
+    "No saved profile, runtime selector, source asset or terrain was changed."
+  ],
+  "detailsFile": ".cache/city-production/map-snapshot-changes-v3.csv"
+}

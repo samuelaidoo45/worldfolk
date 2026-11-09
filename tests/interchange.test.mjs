@@ -1,4 +1,5 @@
 import {indexPlaces,searchPlaceIndex} from '../public/game/place-search.js';
+import {roadSurface,roadHeight,trackRoadSurface} from '../public/game/road-elevation.js';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as T from '../public/game/three.module.js';import {INTERCHANGE,INTERCHANGE_PLACE,INTERCHANGE_ARRIVAL,INTERCHANGE_PROFILES,INTERCHANGE_BARRIERS,INTERCHANGE_WALLS,interchangeHeight,interchangeSurface,trackInterchangeRoad,interchangePoint,sameRoadLevel,DECK_HEIGHT} from '../public/game/interchange-data.js';import{createInterchange}from'../public/game/interchange.js';import{createBuildingPhysics}from'../public/game/building-physics.js';import{bodyContact,driveWithContacts}from'../public/game/vehicle-contacts.js';import{roadContinuation,trafficSpeed,makeRoadPath,advanceRoad}from'../public/game/traffic-routing.js';import{distanceMetres,bearingTo,offsetMetres,projectOnSegment}from'../public/game/motion.js';import{landmarkArrival}from'../public/game/landmark-arrival.js';import{nearPrecinctActivity}from'../public/game/precinct-life.js';import{disposeScene}from'../public/game/render-utils.js';
 const map={queryRenderedFeatures:()=>[],project:()=>({x:0,y:0}),getLayer:()=>true,isSourceLoaded:()=>true};
@@ -11,4 +12,22 @@ test('ambient traffic connects the mapped layer transition at a real endpoint bu
 test('geometry remains finite and batching bounds the scene draw calls',()=>{const {group}=createInterchange();assert.ok(INTERCHANGE_BARRIERS.length>100);assert.ok(INTERCHANGE_WALLS.length>10);assert.ok(group.userData.batching.after<=16);group.updateMatrixWorld(true);const box=new T.Box3().setFromObject(group);assert.ok(box.max.y>7&&box.max.y<12);assert.ok(box.max.x-box.min.x<1100);group.traverse(o=>{if(o.geometry){const a=o.geometry.attributes.position;if(o.geometry.attributes.uv)assert.equal(o.geometry.attributes.uv.count,a.count);for(let i=0;i<a.count;i++)assert.ok(Number.isFinite(a.getX(i))&&Number.isFinite(a.getY(i))&&Number.isFinite(a.getZ(i)));}});disposeScene(group);});
 
 test('steering on a bridge retains the current road but a distant relocation resets it',()=>{const position=[-.17641,5.623172],first=trackInterchangeRoad(position,108);assert.ok(first.height>6);const turned=trackInterchangeRoad(position,0,first);assert.equal(turned.roadId,first.roadId);assert.equal(turned.height,first.height);assert.equal(trackInterchangeRoad(INTERCHANGE_ARRIVAL,0,turned)?.height||0,0);});
+test('a vehicle crosses the native approach-to-bridge way boundary without hitting the support below',()=>{
+ const approach=INTERCHANGE_PROFILES.find(r=>r.id===172446085),bridge=INTERCHANGE_PROFILES.find(r=>r.id===40649950);
+ const join=bridge.coordinates[0],heading=bearingTo(bridge.coordinates[0],bridge.coordinates.at(-1)),angle=heading*Math.PI/180;
+ // The previous native way's endpoint tolerance ends nine metres into the
+ // bridge. The old hinted lookup returned ground level immediately after it.
+ const from=offsetMetres(join,Math.sin(angle)*8.8,Math.cos(angle)*8.8),to=offsetMetres(from,Math.sin(angle)*2,Math.cos(angle)*2),p=physics();p.refresh(from,true);
+ assert.equal(roadSurface(from,heading,approach.id).roadId,approach.id);
+ assert.equal(roadSurface(to,heading,approach.id).roadId,bridge.id);
+ assert.equal(roadHeight(to,heading,approach.id),DECK_HEIGHT);
+ for(const vehicle of ['car','minibus','bus','bicycle']){
+  const result=p.moveVehicle(from,to,heading,vehicle,approach.id);
+  assert.equal(result.blocked,false,vehicle+' must remain above the abutment');
+  assert.ok(distanceMetres(result.position,to)<.001,vehicle);
+ }
+ const held=trackRoadSurface(from,heading);
+ assert.equal(trackRoadSurface(to,heading,held).height,DECK_HEIGHT);
+ assert.equal(roadHeight([-.19,5.56],heading,approach.id),0,'a distant relocation cannot keep an old bridge altitude');
+});
 test('elevated guardrails stop an outward drive without becoming a barrier underneath',()=>{const rail=INTERCHANGE_BARRIERS.find(b=>b.y>6.5&&distanceMetres(b.position,INTERCHANGE.position)<80),angle=rail.heading*Math.PI/180,p=physics();let checked=false;for(const side of [-1,1]){const start=offsetMetres(rail.position,Math.cos(angle)*side*3,-Math.sin(angle)*side*3),s=interchangeSurface(start,rail.heading);if(!s||s.height<6)continue;const end=offsetMetres(rail.position,-Math.cos(angle)*side*2,Math.sin(angle)*side*2);p.refresh(start,true);assert.equal(p.moveVehicle(start,end,rail.heading,'car',s.roadId).blocked,true);checked=true;}assert.ok(checked);});

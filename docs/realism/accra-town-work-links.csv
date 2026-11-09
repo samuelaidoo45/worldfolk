@@ -1,0 +1,113 @@
+area_name,work_id,basis
+Airport Residential Area,ACC-141,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-142,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-206,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-269,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-270,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-271,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-272,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-273,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-274,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-275,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-278,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-279,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-280,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport Residential Area,ACC-286,Named Airport Residential/Kofi Annan/Senchi work only; not whole-neighbourhood coverage
+Airport City,ACC-027,Named Airport City exteriors; wider airport/terminal packages stay separate
+Airport City,ACC-028,Named Airport City exteriors; wider airport/terminal packages stay separate
+Airport City,ACC-029,Named Airport City exteriors; wider airport/terminal packages stay separate
+Airport City,ACC-047,Named Airport City exteriors; wider airport/terminal packages stay separate
+Airport City,ACC-140,Named Airport City exteriors; wider airport/terminal packages stay separate
+Airport West,ACC-266,Villaggio/African Regent frontage only
+Airport West,ACC-267,Villaggio/African Regent frontage only
+Airport West,ACC-268,Villaggio/African Regent frontage only
+East Airport,ACC-147,Oak Plaza scoped property only
+Shiashie,ACC-046,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-256,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-257,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-258,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-259,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-260,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-261,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-262,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-263,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-264,Mall district adjacency; overlapping scopes are not additive area coverage
+Shiashie,ACC-265,Mall district adjacency; overlapping scopes are not additive area coverage
+Spintex,ACC-261,Mall-rear Spintex edge only; no claim across entire Spintex
+Spintex,ACC-265,Mall-rear Spintex edge only; no claim across entire Spintex
+Osu,ACC-003,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-009,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-013,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-056,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-121,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-126,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-163,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-194,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-292,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Osu,ACC-293,Scoped Osu square/coast/Oxford/Castle visits; Papaye branch family means Osu child only
+Christiansborg,ACC-009,Castle and its immediate approach; not all Christiansborg
+Christiansborg,ACC-292,Castle and its immediate approach; not all Christiansborg
+Ministerial Area,ACC-022,Immediate civic/Finance Drive/coastal exteriors only
+Ministerial Area,ACC-287,Immediate civic/Finance Drive/coastal exteriors only
+Ministerial Area,ACC-289,Immediate civic/Finance Drive/coastal exteriors only
+Ministerial Area,ACC-290,Immediate civic/Finance Drive/coastal exteriors only
+Ministerial Area,ACC-291,Immediate civic/Finance Drive/coastal exteriors only
+Accra Central,ACC-004,Specific park/ministry/conference-centre work only; broad map label is not a boundary
+Accra Central,ACC-022,Specific park/ministry/conference-centre work only; broad map label is not a boundary
+Accra Central,ACC-019,Specific park/ministry/conference-centre work only; broad map label is not a boundary
+Ridge,ACC-018,"State House / Parliament / AICC precinct, not all Ridge"
+Ridge,ACC-019,"State House / Parliament / AICC precinct, not all Ridge"
+Dzorwulu,ACC-206,Aggregate inventory parent only; do not infer detailed Dzorwulu blocks are built
+Independence precinct,ACC-001,Connected local Partial square precinct
+Independence precinct,ACC-002,Connected local Partial square precinct
+Independence precinct,ACC-003,Connected local Partial square precinct
+Independence precinct,ACC-255,Connected local Partial square precinct
+Independence precinct,ACC-287,Connected local Partial square precinct
+Independence precinct,ACC-288,Connected local Partial square precinct
+Independence precinct,ACC-289,Connected local Partial square precinct
+Independence precinct,ACC-290,Connected local Partial square precinct
+Osu Oxford Street,ACC-056,First bounded Oxford Street block only
+Osu Oxford Street,ACC-121,First bounded Oxford Street block only
+Osu Oxford Street,ACC-126,First bounded Oxford Street block only
+Osu Oxford Street,ACC-194,First bounded Oxford Street block only
+Accra Mall / Spanner district,ACC-046,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-175,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-256,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-257,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-258,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-259,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-260,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-261,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-262,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-263,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-264,Named properties and connected mall approaches; overlapping scoped work
+Accra Mall / Spanner district,ACC-265,Named properties and connected mall approaches; overlapping scoped work
+Shangri-La,ACC-275,Connected junction/bypass/native frontages only
+Shangri-La,ACC-276,Connected junction/bypass/native frontages only
+Shangri-La,ACC-283,Connected junction/bypass/native frontages only
+Shangri-La,ACC-284,Connected junction/bypass/native frontages only
+Opeibea,ACC-282,Corridor scope / aviation-side extension; exact Opeibea boundary not surveyed
+Opeibea,ACC-285,Corridor scope / aviation-side extension; exact Opeibea boundary not surveyed
+Airport Bypass / north Polo,ACC-168,Polo/bridge/native building inventory only
+Airport Bypass / north Polo,ACC-281,Polo/bridge/native building inventory only
+Airport Bypass / north Polo,ACC-283,Polo/bridge/native building inventory only
+Airport Bypass / north Polo,ACC-284,Polo/bridge/native building inventory only
+Airport Bypass / north Polo,ACC-285,Polo/bridge/native building inventory only
+Senchi / Liberation Road,ACC-197,Named skyline/native frontage only
+Senchi / Liberation Road,ACC-278,Named skyline/native frontage only
+Senchi / Liberation Road,ACC-279,Named skyline/native frontage only
+Senchi / Liberation Road,ACC-280,Named skyline/native frontage only
+Senchi / Liberation Road,ACC-286,Named skyline/native frontage only
+Airport terminals,ACC-143,Terminal/access and nearby airport hotel scopes; not a town
+Airport terminals,ACC-146,Terminal/access and nearby airport hotel scopes; not a town
+Airport terminals,ACC-172,Terminal/access and nearby airport hotel scopes; not a town
+Airport terminals,ACC-173,Terminal/access and nearby airport hotel scopes; not a town
+Finance Drive / Starlets 91,ACC-287,Connected civic/park edge only
+Finance Drive / Starlets 91,ACC-288,Connected civic/park edge only
+Finance Drive / Starlets 91,ACC-289,Connected civic/park edge only
+Finance Drive / Starlets 91,ACC-290,Connected civic/park edge only
+Castle Drive / coastal frontage,ACC-009,Separate castle/memorial/club/road/leisure frontages; not whole park facilities
+Castle Drive / coastal frontage,ACC-013,Separate castle/memorial/club/road/leisure frontages; not whole park facilities
+Castle Drive / coastal frontage,ACC-291,Separate castle/memorial/club/road/leisure frontages; not whole park facilities
+Castle Drive / coastal frontage,ACC-292,Separate castle/memorial/club/road/leisure frontages; not whole park facilities
+Castle Drive / coastal frontage,ACC-293,Separate castle/memorial/club/road/leisure frontages; not whole park facilities

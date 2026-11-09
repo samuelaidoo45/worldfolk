@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-02",
+  "overhead": {
+    "url": "https://www.google.com/maps/@5.55018,-0.1981017,107m/data=!3m1!1e3",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "rights": "Google / Airbus / Maxar research only; no source pixels redistributed as repository/runtime assets.",
+    "sourceImageSha256": "3986108c04e571bd4244b23700ae27702cb123fff0efcbc9054287f6a4c0522d",
+    "controls": [
+      {
+        "sourceId": 1202583894,
+        "position": [
+          -0.19785,
+          5.550236
+        ],
+        "pixel": [
+          752,
+          339
+        ],
+        "viewMetres": 214
+      },
+      {
+        "sourceId": 1202583888,
+        "position": [
+          -0.197632,
+          5.550092
+        ],
+        "pixel": [
+          833,
+          393
+        ],
+        "viewMetres": 214
+      },
+      {
+        "sourceId": 1202583888,
+        "position": [
+          -0.197686,
+          5.550031
+        ],
+        "pixel": [
+          813,
+          416
+        ],
+        "viewMetres": 214
+      }
+    ],
+    "review": "Long northern brown/red roof and separate southern projecting plate. Ridge/hip topology and projection height estimated. Distinct full native contours retained; no courtyard filled or compound/ground accepted."
+  },
+  "frontage": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GTe1o2iX8d5XO4j5wH62FA&heading=64.17&pitch=0",
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "sourceImageSha256": "f665c2412ee19e711ef65c6071202322b078fdcaf3623f73d84aacb7a7232813",
+    "rights": "Google Street View research only; original authored panels, not source textures.",
+    "review": "Selected white northern row: five visible storey/window bands, dark narrow openings and light wall casings, with a closer glazed western end. Trees obscure significant portions. Heights, selected window/AC counts and dimensions estimated; no current tenant/logo/admission claim. The southern projecting block does not receive this facade.",
+    "viewpoints": [
+      {
+        "pano": "GTe1o2iX8d5XO4j5wH62FA",
+        "position": [
+          -0.1980682,
+          5.5498078
+        ]
+      },
+      {
+        "pano": "KfWRY2sRKEyM62p-bltWCA",
+        "position": [
+          -0.1981164,
+          5.5499324
+        ]
+      },
+      {
+        "pano": "KDN6LX_GI4j91BZbRh5NOg",
+        "position": [
+          -0.1981485,
+          5.550016
+        ]
+      },
+      {
+        "pano": "2xiP0FDatJWKdfNAaMKZsg",
+        "position": [
+          -0.1981808,
+          5.5500995
+        ]
+      }
+    ],
+    "closerWestEndUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=64.17&pitch=0",
+    "observedHistoryAtKfWR": [
+      "2024-09",
+      "2016-02"
+    ],
+    "dayMarkerIsNotCaptureDay": true,
+    "westernUpperFloorsAndHiddenElevationsVerified": false
+  },
+  "mapPin": {
+    "sourceUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+    "sha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+    "providerDataThrough": "2026-10-22T20:21:33Z",
+    "reviewDate": "2026-11-02",
+    "rights": "OpenStreetMap contributors / ODbL1.0",
+    "nativeTags": [
+      {
+        "osmId": 601291944,
+        "version": 2,
+        "lastMapEdit": "2020-12-08T19:03:10Z",
+        "tags": {
+          "building": "yes"
+        }
+      },
+      {
+        "osmId": 601291947,
+        "version": 2,
+        "lastMapEdit": "2025-10-26T19:36:17Z",
+        "tags": {
+          "building": "yes"
+        }
+      }
+    ],
+    "limits": "Raw pinned ways carry no height/level tags. Map edits/provider dates are not capture dates. Active released-v1 contours are retained, not replaced by prepared-v3."
+  },
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false
+}

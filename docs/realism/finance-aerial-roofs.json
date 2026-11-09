@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "finance-dated-aerial-roofs-2025",
+  "reviewedOn": "2026-10-29",
+  "citations": [
+    {
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "ageDays": 566,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    },
+    {
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "ageDays": 566,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    }
+  ],
+  "source": {
+    "serviceUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "metadataDocumentation": "https://support.esri.com/en-us/knowledge-base/how-to-view-the-world-imagery-basemap-metadata-in-arcgi-000018129",
+    "metadataUrls": [
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19700445%2C5.54874875&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1970847%2C5.54901935&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson"
+    ],
+    "citations": [
+      {
+        "OBJECTID": 5759920,
+        "SRC_DATE": 20250411,
+        "SRC_RES": 0.31,
+        "SRC_ACC": 8.47,
+        "SAMP_RES": 0.3,
+        "SRC_DESC": "WV03",
+        "MinMapLevel": 19,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1744329600000,
+        "NICE_DESC": "Vantor",
+        "Shape_Length": 115891.86027783684,
+        "Shape_Area": 130154989,
+        "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      {
+        "OBJECTID": 5759920,
+        "SRC_DATE": 20250411,
+        "SRC_RES": 0.31,
+        "SRC_ACC": 8.47,
+        "SAMP_RES": 0.3,
+        "SRC_DESC": "WV03",
+        "MinMapLevel": 19,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1744329600000,
+        "NICE_DESC": "Vantor",
+        "Shape_Length": 115891.86027783684,
+        "Shape_Area": 130154989,
+        "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      }
+    ],
+    "copyright": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+    "rights": "Provider imagery research reference only; no source pixels, image mosaics or textures redistributed as game assets. Original native-contour geometry and estimated colour fields only.",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "releaseLabelIsNotPublicationDate": true
+  },
+  "displayTiles": [
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254050/261857",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254050-261857.jpg",
+      "bytes": 17507,
+      "sha256": "1b4ad397e2f1ddd683b380f885fbfb18e701c2e1735faa18e4d510b301fecc1b",
+      "z": 19,
+      "x": 261857,
+      "y": 254050
+    },
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254049/261856",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254049-261856.jpg",
+      "bytes": 18599,
+      "sha256": "4db2ce6f3fe17876a4724223bc85b7d09a88ab2f51c7b77753bb4867119226a0",
+      "z": 19,
+      "x": 261856,
+      "y": 254049
+    },
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254049/261857",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254049-261857.jpg",
+      "sha256": "7cfad4dc347bcd0c6c220270113498500399768917ba912d31176b26118886cf",
+      "z": 19,
+      "x": 261857,
+      "y": 254049
+    },
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254050/261856",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254050-261856.jpg",
+      "sha256": "a5c76db03fc0a9b9dd6d25e96741caefbc070a217f89315746d19b67f84e05fb",
+      "z": 19,
+      "x": 261856,
+      "y": 254050
+    }
+  ],
+  "projection": {
+    "kind": "web-mercator-cached-display-tiles",
+    "level": 19,
+    "tileSize": 256,
+    "originTile": [
+      261856,
+      254049
+    ],
+    "viewport": [
+      512,
+      512
+    ],
+    "independentGroundControlVerified": false
+  },
+  "roofs": [
+    {
+      "sourceId": 1017661994,
+      "colour": "#bdb08d",
+      "sourceWallHeight": 4.5,
+      "scope": "Cream/buff visible roof-area colour context. Existing native rectangle and neutral body; exact pitch, ridge, rooftop fixtures and 2016 street gable correspondence remain unresolved.",
+      "nativeGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "nativeIdentity": {
+        "osmType": "way",
+        "osmId": 508830997
+      },
+      "nativeRings": [
+        [
+          [
+            -0.1970505,
+            5.5490638
+          ],
+          [
+            -0.1970396,
+            5.548986
+          ],
+          [
+            -0.1971189,
+            5.5489749
+          ],
+          [
+            -0.1971298,
+            5.5490527
+          ],
+          [
+            -0.1970505,
+            5.5490638
+          ]
+        ]
+      ],
+      "pixelRings": [
+        [
+          [
+            262.2488576024771,
+            237.2390499636531
+          ],
+          [
+            266.3126721382141,
+            266.38155922293663
+          ],
+          [
+            236.7474892809987,
+            270.5394233390689
+          ],
+          [
+            232.6836747378111,
+            241.3969146311283
+          ],
+          [
+            262.2488576024771,
+            237.2390499636531
+          ]
+        ]
+      ],
+      "sourceBodyHeightMetres": 4.5,
+      "modelBodyHeightMetres": 4.5,
+      "modelContextTopMetres": 4.6,
+      "tileGeoreferencingOnly": true,
+      "pitchUnresolved": true,
+      "registrationSurveyVerified": false,
+      "streetGableIdentityBound": false,
+      "currentAppearanceVerified": false,
+      "wholePropertyAccepted": false
+    },
+    {
+      "sourceId": 1275502160,
+      "colour": "#b5a17b",
+      "sourceWallHeight": 4.5,
+      "scope": "Selected tan/brown rear roof-area context, independently located with adjoining blue/white compound roof groups. Blue patch immediately south is outside this native context and remains unassigned; no extension or tenant is invented.",
+      "nativeGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "nativeIdentity": {
+        "osmType": "way",
+        "osmId": 637751080
+      },
+      "nativeRings": [
+        [
+          [
+            -0.1969573,
+            5.5488008
+          ],
+          [
+            -0.1969437,
+            5.5487134
+          ],
+          [
+            -0.1970516,
+            5.5486967
+          ],
+          [
+            -0.1970652,
+            5.5487841
+          ],
+          [
+            -0.1969573,
+            5.5488008
+          ]
+        ]
+      ],
+      "pixelRings": [
+        [
+          [
+            296.99633606523275,
+            335.75420074909925
+          ],
+          [
+            302.06678357720375,
+            368.4926860034466
+          ],
+          [
+            261.8387478739023,
+            374.748208373785
+          ],
+          [
+            256.7683003768325,
+            342.00972405076027
+          ],
+          [
+            296.99633606523275,
+            335.75420074909925
+          ]
+        ]
+      ],
+      "sourceBodyHeightMetres": 4.5,
+      "modelBodyHeightMetres": 4.5,
+      "modelContextTopMetres": 4.6,
+      "tileGeoreferencingOnly": true,
+      "pitchUnresolved": true,
+      "registrationSurveyVerified": false,
+      "streetGableIdentityBound": false,
+      "currentAppearanceVerified": false,
+      "wholePropertyAccepted": false
+    }
+  ],
+  "limits": [
+    "Capture11April2025is older than365days on29October2026; historical/context estimate, not current-condition certification.",
+    "Provider0.31m resolution is not8.47m absolute positional accuracy. Tile coordinates are exact display geometry, not independently surveyed roof/ground control. Off-nadir roof displacement, canopy, shade and map/source age remain unresolved.",
+    "Native contours/holes, owners, source/default4.5m body heights and empty names are retained. Flat context surfaces are deliberately unresolved pitch placeholders, not observed flat-roof proof. No new facade windows, interior, admission or private activity is inferred.",
+    "Neither aerial context binds the small gable from January2016 Street View to a particular native building. No imagery pixels become runtime materials."
+  ],
+  "sourceSha256": {
+    "docs/realism/finance-aerial-roofs.seed.json": "db0f904d34d38bc5808422346d7f348f179c257f2dd090a6249831b5fe88cc99",
+    "scripts/city/imagery-citation.mjs": "f5d2559b456e68c582b67c7f78999d30720d87f3a04ee6c1b797430490dddb38",
+    "scripts/realism/build-finance-aerial-roofs.mjs": "0adaf9d85c04f30a2881f137634a217b95fdf23e55ac5bb289b4aa9273513f48",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "docs/realism/osu-civic-roadside-survey.json": "8c6ff755c8a87c7e4077a12789f9ade3c29044497f4d0d0466e7a4558bb00a6a"
+  },
+  "referencePixelsInRuntime": false,
+  "currentConditionAccepted": false,
+  "wholeBlockAccepted": false
+}

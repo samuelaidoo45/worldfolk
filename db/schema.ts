@@ -123,3 +123,25 @@ export const adEvents=sqliteTable('ad_events',{
  id:text('id').primaryKey(),campaignId:text('campaign_id').notNull().references(()=>adCampaigns.id),
  actorId:text('actor_id').notNull().references(()=>players.id),action:text('action').notNull(),createdAt:integer('created_at').notNull(),
 },t=>[index('ad_events_campaign').on(t.campaignId,t.createdAt)]);
+
+// Maintainer-controlled map reviews. No game endpoint creates or approves them.
+// Store evidence/state hashes, never full saved lives, passwords or sessions.
+export const mapTransitionReviews=sqliteTable('map_transition_reviews',{
+  id:text('id').primaryKey(),
+  playerId:text('player_id').notNull().references(()=>players.id,{onDelete:'cascade'}),
+  reviewSha256:text('review_sha256').notNull(),stateSha256:text('state_sha256').notNull(),
+  fromMapId:text('from_map_id').notNull(),fromSourceSha256:text('from_source_sha256').notNull(),
+  toMapId:text('to_map_id').notNull(),toSourceSha256:text('to_source_sha256').notNull(),
+  reversesTransitionId:text('reverses_transition_id'),recoveryChoiceSha256:text('recovery_choice_sha256'),
+  status:text('status').notNull().default('pending'),approvedBy:text('approved_by'),
+  approvedAt:integer('approved_at').notNull().default(0),expiresAt:integer('expires_at').notNull().default(0),
+},t=>[index('map_reviews_player_status').on(t.playerId,t.status)]);
+
+export const mapTransitionReceipts=sqliteTable('map_transition_receipts',{
+  id:text('id').primaryKey(),
+  playerId:text('player_id').notNull().references(()=>players.id,{onDelete:'cascade'}),
+  reviewId:text('review_id').notNull(),claimId:text('claim_id').notNull(),
+  planSha256:text('plan_sha256').notNull(),receiptJson:text('receipt_json').notNull(),receiptSha256:text('receipt_sha256').notNull(),
+  appliedRevision:integer('applied_revision').notNull(),reversedTransitionId:text('reversed_transition_id'),createdAt:integer('created_at').notNull(),
+},t=>[uniqueIndex('map_receipts_review_unique').on(t.reviewId),uniqueIndex('map_receipts_claim_unique').on(t.claimId),
+  uniqueIndex('map_receipts_reversal_unique').on(t.reversedTransitionId),index('map_receipts_player_created').on(t.playerId,t.createdAt)]);

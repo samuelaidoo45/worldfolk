@@ -1,0 +1,163 @@
+{
+  "captures": [
+    {
+      "id": "north-southwest",
+      "url": "https://www.google.com/maps/@5.5508811,-0.1965781,26a,90y,270h,90t/data=!3m7!1e1!3m5!1sBpuRRQD6UDEAM78azvBxWQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DBpuRRQD6UDEAM78azvBxWQ%26yaw%3D270!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-west/north-southwest.jpg",
+      "sha256": "85d6d558391de9411d5bd0bf86b94767c069430d52404ac1d51197c6c2a847d2",
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1965781,
+        5.5508811
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "pano": "BpuRRQD6UDEAM78azvBxWQ",
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "observation": "West-facing from the north. Yellow roadside wing, four tall glazing panels, blue-grey base and fascia, angled north stair run, bare forecourt and open kerb drain."
+    },
+    {
+      "id": "upper-west",
+      "url": "https://www.google.com/maps/@5.5507979,-0.1966255,26a,75y,270h,90t/data=!3m7!1e1!3m5!1s50-P_8BqzaLQlCKCjeAoJw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3D50-P_8BqzaLQlCKCjeAoJw%26yaw%3D270!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-west/upper-west.jpg",
+      "sha256": "b5b642d11c93804118aa1f2f29523b39ce0500d0b9136af86a53255e1fbcb3b8",
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1966255,
+        5.5507979
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "pano": "50-P_8BqzaLQlCKCjeAoJw",
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "observation": "Near head-on facade from a different Valco Drive camera. East wall ends, four deep fins and glazing bays, blue-grey base and a partial view of steps around the north end."
+    },
+    {
+      "id": "aerial",
+      "url": "https://www.google.com/maps/place/8+Valco+Dr,+Accra/@5.5507747,-0.1967619,67m/data=!3m1!1e3!4m6!3m5!1s0xfdf908ffdb2a4a5:0x226e2e71210cd9e7!8m2!3d5.55078!4d-0.1962127!16s%2Fg%2F11k64slr6d?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-west/aerial.jpg",
+      "sha256": "0ad6ce4efe7af5187fae9d8c3aaa07b67dec8acd28c5a68f07c833c75a0c2c95",
+      "viewport": [
+        1728,
+        902
+      ],
+      "captureMonth": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Maps, Airbus, CNES / Airbus, Maxar Technologies",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "observation": "Tree canopies obscure much of the west frontage and PWD entrance roof. Undated mosaic does not establish complete footprint, current appearance, tenant or access."
+    }
+  ],
+  "westSourceId": 1762890722,
+  "westNativeWayId": 881445361,
+  "activeTile": "public/maps/accra-v1/source-building-2.geojson.gz",
+  "candidateTile": ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz",
+  "controls": {
+    "westNorth": [
+      [
+        "upper-west",
+        1382
+      ],
+      [
+        "north-southwest",
+        834
+      ],
+      [
+        "mid-west",
+        1401
+      ]
+    ],
+    "westSouth": [
+      [
+        "upper-west",
+        815
+      ],
+      [
+        "north-southwest",
+        530
+      ]
+    ],
+    "boothNorth": [
+      [
+        "centre-southeast",
+        152
+      ],
+      [
+        "north-southeast",
+        515
+      ]
+    ],
+    "boothSouth": [
+      [
+        "centre-east",
+        1100
+      ],
+      [
+        "north-southeast",
+        956
+      ],
+      [
+        "south-east",
+        659
+      ]
+    ],
+    "boothRearSouthEave": [
+      [
+        "centre-southeast",
+        725
+      ],
+      [
+        "south-east",
+        767
+      ]
+    ],
+    "pedestrianPier": [
+      [
+        "centre-southeast",
+        785
+      ],
+      [
+        "north-southeast",
+        1080
+      ],
+      [
+        "south-east",
+        677
+      ]
+    ]
+  },
+  "held": [
+    "west building full footprint",
+    "west stair width, landing and public access",
+    "main IN tree/native building clearance",
+    "current conditions"
+  ],
+  "estimatedBooth": {
+    "wallHeight": 2.25,
+    "rise": 0.22,
+    "depth": 2.25,
+    "windowWidth": 0.5,
+    "windowHeight": 0.56
+  },
+  "access": "Roadside viewing only. The pedestrian leaf remains closed in simulation because current admission is unknown."
+}

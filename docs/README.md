@@ -37,6 +37,8 @@ Read the [repository exposure audit](security-audit.md) and [security policy](..
 - [Multiplayer rooms, capacity and scaling limits](multiplayer-capacity.md)
 - [Map generation and attribution](../scripts/maps/README.md)
 - [Rendering architecture](realism/browser-graphics-architecture.md)
+- [Animated crowd performance and limits](realism/animated-crowd-performance.md)
+- [Interior startup preparation](realism/interior-startup-preparation.md)
 - [Physical-phone benchmark](realism/mobile-performance-benchmark.md)
 - [Launch-screen design](design/worldfolk-launch-screen.md)
 - [Cloudflare login troubleshooting](cloudflare-login.md)
@@ -55,3 +57,19 @@ Use the [coverage tracker](realism/accra-coverage-tracker.md) to navigate the ci
 Keep user-facing product claims in the README, setup commands in the development guide, engineering decisions in the architecture/standards guides, and location evidence in its realism brief. Link to the source rather than copying long records into multiple pages. Use relative repository links. Record publication date separately from image capture date. Mark estimates, missing access information and unverified performance plainly.
 
 Run `npm run docs:check` for local link targets in the maintained contributor guides. It does not validate external websites, heading anchors or every historical research note.
+
+- [Town-by-town world construction](realism/town-by-town-construction.md): current construction-first priority, active Osu batches, reference requirements and area handoff.
+
+- [Asomdwe garden approach](realism/asomdwe-garden-approach.md): OSU-01 reference-shaped urns, planted crowns, marker forms and walkable white edging.
+
+- [Osu civic roadside block and component ledger](realism/osu-civic-roadside.md)
+
+- [Civic north roofs, south frontage and native survey](realism/osu-civic-north.md)
+
+- [Interior Ministry and eastern service frontage](realism/osu-interior-frontage.md) — dated facade evidence, shared veranda/steps and remaining current-condition gaps.
+
+- [Interior rear roofs and environment](realism/osu-civic-rear-block.md) — native hip-roof preparation, clipped ground and estimated canopy placements.
+
+- [Osu northern civic garden and approach](realism/osu-north-garden.md): traced walk, mixed ground and mapped canopies; dated evidence gaps retained.
+
+- [Starlets pavement and solar streetlights](realism/starlets-street-edges.md): shared raised floors, native clipping and bounded street details.

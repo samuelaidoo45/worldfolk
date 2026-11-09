@@ -12,7 +12,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DOC = ROOT / 'docs/realism'
 OUT = ROOT / 'outputs/01a111ce-coverage'
-DATE = '2026-10-21'
+# Reproducible snapshot date from the curated reference review, not a hard-coded
+# old run or an invented image capture date. Maintained per-record dates survive.
+DATE = json.loads((DOC / 'reference-images.json').read_text())['as_of']
 OUT.mkdir(parents=True, exist_ok=True)
 
 

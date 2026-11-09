@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-10-21",
-  "source_records": 193,
+  "as_of": "2026-11-08",
+  "source_records": 418,
   "source_kinds": {
-    "recent_photo": 14,
-    "dated_publication": 27,
-    "current_gallery": 54,
-    "historical_context": 98
+    "historical_context": 309,
+    "dated_publication": 39,
+    "current_gallery": 58,
+    "recent_photo": 12
   },
-  "inventory_items": 292,
+  "inventory_items": 293,
   "reference_status": {
-    "Recent dated capture available": 8,
+    "Recent dated capture available": 9,
     "Current photo required": 28,
-    "Not yet researched": 214,
-    "Dated publication; capture date pending": 15,
-    "Current source; capture date pending": 27
+    "Not yet researched": 212,
+    "Dated publication; capture date pending": 18,
+    "Current source; capture date pending": 26
   }
 }

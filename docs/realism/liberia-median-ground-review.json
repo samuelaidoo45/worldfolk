@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "frames": [
+    {
+      "id": "a",
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "controlCamera": true,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "b",
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "controlCamera": true,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "d",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "controlCamera": true,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "nw",
+      "pano": "YezFcchvyk7hQG-53zgvRA",
+      "controlCamera": true,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "nw150-detail",
+      "pano": "YezFcchvyk7hQG-53zgvRA",
+      "controlCamera": false,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "d0-45",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "controlCamera": false,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "id": "b315-review",
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "controlCamera": false,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "historyFrame": {
+    "format": "jpeg",
+    "width": 1728,
+    "height": 902
+  },
+  "status": "four-origin-kerb-study-height-identity-and-closed-contour-open",
+  "hypotheses": [
+    {
+      "id": "initial-upper-cap",
+      "pixels": [
+        [
+          931,
+          600
+        ],
+        [
+          1100,
+          691
+        ],
+        [
+          808,
+          545
+        ],
+        null
+      ],
+      "selectionMode": "initial-visual-unconfirmed",
+      "identityConfirmed": false,
+      "guidedSelection": false,
+      "independentBlindCorrespondenceVerified": false,
+      "geometricallyIndependentOrigins": false,
+      "fit": null,
+      "rejection": "horizontal-correspondence-rejected",
+      "levelGatePassed": false,
+      "semanticIdentityRejected": false,
+      "reason": "Rounded-end apex and side corner may have been confused; retain mismatch.",
+      "acceptedGroundControl": false,
+      "groundHeightAssigned": null,
+      "polygonVertexCreated": false
+    },
+    {
+      "id": "initial-road-join",
+      "pixels": [
+        [
+          931,
+          610
+        ],
+        [
+          1103,
+          710
+        ],
+        [
+          808,
+          550
+        ],
+        null
+      ],
+      "selectionMode": "initial-visual-unconfirmed",
+      "identityConfirmed": false,
+      "guidedSelection": false,
+      "independentBlindCorrespondenceVerified": false,
+      "geometricallyIndependentOrigins": true,
+      "fit": {
+        "position": [
+          -0.19861221392793332,
+          5.5510111056491365
+        ],
+        "horizontalResidualsMetres": [
+          0.1925812217746561,
+          0.15062977740980532,
+          0.045507757139747085
+        ],
+        "maxHorizontalResidualMetres": 0.1925812217746561,
+        "independentThirdRay": true,
+        "perCamera": [
+          {
+            "cameraId": "a",
+            "forwardMetres": 24.288072295061536,
+            "relativeHeightMetres": -2.751396267756087
+          },
+          {
+            "cameraId": "b",
+            "forwardMetres": 13.209630305701975,
+            "relativeHeightMetres": -3.1422316604836147
+          },
+          {
+            "cameraId": "d",
+            "forwardMetres": 19.169932861918788,
+            "relativeHeightMetres": -2.8414723031236613
+          }
+        ],
+        "relativeHeightSpreadMetres": 0.3908353927275279,
+        "status": "relative-height-datum-review-required",
+        "cameraLevelDatumVerified": false,
+        "absoluteAccuracyMetres": null,
+        "opticsCalibrated": false,
+        "groundHeightAssigned": null,
+        "currentConditionAccepted": false,
+        "runtimeActivationAllowed": false
+      },
+      "rejection": null,
+      "levelGatePassed": false,
+      "semanticIdentityRejected": false,
+      "reason": "Different selected foot/top edges or camera levels; no mean ground height.",
+      "acceptedGroundControl": false,
+      "groundHeightAssigned": null,
+      "polygonVertexCreated": false
+    },
+    {
+      "id": "initial-east-curve",
+      "pixels": [
+        [
+          930,
+          605
+        ],
+        [
+          1101,
+          707
+        ],
+        [
+          878,
+          550
+        ],
+        [
+          605,
+          600
+        ]
+      ],
+      "selectionMode": "initial-visual-unconfirmed",
+      "identityConfirmed": false,
+      "guidedSelection": false,
+      "independentBlindCorrespondenceVerified": false,
+      "geometricallyIndependentOrigins": false,
+      "fit": null,
+      "rejection": "horizontal-correspondence-rejected",
+      "levelGatePassed": false,
+      "semanticIdentityRejected": false,
+      "reason": "Cross-view curve correspondence unresolved.",
+      "acceptedGroundControl": false,
+      "groundHeightAssigned": null,
+      "polygonVertexCreated": false
+    },
+    {
+      "id": "rejected-paving-interior",
+      "pixels": [
+        [
+          807,
+          610
+        ],
+        [
+          845,
+          737
+        ],
+        [
+          810,
+          550
+        ],
+        [
+          752,
+          602
+        ]
+      ],
+      "selectionMode": "initial-visual-rejected-after-close-inspection",
+      "identityConfirmed": false,
+      "guidedSelection": false,
+      "independentBlindCorrespondenceVerified": false,
+      "geometricallyIndependentOrigins": true,
+      "fit": {
+        "position": [
+          -0.19860679784963664,
+          5.550964834132396
+        ],
+        "horizontalResidualsMetres": [
+          0.12087815578491679,
+          0.004587080151508438,
+          0.014730938018985285,
+          0.10336255400922134
+        ],
+        "maxHorizontalResidualMetres": 0.12087815578491679,
+        "independentThirdRay": true,
+        "perCamera": [
+          {
+            "cameraId": "a",
+            "forwardMetres": 19.527177543928456,
+            "relativeHeightMetres": -2.2120735956924613
+          },
+          {
+            "cameraId": "b",
+            "forwardMetres": 9.14303383826261,
+            "relativeHeightMetres": -2.4016191230038344
+          },
+          {
+            "cameraId": "d",
+            "forwardMetres": 14.01898761832637,
+            "relativeHeightMetres": -2.077971024845871
+          },
+          {
+            "cameraId": "nw",
+            "forwardMetres": 16.535404059377505,
+            "relativeHeightMetres": -2.293187320904007
+          }
+        ],
+        "relativeHeightSpreadMetres": 0.32364809815796347,
+        "status": "relative-height-datum-review-required",
+        "cameraLevelDatumVerified": false,
+        "absoluteAccuracyMetres": null,
+        "opticsCalibrated": false,
+        "groundHeightAssigned": null,
+        "currentConditionAccepted": false,
+        "runtimeActivationAllowed": false
+      },
+      "rejection": null,
+      "levelGatePassed": false,
+      "semanticIdentityRejected": true,
+      "reason": "B[845,737] is paving interior rather than an established kerb corner. A low residual cannot establish semantic identity.",
+      "acceptedGroundControl": false,
+      "groundHeightAssigned": null,
+      "polygonVertexCreated": false
+    },
+    {
+      "id": "guided-west-turn",
+      "pixels": [
+        [
+          818,
+          598
+        ],
+        [
+          855,
+          695
+        ],
+        [
+          810,
+          545
+        ],
+        [
+          754,
+          600
+        ]
+      ],
+      "selectionMode": "two-ray-guided-followup-not-blind",
+      "identityConfirmed": false,
+      "guidedSelection": true,
+      "independentBlindCorrespondenceVerified": false,
+      "geometricallyIndependentOrigins": true,
+      "fit": {
+        "position": [
+          -0.198606792311873,
+          5.550965938901783
+        ],
+        "horizontalResidualsMetres": [
+          0.00152433937673635,
+          0.0004493018758058298,
+          0.000344035178052593,
+          0.000778724370841033
+        ],
+        "maxHorizontalResidualMetres": 0.00152433937673635,
+        "independentThirdRay": true,
+        "perCamera": [
+          {
+            "cameraId": "a",
+            "forwardMetres": 19.633377097392884,
+            "relativeHeightMetres": -2.020369346977302
+          },
+          {
+            "cameraId": "b",
+            "forwardMetres": 9.229562039024156,
+            "relativeHeightMetres": -2.068324576948901
+          },
+          {
+            "cameraId": "d",
+            "forwardMetres": 14.141970546496516,
+            "relativeHeightMetres": -1.9485804928366806
+          },
+          {
+            "cameraId": "nw",
+            "forwardMetres": 16.429204505913077,
+            "relativeHeightMetres": -2.2482809301046647
+          }
+        ],
+        "relativeHeightSpreadMetres": 0.2997004372679841,
+        "status": "relative-height-datum-review-required",
+        "cameraLevelDatumVerified": false,
+        "absoluteAccuracyMetres": null,
+        "opticsCalibrated": false,
+        "groundHeightAssigned": null,
+        "currentConditionAccepted": false,
+        "runtimeActivationAllowed": false
+      },
+      "rejection": null,
+      "levelGatePassed": false,
+      "semanticIdentityRejected": false,
+      "reason": "B/D visual hypothesis projects near A818/NW754. Those guided selections are not independent blind correspondence validation. Relative-height spread still fails unchanged gate.",
+      "acceptedGroundControl": false,
+      "groundHeightAssigned": null,
+      "polygonVertexCreated": false
+    }
+  ],
+  "observedTopology": {
+    "roundedCapVisible": true,
+    "loweredCrossingVisible": true,
+    "westernKerbHeightChangesVisible": true,
+    "uniformRaisedSlabSupported": false,
+    "physicalRampLengthsMetres": null,
+    "physicalRampHeightsMetres": null,
+    "closedKerbContour": null,
+    "groundDatum": null,
+    "stopLineClassified": false,
+    "realSignalTimingKnown": false
+  },
+  "uniqueCameraOrigins": 4,
+  "repeatInspectionFrames": 3,
+  "closedMedianPolygon": null,
+  "uniformRaisedSlabCreated": false,
+  "sharedWalkDriveSurfaceImplemented": false,
+  "trafficStopLineClassified": false,
+  "sourceTranslatedOrAveraged": false,
+  "nativeOwnershipAssigned": false,
+  "runtimeActivationAllowed": false,
+  "currentAppearanceAccepted": false,
+  "inputSha256": {
+    "docs/realism/liberia-median-ground-source.json": "1b66c7bbd5eafce2b52489fd69654e7a87140674a96575e072af3e3ffe52a448",
+    "docs/realism/liberia-north-signal-source.json": "f621881343f34100da7ee179410c414bb2810aff83c5ab223fc62cac8066c20e",
+    "scripts/realism/build-liberia-median-ground.mjs": "5fc62597a37747cd6e7b0907074c33c1f2406011e562700e5ff4b9b78f7a1805",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    ".cache/city-liberia-median-signal/camera-a.jpg": "93d8c6b1c007ca0637faf85433f1930ed739c2569386c713bf1a02c344841bcb",
+    ".cache/city-liberia-median-signal/camera-a-frame.json": "d45f6c076dae39b24f9d2cfc6e7128a71cbc877729b2ce29c8966726a7e2d0e6",
+    ".cache/city-liberia-median-signal/camera-b.jpg": "0313afe184ae4054e3e1a9e4596cab25d0ed926e819f97f0e48dd621f5bf168e",
+    ".cache/city-liberia-median-signal/camera-b-frame.json": "4ca638e624a043076c15f462dccf1a495bc7ce3631a869aabe43105788150459",
+    ".cache/city-liberia-median-signal/camera-d.jpg": "dc2973f5e36d5302c651adb642be92b240beb73a84469db9c13d95da5ab4f50b",
+    ".cache/city-liberia-median-signal/camera-d-frame.json": "4c77d2e468bd3a8b89f82189a12c901f29863a503f1c0889591caf1a846ffe5a",
+    ".cache/city-liberia-median-ground/nw150.jpg": "8f506bc197a4db6102c10293295763c5e10624baf4500e55f98b86fe1fe77657",
+    ".cache/city-liberia-median-ground/nw150-frame.json": "9fe3212e09ec6da2f0d7f72b1e11c086895dcb4d56ed31ee77d7265c4049c05a",
+    ".cache/city-liberia-median-ground/nw150-detail.jpg": "785f7295a61e060bd7bd566b2bd72f99b7b2204eca8e283749c8f0d47490fc74",
+    ".cache/city-liberia-median-ground/nw150-detail-frame.json": "20ecfff707922273824ae9b9370f91a7fd625593e2dce8d44466f6103060f9e8",
+    ".cache/city-liberia-median-ground/d0-45.jpg": "749a1c0f9e94d81fa13716a3da833cf5d533b9b306a258370b80d195080a0fb6",
+    ".cache/city-liberia-median-ground/d0-45-frame.json": "7a3ad10e41e41c2b90fc86a1db1f7d9583d0064c10fd96619655467c4a5b73e0",
+    ".cache/city-liberia-median-ground/b315-review.jpg": "71c0f0ed080aeea8cfdeb9b748896c25b0a67c43c8f788b59b09b12926b1e042",
+    ".cache/city-liberia-median-ground/b315-review-frame.json": "afd22b55584a12aa4cfe30d102c27a42517219c14194ce962b08a428ca9ae25f",
+    ".cache/city-liberia-median-ground/nw-history.jpg": "71570efb30254b1579496d04a89ae432adcae7702aeebeed01949e08f4bce3f1"
+  }
+}

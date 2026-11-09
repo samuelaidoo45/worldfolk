@@ -1,0 +1,133 @@
+{
+  "reviewed": "2026-11-07",
+  "sourceId": 1762890726,
+  "nativeWayId": 881445363,
+  "nativeFile": "public/maps/accra-v1/source-building-2.geojson.gz",
+  "candidateFile": ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz",
+  "captures": [
+    {
+      "id": "east-south",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,190h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D190!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 190,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/east-south.jpg",
+      "sha256": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a"
+    },
+    {
+      "id": "west-southeast",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,150h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 150,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/west-southeast.jpg",
+      "sha256": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777"
+    }
+  ],
+  "cornerPicks": [
+    [
+      "east-south",
+      1210
+    ],
+    [
+      "west-southeast",
+      857
+    ]
+  ],
+  "cornerObservation": "Outer left awning/annex corner visible beside the finned supermarket and behind the separate phone container. Pixel selections and camera optics estimated; not an absolute survey.",
+  "parentSource": "docs/realism/valco-low-shops-source.json",
+  "referenceSearch": {
+    "reviewed": "2026-11-07",
+    "queries": [
+      "CLOGSAG supermarket Accra 2026 building",
+      "CLOGSAG supermarket Starlets 91 Road photos"
+    ],
+    "results": [
+      {
+        "url": "https://accrastreetjournal.com/business-directory-engine/clogsag-supermarket/",
+        "status": "Address listing only; no dated current exterior established"
+      },
+      {
+        "url": "https://www.goafricaonline.com/gh/972654-clogsag-supermarket",
+        "status": "Address listing only; publication and image capture unknown"
+      }
+    ]
+  },
+  "dimensionsEstimated": true,
+  "wallHeightEstimated": 2.75,
+  "sourceHeightMetres": 4.5,
+  "frontFace": 3,
+  "awning": {
+    "projection": 1.05,
+    "sideOverhang": 0.12,
+    "backHeight": 2.7,
+    "frontHeight": 2.47,
+    "thickness": 0.055,
+    "colour": "#9c4e42"
+  },
+  "posts": {
+    "inset": 0.35,
+    "width": 0.065,
+    "colour": "#526573"
+  },
+  "steps": {
+    "width": 2.5,
+    "centreFraction": 0.55,
+    "rise": 0.18,
+    "landingDepth": 0.55,
+    "treadDepth": 0.3,
+    "clearance": 0.025,
+    "colour": "#b8b5a8"
+  },
+  "openings": [
+    {
+      "uFraction": 0.28,
+      "width": 0.9,
+      "low": 0.58,
+      "high": 2.32
+    },
+    {
+      "uFraction": 0.72,
+      "width": 1.05,
+      "low": 0.58,
+      "high": 2.32
+    }
+  ],
+  "gaps": [
+    "2026 appearance, occupant and admission",
+    "Exact awning and step dimensions/elevation datum",
+    "Complete connected supermarket body, roof, canopy and southern stairs",
+    "Hidden elevations and surveyed interior"
+  ],
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false
+}

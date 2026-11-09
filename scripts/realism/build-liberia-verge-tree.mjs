@@ -1,0 +1,20 @@
+import {auditCaptureFrame,auditGroundControl} from '../city/panorama-ground.mjs';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {prepareCivicBranchTree} from './civic-branch-tree.mjs';
+import {localRoadSection,offsetRoadCentre} from '../../public/game/local-road-section.js';
+import {projectOnSegment,distanceMetres} from '../../public/game/motion.js';
+import {LIBERIA_ROAD_SECTION} from '../../public/game/liberia-road-section-data.js';
+const seedFile='docs/realism/liberia-verge-tree.seed.json',sourceFile='docs/realism/liberia-verge-tree-source.json',seed=JSON.parse(fs.readFileSync(seedFile)),source=JSON.parse(fs.readFileSync(sourceFile)),sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+if(seed.id!==source.id||seed.sourceIds.length||seed.nativeTreeId!==null||seed.groundHeight!==0||seed.currentAppearanceAccepted||seed.publicAdmissionGranted||seed.speciesIdentified||JSON.stringify(seed.position)!==JSON.stringify(source.control.position)||source.cameras.length!==4||new Set(source.cameras.map(c=>c.pano)).size!==4||source.control.maxHorizontalResidualMetres>.14)throw Error('Unreviewed single-tree identity/placement');
+const control=auditGroundControl(source.cameras,source.cameras.map(c=>c.rootPixel));if(JSON.stringify(control)!==JSON.stringify(source.control))throw Error('Tree counterpart controls changed');
+const imageFiles=source.cameras.map(c=>'.cache/city-liberia-road-section/tree-'+c.id+'.jpg');for(let i=0;i<4;i++){if(sha(imageFiles[i])!==source.cameras[i].imageSha256)throw Error('Tree capture bytes changed');auditCaptureFrame(source.cameras[i],fs.readFileSync(imageFiles[i]));}
+const plant=prepareCivicBranchTree(seed),wood=plant.groups.wood,crown=plant.geometry,vertices=(wood.positions.length+crown.positions.length)/3;
+const minGeometryHeightMetres=Math.min(...wood.positions.filter((_,i)=>i%3===1),...crown.positions.filter((_,i)=>i%3===1));
+if(minGeometryHeightMetres < -seed.rootEmbedAllowanceMetres||vertices>2400||Math.max(...wood.positions.filter((_,i)=>i%3===1),...crown.positions.filter((_,i)=>i%3===1))>7.6)throw Error('Tree exceeds bounded form');
+const road=LIBERIA_ROAD_SECTION,q=projectOnSegment(seed.position,...road.nativeSegment),section=localRoadSection(road.road.id,seed.position);if(!section)throw Error('Tree not within reviewed physical road interval');
+const centre=offsetRoadCentre(q.position,...road.nativeSegment,section.offset),stemClearance=distanceMetres(seed.position,centre)-section.width/2;
+if(stemClearance<2)throw Error('Tree base conflicts with physical carriageway');
+const inputs=[seedFile,sourceFile,'scripts/city/panorama-ground.mjs','scripts/city/panorama-sightlines.mjs','scripts/realism/build-liberia-verge-tree.mjs','scripts/realism/civic-branch-tree.mjs','public/game/civic-street-style.js','public/game/local-road-section.js','public/game/liberia-road-section-data.js'];
+const data={...seed,constructed:true,minGeometryHeightMetres,wood,crown,colliders:plant.colliders,vertices,draws:2,safety:{stemClearanceMetres:stemClearance,sourceRoadIds:[road.road.id],sourceRoadGeometryChanged:false,groundHeight:0,demActivated:false},inputSha256:Object.fromEntries(inputs.map(p=>[p,sha(p)]))};
+fs.writeFileSync('public/game/liberia-verge-tree-data.js','// Generated original model from historical reference controls; dimensions estimated.\nexport const LIBERIA_TREE='+JSON.stringify(data)+';\nexport const liberiaTreeColliders=()=>LIBERIA_TREE.colliders;\n');console.log(JSON.stringify({id:data.id,vertices,draws:2,stemClearanceMetres:stemClearance,colliders:data.colliders.length,currentAppearanceAccepted:false}));

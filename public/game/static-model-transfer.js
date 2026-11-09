@@ -1,6 +1,7 @@
 import * as T from './three.module.js';
 import {applyPbrSurface} from './pbr-materials.js';
-import {surfaceTexture} from './graphics-materials.js';
+import {surfaceTexture,surfaceTextureKind} from './graphics-materials.js';
+import {createMaterialAnimations} from './material-animation.js';
 
 // Transfer exact authored geometry. Copy arrays before transfer: factories share
 // geometry/textures in their worker and must remain usable for the next request.
@@ -26,7 +27,7 @@ export function packStaticModel(root){
     if(image?.data&&ArrayBuffer.isView(image.data))pixels=image.data;
     else if(image?.getContext)pixels=image.getContext('2d').getImageData(0,0,image.width,image.height).data;
     else throw Error('Unsupported static texture source: '+source.name);
-    textures.push({id,sharedKey:source.userData.shared?source.uuid:null,settings,offset:source.offset.toArray(),repeat:source.repeat.toArray(),center:source.center.toArray(),matrix:source.matrix.toArray(),width:image.width,height:image.height,pixels:copyArray(pixels)});
+    textures.push({id,sharedKey:source.userData.shared?source.uuid:null,proceduralKind:surfaceTextureKind(source),settings,offset:source.offset.toArray(),repeat:source.repeat.toArray(),center:source.center.toArray(),matrix:source.matrix.toArray(),width:image.width,height:image.height,pixels:copyArray(pixels)});
     return id;
   }
   function material(source){
@@ -75,7 +76,8 @@ export function unpackStaticModel(snapshot){
       // The procedural library is shared across worker and main-thread models.
       // PBR maps are rebound below to the live asynchronously loaded texture pack.
       if(name?.startsWith('worldfolk-pbr-'))continue;
-      const kind=name?.startsWith('worldfolk-')?name.slice(10):null;
+      const kind=source.proceduralKind??null;
+      if(kind!==null&&(typeof kind!=='string'||kind.length>32||name!=='worldfolk-'+kind))throw Error('Invalid procedural surface provenance');
       const cached=source.sharedKey&&!kind?sharedImages.get(source.sharedKey):null;
       if(cached){cached.refs++;retained.push(source.sharedKey);textures[source.id]=cached.texture;continue;}
       const texture=kind?surfaceTexture(kind):new T.DataTexture(source.pixels,source.width,source.height);
@@ -115,7 +117,8 @@ export function unpackStaticModel(snapshot){
     }
     const group=node(snapshot.tree);
     group.userData.releaseResources=releaseImages;
-    return {group};
+    const update=createMaterialAnimations(group);
+    return update?{group,update}:{group};
   }catch(error){
     // A malformed/incompatible result must not retain a cache reference or a
     // partially reconstructed GPU resource before the original fallback retries.

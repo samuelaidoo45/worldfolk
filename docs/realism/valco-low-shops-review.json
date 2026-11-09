@@ -1,0 +1,444 @@
+{
+  "sourceFile": "docs/realism/valco-low-shops-source.json",
+  "reviewed": "2026-11-07",
+  "inputs": {
+    "docs/realism/valco-low-shops-source.json": "6da286b7f26a1f94552129a0b778735289f19dd1065705c5b6ffb401f09d2f08",
+    ".cache/city-valco-low/approach-east-south.jpg": "7179a8c782601cb0e9b299f58424d386f48d5a6129302ea727277973b9f4faec",
+    ".cache/city-valco-low/approach-west-south.jpg": "9ce0bf4f89d199d85512537f10163564c69e95cda9e00e3bb0ded317ae802756",
+    ".cache/city-valco-low/close-west-south.jpg": "5a3e899e4aa85f346fd0c9e962a8a5b3f425261952737fdfcc8f79594eb5f776",
+    ".cache/city-valco-low/close-east-southwest.jpg": "7dc8554b68e0700e44982b24c99e4fd060313c232b5a961d9134555bcb4189d1",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz": "aba42ebe69d78e298cecd3230c4d4fd2243249a4fccd81c4be8303c238c9ea60",
+    ".cache/city-valco-low/254046-261856.jpg": "04598be5b24122d9857b92714b5697a40788a623c5b3c6518e16bca9a1df329c",
+    ".cache/city-valco-low/254046-261857.jpg": "56f0b967ce35fb557fdb91872e6e590157b8ae57867ccdecc445b0684ee82e3c",
+    ".cache/city-valco-low/254046-261858.jpg": "45157827a644e03654a4303fe33710b353b29e51653d83f7bdefabab0758f238",
+    ".cache/city-valco-low/254047-261856.jpg": "ffcd8b3492293d32e9015fe5349ae7ff945c68611ccb564d31528b680fa63c83",
+    ".cache/city-valco-low/254047-261857.jpg": "effd54fa3cf94f922a003c1990d79e674ea070e58f9efd4fb248755af9eed7ba",
+    ".cache/city-valco-low/254047-261858.jpg": "aeae8084a0fb0ad946860e741e131b8d0402e3e384f942850df7410eff15f855"
+  },
+  "subjects": [
+    {
+      "id": 1762890732,
+      "nativeWayId": 881445366,
+      "rings": [
+        [
+          [
+            -0.1969766,
+            5.5510483
+          ],
+          [
+            -0.1969726,
+            5.5510042
+          ],
+          [
+            -0.1970203,
+            5.5509999
+          ],
+          [
+            -0.1970243,
+            5.551044
+          ],
+          [
+            -0.1969766,
+            5.5510483
+          ]
+        ]
+      ],
+      "renderedAsIndependentReplica": true
+    },
+    {
+      "id": 1762890730,
+      "nativeWayId": 881445365,
+      "rings": [
+        [
+          [
+            -0.1969214,
+            5.5509458
+          ],
+          [
+            -0.1969229,
+            5.5509585
+          ],
+          [
+            -0.1968354,
+            5.5509685
+          ],
+          [
+            -0.1968274,
+            5.5508999
+          ],
+          [
+            -0.1969669,
+            5.5508839
+          ],
+          [
+            -0.1969734,
+            5.5509399
+          ],
+          [
+            -0.1969214,
+            5.5509458
+          ]
+        ]
+      ],
+      "renderedAsIndependentReplica": false
+    },
+    {
+      "id": 1762890728,
+      "nativeWayId": 881445364,
+      "rings": [
+        [
+          [
+            -0.1969619,
+            5.550809
+          ],
+          [
+            -0.1969632,
+            5.5508428
+          ],
+          [
+            -0.1969329,
+            5.5508439
+          ],
+          [
+            -0.1969317,
+            5.5508102
+          ],
+          [
+            -0.1969128,
+            5.5508109
+          ],
+          [
+            -0.1969108,
+            5.5507588
+          ],
+          [
+            -0.1969674,
+            5.5507567
+          ],
+          [
+            -0.1969693,
+            5.5508088
+          ],
+          [
+            -0.1969619,
+            5.550809
+          ]
+        ]
+      ],
+      "renderedAsIndependentReplica": false
+    },
+    {
+      "id": 1762890724,
+      "nativeWayId": 881445362,
+      "rings": [
+        [
+          [
+            -0.1969795,
+            5.5509817
+          ],
+          [
+            -0.1969769,
+            5.5509483
+          ],
+          [
+            -0.1970163,
+            5.5509452
+          ],
+          [
+            -0.197019,
+            5.5509786
+          ],
+          [
+            -0.1969795,
+            5.5509817
+          ]
+        ]
+      ],
+      "renderedAsIndependentReplica": false
+    },
+    {
+      "id": 1762890726,
+      "nativeWayId": 881445363,
+      "rings": [
+        [
+          [
+            -0.1969278,
+            5.5509859
+          ],
+          [
+            -0.1969253,
+            5.5509507
+          ],
+          [
+            -0.1969722,
+            5.5509474
+          ],
+          [
+            -0.1969747,
+            5.5509826
+          ],
+          [
+            -0.1969278,
+            5.5509859
+          ]
+        ]
+      ],
+      "renderedAsIndependentReplica": false
+    }
+  ],
+  "imagery": [
+    {
+      "id": 1762890730,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19690790000000002%2C5.55093275&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-11-07",
+      "ageDays": 575,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    },
+    {
+      "id": 1762890728,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19694374999999997%2C5.550805137499999&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-11-07",
+      "ageDays": 575,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    },
+    {
+      "id": 1762890724,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19699792500000002%2C5.55096345&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-11-07",
+      "ageDays": 575,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    },
+    {
+      "id": 1762890726,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19694999999999996%2C5.55096665&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-11-07",
+      "ageDays": 575,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    }
+  ],
+  "centreFit": {
+    "position": [
+      -0.19699377552230002,
+      5.551034222476005
+    ],
+    "residuals": [
+      4.440892098500626e-16,
+      1.7763568394002505e-15
+    ],
+    "maxResidualMetres": 1.7763568394002505e-15,
+    "independentThirdRay": false,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false
+  },
+  "centreOffsetMetres": 1.24016076708241,
+  "nativePixels": [
+    {
+      "id": 1762890732,
+      "rings": [
+        [
+          [
+            289.80077454447746,
+            261.87901458889246
+          ],
+          [
+            291.29208263009787,
+            278.39815367013216
+          ],
+          [
+            273.50823367387056,
+            280.00886330753565
+          ],
+          [
+            272.0169255807996,
+            263.4897243529558
+          ],
+          [
+            289.80077454447746,
+            261.87901458889246
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 1762890730,
+      "rings": [
+        [
+          [
+            310.3808261677623,
+            300.273837082088
+          ],
+          [
+            309.82158563286066,
+            295.5166252851486
+          ],
+          [
+            342.44395007938147,
+            291.7707891613245
+          ],
+          [
+            345.42656625807285,
+            317.4672237187624
+          ],
+          [
+            293.4171966537833,
+            323.46056079119444
+          ],
+          [
+            290.99382101744413,
+            302.48388031870127
+          ],
+          [
+            310.3808261677623,
+            300.273837082088
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 1762890728,
+      "rings": [
+        [
+          [
+            295.28133177012205,
+            351.5168678164482
+          ],
+          [
+            294.79665663838387,
+            338.8559446632862
+          ],
+          [
+            306.0933154076338,
+            338.4439027681947
+          ],
+          [
+            306.54070784151554,
+            351.0673675984144
+          ],
+          [
+            313.58713855594397,
+            350.80515913665295
+          ],
+          [
+            314.33279260247946,
+            370.3209594488144
+          ],
+          [
+            293.23078314214945,
+            371.107584759593
+          ],
+          [
+            292.52241180092096,
+            351.59178452193737
+          ],
+          [
+            295.28133177012205,
+            351.5168678164482
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 1762890724,
+      "rings": [
+        [
+          [
+            288.71957617998123,
+            286.8262853771448
+          ],
+          [
+            289.68892642855644,
+            299.3373780697584
+          ],
+          [
+            274.99954175949097,
+            300.4985872358084
+          ],
+          [
+            273.99290879815817,
+            287.98749461025
+          ],
+          [
+            288.71957617998123,
+            286.8262853771448
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 1762890726,
+      "rings": [
+        [
+          [
+            307.9947332292795,
+            285.25303414463997
+          ],
+          [
+            308.9268007799983,
+            298.4383774250746
+          ],
+          [
+            291.44121343642473,
+            299.67450331896544
+          ],
+          [
+            290.50914588570595,
+            286.48916011303663
+          ],
+          [
+            307.9947332292795,
+            285.25303414463997
+          ]
+        ]
+      ]
+    }
+  ],
+  "clusterReview": "The outlines lie at or under the supermarket roof, attached roofs and tree cover. The images do not establish four independent complete buildings. Keep their native context while the connected roof/body correspondence is reviewed.",
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "geometryScope": "Retained native container solid with original procedural panels, lettering and selected historical finishes. Native height4.5m retained as source metadata; model and shared collider height2.75m are photo estimates. Rotation remains estimated.",
+  "gaps": [
+    "2026 condition and tenant",
+    "Full supermarket footprint and shared roof",
+    "Precise kiosk dimensions and rotation",
+    "Admission, interiors, ground step elevations and parking operation"
+  ]
+}

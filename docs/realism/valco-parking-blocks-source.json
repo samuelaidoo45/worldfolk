@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-forecourt-parking-block-study",
+  "reviewed": "2026-11-09",
+  "captures": [
+    {
+      "id": "east-south",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,190h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D190!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 190,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/east-south.jpg",
+      "sha256": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+      "observationReviewDate": "2026-11-09",
+      "selectedBlockRectangle": [
+        1271,
+        638,
+        1358,
+        704
+      ],
+      "observation": "Manually inspected silhouette rectangle of the plain truncated white concrete block. Rectangles span the body, not one surveyed base point. Different visible faces, panorama optics and time within August remain uncertain."
+    },
+    {
+      "id": "west-southeast",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,150h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 150,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/west-southeast.jpg",
+      "sha256": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+      "observationReviewDate": "2026-11-09",
+      "selectedBlockRectangle": [
+        76,
+        580,
+        146,
+        630
+      ],
+      "observation": "Manually inspected silhouette rectangle of the plain truncated white concrete block. Rectangles span the body, not one surveyed base point. Different visible faces, panorama optics and time within August remain uncertain."
+    },
+    {
+      "id": "middle-south",
+      "url": "https://www.google.com/maps/@5.5511567,-0.1969064,26a,75y,180h,90t/data=!3m7!1e1!3m5!1svz-unnd3cza8zaypsnKe-Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dvz-unnd3cza8zaypsnKe-Q%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "pano": "vz-unnd3cza8zaypsnKe-Q",
+      "position": [
+        -0.1969064,
+        5.5511567
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 902
+      },
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; source pixels excluded from runtime.",
+      "file": ".cache/city-valco-outer/middle-south.jpg",
+      "sha256": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416",
+      "observationReviewDate": "2026-11-09",
+      "selectedBlockRectangle": [
+        151,
+        622,
+        278,
+        705
+      ],
+      "observation": "Manually inspected silhouette rectangle of the plain truncated white concrete block. Rectangles span the body, not one surveyed base point. Different visible faces, panorama optics and time within August remain uncertain."
+    }
+  ],
+  "policy": {
+    "maximumDistanceMetres": 100,
+    "maximumDiameterMetres": 1.2,
+    "maximumAreaMetres2": 0.68,
+    "pixelAllowance": 0,
+    "absoluteAccuracyMetres": null,
+    "certifiesSemanticIdentity": false,
+    "reviewAreaBasis": "Offline support must remain smaller than the estimated physical base footprint (0.85 by0.8m). This is an inspection bound, not measured accuracy or an acceptance tolerance; no runtime activation follows."
+  },
+  "rejectedObservations": [
+    {
+      "cameraId": "west-southeast",
+      "rectangle": [
+        270,
+        584,
+        319,
+        628
+      ],
+      "reason": "Enlarged original-pixel grid shows the rectangle on the parking signpost and empty paving, not a concrete block. Its plausible mathematical overlap is rejected as the wrong object."
+    },
+    {
+      "candidate": "east-right plus west-middle block",
+      "pixelsX": [
+        1314.5,
+        442.5
+      ],
+      "predictedMiddleX": 695.3150994853493,
+      "reason": "The middle source has empty paving at the projected location; do not substitute the different postered block at x1061.5 or force a three-view match. Time, identity and occlusion remain unresolved."
+    },
+    {
+      "cameraId": "middle-south",
+      "rectangle": [
+        151,
+        630,
+        234,
+        705
+      ],
+      "reason": "Earlier box covered the near face but cropped the visible depth face/top. Full-body rectangle corrected from the original-pixel grid; earlier0.246m²/0.884m support is withdrawn, not current evidence."
+    }
+  ],
+  "selected": {
+    "id": "valco-plain-concrete-control-block",
+    "positionPolicy": "Diagnostic centroid of conditional silhouette support is an offline estimated pose only.",
+    "roadId": 514454853,
+    "dimensionsEstimated": {
+      "baseWidth": 0.85,
+      "baseDepth": 0.8,
+      "topWidth": 0.52,
+      "topDepth": 0.5,
+      "height": 0.55,
+      "recessWidth": 0.15,
+      "recessDepth": 0.12
+    },
+    "colour": "#e3e1d6",
+    "recessColour": "#55584e",
+    "appearance": "Plain weathered truncated concrete base with a square dark top recess. Recess depth, plan dimensions and alignment are estimates; no campaign image, advert, manufacturer pixels or current parking regulation reproduced."
+  },
+  "ground": {
+    "gameplayFloorMetres": 0,
+    "verticalDatumVerified": false,
+    "roadMarginMetres": 0.32
+  },
+  "referenceStudy": {
+    "middleDisplay": ".cache/city-valco-parking-blocks-review/reference-middle.html",
+    "westDisplay": ".cache/city-valco-parking-blocks-review/reference-west.html",
+    "method": "SVG viewBox display of pinned original bytes with coordinate grid, not an edited or AI-regenerated reference. Private paths are research apparatus, not shipping assets.",
+    "eastDisplay": ".cache/city-valco-parking-blocks-review/reference-east.html"
+  },
+  "census": {
+    "visibleInstancesVaryAcrossFrames": true,
+    "selectedPreparedBlocks": 1,
+    "totalPhysicalBlockCount": null,
+    "otherCorrespondencesAccepted": false
+  },
+  "currentConditionAccepted": false,
+  "wholeForecourtAccepted": false,
+  "runtimeActivated": false,
+  "sourcePixelsShipped": false
+}

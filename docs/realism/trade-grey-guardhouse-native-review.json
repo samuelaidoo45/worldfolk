@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "queryBounds": [
+    -0.1986,
+    5.5499,
+    -0.1983,
+    5.55021
+  ],
+  "estimatedBody": {
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -0.19838924085376108,
+            5.5500495535332774
+          ],
+          [
+            -0.19841129119298173,
+            5.550073558698194
+          ],
+          [
+            -0.19843547183036336,
+            5.550051537287047
+          ],
+          [
+            -0.19841342149114272,
+            5.550027532122131
+          ],
+          [
+            -0.19838924085376108,
+            5.5500495535332774
+          ]
+        ]
+      ]
+    },
+    "geometrySha256": "02a8f3d594102721d092fb2c3897ca6496139902c042be301fc89792652da9b3",
+    "hiddenFourthCornerEstimated": true
+  },
+  "versions": [
+    {
+      "name": "released-v1",
+      "sourceFiles": {
+        "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+        "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+        "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+        "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+        "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+        "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+        "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+        "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+        "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+        "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+        "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+        "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+        "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+        "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b"
+      },
+      "scanned": 664218,
+      "nearby": [
+        {
+          "id": 1275502152,
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -0.1985586,
+                  5.5502658
+                ],
+                [
+                  -0.1985215,
+                  5.5501834
+                ],
+                [
+                  -0.1987012,
+                  5.5501033
+                ],
+                [
+                  -0.1987383,
+                  5.5501857
+                ],
+                [
+                  -0.1985586,
+                  5.5502658
+                ]
+              ]
+            ]
+          },
+          "properties": {
+            "height": 4.5,
+            "min_height": 0,
+            "class": "yes",
+            "name": "",
+            "amenity": "",
+            "shop": "",
+            "religion": ""
+          }
+        }
+      ],
+      "bodyIntersections": []
+    },
+    {
+      "name": "prepared-v3",
+      "sourceFiles": {
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-0.geojson.gz": "5a8d1bdd488de42f55c1282c2fe52d4972c28ff48c931a29eb47e0cd32334ae5",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-1.geojson.gz": "5cc35988b347e9803838eed1f796917326b54c0a614ebf9adf4db878b3b6d0fb",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-10.geojson.gz": "ce091fecfb437cdaf520f3bd5fdddff909274a5141687f2d4512812220957a30",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-11.geojson.gz": "6df59e08f93497e0b319e0139e779ef09ee962ea668a41c33fd3ee65f5baddfb",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-12.geojson.gz": "8552d652c663098ec3af3cd491ae21bda0126c08b582b5a78ee39c68ca7e4ec6",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-13.geojson.gz": "241ba0b95ca2d10028ff847b96112fff9a82d101256eb946152956e5c4b639d9",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz": "aba42ebe69d78e298cecd3230c4d4fd2243249a4fccd81c4be8303c238c9ea60",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-3.geojson.gz": "ad7c3da516de4443a31db53e7a849e7f8c27537e37c7e7ad263d2d86cb45e696",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-4.geojson.gz": "633cb200c824782ebecf6a2633f079ad5756a402806c905eb1e042a848e4018f",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-5.geojson.gz": "a03709ca43a0a355dd75874c1a2c56f5b656a8c81bcb9f499eb1be4f7bd7adb5",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-6.geojson.gz": "e632ddc01d145833c865582629c529fb0cc74a5d5f8f8e8258a7f11c95699143",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-7.geojson.gz": "5fcbad2a3a7a39f25d07dcbe47a715f8e31cb4179e69a2a1a1cb5d70c13aa147",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-8.geojson.gz": "0c434e74a3a2526baac997c046214c46f0f74ddf89c499058315cb68878bdcd1",
+        ".cache/city-production/bundles/accra-20261022-v3/source-building-9.geojson.gz": "a13f24f580759580598ae76d91d1a7e59f100958f6c47a6be0e02d0d1ac93ad3"
+      },
+      "scanned": 692178,
+      "nearby": [
+        {
+          "id": 1275502152,
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -0.1985586,
+                  5.5502658
+                ],
+                [
+                  -0.1985215,
+                  5.5501834
+                ],
+                [
+                  -0.1987012,
+                  5.5501033
+                ],
+                [
+                  -0.1987383,
+                  5.5501857
+                ],
+                [
+                  -0.1985586,
+                  5.5502658
+                ]
+              ]
+            ]
+          },
+          "properties": {
+            "height": 4.5,
+            "min_height": 0,
+            "class": "yes",
+            "name": "",
+            "amenity": "",
+            "shop": "",
+            "religion": "",
+            "building:material": "",
+            "building:colour": "",
+            "roof:colour": "",
+            "roof:shape": "",
+            "building:levels": "",
+            "height_source": "estimated default",
+            "roof:material": "",
+            "roof:height": "",
+            "roof:direction": "",
+            "accounting_scope": "region",
+            "osm_type": "way",
+            "osm_id": 637751076
+          }
+        }
+      ],
+      "bodyIntersections": []
+    }
+  ],
+  "providerPin": "docs/realism/map-source-candidate.json",
+  "providerSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "rights": "OpenStreetMap contributors / ODbL1.0",
+  "nativeBuildingId": null,
+  "preparedSourceActivated": false,
+  "currentAppearanceAccepted": false,
+  "note": "No matching/intersecting native footprint is not proof of physical absence. Prepared source stays disabled; no native ownership or private admission inferred."
+}

@@ -63,3 +63,16 @@ blocking subsystem, then inspect its nested operations. Do not sum inclusive
 parent/child totals. The twelve longest calls are retained; player data and
 function arguments are not collected. Timers stop when the capture finishes.
 This diagnostic addition does not itself demonstrate a performance improvement.
+
+
+### Named preparation submissions (local schema-4 build)
+
+With `?benchmark=1`, `last.preparation` also includes eight recent and eight
+worst synchronous submissions of at least 16 ms. Labels distinguish texture
+uploads, reflection filtering, shader work and authored model construction.
+`submittedAtMs` uses the page performance clock; `submitMs` is synchronous work,
+not GPU time or asynchronous wait. Histories remain bounded and absent from
+ordinary gameplay. They contain package/type labels, not player identity or
+arbitrary object data. The 24 October [actual gameplay record](browser-main-thread-performance.md)
+uses this to identify and move specific construction jobs to the existing worker;
+it does not establish broad device support or solve every frame-time spike.

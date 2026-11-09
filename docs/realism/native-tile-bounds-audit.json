@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "source": {
+    "id": "accra-v1",
+    "sourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c"
+  },
+  "tileInventorySha256": "4f7d2cc7603ce0513f9a762060fd9824d4069e548c24e0c6ed17e15cdc2d5694",
+  "tiles": 2614,
+  "buildingFeatures": 1437918,
+  "maxBufferFraction": 0.015625,
+  "allowedBufferFraction": 0.03125,
+  "outsideEnvelopes": 0,
+  "zooms": [
+    {
+      "zoom": 10,
+      "tiles": 6,
+      "buildings": 0,
+      "maxBufferFraction": 0
+    },
+    {
+      "zoom": 11,
+      "tiles": 16,
+      "buildings": 0,
+      "maxBufferFraction": 0
+    },
+    {
+      "zoom": 12,
+      "tiles": 42,
+      "buildings": 0,
+      "maxBufferFraction": 0
+    },
+    {
+      "zoom": 13,
+      "tiles": 130,
+      "buildings": 0,
+      "maxBufferFraction": 0
+    },
+    {
+      "zoom": 14,
+      "tiles": 500,
+      "buildings": 716262,
+      "maxBufferFraction": 0.015625
+    },
+    {
+      "zoom": 15,
+      "tiles": 1920,
+      "buildings": 721656,
+      "maxBufferFraction": 0.015625
+    }
+  ],
+  "passed": true,
+  "scope": "All building-feature bounds in every bundled tile, not current imagery or map completeness."
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "finance-current-exterior-source-review-20261030",
+  "reviewedOn": "2026-10-30",
+  "blockId": "osu-finance-drive-close",
+  "constructionBounds": [
+    -0.19755,
+    5.54865,
+    -0.1961,
+    5.54965
+  ],
+  "result": "no-new-current-exterior-binding-from-these-candidates",
+  "candidates": [
+    {
+      "id": "gss-data-producers-gallery",
+      "sourceUrl": "https://www.statsghana.gov.gh/media/gallery",
+      "credit": "Ghana Statistical Service",
+      "rights": "Public reference research only; no runtime image reuse licence established.",
+      "capturedOn": "2025-12-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-30",
+      "photoRecordsAdvertised": 17,
+      "inspectedAssets": [
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6217.jpg",
+          "sha256": "ccac003df1b8b051250efaa0185d0c7b3167d6782997f516603c1c2f08772965",
+          "cameraCaptureLocal": "2025:12:08 10:50:04",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6306.jpg",
+          "sha256": "45085de7b178c4de076ef6ddf4c89f7beba2263fd15e72ffbce435f6598ee97b",
+          "cameraCaptureLocal": "2025:12:08 12:23:48",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6359.jpg",
+          "sha256": "5526d8da7e01fc5db9cac5724a6bd4f61b308ad35bd01693b687dd9d0b5c517e",
+          "cameraCaptureLocal": "2025:12:08 12:55:23",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6363.jpg",
+          "sha256": "534604723052d135e5e1e371dedd6c63da70ef34c3d2939860adc2636348a891",
+          "cameraCaptureLocal": "2025:12:08 12:56:02",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6399.jpg",
+          "sha256": "2f101df172d22ba6e56a19c17544fa79ea05a9e0c239a17915fa20f9bb55e833",
+          "cameraCaptureLocal": "2025:12:08 13:24:18",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6366.jpg",
+          "sha256": "333884170e91af6c684e219ba677e9fa8078434388a707a8b8b8974226bd10d2",
+          "cameraCaptureLocal": "2025:12:08 13:14:32",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6550.jpg",
+          "sha256": "05aea8fcf71e03129f566e87e4bcc8aff8c50757fdfd37cb1564f81a903da6e0",
+          "cameraCaptureLocal": "2025:12:08 15:08:03",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6497.jpg",
+          "sha256": "a22a3b7e225cab38337ae0b8b3b47355635f3d6dc690fc2ef6bcddbabd3b7345",
+          "cameraCaptureLocal": "2025:12:08 14:34:23",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6503-2.jpg",
+          "sha256": "02dc4a9cd8a1c21f43e86645f9169523d7f2b3fff970f3258b3d9563cc382eab",
+          "cameraCaptureLocal": "2025:12:08 14:38:01",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6280.jpg",
+          "sha256": "7dc6631ad73b7d5191189b6d24c01fe3084681372767ce7cef54821bac7f1f71",
+          "cameraCaptureLocal": "2025:12:08 12:11:35",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6321.jpg",
+          "sha256": "11cf913214df21df61586819d61ecc6fefe5ef3171e2e330f234fbeb6646b474",
+          "cameraCaptureLocal": "2025:12:08 12:27:50",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6351.jpg",
+          "sha256": "1095c0f85b1f13df196e098d03d113d1ff8c54915bb30a7c65fb399a809becd7",
+          "cameraCaptureLocal": "2025:12:08 12:52:54",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6486.jpg",
+          "sha256": "ecfb9615cb1309f3e70f6104ab54ae2ba5752fefab4adfb2f847533368723b19",
+          "cameraCaptureLocal": "2025:12:08 14:31:37",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6491.jpg",
+          "sha256": "16ba97ec317e07aab756cc4850e36fae17614b28efb35e055e50a4f24c21188c",
+          "cameraCaptureLocal": "2025:12:08 14:32:20",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6499-2.jpg",
+          "sha256": "4a3cdb7640e65c37f1e91522099c2fdb72460b19365abf0289fbf2af164978ea",
+          "cameraCaptureLocal": "2025:12:08 14:34:35",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6293.jpg",
+          "sha256": "92da9e2a13f65cfeef450c2f1570ff7434ea9e08f46c1882bff9629e4ad1f075",
+          "cameraCaptureLocal": "2025:12:08 12:21:13",
+          "gpsPresent": false
+        },
+        {
+          "stableImagePath": "/gsswebsite/media/gallery/DSC_6509.jpg",
+          "sha256": "3af560324a7987aef6d0ac4368302143976a457bb19112fa6bda925be7e9f23c",
+          "cameraCaptureLocal": "2025:12:08 14:43:50",
+          "gpsPresent": false
+        }
+      ],
+      "captureFromDeliveryTokenOrFilenameAccepted": false,
+      "appearanceBinding": null,
+      "captureBasis": "Camera EXIF DateTimeOriginal on all17originals; timezone not recorded, no GPS, not independently surveyed.",
+      "cameraModificationDate": "2026-02-25",
+      "originalsInspected": 17,
+      "deliveredDerivativesPreviouslyInspected": 4,
+      "inspectedRole": "Indoor event/meeting scenes; no exterior or verified venue/native plate.",
+      "dateLimit": "Derivative delivery stripped date metadata. Fresh public originals establish camera-reported December2025capture, not February2026modification or temporary delivery-token dates.",
+      "remainingUninspected": 0,
+      "transportResolution": "Initial expired delivery links returned403. A normal public gallery refresh supplied new links; all17originals then loaded without authentication/credential/trust changes.",
+      "currentAlbumExteriorCandidate": false,
+      "venueBound": false,
+      "sourceStillUsefulForUnboundInteriorContext": true
+    },
+    {
+      "id": "tourism-annex-handover",
+      "sourceUrl": "https://www.motcca.gov.gh/government-strengthens-tourism-culture-and-creative-arts-sector-with-handover-of-former-ministry-of-finance-facility/",
+      "credit": "MoTCCA Public Relations Unit",
+      "rights": "Reference research only",
+      "publishedOn": "2026-07-20",
+      "capturedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-30",
+      "status": "Indexed official article text available; live HTTPS page/API failed certificate verification (expired certificate).",
+      "limit": "Occupancy/renovation lead only. No gallery/parcel/appearance acceptance; publication is not photo capture.",
+      "appearanceBinding": null
+    },
+    {
+      "id": "former-finance-news-photo",
+      "sourceUrl": "https://3news.com/news/finance-ministry-hands-former-office-block-back-to-ghana-statistical-service",
+      "imageUrl": "https://media.3news.com/WhatsApp%20Image%202026-07-16%20at%2020.56.29.jpg",
+      "credit": "3News / Media General",
+      "rights": "Reference research only; image delivery unavailable.",
+      "publishedOn": "2026-07-16",
+      "capturedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-30",
+      "status": "Article read; image returned403 and was not visually inspected.",
+      "limit": "Filename/event/publication dates do not establish photo capture or a native plate.",
+      "appearanceBinding": null
+    }
+  ],
+  "streetCoverage": [
+    {
+      "id": "kartaview-current",
+      "requestUrl": "https://api.openstreetcam.org/2.0/photo/?lat=5.54915&lng=-0.19685&radius=250&dateFrom=2025-10-30&limit=25",
+      "status": null,
+      "failure": "URLError",
+      "result": "Provider request failed; not evidence of absent coverage",
+      "responseSha256": null,
+      "capturedOn": null,
+      "checkedOn": "2026-10-30",
+      "rights": "Provider metadata query only; no photo assets returned or licensed."
+    },
+    {
+      "id": "panoramax-search",
+      "requestUrl": "https://api.panoramax.xyz/api/search?bbox=-0.1985%2C5.5482%2C-0.1955%2C5.5503&limit=25",
+      "status": 200,
+      "failure": null,
+      "result": "Empty public catalog response: features[] and links[], no pagination",
+      "responseSha256": "0dd64954908904afec56dbab0752c22e79a6cb5c34a7e7aab12c50976c7a1da7",
+      "capturedOn": null,
+      "checkedOn": "2026-10-30",
+      "rights": "Provider metadata query only; no photo assets returned or licensed."
+    },
+    {
+      "id": "kartaview-canonical",
+      "requestUrl": "https://api.kartaview.org/2.0/photo/?lat=5.54915&lng=-0.19685&radius=250&dateFrom=2025-10-30&limit=25",
+      "status": 500,
+      "failure": "HTTPError",
+      "result": "Provider request failed; not evidence of absent coverage",
+      "responseSha256": null,
+      "capturedOn": null,
+      "checkedOn": "2026-10-30",
+      "rights": "Provider metadata query only; no photo assets returned or licensed."
+    },
+    {
+      "id": "panoramax-camera-ring",
+      "requestUrl": "https://api.panoramax.xyz/api/search?bbox=-0.19915%2C5.5469%2C-0.19455%2C5.5514&limit=25",
+      "status": 200,
+      "failure": null,
+      "result": "Empty public catalog response: features[] and links[], no pagination",
+      "responseSha256": "0dd64954908904afec56dbab0752c22e79a6cb5c34a7e7aab12c50976c7a1da7",
+      "capturedOn": null,
+      "checkedOn": "2026-10-30",
+      "rights": "Provider metadata query only; no photo assets returned or licensed."
+    }
+  ],
+  "nextSourceReview": {
+    "sameFailedExternalProvidersNotBefore": "2026-11-06",
+    "gssGalleryRevisitCondition": "A new album, changed photos, or verified venue/native binding; the current17images are inspected indoor context.",
+    "earlierRetryCondition": "A new publicly available dated exterior, changed provider availability or supplied current frame.",
+    "remainingNeed": "Current public-side views with native/camera controls for unfinished ordinary Finance buildings, surface/drain joins and infrastructure.",
+    "notAWholeCityCoverageClaim": true
+  },
+  "runtimeImagesAdded": 0,
+  "newAppearanceBindings": 0,
+  "currentConditionAccepted": false,
+  "wholeBlockAccepted": false,
+  "activeMapChanged": false,
+  "sourceProofSha256": {
+    ".cache/city-finance-current-photos/fetch.json": "49fc30968b2150f76b65c8d23a7016282eb437b81fd415a5c16cd92968f9d482",
+    ".cache/city-finance-current-photos/gss-gallery.html": "8211fe0234c6eea3b6830c0b3e3ab833a9f57b4c42e43a917536ae66697e0f76",
+    ".cache/city-finance-current-photos/gallery-images.json": "8f67e3b832fcc3915c89f43f1f9b5f639319867e5fb2ae36a7e4f4e410825a8c",
+    ".cache/city-finance-current-photos/gallery-date-audit.json": "1d34457a82b224bd6ae9fcb0ff67228a4d3e61e445f29d7882c5a34aea9c355a",
+    ".cache/city-finance-current-photos/gallery-rest.json": "0e13a82094071fa063e00283ef24be51fa14ef5be555f5fb4a173d2ad3ef98ac",
+    ".cache/city-finance-current-photos/gallery-exact-rest.json": "8fcfce58c6d6ea06675445dd11cc44352979e6335f2f9855a7a3d681f42d24b5",
+    ".cache/city-finance-current-photos/street-imagery-fetch.json": "33934d131a4b551bcf4c9789fb6cd712f34fb865fe6eaebfa5fe3bda47de2b96",
+    ".cache/city-finance-current-photos/street-imagery-final-fetch.json": "54fd44c31dfd33075da6e5af460ce6d3eba17d0e59c821a82efbdb342e9ac6d0",
+    ".cache/city-finance-current-photos/panoramax-search.json": "0dd64954908904afec56dbab0752c22e79a6cb5c34a7e7aab12c50976c7a1da7",
+    ".cache/city-finance-current-photos/panoramax-camera-ring.json": "0dd64954908904afec56dbab0752c22e79a6cb5c34a7e7aab12c50976c7a1da7",
+    ".cache/city-finance-current-photos/gallery-review.jpg": "749414d67ce17f8b9387db44ab7a4aec1ffdf29965282e2fb08266f9b5d4916d",
+    ".cache/city-finance-current-photos/refresh-result.json": "fa21008f1c4b11a2611e080037a0ee468fb11dfa4266e1fb83b00db3d4193ba5",
+    ".cache/city-finance-current-photos/gallery-originals.json": "af962b1159ae649c14bcef01e0b8b7faf0cb81cb3dc69b11df856711536ad068",
+    ".cache/city-finance-current-photos/gallery-original-date-audit.json": "5772de681d45a45efa1aae043572e68a3605dceec634727e7a94924ca83ffee0",
+    ".cache/city-finance-current-photos/gallery-all-review.jpg": "8d27d2d9161a64a401c496fe120a5cf40559a17c9d038e4c380a3f05de802122",
+    ".cache/city-finance-current-photos/gss-gallery-refreshed.html": "748a82a478e5aeaaa0e89adb5d9b83abb8e7d9924232817b5aa8a266b3b27748"
+  }
+}

@@ -31,3 +31,9 @@ Re-clone the canonical repository before contributing. Do not merge/re-push an o
 
 - [Official Gitleaks project](https://github.com/gitleaks/gitleaks) — offline file/history scanning; downloaded release verified against the published SHA-256 and release API digest.
 - [git-filter-repo documentation](https://github.com/newren/git-filter-repo/blob/main/Documentation/git-filter-repo.txt) — targeted history replacement and post-removal coordination.
+
+## Release recheck — 9 November 2026
+
+The proposed source snapshot and all95 previously reachable commits were scanned with checksum-verified official Gitleaks8.30.1. Initial file scanning flagged63 generic-key matches, all SHA-256 source-file records. Each named source's bytes were checked against its digest. Eight containing-path exceptions now match only11 exact scanner key/value strings, retaining the two earlier exact prose exceptions. A synthetic unreviewed key in an excepted file remains blocked; there is no broad directory, hash-shape or provider-key exemption. Final proposed-file scanning reports zero findings; history scanning reports zero findings. Ignored source imagery, tool state, credentials and player databases remain outside Git.
+
+Focused review of the changed game mutation and WorldRoom code confirms session ownership, parameter-bound SQL, map-identity/revision guards, public representations without session tokens and authoritative shared movement/activity checks. The map-transition adapter remains an internal library, not a browser approval endpoint. Disposable D1/WebSocket fixtures pass26checks. These checks are not a full penetration test or dependency-vulnerability certification.

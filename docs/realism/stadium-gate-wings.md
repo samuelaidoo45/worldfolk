@@ -1,0 +1,11 @@
+# Presidential Entrance gate wings
+
+5 November 2026. Osu OSU-01, ACC-163 and ACC-287.
+
+February 2026 entrance photographs show the pale projecting slabs, grey street faces, dark high transoms, north window and small screened bay. August 2024 Street View shows the folded-up southern eave and dark end vents. The registered undated aerial separates the short roof bands from the longer north plate and southeast L-shaped plate. The southern end did not converge across three street views, so the selected section stops short of the uncertain boundary. [Frames, native audit and rejected fit](stadium-gate-wings-source.json)
+
+The 6.2 m northern and 14.1 m southern wall sections use original geometry with recessed exterior panels, overhanging concrete and a neutral rear finish. Measured dimensions, tenancy, interiors, rear details and present condition outside the photographed 2026 façades remain open. The two supplemental sections leave native owners 1810179374 and 1759525656 in place. No event graphics or venue access was inferred.
+
+The audited eaves leave at least 1.516 m beyond the nominal edge of the service road. Both roof and body outlines clear the 14 released building shards and the two road shards. Three old solid fence spans were removed and two trimmed at the wing walls. Elsewhere, the existing gate clearance, tree island, lower pavement, memorial stop and prior arrival data were retained. Regression checks cover the truck and pedestrian path, closed body and overhead eave clearance.
+
+The near difference is limited to the two wings and five affected fence spans. In the packed model, four triangles on the adjoining straight fence were recomputed because the simplified faces spanned the cut. The retained fence alignment and collision still follow the original segments. The near model adds 250 triangles and removes 92. The packed model adds 162 and removes 86. The other 66 near models and 204 packed files are exact. Chrome displayed the near and packed models and the south eave from the road side. 599 connected and 837 smoke tests passed, and all 144 public arrival rows are exact. Connected totals are 493,510 / 500,000 near vertices and 6,493,775 / 6,500,000 gzip bytes. Live signed-in and device verification remain open.

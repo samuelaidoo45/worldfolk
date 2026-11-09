@@ -4,6 +4,12 @@ import {applyPbrSurface,reflectionSky} from './pbr-materials.js';
 // Small, deterministic textures are shared by every district and interior. They
 // add surface detail without network requests or one texture allocation per mesh.
 const cache=new Map();
+// Names alone are not provenance: authored coastal textures also use the
+// worldfolk prefix. Only a texture actually owned by this cache is reproducible.
+export function surfaceTextureKind(texture){
+ for(const [kind,cached] of cache)if(cached===texture)return kind;
+ return null;
+}
 export function surfaceTexture(kind){
  if(cache.has(kind))return cache.get(kind);
  const size=128,data=new Uint8Array(size*size*4);let seed=971;

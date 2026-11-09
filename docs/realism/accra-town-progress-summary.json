@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-10-23",
+  "exhaustive": false,
+  "limitation": "All source records retained; neither the map extract nor supplementary community lists establish every current Greater Accra settlement or boundary.",
+  "map_area_records": 443,
+  "supplement_records": 187,
+  "planning_records": 630,
+  "unique_names": 616,
+  "distinct_places": "Unknown; aliases, same-name locations, overlapping areas and production zones need geographic reconciliation",
+  "map_type_counts": {
+    "suburb": 207,
+    "neighbourhood": 87,
+    "hamlet": 6,
+    "village": 103,
+    "town": 30,
+    "quarter": 6,
+    "locality": 4
+  },
+  "administrative_checkpoints": 29,
+  "map_areas_with_verified_whole_area_gates": 0,
+  "whole_area_percentages_measurable": 0,
+  "scoped_work_items": 293,
+  "work_status_counts": {
+    "In progress": 69,
+    "Queued": 217,
+    "Expansion": 6,
+    "Research": 1
+  },
+  "work_items_started_percent": 23.5,
+  "work_items_started_definition": "In progress inventory entries / all inventory entries; not city or town completion, land area or construction coverage",
+  "active_work_not_linked": [],
+  "area_scope_fields": [
+    "homes",
+    "shops_food",
+    "workplaces",
+    "schools_worship",
+    "health_services",
+    "transport",
+    "streets_paths",
+    "ground_water",
+    "people_activities",
+    "performance_sync"
+  ],
+  "next_checks": [
+    "Obtain current MMDA boundaries and complete community registers for all 29 checkpoints",
+    "Separate Greater Accra from Central/Eastern fringe and retain connector coverage explicitly",
+    "Resolve spelling aliases and same-name settlements by stable source ID/coordinates",
+    "Survey all named and unnamed blocks, roads, plots, water/coast/infrastructure and public approaches",
+    "Attach atomic implementation units, acceptance evidence and deployed/local versions before calculating coverage"
+  ]
+}

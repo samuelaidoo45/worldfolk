@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-main-roadside-utility",
+  "reviewed": "2026-11-08",
+  "captures": [
+    {
+      "id": "east-south",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,190h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D190!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 190,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/east-south.jpg",
+      "sha256": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a"
+    },
+    {
+      "id": "west-southeast",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,150h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 150,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/west-southeast.jpg",
+      "sha256": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777"
+    },
+    {
+      "id": "middle-south",
+      "url": "https://www.google.com/maps/@5.5511567,-0.1969064,26a,75y,180h,90t/data=!3m7!1e1!3m5!1svz-unnd3cza8zaypsnKe-Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dvz-unnd3cza8zaypsnKe-Q%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "pano": "vz-unnd3cza8zaypsnKe-Q",
+      "position": [
+        -0.1969064,
+        5.5511567
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 902
+      },
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; source pixels excluded from runtime.",
+      "file": ".cache/city-valco-outer/middle-south.jpg",
+      "sha256": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416"
+    }
+  ],
+  "shaftPixels": [
+    [
+      1481,
+      629
+    ],
+    [
+      399,
+      616
+    ],
+    [
+      758,
+      614
+    ]
+  ],
+  "maximumResidualMetres": 0.2,
+  "maximumHeightSpreadMetres": 0.25,
+  "boardCentrePixels": [
+    [
+      1481,
+      416
+    ],
+    [
+      399,
+      437
+    ],
+    null
+  ],
+  "dimensionsEstimated": {
+    "height": 11,
+    "radius": 0.11,
+    "sides": 6,
+    "boardWidth": 1.1,
+    "boardHeight": 1.2,
+    "boardBase": 2.42,
+    "boardOutset": 0.14,
+    "boardDepth": 0.035
+  },
+  "appearance": {
+    "shaftColour": "#93978d",
+    "boardColour": "#eceee4",
+    "originalBoardText": [
+      "CASH",
+      "OUT"
+    ],
+    "note": "Original lettering and ring motif; no copied logo, phone number or provider pixels. Historical sign is scenery, not an active cash-out service or approved campaign."
+  },
+  "ground": {
+    "gameplayFloorMetres": 0,
+    "basis": "Existing shared flat game floor. Relative camera-height consistency is not an absolute elevation or terrain datum."
+  },
+  "hiddenDetailCorrection": {
+    "sourceId": 1762890744,
+    "observedFaces": [
+      0,
+      3
+    ],
+    "remove": "Unsupported repeated window strips and fascia on unseen faces1/2; retain native body, roof, observed fronts, collision and tree placement."
+  },
+  "scope": "Selected pole and board only; top height is unmeasured and wires/connections beyond the visible frame remain unbuilt. No private admission or present-day service claim.",
+  "currentAppearanceAccepted": false,
+  "wholeInfrastructureAccepted": false,
+  "terrainEnabled": false
+}

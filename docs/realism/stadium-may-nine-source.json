@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-05",
+  "status": "historical-reference-based-estimate",
+  "scope": "Osu OSU-01 / ACC-163 / ACC-287",
+  "projection": {
+    "reusedControls": [
+      {
+        "pixel": [
+          1220,
+          600
+        ],
+        "longitudeLatitude": [
+          -0.193459,
+          5.550943
+        ]
+      },
+      {
+        "pixel": [
+          600,
+          520
+        ],
+        "longitudeLatitude": [
+          -0.193875,
+          5.550996
+        ]
+      },
+      {
+        "pixel": [
+          990,
+          300
+        ],
+        "longitudeLatitude": [
+          -0.193614,
+          5.551143
+        ]
+      }
+    ],
+    "overheadCaptureDate": null,
+    "basePixel": [
+      566,
+      377
+    ],
+    "wallEndpointsPixels": [
+      [
+        510,
+        531
+      ],
+      [
+        615,
+        496
+      ]
+    ],
+    "viewingApronCentrePixelsApprox": [
+      684,
+      630
+    ],
+    "streetOrigin": [
+      -0.1938111,
+      5.5508392
+    ],
+    "eastStreetHeadingDegrees": 345,
+    "authoredBearingDegrees": 341.04,
+    "note": "The registered north-up aerial and east panorama place the historical estimate. Roof/object parallax and the angle of the front face remain approximate. The west frame is used only for boundary context."
+  },
+  "sourceLimits": [
+    "May 2026 GFA artwork is not a site photograph. Present condition and opening status require a fresh image or site visit.",
+    "The sculpture is original interpretive geometry. No scan, traced surface or photo pixels were used.",
+    "Only the visible bounded garden pad, short wall and a small public apron patch are represented. The full enclosure, doors, mature planting, level datum and adjoining drainage remain open."
+  ],
+  "native": {
+    "stadiumAreaWay": 11526929,
+    "approachWay": 169135212,
+    "starletsWay": 11155713,
+    "memorialNativeFeatureId": null,
+    "rights": "OpenStreetMap contributors / ODbL",
+    "releasedShards": "public/maps/accra-v1",
+    "shardSha256": {
+      "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+      "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+      "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+      "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+      "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+      "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+      "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+      "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+      "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+      "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+      "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+      "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+      "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+      "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+      "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+    },
+    "footprints": [
+      {
+        "id": "base",
+        "ring": [
+          [
+            -0.1939088094961117,
+            5.551095768980257
+          ],
+          [
+            -0.19389207127791452,
+            5.5511011820519345
+          ],
+          [
+            -0.19388719050388828,
+            5.5510862310197435
+          ],
+          [
+            -0.19390392872208545,
+            5.551080817948066
+          ],
+          [
+            -0.1939088094961117,
+            5.551095768980257
+          ]
+        ],
+        "minSampledRoadClearanceMetres": 9.231,
+        "nearestRoadId": 169135212
+      },
+      {
+        "id": "pad",
+        "ring": [
+          [
+            -0.19392469948763888,
+            5.551098658813825
+          ],
+          [
+            -0.19388092260962597,
+            5.55111281607821
+          ],
+          [
+            -0.19386823259725885,
+            5.551073943394512
+          ],
+          [
+            -0.19391200947527176,
+            5.551059786130128
+          ],
+          [
+            -0.19392469948763888,
+            5.551098658813825
+          ]
+        ],
+        "minSampledRoadClearanceMetres": 7.229,
+        "nearestRoadId": 169135212
+      },
+      {
+        "id": "wall",
+        "ring": [
+          [
+            -0.193935888611098,
+            5.550990252396622
+          ],
+          [
+            -0.19386545159974683,
+            5.551013437969637
+          ],
+          [
+            -0.19386443138890197,
+            5.551010367603378
+          ],
+          [
+            -0.19393486840025315,
+            5.550987182030363
+          ],
+          [
+            -0.193935888611098,
+            5.550990252396622
+          ]
+        ],
+        "minSampledRoadClearanceMetres": 0.432,
+        "nearestRoadId": 169135212
+      },
+      {
+        "id": "apron",
+        "ring": [
+          [
+            -0.19383403703381447,
+            5.550925457270109
+          ],
+          [
+            -0.193808285936234,
+            5.550933785072688
+          ],
+          [
+            -0.19380396296618552,
+            5.550920542729891
+          ],
+          [
+            -0.19382971406376598,
+            5.550912214927312
+          ],
+          [
+            -0.19383403703381447,
+            5.550925457270109
+          ]
+        ],
+        "minSampledRoadClearanceMetres": 1.598,
+        "nearestRoadId": 11155713
+      },
+      {
+        "id": "grass-0",
+        "ring": [
+          [
+            -0.19393994097478545,
+            5.551093021373755
+          ],
+          [
+            -0.19392449031183423,
+            5.551098018055303
+          ],
+          [
+            -0.19391277645417124,
+            5.551062135578044
+          ],
+          [
+            -0.19393232535214286,
+            5.551062425325824
+          ],
+          [
+            -0.19393994097478545,
+            5.551093021373755
+          ]
+        ],
+        "minSampledRoadClearanceMetres": 7.676,
+        "nearestRoadId": 169135212
+      },
+      {
+        "id": "grass-1",
+        "ring": [
+          [
+            -0.19388071343347238,
+            5.5511121753196875
+          ],
+          [
+            -0.19386298822744738,
+            5.55111601849868
+          ],
+          [
+            -0.19385573978552004,
+            5.5510821867231215
+          ],
+          [
+            -0.1938689995758094,
+            5.551076292842429
+          ],
+          [
+            -0.19388071343347238,
+            5.5511121753196875
+          ]
+        ],
+        "minSampledRoadClearanceMetres": 7.503,
+        "nearestRoadId": 169135212
+      }
+    ],
+    "buildingCandidatesReviewed": 5,
+    "nearbyRoadSegmentsReviewed": 18
+  },
+  "spec": {
+    "id": "stadium-may-nine-memorial",
+    "position": [
+      -0.193898,
+      5.551091
+    ],
+    "rotation": 18,
+    "base": {
+      "width": 1.95,
+      "depth": 1.75,
+      "height": 0.14
+    },
+    "plinth": {
+      "width": 1.32,
+      "depth": 1.2,
+      "height": 1.145
+    },
+    "figureHeight": 1.92,
+    "gardenPad": {
+      "x": 0,
+      "z": 0.55,
+      "width": 5.1,
+      "depth": 4.55
+    },
+    "wall": {
+      "position": [
+        -0.19390016,
+        5.55100031
+      ],
+      "rotation": 18.3,
+      "width": 8.22,
+      "depth": 0.36,
+      "height": 0.76
+    },
+    "lawnMargins": [
+      [
+        [
+          -4.35,
+          -1.65
+        ],
+        [
+          -2.55,
+          -1.65
+        ],
+        [
+          -2.55,
+          2.55
+        ],
+        [
+          -4.6,
+          1.85
+        ]
+      ],
+      [
+        [
+          2.55,
+          -1.65
+        ],
+        [
+          4.55,
+          -1.45
+        ],
+        [
+          4.15,
+          2.38
+        ],
+        [
+          2.55,
+          2.55
+        ]
+      ]
+    ],
+    "viewingApron": {
+      "position": [
+        -0.193819,
+        5.550923
+      ],
+      "rotation": 18,
+      "width": 3,
+      "depth": 1.55
+    }
+  },
+  "frames": [
+    {
+      "key": "aerial",
+      "url": "https://www.google.com/maps/@5.5510424,-0.1936981,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "credit": "Google Maps",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:08:13.775Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Registered overhead cross-check for the memorial, wall and apron. Capture date is unknown.",
+      "file": ".cache/city-stadium-presidential-entrance/aerial.jpg",
+      "sha256": "e63cd6b19208e0e6a73098f64258c246bc0fd6d2c512c539e84fd2d76b9eea27",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "older-front",
+      "url": "https://www.graphic.com.gh/sports/sports-news/memorial-held-for-victims-of-may-9-stadium-tragedy.html",
+      "imageUrl": "https://www.graphic.com.gh/images/images/articles/STATUE.jpg",
+      "captureDate": null,
+      "publicationDate": "2017-05-09",
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.458Z",
+      "credit": "Graphic Online",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "The front view shows the pose of two figures, stepped red granite pedestal, inset inscription and football device. Image capture is unknown.",
+      "file": ".cache/city-stadium-may-nine/older-front.jpg",
+      "sha256": "0225f6c550dd686124230055ed9c4674afc1c0c38f6e4fa234037c710a4127f0",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "2025-plinth",
+      "url": "https://www.graphic.com.gh/sports/sports-news/never-again-sports-minister-leads-call-for-safer-football-at-24th-may-9-stadium-disaster-anniversary.html",
+      "imageUrl": "https://www.graphic.com.gh/images/2025/drag/WhatsApp%20Image%202025-05-09%20at%209.20.36%20AM%201.jpeg",
+      "captureDate": "2025-05-09",
+      "publicationDate": "2025-05-09",
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.539Z",
+      "credit": "Graphic Online",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "Dated ceremony image. The main red stone and its border are visible. Wreaths, railings installed for the ceremony and apparent artificial turf are not permanent evidence.",
+      "file": ".cache/city-stadium-may-nine/2025-plinth.jpg",
+      "sha256": "fa25ab08841cf613d8d61e87002f32a91bcb89b15ce5a4f4435c79a5caef4de7",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "2025-paving",
+      "url": "https://www.ghanafa.org/24th-anniversary-of-may-9th-stadium-disaster-held-at-accra-sports-stadium?amp=1",
+      "imageUrl": "https://cdn.ghanafa.org/2025/05/7-563x422.jpeg",
+      "captureDate": "2025-05-09",
+      "publicationDate": "2025-05-09",
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.602Z",
+      "credit": "Ghana Football Association Communications",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "Dated ceremony image shows adjacent hard pavers, dry lawn and low shrubs. Uses only the visible permanent surface transitions as historical context.",
+      "file": ".cache/city-stadium-may-nine/2025-paving.jpg",
+      "sha256": "8a3d36629a841fcd1917081f5040c09d7999143f384c184814aaac0dff841ffe",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "2026-graphic",
+      "url": "https://ghanafa.org/may-9th-25th-anniversary-commemorative-message-from-the-ghana-football-association",
+      "imageUrl": "https://cdn.ghanafa.org/2026/05/WhatsApp-Image-2026-05-09-at-12.17.01.jpeg",
+      "captureDate": null,
+      "publicationDate": "2026-05-09",
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.703Z",
+      "credit": "Ghana Football Association Communications",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "excluded-artwork",
+      "purpose": "Commemorative graphic with a different headstone. Retained as historical event context only. Rejected as a photograph or geometry reference.",
+      "file": ".cache/city-stadium-may-nine/2026-graphic.jpg",
+      "sha256": "9ae5d182f78b75a4fb9888942a1f503afda5b4e77f5125ad73c24ed69bde5545",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "street-east",
+      "url": "https://www.google.com/maps/@5.5508392,-0.1938111,23a,90y,345h,92t/data=!3m7!1e1!3m5!1sWquk8iWA2b4I210ACFpogQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DWquk8iWA2b4I210ACFpogQ%26yaw%3D345!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.810Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "The sculpture and low front wall are visible north of the driveway; the public apron is across the drive.",
+      "file": ".cache/city-stadium-may-nine/street-east.jpg",
+      "sha256": "04a23a186112dd23fe4199f87f3fa574b878309b3ebf4d7a15c16092a2906cff",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "street-west",
+      "url": "https://www.google.com/maps/@5.5509415,-0.1940887,24a,90y,29h,93t/data=!3m7!1e1!3m5!1scndyGRY4eUD3g2Wsnz62PQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DcndyGRY4eUD3g2Wsnz62PQ%26yaw%3D29!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:55:22.961Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. The rights remain with the provider or photographer. No source pixels are included in runtime assets.",
+      "usage": "historical-context",
+      "purpose": "Independent west viewpoint confirms the boundary and approach context. Occlusion prevents an independent precise sculpture fit.",
+      "file": ".cache/city-stadium-may-nine/street-west.jpg",
+      "sha256": "90c3bc4f0d2fdf43fd4adbafe8916ca7354250a9e2d7d54e2ca5b2899b14cb8d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ]
+}

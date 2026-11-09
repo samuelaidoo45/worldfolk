@@ -1,3 +1,6 @@
+import {persistentPrecinctActivity} from '../../../public/game/persistent-precinct-activity.js';
+import {assertSavedMap,savedMapCompatible,MAP_SAVE_MESSAGE,SAVED_MAP_SQL,savedMapSqlValues} from '../../../public/game/map-save.js';
+import {mapIdentity} from '../../../public/game/map-release.js';
 import {CIVIC_VISITS} from '../../../public/game/independence-neighbourhood-data.js';
 import {REGUS_PLACE,REGUS_ENTRY} from '../../../public/game/airport-residential-data.js';
 import {OAK_PLACE,OAK_ENTRY} from '../../../public/game/oak-plaza-data.js';
@@ -7,10 +10,11 @@ import {HOTEL_PLACE,HOTEL_ENTRY} from '../../../public/game/airport-view-data.js
 import {MARINA_PLACE,MARINA_ENTRY} from '../../../public/game/airport-city-data.js';
 import {roadHeight} from '../../../public/game/road-elevation.js';
 import {GALLERIA_PLACE,GALLERIA_ENTRY} from '../../../public/game/city-galleria-data.js';
-import {MALL_ARRIVAL} from '../../../public/game/accra-mall-data.js';
+import {PUBLIC_PLACE_COORDS} from '../../../public/game/place-coordinates.js';
 import {APARTMENT_ENTRANCES} from '../../../public/game/apartment-data.js';
 import {validatedElevation} from '../../../public/game/precinct-navigation.js';
 import {ACCRA_BOUNDS} from '../../../public/game/map-region.js';
+import {mapReleaseHeaders,readMapReleaseHeaders,mapReleaseCompatible,MAP_RELEASE_MESSAGE} from '../../../public/game/map-release.js';
 import {landmarkArrival} from '../../../public/game/landmark-arrival.js';
 import {walkingArrival} from '../../../server/maps/router';
 import {resolveStartingPlace} from '../../../server/maps/starting-places';
@@ -35,6 +39,7 @@ type Player = {
 };
 
 const PLACE_COORDS: Record<string, [number, number]> = {
+  ...PUBLIC_PLACE_COORDS,
   ...Object.fromEntries(CIVIC_VISITS.map(v=>[v.id,[...v.position] as [number,number]])),
   [REGUS_PLACE.id]:[REGUS_ENTRY[0],REGUS_ENTRY[1]],
   [OAK_PLACE.id]:[OAK_ENTRY[0],OAK_ENTRY[1]],
@@ -44,11 +49,6 @@ const PLACE_COORDS: Record<string, [number, number]> = {
   [MARINA_PLACE.id]:[MARINA_ENTRY[0],MARINA_ENTRY[1]],
   [GALLERIA_PLACE.id]: [GALLERIA_ENTRY[0],GALLERIA_ENTRY[1]],
   ...Object.fromEntries(APARTMENT_ENTRANCES.map(e=>[e.place.id,e.position as [number,number]])),
-  home: [-0.1949, 5.5682], square: [-0.19256, 5.54742], nkrumah: [-0.2024, 5.5446],
-  jamestown: [-0.21213, 5.53309], makola: [-0.2069324, 5.548074], osu: [-0.1819, 5.5598],
-  labadi: [-0.140846, 5.561955], arts: [-0.2033, 5.5464], theatre: [-0.2005931, 5.5536671],
-  dubois: [-0.1698, 5.5815], mall: [MALL_ARRIVAL[0], MALL_ARRIVAL[1]], airport: [-0.1787, 5.6093],
-  eastlegon: [-0.1572, 5.6357], legon: [-0.1874, 5.6510], kaneshie: [-0.236208, 5.56594],
 };
 function placeCoords(id:string): [number,number]|null {
   if(Object.hasOwn(PLACE_COORDS,id))return PLACE_COORDS[id];
@@ -85,7 +85,7 @@ const ACTIONS: Record<string, Action> = {
 
 
 const clamp = (n: number) => Math.max(0, Math.min(100, Math.round(n)));
-const json = (data: unknown, status = 200, extra: HeadersInit = {}) => Response.json(data, {status, headers:{"Cache-Control":"no-store",...extra}});
+const json = (data: unknown, status = 200, extra: HeadersInit = {}) => Response.json(data, {status, headers:{"Cache-Control":"no-store",...extra,...mapReleaseHeaders()}});
 const cookieId = (request: Request) => request.headers.get("cookie")?.match(/(?:^|;\s*)accralife_session=([a-f0-9-]{36})(?:;|$)/)?.[1] ?? null;
 
 function view(p: Player) {
@@ -99,6 +99,7 @@ function view(p: Player) {
 function playerPosition(p:Player):[number,number]{return p.pos_lng!==null&&p.pos_lat!==null?[p.pos_lng,p.pos_lat]:placeCoords(p.place_id)??PLACE_COORDS.home}
 async function ownPlayer(db: D1Database, request: Request) {
   let player=await loadPlayer<Player>(db,request);
+  if(player)assertSavedMap(player.life_json);
   const room=player?sessionName(player.id):null;
   if(player?.session_token&&room&&env.WORLD_SESSIONS){
     const response=await env.WORLD_SESSIONS.get(env.WORLD_SESSIONS.idFromName(room)).fetch('https://room/checkpoint',{method:'POST',body:JSON.stringify({player,persist:request.method==='POST'})});
@@ -106,6 +107,7 @@ async function ownPlayer(db: D1Database, request: Request) {
     if(request.method==='POST')player=await db.prepare('SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?').bind(player.id).first<Player>();
     else if(live.player)player={...player,pos_lng:live.player.pos_lng,pos_lat:live.player.pos_lat,heading:live.player.heading,last_move_at:live.player.last_move_at};
   }
+  if(player)assertSavedMap(player.life_json);
   return player;
 }
 function elapsed(p: Player, minutes: number) {
@@ -129,11 +131,12 @@ export async function GET(request: Request) {
     const safeChannel=channel==="city"?"city":self?.place_id||"city";
     const messages=self?.handle?await db.prepare("SELECT m.id,m.channel,m.body,m.created_at,p.id AS player_id,p.name,p.avatar,(SELECT username FROM accounts WHERE player_id=p.id) AS handle FROM messages m JOIN players p ON p.id=m.player_id WHERE m.channel=? ORDER BY m.created_at DESC LIMIT 40").bind(safeChannel).all():{results:[]};
     if(messagesOnly)return json({messages:messages.results.reverse(),channel:safeChannel},200,sessionHeaders);
-    return json({self:self?view(self):null,onlineCount:presence?.total||0,players:online.results.map((p)=>{const life=readLife(p as Player),trip=life.transit,route=transit.routes.find(r=>r.id===trip?.routeId),ride=trip&&(trip.coordinates||route)?routePoint(trip.coordinates||route!.coordinates,trip.progress??(now-trip.startedAt)/(trip.endsAt-trip.startedAt)):null,[lng,lat]=ride?.position||playerPosition(p as Player);return {id:p.id,name:p.name,handle:p.handle,avatar:p.avatar,placeId:p.place_id,lng,lat,heading:ride?.heading??p.heading,driving:!!p.driving||!!ride,vehicle:ride?(trip?.vehicle||(trip?.kind==='taxi'?'car':'bus')):life.vehicle,health:life.health,outfit:life.outfit,elevation:life.elevation||0}}),messages:messages.results.reverse(),channel:safeChannel,residences:await residences(db,self?.id),accessAllowed:!self?.place_id.startsWith("p_")||await canEnter(db,self!,self!.place_id)},200,sessionHeaders);
-  } catch(error){console.error("world GET",error);return json({error:"Could not load the city"},500)}
+    return json({self:self?view(self):null,onlineCount:presence?.total||0,players:online.results.filter(p=>savedMapCompatible(p.life_json)).map((p)=>{const life=readLife(p as Player),trip=life.transit,route=transit.routes.find(r=>r.id===trip?.routeId),ride=trip&&(trip.coordinates||route)?routePoint(trip.coordinates||route!.coordinates,trip.progress??(now-trip.startedAt)/(trip.endsAt-trip.startedAt)):null,[lng,lat]=ride?.position||playerPosition(p as Player);return {id:p.id,name:p.name,handle:p.handle,avatar:p.avatar,placeId:p.place_id,lng,lat,heading:ride?.heading??p.heading,driving:!!p.driving||!!ride,vehicle:ride?(trip?.vehicle||(trip?.kind==='taxi'?'car':'bus')):life.vehicle,health:life.health,outfit:life.outfit,elevation:life.elevation||0,activityId:persistentPrecinctActivity(life.precinctActivity?.id)?.id||null}}),messages:messages.results.reverse(),channel:safeChannel,residences:await residences(db,self?.id),accessAllowed:!self?.place_id.startsWith("p_")||await canEnter(db,self!,self!.place_id)},200,sessionHeaders);
+  } catch(error){if((error as {code?:string})?.code==='MAP_SAVE_MIGRATION_REQUIRED')return json({error:MAP_SAVE_MESSAGE,code:'MAP_SAVE_MIGRATION_REQUIRED'},409);console.error("world GET",error);return json({error:"Could not load the city"},500)}
 }
 
 export async function POST(request: Request) {
+  if(!mapReleaseCompatible(readMapReleaseHeaders(request.headers)))return json({error:MAP_RELEASE_MESSAGE,code:'MAP_RELEASE_MISMATCH'},409);
   const db=env.DB;if(!db)return json({error:"World storage is unavailable"},503);
   const origin=request.headers.get("origin");if(origin&&origin!==new URL(request.url).origin)return json({error:"Origin not allowed"},403);
   if(!request.headers.get("content-type")?.includes("application/json"))return json({error:"JSON required"},415);
@@ -148,8 +151,10 @@ export async function POST(request: Request) {
     let p=await ownPlayer(db,request);if(!p)return json({error:"Create your Sim to play"},401);
     if(!p.handle)return json({error:'Register or sign in before entering the world',registrationRequired:true},403);
     if(p.driving&&!readLife(p).drivingSince){const migrated={...readLife(p),drivingSince:now-30000};await db.prepare("UPDATE players SET life_json=?,revision=revision+1 WHERE id=? AND revision=?").bind(JSON.stringify(migrated),p.id,p.revision).run();const updated=await db.prepare("SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?").bind(p.id).first<Player>();if(updated)p=updated;}
+    const outdoorActivity=readLife(p).precinctActivity;
+    if(outdoorActivity&&!['precinct-activity-end','respawn','vitals','heartbeat','chat'].includes(type))return json({error:'Stop your outdoor activity before doing this'},400);
     const resting=readLife(p).rest;
-    if(resting&&!['rest-end','respawn','vitals','heartbeat','chat'].includes(type))return json({error:resting.kind==='sleep'?'Wake up before doing this':'Stand up before doing this'},400);
+    if(resting&&!['precinct-activity-end','rest-end','respawn','vitals','heartbeat','chat'].includes(type))return json({error:resting.kind==='sleep'?'Wake up before doing this':'Stand up before doing this'},400);
     if(type==='explore-place'){
       const life=readLife(p);
       if(life.health<=0||life.arrested)return json({error:'Restart at home to continue'},400);
@@ -175,7 +180,7 @@ export async function POST(request: Request) {
       const updated=await db.prepare('SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?').bind(p.id).first<Player>();return json({self:view(updated!)});
     }
     const lifeInput=type==='act'&&input.actionId==='cook'?{type:'cook-inventory'}:input;
-    const lifeResult=await handleLife(db,p,lifeInput,view);if(lifeResult)return lifeResult;
+    const lifeResult=await handleLife(db,p,lifeInput,view);if(lifeResult){for(const [key,value] of Object.entries(mapReleaseHeaders()))lifeResult.headers.set(key,value);return lifeResult;}
     const life=readLife(p);
     if((life.health<=0||life.arrested)&&!["heartbeat","chat"].includes(type))return json({error:"Restart at home to continue"},400);
     if(life.transit&&!["heartbeat","chat"].includes(type))return json({error:"Your bus journey is in progress"},400);
@@ -195,8 +200,8 @@ export async function POST(request: Request) {
       const spawnCorrection=input.spawnCorrection===true&&distance<=35&&(p.last_move_at===p.last_action_at||now-p.last_move_at>=8000);
       if(!spawnCorrection&&distance>2.5+seconds*(p.driving?Math.max(12+Math.max(0,(now-(life.drivingSince||now))/1000)*6,life.autoDriveRate>1?22*Math.min(8,life.autoDriveRate)+4:0):7))return json({error:"Move through the city to get there"},400);
       const elevation=validatedElevation(playerPosition(p),[lng,lat],life.elevation,input.elevation,!!p.driving);
-      if(elevation===null)return json({error:"Use the stairs to reach this platform"},400);
-      const moved=await db.prepare("UPDATE players SET pos_lng=?,pos_lat=?,heading=?,last_move_at=?,last_seen_at=?,life_json=json_set(life_json,'$.elevation',?) WHERE id=? AND revision=? AND last_move_at=?").bind(lng,lat,((Math.round(heading)%360)+360)%360,now,now,elevation,p.id,p.revision,p.last_move_at).run();
+      if(elevation===null)return json({error:"That route is blocked. Walk around obstacles and use stairs to reach raised places."},400);
+      const moved=await db.prepare(`UPDATE players SET pos_lng=?,pos_lat=?,heading=?,last_move_at=?,last_seen_at=?,life_json=json_set(life_json,'$.elevation',?,'$.mapRelease',json(?)) WHERE id=? AND revision=? AND last_move_at=? AND ${SAVED_MAP_SQL}`).bind(lng,lat,((Math.round(heading)%360)+360)%360,now,now,elevation,JSON.stringify(mapIdentity()),p.id,p.revision,p.last_move_at,...savedMapSqlValues()).run();
       if(!moved.meta.changes)return json({error:"Slow down"},429);
       return json({ok:true,lng,lat});
     }
@@ -276,5 +281,5 @@ export async function POST(request: Request) {
       return json({ok:true});
     }
     return json({error:"Unknown action"},400);
-  } catch(error){console.error("world POST",error);return json({error:"The city could not save that action"},500)}
+  } catch(error){if((error as {code?:string})?.code==='MAP_SAVE_MIGRATION_REQUIRED')return json({error:MAP_SAVE_MESSAGE,code:'MAP_SAVE_MIGRATION_REQUIRED'},409);console.error("world POST",error);return json({error:"The city could not save that action"},500)}
 }

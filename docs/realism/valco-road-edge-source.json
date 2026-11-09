@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-supermarket-paired-carriageway-edge-study",
+  "reviewed": "2026-11-09",
+  "captures": [
+    {
+      "id": "east-west-road",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,270h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D270!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-09",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-road-edge/east-west-stable.jpg",
+      "sha256": "1eb98d11f696a56d87cec24012a15fbedb304d4d5bdd3bc77e1feae7ef09c306",
+      "observationReviewDate": "2026-11-09",
+      "pano": "zF0LtYpI5Gaf9d8qJStYog",
+      "controlOriginId": "east-south",
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "frameFile": ".cache/city-valco-road-edge/east-west-stable-capture.json",
+      "frameSha256": "fa45f9985158d5a0e0bf372e50b6f93991433b0eea4575e63be57396ff949428",
+      "observation": "Finite road-side kerb toe; source pixels independently inspected on a coordinate-grid display. Optics, camera geolocation, yaw and root/road level remain estimates.",
+      "acquisitionDate": "2026-11-09"
+    },
+    {
+      "id": "west-east-road",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,90h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D90!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 90,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-09",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-road-edge/west-east.jpg",
+      "sha256": "478a088e05336c6766a2335880856cc0792a84d12b5d792325877d4d742d2fb0",
+      "observationReviewDate": "2026-11-09",
+      "pano": "KEj2StYl1HV8PtWikUke0g",
+      "controlOriginId": "west-southeast",
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "frameFile": ".cache/city-valco-road-edge/west-east-capture.json",
+      "frameSha256": "467957d64751e5c88ce764fc0763630c601b175d30370dc90dc76da46ebaaf8c",
+      "observation": "Finite road-side kerb toe; source pixels independently inspected on a coordinate-grid display. Optics, camera geolocation, yaw and root/road level remain estimates.",
+      "acquisitionDate": "2026-11-09"
+    },
+    {
+      "id": "middle-east-road",
+      "url": "https://www.google.com/maps/@5.5511567,-0.1969064,26a,75y,90h,90t/data=!3m7!1e1!3m5!1svz-unnd3cza8zaypsnKe-Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dvz-unnd3cza8zaypsnKe-Q%26yaw%3D90!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "pano": "vz-unnd3cza8zaypsnKe-Q",
+      "position": [
+        -0.1969064,
+        5.5511567
+      ],
+      "headingDegrees": 90,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-09",
+      "credit": "Google Street View",
+      "rights": "Research only; source pixels excluded from runtime.",
+      "file": ".cache/city-valco-road-edge/middle-east.jpg",
+      "sha256": "9faef552783dd45f9eea2fadef0cf28e98ab4193dfed700293b1ca071b4a0ba2",
+      "observationReviewDate": "2026-11-09",
+      "controlOriginId": "middle-south",
+      "frameFile": ".cache/city-valco-road-edge/middle-east-capture.json",
+      "frameSha256": "39624bd1c23618607c4996e2f8c97cff666ccc7e9db156242ecb4569c55cd471",
+      "observation": "Finite road-side kerb toe; source pixels independently inspected on a coordinate-grid display. Optics, camera geolocation, yaw and root/road level remain estimates.",
+      "acquisitionDate": "2026-11-09"
+    }
+  ],
+  "controlSource": "docs/realism/valco-roadside-utility-source.json",
+  "roadId": 514454853,
+  "nativeSegmentIndex": 3,
+  "nativeSegment": [
+    [
+      -0.1969104,
+      5.5511321
+    ],
+    [
+      -0.1966127,
+      5.5511636
+    ]
+  ],
+  "requestedLongitudes": [
+    -0.19688,
+    -0.19683
+  ],
+  "requestedScope": "Finite diagnostic native-line span around the selected concrete block; not a surveyed property/road boundary.",
+  "shopSide": {
+    "cameraIds": [
+      "east-west-road",
+      "west-east-road",
+      "middle-east-road"
+    ],
+    "pixels": [
+      [
+        [
+          100,
+          790
+        ],
+        [
+          550,
+          602
+        ]
+      ],
+      [
+        [
+          950,
+          571
+        ],
+        [
+          1425,
+          758
+        ]
+      ],
+      [
+        [
+          1100,
+          628
+        ],
+        [
+          1425,
+          769
+        ]
+      ]
+    ]
+  },
+  "medianSide": {
+    "cameraIds": [
+      "east-west-road",
+      "west-east-road"
+    ],
+    "pixels": [
+      [
+        [
+          925,
+          654
+        ],
+        [
+          1075,
+          896
+        ]
+      ],
+      [
+        [
+          675,
+          652
+        ],
+        [
+          735,
+          558
+        ]
+      ]
+    ]
+  },
+  "medianOcclusion": {
+    "cameraId": "middle-east-road",
+    "reason": "The Street View camera car obscures the near median toe over the selected station. The visible far segment cannot be extrapolated backwards or counted as a third observation."
+  },
+  "planeOffsetsMetres": [
+    -0.25,
+    -0.15,
+    0
+  ],
+  "planePolicy": "Sensitivity cases relative to the independently fitted pole-base plane; not measured kerb heights, chosen road elevation or a physical datum calibration. The same offset is retained for both edges within each case.",
+  "maximumCrossViewSpreadMetres": 0.35,
+  "thresholdPurpose": "Retained diagnostic consistency threshold, not measured absolute survey accuracy; no averaged road polygon or automatic activation even if consistent.",
+  "inspectionDisplays": [
+    ".cache/city-valco-road-edge/east-west-stable-grid.html",
+    ".cache/city-valco-road-edge/west-east-grid.html",
+    ".cache/city-valco-road-edge/middle-east-grid.html",
+    ".cache/city-valco-road-edge/east-west-stable-median.html",
+    ".cache/city-valco-road-edge/west-east-median.html"
+  ],
+  "timeline": {
+    "reviewed": "2026-11-09",
+    "originId": "east-west-road",
+    "newestVisibleCaptureMonth": "2024-08",
+    "olderVisibleCaptureMonth": "2016-01",
+    "otherRecentSourceEstablished": false,
+    "publicationDate": null,
+    "uploadDate": null,
+    "evidence": "Visible See more dates list and See latest date returned August2024 at this origin; other origins visibly retain August2024. This is not current-condition certification."
+  },
+  "rejectedCapture": {
+    "file": ".cache/city-valco-road-edge/rejected-unsettled-east-west.jpg",
+    "sha256": "b1addd2b229260ce97777a8b6c305d0191e3308f8ab2d2556e3b3f6a46a8846d",
+    "measurementsUsed": false,
+    "reason": "First capture after viewport resizing showed a left black strip and displaced UI, with a stale doubled canvas buffer. Reload at the declared viewport restored the full frame; only the reloaded native image is measured."
+  },
+  "preliminaryPicksWithdrawn": {
+    "eastShop": [
+      [
+        100,
+        786
+      ],
+      [
+        550,
+        589
+      ]
+    ],
+    "reason": "Initial whole-frame reading did not consistently follow the road-side toe of the vertical kerb face; corrected from original-pixel grid before the source register was built."
+  },
+  "currentConditionAccepted": false,
+  "wholeForecourtAccepted": false,
+  "runtimeChanged": false,
+  "sourcePixelsShipped": false,
+  "nextAction": "Compare independently identified drain-grate/kerb-joint controls and same-origin rotated pole observations before fitting camera yaw, geolocation or road level. Keep each raw camera, finite extent and height scenario; do not choose the most convenient view, extrapolate the car-occluded median, average away disagreement, narrow the road to clear a block, or activate raised kerb/terrain from these estimates."
+}

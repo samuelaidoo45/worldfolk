@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-finite-kerb-registration",
+  "reviewed": "2026-11-08",
+  "nativeRoadId": 514454853,
+  "captures": [
+    {
+      "id": "east-west",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,270h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D270!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        1080
+      ],
+      "file": ".cache/city-valco-kerb/east-west.jpg",
+      "sha256": "a7d6a8eafde4bb272f6cfec6b4ed74ea7563adaa785d9ded988474900a6c6921",
+      "pano": "zF0LtYpI5Gaf9d8qJStYog",
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          1080
+        ],
+        "afterViewport": [
+          1728,
+          1080
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 1080
+      }
+    },
+    {
+      "id": "west-southeast",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,150h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 150,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/west-southeast.jpg",
+      "sha256": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777"
+    },
+    {
+      "id": "middle-south",
+      "url": "https://www.google.com/maps/@5.5511567,-0.1969064,26a,75y,180h,90t/data=!3m7!1e1!3m5!1svz-unnd3cza8zaypsnKe-Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dvz-unnd3cza8zaypsnKe-Q%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "pano": "vz-unnd3cza8zaypsnKe-Q",
+      "position": [
+        -0.1969064,
+        5.5511567
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 902
+      },
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; source pixels excluded from runtime.",
+      "file": ".cache/city-valco-outer/middle-south.jpg",
+      "sha256": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416"
+    }
+  ],
+  "controlSource": "docs/realism/valco-roadside-utility-source.json",
+  "controls": [
+    {
+      "id": "east-drain-grate",
+      "pixels": [
+        [
+          450,
+          698
+        ],
+        [
+          227,
+          685
+        ],
+        [
+          933,
+          742
+        ]
+      ]
+    },
+    {
+      "id": "west-drain-grate",
+      "pixels": [
+        [
+          550,
+          647
+        ],
+        [
+          590,
+          746
+        ],
+        [
+          1496,
+          704
+        ]
+      ]
+    }
+  ],
+  "observationPolicy": "Approximate visible grate centres independently picked from native-size frames; not adjusted to minimize residual. Horizontal agreement does not measure absolute accuracy. Different camera origins, same August2024 capture month. Same-origin rotated views do not add independent controls.",
+  "finiteKerb": {
+    "pixels": [
+      [
+        [
+          430,
+          691
+        ],
+        [
+          570,
+          626
+        ]
+      ],
+      [
+        [
+          195,
+          662
+        ],
+        [
+          660,
+          734
+        ]
+      ],
+      [
+        [
+          905,
+          694
+        ],
+        [
+          1520,
+          665
+        ]
+      ]
+    ],
+    "estimatedHeightAboveControlMetres": 0,
+    "maximumCrossViewSpreadMetres": 0.35,
+    "plane": "Conditional pole-base plane only. Actual road below kerb and slope are unresolved; no game height/material/collision is assigned."
+  },
+  "rejectedMatch": {
+    "description": "B foreground grate incorrectly paired with C central grate; these are different grates.",
+    "cameraIndices": [
+      1,
+      2
+    ],
+    "pixels": [
+      [
+        590,
+        746
+      ],
+      [
+        933,
+        742
+      ]
+    ]
+  },
+  "publicationDate": null,
+  "uploadDate": null,
+  "rights": "Google Street View reference research only. No source pixels included in runtime or distributable assets.",
+  "currentConditionAccepted": false,
+  "runtimeActivationAllowed": false
+}

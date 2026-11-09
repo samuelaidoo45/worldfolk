@@ -15,6 +15,8 @@ const q=new THREE.Quaternion(),q2=new THREE.Quaternion();
 function hash(value){let n=0;for(const c of value)n=(Math.imul(n,31)+c.charCodeAt(0))>>>0;return n}
 const gender=icon=>String(icon).startsWith('👩')?'Female':'Male';
 let clothTexture;
+const shadowGeometry=new THREE.PlaneGeometry(.8,.65),phoneGeometry=new THREE.BoxGeometry(.075,.15,.012);
+shadowGeometry.userData.shared=phoneGeometry.userData.shared=true;
 const material=(name,color,roughness)=>{const m=tagSurface(new THREE.MeshStandardMaterial({color,roughness,metalness:0}),name==='skin'?'skin':'fabric');m.name=name;if(!clothTexture){clothTexture=surfaceTexture('fabric').clone();clothTexture.repeat.set(12,12);clothTexture.userData.shared=true;clothTexture.needsUpdate=true}m.map=clothTexture;m.bumpMap=clothTexture;m.bumpScale=.0015;m.userData.graphicsEnhanced=true;return m};
 
 // Convert the CC0 base into a clothed civilian. Skin retains the authored face
@@ -66,7 +68,7 @@ function poseJoint(bone,parentBind,restLocal,restDelta=new THREE.Quaternion()){
 }
 export function createRiggedActor(template,icon='🧑🏾',identity=''){
  const group=new THREE.Group(),visual=clone(template),seed=hash(identity||icon),bones=new Map(),binds=new Map();
- group.name='Worldfolk human';group.userData.humanoid=true;visual.name='rigged-human';group.add(visual);
+ group.name='Worldfolk human';group.userData.humanoid=true;group.userData.crowdRig='civilian-v1';visual.name='rigged-human';group.add(visual);
  visual.updateMatrixWorld(true);
  visual.traverse(o=>{if(o.isBone){bones.set(o.name,o);binds.set(o.name,{local:o.quaternion.clone(),parent:o.parent.getWorldQuaternion(new THREE.Quaternion())})}});
  const originals=new Map();visual.traverse(o=>{if(!o.isMesh)return;const copy=m=>{if(!originals.has(m)){const c=m.clone();c.userData={...m.userData};originals.set(m,c)}return originals.get(m)};o.material=Array.isArray(o.material)?o.material.map(copy):copy(o.material);o.frustumCulled=false});
@@ -91,10 +93,10 @@ export function createRiggedActor(template,icon='🧑🏾',identity=''){
  visual.rotation.y=Math.PI;visual.position.y=.025;
  // Keep both bases near 1.8m; do not scale NPCs down relative to the player.
  if(gender(icon)==='Female')visual.scale.setScalar(1.02);
- const shadow=new THREE.Mesh(new THREE.PlaneGeometry(.8,.65),new THREE.MeshBasicMaterial({map:contactShadow(),color:0x172723,transparent:true,opacity:.48,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=.012;shadow.userData.dynamic=true;group.add(shadow);
+ const shadow=new THREE.Mesh(shadowGeometry,new THREE.MeshBasicMaterial({map:contactShadow(),color:0x172723,transparent:true,opacity:.48,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=.012;shadow.userData.dynamic=true;group.add(shadow);
  const boneDistance=(a,b)=>bones.get(a).getWorldPosition(new THREE.Vector3()).distanceTo(bones.get(b).getWorldPosition(new THREE.Vector3()));
  const upper=boneDistance('thigh_l','calf_l'),lower=boneDistance('calf_l','foot_l');
- const phone=new THREE.Mesh(new THREE.BoxGeometry(.075,.15,.012),new THREE.MeshStandardMaterial({color:0x17212c,roughness:.35}));phone.position.set(0,1.5,-.43);phone.userData.dynamic=true;phone.visible=false;group.add(phone);
+ const phone=new THREE.Mesh(phoneGeometry,new THREE.MeshStandardMaterial({color:0x17212c,roughness:.35}));phone.position.set(0,1.5,-.43);phone.userData.dynamic=true;phone.visible=false;group.add(phone);
  let last=null,phase=0,blend=0,smoothSpeed=0;
  function animate(t,moving,options={}){
   const dt=last===null?1/60:Math.max(0,Math.min(.05,t-last));last=t;
@@ -146,6 +148,7 @@ export function createActor(icon='🧑🏾',identity='',{prepare}={}){
  // This fallback is only used while the local model downloads or on load failure.
  // Preserve the root so existing city/interior references and world state survive.
  if(typeof window!=='undefined'){
+  root.userData.entryAssetPending=true;
   let disposed=false,lastOutfit,lastDetail='near';actor.setDetail=value=>{lastDetail=value};root.userData.gpuReady=!prepare;actor.prepared=prepare?prepare(root).then(ok=>{root.userData.gpuReady=true;return ok}):Promise.resolve(true);const fallbackOutfit=actor.outfit;actor.outfit=id=>{lastOutfit=id;fallbackOutfit(id)};root.userData.releaseResources=()=>{disposed=true;root.userData.disposed=true};
   actor.ready=loadHumanTemplate(sex).then(async template=>{
    await actor.prepared;if(disposed)return false;
@@ -153,9 +156,9 @@ export function createActor(icon='🧑🏾',identity='',{prepare}={}){
    if(prepare)await prepare(fresh);if(disposed){disposeScene(fresh);return false;}upgraded.outfit(lastOutfit);upgraded.setDetail(lastDetail);
    for(const child of [...root.children]){root.remove(child);disposeScene(child)}
    for(const child of [...fresh.children])root.add(child);
-   root.userData.releaseResources=()=>{disposed=true;root.userData.disposed=true;fresh.userData.releaseResources()};root.userData.gpuReady=true;
+   root.userData.releaseResources=()=>{disposed=true;root.userData.disposed=true;fresh.userData.releaseResources()};root.userData.gpuReady=true;root.userData.crowdRig=fresh.userData.crowdRig;
    Object.assign(actor,upgraded,{group:root,animate(...args){upgraded.animate(...args);root.position.y=fresh.position.y},pose(...args){upgraded.pose(...args);root.position.y=fresh.position.y}});return true;
-  }).catch(error=>{root.userData.assetError=error.message;console.warn('Worldfolk human asset unavailable:',error.message);return false});
+  }).catch(error=>{root.userData.assetError=error.message;console.warn('Worldfolk human asset unavailable:',error.message);return false}).finally(()=>{root.userData.entryAssetPending=false});
  }
  return actor;
 }

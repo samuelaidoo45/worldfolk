@@ -2,7 +2,7 @@ import * as T from './three.module.js';
 import {createActor} from './world3d.js';
 import {cityEnvironment} from './graphics-materials.js';
 import {mobileFieldOfView} from './display-settings.js';
-import {interiorRenderer,disposeScene} from './render-utils.js';
+import {interiorRenderer,disposeScene,instanceAnimatedModels} from './render-utils.js';
 import {createRoomPhysics} from './room-physics.js';
 import {buildMallInterior} from './accra-mall-interior-model.js';
 import {MALL_SHOPS,MALL_CAST,mallActivityState} from './accra-mall-data.js';
@@ -19,6 +19,7 @@ export function createAccraMallInterior({avatar,identity,outfit}){
  for(let i=0;i<6;i++)people.push({name:'Shopper',floor:0,x:i%2?15:-15,z:-24+i*9,walk:true,direction:i%2?1:-1,actor:createActor(i%2?'👩🏽':'👨🏾','mall-shopper-'+i)});
  for(let i=0;i<4;i++)people.push({name:'Cinema guest',floor:1,x:i%2?4.8:-4.8,z:-3.8+Math.floor(i/2)*5.2,sit:true,actor:createActor(i%2?'👩🏾':'👨🏽','mall-cinema-'+i)});
  people.forEach(p=>{scene.add(p.actor.group);p.actor.group.traverse(o=>o.castShadow=false)});actor.group.traverse(o=>o.castShadow=false);
+ const crowdRenderer=instanceAnimatedModels(people.map(p=>p.actor.group),{renderer});scene.add(crowdRenderer.group);
  let floor=0,[x,z]=floors[0].layout.spawn,yaw=0,pitch=0,last=0,width=0,height=0,moved=0,ticket=false,seat=null,drag=null;
  const activity=mallActivityState(),target=new T.Vector3(),look=new T.Vector3();
  const film=document.createElement('canvas');film.width=768;film.height=384;const ctx=film.getContext('2d'),filmTexture=new T.CanvasTexture(film);filmTexture.colorSpace=T.SRGBColorSpace;floors[1].screen.material.map=filmTexture;let lastFilm=-1;
@@ -68,9 +69,9 @@ export function createAccraMallInterior({avatar,identity,outfit}){
   for(;distance>1;distance-=.25){const cx=x-Math.sin(a)*distance,cz=z+Math.cos(a)*distance;if(f.physics.clear(cx,cz)&&f.physics.visible([x,z],[cx,cz]))break}
   if(activity.resting==='watch'){target.set(seat.x,1.5,seat.z+.2);look.set(0,4,-16);actor.group.visible=false}
   else {const px=seat?.x??x,pz=seat?.z??z;target.set(px-Math.sin(a)*distance,mode==='first'?1.65:Math.min(4.6,2+distance*.18)+pitch,pz+Math.cos(a)*distance);look.set(px+Math.sin(a)*2,1.25,pz-Math.cos(a)*2);actor.group.visible=mode!=='first'}
-  camera.position.lerp(target,1-Math.exp(-dt*9));camera.lookAt(look);renderer.render(scene,camera);
+  camera.position.lerp(target,1-Math.exp(-dt*9));camera.lookAt(look);crowdRenderer.update();renderer.render(scene,camera);
  }
- return {move,nearby,interact,render,look(a,b=0){yaw+=a;pitch=Math.max(-.6,Math.min(1.1,pitch+b*.03))},setOutfit(id){actor.outfit(id)},
+ return {get entryStatus(){return renderer.entryStatus},move,nearby,interact,render,look(a,b=0){yaw+=a;pitch=Math.max(-.6,Math.min(1.1,pitch+b*.03))},setOutfit(id){actor.outfit(id)},
   playAction(id){if(id==='cinema'){ticket=true;switchFloor(1);x=0;z=12;activity.start('watch');seat={x:2.7,z:9.2,yaw:0}}},
   get bearing(){return yaw},get position(){return [x,z]},get name(){return floor?'Accra Mall · Cinema':'Accra Mall'},get isActing(){return false},description:'Shops · food court · cinema · retail work',
   debug:{floors},destroy(){disposeScene(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove()}};

@@ -1,0 +1,98 @@
+{
+  "reviewed": "2026-11-08",
+  "sourceIds": [
+    1762890730,
+    1762890722
+  ],
+  "captures": [
+    {
+      "id": "nov2018-north-upright",
+      "url": "https://www.google.com/maps/place/Clogsag+Supermarket/@5.5510227,-0.1968864,3a,75y,180h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIC4t-z6gwE!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U9dMAN7LtAzoa2r63aLTFkrPlhl3_0pqODCUka08mc1-ypv2zWYgO5VRZcBc0Ed6mgPcjX7nx2nKCDmQjeOt8sU3PgYyF4g7N7OiFwOEf1yvVvanuRBCqWsFHvMmLrPpN4Djn5Y%3Dw900-h600-k-no-pi0-ya6-ro0-fo100!7i8704!8i4352!4m9!3m8!1s0xfdf91afb1580a8d:0xc983758cd084c9c6!8m2!3d5.5508594!4d-0.196849!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11fcsqfv1k?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "captureMonth": "2018-11",
+      "reviewed": "2026-11-08",
+      "credit": "Daniel Apaloo / Google Maps",
+      "file": ".cache/city-valco-canopy/nov2018-north-upright.png",
+      "poseUse": "Visual detail only; provider position/orientation not independently surveyed.",
+      "viewport": [
+        1728,
+        902
+      ],
+      "sha256": "e7d7c1a93cafdbddfa9b78569368c842b82052af2161a701fde554b25f59bc47",
+      "publicationDate": null,
+      "uploadDate": null,
+      "rights": "Daniel Apaloo / Google Maps. Research reference only; source pixels are not runtime textures."
+    },
+    {
+      "id": "nov2018-entrance-overview",
+      "url": "https://www.google.com/maps/place/Clogsag+Supermarket/@5.551015,-0.1966434,3a,75y,260h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIC4t5TLRA!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U8mhOZhyjIt0BSdgmh44SEkW2TnBC6TvygYCavo6zd7ve4lfZRu4T_9YyNw62zATaZlybn2bOED3uq6MQuyTek-PkZ8Z6BuziXynt0rMg-WOkQo4lxv1qA9ntyBEZfjHjfBi9AV%3Dw900-h600-k-no-pi0-ya21-ro0-fo100!7i8704!8i4352!4m9!3m8!1s0xfdf91afb1580a8d:0xc983758cd084c9c6!8m2!3d5.5508594!4d-0.196849!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11fcsqfv1k?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "captureMonth": "2018-11",
+      "reviewed": "2026-11-08",
+      "credit": "Daniel Apaloo / Google Maps",
+      "file": ".cache/city-valco-canopy/nov2018-entrance-overview.png",
+      "poseUse": "Visual detail only; roof and awning are separate planes.",
+      "viewport": [
+        1728,
+        902
+      ],
+      "sha256": "f9eaa8cff131e77147651d07812bcdc1d5788834e7d6dce81dfd54ab5fe1dc71",
+      "publicationDate": null,
+      "uploadDate": null,
+      "rights": "Daniel Apaloo / Google Maps. Research reference only; source pixels are not runtime textures."
+    },
+    {
+      "id": "nov2018-entrance-straight",
+      "url": "https://www.google.com/maps/place/Clogsag+Supermarket/@5.551015,-0.1966434,3a,37.5y,225h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIC4t5TLRA!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U8mhOZhyjIt0BSdgmh44SEkW2TnBC6TvygYCavo6zd7ve4lfZRu4T_9YyNw62zATaZlybn2bOED3uq6MQuyTek-PkZ8Z6BuziXynt0rMg-WOkQo4lxv1qA9ntyBEZfjHjfBi9AV%3Dw900-h600-k-no-pi0-ya346-ro0-fo100!7i8704!8i4352!4m9!3m8!1s0xfdf91afb1580a8d:0xc983758cd084c9c6!8m2!3d5.5508594!4d-0.196849!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11fcsqfv1k?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "captureMonth": "2018-11",
+      "reviewed": "2026-11-08",
+      "credit": "Daniel Apaloo / Google Maps",
+      "file": ".cache/city-valco-canopy/nov2018-entrance-straight.png",
+      "poseUse": "Visual detail only; six stair rises provisionally counted, separate low canopy; absolute position unverified.",
+      "viewport": [
+        1728,
+        902
+      ],
+      "sha256": "db78ebe7d3d77f755290b49326ac29e6a5ca3757b7311f60eb103a2459e5bb18",
+      "publicationDate": null,
+      "uploadDate": null,
+      "rights": "Daniel Apaloo / Google Maps. Research reference only; source pixels are not runtime textures."
+    }
+  ],
+  "observations": {
+    "north": {
+      "glazedColumns": 4,
+      "projectingFins": 3,
+      "transomsPerColumn": 2,
+      "signLines": [
+        "CLOGSAG",
+        "SUPERMARKET"
+      ],
+      "dimensionsEstimated": true,
+      "note": "Unobscured November2018 north panorama resolves the count obscured by trees in2024. No current2026 facade acceptance."
+    },
+    "entrance": {
+      "sixRisesProvisional": true,
+      "independentLowerCanopy": true,
+      "blueSupports": true,
+      "glazedFrontage": true,
+      "header": "CLOGSAG WELFARE SHOP",
+      "registeredGroundOutline": false,
+      "observation": "Separate low canopy and broad flared stair ends appear in the main frontage panorama. Roof trace is not a ground-wall survey.",
+      "hold": "Reconcile the upper roof outline, recessed wall and covered landing before inserting stairs or granting a walking floor. Provider2018 panorama GPS/orientation is not an independent survey; rough post correspondences lie within the existing estimated opaque envelope and cannot authorize a cut."
+    }
+  },
+  "currentSearch": {
+    "reviewed": "2026-11-08",
+    "queries": [
+      "CLOGSAG supermarket 2026 photos entrance",
+      "CLOGSAG supermarket 2025"
+    ],
+    "leads": [
+      "https://www.goafricaonline.com/gh/972654-clogsag-supermarket",
+      "https://accrastreetjournal.com/business-directory-engine/clogsag-supermarket/"
+    ],
+    "result": "Business-directory leads do not establish image capture dates. No independently dated recent entrance capture was established."
+  },
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false
+}

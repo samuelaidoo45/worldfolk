@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-incoming-western-kerb",
+  "reviewed": "2026-11-04",
+  "sourceRoadId": 521717607,
+  "parentSource": "docs/realism/liberia-entry-source.json",
+  "parentSourceSha256": "59509a785625bae236774a34207d1f2c8ea01e65bd684ec2d4aa09ae55477554",
+  "nativeSource": "docs/realism/liberia-wave-native.json",
+  "nativeSourceSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "referenceIds": [
+    "liberia-incoming-western-kerb-undated"
+  ],
+  "url": "https://www.google.com/maps/@5.55084,-0.1985018,71m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+  "imageFile": ".cache/city-liberia-entry/source.jpg",
+  "imageSha256": "466042ef5f5e2624c69be31c333574159f44da4529a8a2d1566ef7069869d5ea",
+  "viewport": [
+    1728,
+    958
+  ],
+  "pixelFrame": {
+    "imageWidth": 1728,
+    "imageHeight": 958,
+    "beforeViewport": [
+      1728,
+      958
+    ],
+    "afterViewport": [
+      1728,
+      958
+    ]
+  },
+  "coordinateControls": [
+    {
+      "pixel": [
+        700,
+        420
+      ],
+      "position": [
+        -0.198612,
+        5.550879
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control1.jpg",
+      "imageSha256": "41903d8d99391f9df87e3afe6513408bebcd1c623c8b256bfdb0aaa7d834029b"
+    },
+    {
+      "pixel": [
+        1000,
+        300
+      ],
+      "position": [
+        -0.198411,
+        5.550959
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control2.jpg",
+      "imageSha256": "132a24172501b1382e283883799e0ddc3fc579f0fb4f4e291a6d71f56adb6659"
+    },
+    {
+      "pixel": [
+        1100,
+        700
+      ],
+      "position": [
+        -0.198344,
+        5.550693
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control3.jpg",
+      "imageSha256": "e2c5ce5788625468541e7ac1911458a7196d31537475071eb3697c7ce952fd04"
+    },
+    {
+      "pixel": [
+        500,
+        650
+      ],
+      "position": [
+        -0.198746,
+        5.550726
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control4.jpg",
+      "imageSha256": "baf1fab403bca0fdc0f29a11846d62210146392dfcd55a11b9ab8936423b963f"
+    }
+  ],
+  "maximumWithheldResidualMetres": 0.2,
+  "pixelSelectionUncertainty": 4,
+  "maximumSingleEdgeAllowanceMetres": 1.5,
+  "edgePixels": [
+    [
+      564,
+      226
+    ],
+    [
+      580,
+      245
+    ],
+    [
+      595,
+      263
+    ],
+    [
+      608,
+      279
+    ],
+    [
+      617,
+      292
+    ],
+    [
+      636,
+      325
+    ],
+    [
+      652,
+      357
+    ]
+  ],
+  "edgeMeaning": "Bright road-facing western kerb only; first four curve points extend the previously selected 617/292–652/357 edge. Not the rejected paving-interior trace.",
+  "nativeInterval": [
+    0.1,
+    1
+  ],
+  "side": "right",
+  "retainedRoadHalfWidthMetres": 5.5,
+  "outerWorkLimitMetres": 6.5,
+  "workLimitMeaning": "Previous generic pavement envelope only; not a second physical edge or an accepted pavement extent. Both transverse end cuts are artificial.",
+  "captureDate": null,
+  "captureMonth": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "reviewDate": "2026-11-04",
+  "credit": "Google Maps satellite display / Airbus / Maxar Technologies",
+  "rights": "Research and original modelling only. Source pixels remain ignored; no Git/runtime texture redistribution.",
+  "streetContext": {
+    "id": "nw",
+    "pano": "YezFcchvyk7hQG-53zgvRA",
+    "position": [
+      -0.1986939,
+      5.5510863
+    ],
+    "headingDegrees": 150,
+    "pitchDegrees": 0,
+    "verticalFovDegreesEstimated": 45,
+    "viewport": [
+      1728,
+      902
+    ],
+    "url": "https://www.google.com/maps/@5.5510863,-0.1986939,27a,45y,150h,90t/data=!3m7!1e1!3m5!1sYezFcchvyk7hQG-53zgvRA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DYezFcchvyk7hQG-53zgvRA%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+    "imageFile": ".cache/city-liberia-median-ground/nw150.jpg",
+    "imageSha256": "8f506bc197a4db6102c10293295763c5e10624baf4500e55f98b86fe1fe77657",
+    "frameMetadataFile": ".cache/city-liberia-median-ground/nw150-frame.json",
+    "frameMetadataSha256": "9fe3212e09ec6da2f0d7f72b1e11c086895dcb4d56ed31ee77d7265c4049c05a",
+    "pixelFrame": {
+      "imageWidth": 1728,
+      "imageHeight": 902,
+      "beforeViewport": [
+        1728,
+        902
+      ],
+      "afterViewport": [
+        1728,
+        902
+      ],
+      "beforeAfterObserved": true
+    },
+    "captureDate": null,
+    "captureMonth": "2024-09",
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-04",
+    "rights": "Google Street View research only; no pixels distributed in Git/runtime textures.",
+    "contextOnly": true,
+    "independentHorizontalSurvey": false,
+    "independentHeightSurvey": false
+  },
+  "historyReview": {
+    "file": ".cache/city-liberia-incoming/history.jpg",
+    "sha256": "998743546a698d39fda2dc35657cbb80c6ea1b75a9e0d257588555a54948f2ea",
+    "reviewDate": "2026-11-04",
+    "availableCaptureMonths": [
+      "2024-09",
+      "2016-02"
+    ],
+    "publicationDate": null,
+    "uploadDate": null,
+    "currentAppearanceAccepted": false
+  },
+  "groundHeight": 0,
+  "physicalKerbConstructed": false,
+  "pavingMaterialAssigned": false,
+  "currentAppearanceAccepted": false,
+  "nativeGeometryChanged": false,
+  "wholeJunctionAccepted": false,
+  "status": "candidate-horizontal-edge-connected-alignment-review-required",
+  "runtimeActivationAllowed": false,
+  "worldSurfaceCreated": false,
+  "reviewNote": "Preserve the full 0.1–1 native interval. Do not shorten it or remove a turning connector to avoid the alignment gate. Review the connected turn/lane/body envelope before any surface mask."
+}

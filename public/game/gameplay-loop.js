@@ -8,3 +8,11 @@ export function createGameplayLoop(step,{request=callback=>requestAnimationFrame
 export function isEditingTarget(element){
  return !!element&&!element.disabled&&(/^(INPUT|TEXTAREA|SELECT)$/.test(element.tagName)||!!element.isContentEditable)&&element.getClientRects().length>0;
 }
+// Keep the loop available for in-place sign-in, but never advance a stale
+// character while a refresh has no authenticated profile. No save is changed.
+export function pauseUnidentifiedGameplay(state,now){
+ if(!state.roam||state.self?.handle)return false;
+ state.keys.clear();state.joystick={x:0,y:0};state.walkVelocity=[0,0];
+ state.carSpeed=0;state.movementSpeed=0;state.lastFrame=now;
+ return true;
+}

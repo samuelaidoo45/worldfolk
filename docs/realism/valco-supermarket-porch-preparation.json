@@ -1,0 +1,218 @@
+{
+  "sourceFile": "docs/realism/valco-supermarket-porch-source.json",
+  "reviewed": "2026-11-08",
+  "status": "prepared-alternatives-not-gameplay-enabled",
+  "inputs": {
+    "docs/realism/valco-supermarket-porch-source.json": "5fbf912b86fd445e590dd081c0963a1756da94d3f41780b26686ff325ef0c23f",
+    "scripts/realism/build-valco-supermarket-porch.mjs": "88d43257cc279b672628e4e5f80461256f52566f7bac1a999d801da7bd8d6228",
+    "scripts/realism/porch-candidate.mjs": "e85a6ffb52f03c01eba2d211545b5c18831e319bf320b0463be69742c7b8826d",
+    "scripts/realism/porch-roof.mjs": "81b9d6f3c67c67c5c99b99b1c724d0b1f514be733f5be15fd7728c949e8af3c0",
+    "scripts/realism/porch-solid.mjs": "918b78fe648af316dcacb9a18f18e62e65fb4b9f7749f5bcfdc49f21ba907837",
+    "scripts/realism/roof-envelope.mjs": "b37cb9ef42f13c83b897e271c1a6a12830e26f2cec12746da11ed99f4d5c7d05",
+    "public/game/three.module.js": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+    "scripts/city/panorama-resection.mjs": "f90804565fc0d51e68956f604da40fb29a8d227562904e188a3f6dc7b6f52e4d",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "package-lock.json": "59238d077396c0cab932135844abb5613e97f299107b07ae0a80b02a3bc1c78c",
+    ".cache/city-valco-main-porch/entrance-wide.jpg": "1e73b7e94b36ab67b802a34626bcbf40ab3967c8840076280c369d1312f34715",
+    "docs/realism/valco-supermarket-main-preparation.json": "60f21fb7ffdb438cce1ecfc760c7d7fe19c2eafa7f2090201bb0ce9b2e4ad8f9",
+    ".cache/city-valco-main/prepared.json": "09053a8fc9ede5b77a26f75cdb0ed3625c257339ff2601c91c2e5fd99b655aa7",
+    "docs/realism/valco-supermarket-main-source.json": "7a30844491908533630bed8236ab07ef4465f37ae89e4061cd8638893b45ed0e",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "docs/realism/valco-north-section-source.json": "589102bec318d17b0c66ee6133bfc54872de2d5c96e9ba8fe5f03e2ee363629c",
+    "docs/realism/valco-supermarket-entrance-source.json": "d67a205ea9f84153b33f2e45d3fe38c508637500a29b77949a246c86cdf039a1",
+    "docs/realism/valco-pwd-booth-source.json": "88153ecd464a4ae5a27cb3607183073a1f0734744ea71b1384ec5df61af0ccfb",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-west/north-southwest.jpg": "85d6d558391de9411d5bd0bf86b94767c069430d52404ac1d51197c6c2a847d2",
+    ".cache/city-valco-section/mouth-road-centered.jpg": "fcf62d59a1b2175fb4338ad9a4b2f55f73ce87a3be928aa80de037b2fedb4fb1"
+  },
+  "cache": ".cache/city-valco-main-porch/prepared.json",
+  "sha256": "8088681016b05fdc0ac8d0916e4209f16c5d8d2a2f7ae2b4b34f0488f39474c2",
+  "captureFrame": {
+    "viewport": [
+      1728,
+      902
+    ],
+    "actualImage": [
+      1728,
+      902
+    ],
+    "prior958HighPrivateFitRejected": true
+  },
+  "registration": {
+    "position": [
+      -0.19662160249515986,
+      5.551010927362372
+    ],
+    "headingDegrees": 224.82110659633318,
+    "positionCorrectionMetres": 2.4573035966350187,
+    "headingCorrectionDegrees": -0.17889340366682835,
+    "convergedSeeds": 5,
+    "heldOut": [
+      {
+        "id": "annex-northeast-corner",
+        "observedPixelX": 1366,
+        "projectedPixelX": 1365.7102528375756
+      }
+    ],
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false
+  },
+  "sensitivity": {
+    "attempted": 27,
+    "accepted": 27,
+    "includesOnlyPixelSelection": true
+  },
+  "alternatives": [
+    {
+      "id": "visible-edge-as-wall-attachment",
+      "widthMetresEstimated": 12.916554751622833,
+      "originalBodyArea": 293.698159928502,
+      "roomArea": 254.74602825463666,
+      "removedBodyArea": 38.95213167386521,
+      "terraceArea": 43.52463068035534,
+      "existingBodyUnderTerraces": 36.268205556316815,
+      "floorDatumMetres": 0,
+      "estimatedLandingHeight": 0.8999999999999999,
+      "treadDepth": 0.3,
+      "closedPrivateGlazingRequired": true,
+      "roofClippingRequired": true,
+      "sharedCollisionAndFloorIntegrationRequired": true,
+      "roofRemovedProjectedArea": 38.95213631927885,
+      "remainingRoofPatches": 62,
+      "cutEdgeCapsPrepared": true,
+      "closedRoofTriangles": 136,
+      "indexedRoofVertices": 201,
+      "stairSolidVertices": 30,
+      "stairSolidTriangles": 52,
+      "canopySolidVertices": 8,
+      "canopySolidTriangles": 12,
+      "supportRoofDiagnostic": {
+        "points": [
+          {
+            "position": [
+              -0.1967585730743552,
+              5.550888326077325
+            ],
+            "alongMetres": 3.004911188702774,
+            "outwardMetres": 1.512780441961785,
+            "outsideMetres": 0,
+            "withinEstimatedRoof": true,
+            "correspondenceAccepted": false
+          },
+          {
+            "position": [
+              -0.19677534911706068,
+              5.550902443862013
+            ],
+            "alongMetres": 5.437430953863084,
+            "outwardMetres": 1.4249929034713444,
+            "outsideMetres": 0,
+            "withinEstimatedRoof": true,
+            "correspondenceAccepted": false
+          },
+          {
+            "position": [
+              -0.19679271976206375,
+              5.550915635576712
+            ],
+            "alongMetres": 7.84933577356901,
+            "outwardMetres": 1.2166115555665136,
+            "outsideMetres": 0,
+            "withinEstimatedRoof": true,
+            "correspondenceAccepted": false
+          }
+        ],
+        "estimatedRoofDepth": 1.750000000019055,
+        "toleranceMetres": 0.2,
+        "consistentWithCandidateSupports": true,
+        "sourceCorrespondenceAccepted": false,
+        "authorizesRuntimeActivation": false
+      }
+    },
+    {
+      "id": "visible-edge-as-eave",
+      "widthMetresEstimated": 12.916554751622833,
+      "originalBodyArea": 293.698159928502,
+      "roomArea": 230.04205743929674,
+      "removedBodyArea": 63.65610248920517,
+      "terraceArea": 43.52463068035534,
+      "existingBodyUnderTerraces": 43.52463068035533,
+      "floorDatumMetres": 0,
+      "estimatedLandingHeight": 0.8999999999999999,
+      "treadDepth": 0.3,
+      "closedPrivateGlazingRequired": true,
+      "roofClippingRequired": true,
+      "sharedCollisionAndFloorIntegrationRequired": true,
+      "roofRemovedProjectedArea": 63.6561085420274,
+      "remainingRoofPatches": 61,
+      "cutEdgeCapsPrepared": true,
+      "closedRoofTriangles": 140,
+      "indexedRoofVertices": 207,
+      "stairSolidVertices": 30,
+      "stairSolidTriangles": 52,
+      "canopySolidVertices": 8,
+      "canopySolidTriangles": 12,
+      "supportRoofDiagnostic": {
+        "points": [
+          {
+            "position": [
+              -0.1967585730743552,
+              5.550888326077325
+            ],
+            "alongMetres": 3.00491115709134,
+            "outwardMetres": 3.2627804711156023,
+            "outsideMetres": 1.512780455470049,
+            "withinEstimatedRoof": false,
+            "correspondenceAccepted": false
+          },
+          {
+            "position": [
+              -0.19677534911706068,
+              5.550902443862013
+            ],
+            "alongMetres": 5.4374309502434155,
+            "outwardMetres": 3.1749929318412695,
+            "outsideMetres": 1.4249929161957162,
+            "withinEstimatedRoof": false,
+            "correspondenceAccepted": false
+          },
+          {
+            "position": [
+              -0.19679271976206375,
+              5.550915635576712
+            ],
+            "alongMetres": 7.849335800086867,
+            "outwardMetres": 2.966611582075712,
+            "outsideMetres": 1.2166115664301587,
+            "withinEstimatedRoof": false,
+            "correspondenceAccepted": false
+          }
+        ],
+        "estimatedRoofDepth": 1.7500000156455533,
+        "toleranceMetres": 0.2,
+        "consistentWithCandidateSupports": false,
+        "sourceCorrespondenceAccepted": false,
+        "authorizesRuntimeActivation": false
+      }
+    }
+  ],
+  "gates": {
+    "runtimeActivated": false,
+    "currentAppearanceAccepted": false,
+    "wholePropertyAccepted": false,
+    "publicAdmissionGranted": false,
+    "edgePlaneResolved": false,
+    "supportCorrespondenceAccepted": false,
+    "sharedFloorCollisionVerified": false,
+    "budgetVerified": false
+  },
+  "holds": [
+    "Resolve eave versus wall-attachment interpretation before choosing a room cut.",
+    "Check proposed support counterparts in independent2016 views; predictions are not observations.",
+    "Review the prepared cut-edge roof caps in the chosen room envelope; avoid floating roof or buried porch.",
+    "Integrate visible six-rise stairs with client/server floor and collision rules and prove old-save recovery.",
+    "Retain hard scene/transfer budgets; current package has only16 spare vertices and893 compressed bytes.",
+    "Current2026 condition, exact dimensions, private admission, full perimeter and broader Osu construction remain unaccepted."
+  ]
+}

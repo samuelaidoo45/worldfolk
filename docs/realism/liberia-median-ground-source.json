@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "id": "osu-liberia-north-median-ground-study",
+  "area": "Osu / OSU-01",
+  "parentSource": "docs/realism/liberia-north-signal-source.json",
+  "parentSourceSha256": "f621881343f34100da7ee179410c414bb2810aff83c5ab223fc62cac8066c20e",
+  "referenceIds": [
+    "liberia-median-northwest-cap-crossing-2024"
+  ],
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1985121,
+        5.5508167
+      ],
+      "headingDegrees": 330,
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5508167,-0.1985121,27a,45y,330h,90t/data=!3m7!1e1!3m5!1sPSDcKfrbcwdjmZwc2-Jvwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DPSDcKfrbcwdjmZwc2-Jvwg%26yaw%3D330!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "93d8c6b1c007ca0637faf85433f1930ed739c2569386c713bf1a02c344841bcb",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-median-signal/camera-a.jpg",
+      "frameMetadataFile": ".cache/city-liberia-median-signal/camera-a-frame.json"
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1985474,
+        5.5509078
+      ],
+      "headingDegrees": 315,
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5509078,-0.1985474,27a,45y,315h,90t/data=!3m7!1e1!3m5!1smepjaLZgnNEtJqV2oknsYw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DmepjaLZgnNEtJqV2oknsYw%26yaw%3D315!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "0313afe184ae4054e3e1a9e4596cab25d0ed926e819f97f0e48dd621f5bf168e",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-median-signal/camera-b.jpg",
+      "frameMetadataFile": ".cache/city-liberia-median-signal/camera-b-frame.json"
+    },
+    {
+      "id": "d",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "position": [
+        -0.1985924,
+        5.5508389
+      ],
+      "headingDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels redistributed/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5508389,-0.1985924,27a,90y,90t/data=!3m7!1e1!3m5!1suXgeYwdZPiJdXzRu1HTDKg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DuXgeYwdZPiJdXzRu1HTDKg%26yaw%3D0!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "dc2973f5e36d5302c651adb642be92b240beb73a84469db9c13d95da5ab4f50b",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-median-signal/camera-d.jpg",
+      "frameMetadataFile": ".cache/city-liberia-median-signal/camera-d-frame.json"
+    },
+    {
+      "id": "nw",
+      "pano": "YezFcchvyk7hQG-53zgvRA",
+      "position": [
+        -0.1986939,
+        5.5510863
+      ],
+      "headingDegrees": 150,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "viewport": [
+        1728,
+        902
+      ],
+      "url": "https://www.google.com/maps/@5.5510863,-0.1986939,27a,45y,150h,90t/data=!3m7!1e1!3m5!1sYezFcchvyk7hQG-53zgvRA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DYezFcchvyk7hQG-53zgvRA%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "imageFile": ".cache/city-liberia-median-ground/nw150.jpg",
+      "imageSha256": "8f506bc197a4db6102c10293295763c5e10624baf4500e55f98b86fe1fe77657",
+      "frameMetadataFile": ".cache/city-liberia-median-ground/nw150-frame.json",
+      "frameMetadataSha256": "9fe3212e09ec6da2f0d7f72b1e11c086895dcb4d56ed31ee77d7265c4049c05a",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "captureDate": null,
+      "captureMonth": "2024-09",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels distributed in Git/runtime textures."
+    }
+  ],
+  "inspectionFrames": [
+    {
+      "id": "nw150-detail",
+      "pano": "YezFcchvyk7hQG-53zgvRA",
+      "url": "https://www.google.com/maps/@5.5510863,-0.1986939,27a,15y,150h,90t/data=!3m7!1e1!3m5!1sYezFcchvyk7hQG-53zgvRA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DYezFcchvyk7hQG-53zgvRA%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "imageFile": ".cache/city-liberia-median-ground/nw150-detail.jpg",
+      "imageSha256": "785f7295a61e060bd7bd566b2bd72f99b7b2204eca8e283749c8f0d47490fc74",
+      "frameMetadataFile": ".cache/city-liberia-median-ground/nw150-detail-frame.json",
+      "frameMetadataSha256": "20ecfff707922273824ae9b9370f91a7fd625593e2dce8d44466f6103060f9e8",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "captureDate": null,
+      "captureMonth": "2024-09",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "purpose": "15-degree repeated-origin detail shows changes of kerb height at crossing; rounded north cap is cropped.",
+      "inspectionRegion": [
+        580,
+        700,
+        260,
+        175
+      ],
+      "controlCamera": false
+    },
+    {
+      "id": "d0-45",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "url": "https://www.google.com/maps/@5.5508389,-0.1985924,27a,45y,90t/data=!3m7!1e1!3m5!1suXgeYwdZPiJdXzRu1HTDKg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DuXgeYwdZPiJdXzRu1HTDKg%26yaw%3D0!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "imageFile": ".cache/city-liberia-median-ground/d0-45.jpg",
+      "imageSha256": "749a1c0f9e94d81fa13716a3da833cf5d533b9b306a258370b80d195080a0fb6",
+      "frameMetadataFile": ".cache/city-liberia-median-ground/d0-45-frame.json",
+      "frameMetadataSha256": "7a3ad10e41e41c2b90fc86a1db1f7d9583d0064c10fd96619655467c4a5b73e0",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "captureDate": null,
+      "captureMonth": "2024-09",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "purpose": "45-degree southern repeat shows the same western kerb with a lowered/sloping crossing section.",
+      "inspectionRegion": [
+        790,
+        625,
+        180,
+        80
+      ],
+      "controlCamera": false
+    },
+    {
+      "id": "b315-review",
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "url": "https://www.google.com/maps/@5.5509078,-0.1985474,27a,45y,315h,90t/data=!3m7!1e1!3m5!1smepjaLZgnNEtJqV2oknsYw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DmepjaLZgnNEtJqV2oknsYw%26yaw%3D315!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "imageFile": ".cache/city-liberia-median-ground/b315-review.jpg",
+      "imageSha256": "71c0f0ed080aeea8cfdeb9b748896c25b0a67c43c8f788b59b09b12926b1e042",
+      "frameMetadataFile": ".cache/city-liberia-median-ground/b315-review-frame.json",
+      "frameMetadataSha256": "afd22b55584a12aa4cfe30d102c27a42517219c14194ce962b08a428ca9ae25f",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "captureDate": null,
+      "captureMonth": "2024-09",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "purpose": "45-degree close repeat distinguishes the kerb from paving interior and vehicle blur.",
+      "inspectionRegion": [
+        700,
+        620,
+        500,
+        240
+      ],
+      "controlCamera": false
+    }
+  ],
+  "captureHistory": {
+    "pano": "YezFcchvyk7hQG-53zgvRA",
+    "observedMonths": [
+      "2024-09",
+      "2016-02"
+    ],
+    "latestAvailableMonth": "2024-09",
+    "reviewed": "2026-11-03",
+    "imageFile": ".cache/city-liberia-median-ground/nw-history.jpg",
+    "imageSha256": "71570efb30254b1579496d04a89ae432adcae7702aeebeed01949e08f4bce3f1",
+    "scope": "Only this observed camera history; not a statement about every imagery provider or the whole road."
+  },
+  "maximumResidualMetres": 0.2,
+  "maximumHeightSpreadMetres": 0.25,
+  "sourcePixelSelectionUncertaintyEstimated": 3,
+  "proposals": [
+    {
+      "id": "initial-upper-cap",
+      "pixels": [
+        [
+          931,
+          600
+        ],
+        [
+          1100,
+          691
+        ],
+        [
+          808,
+          545
+        ],
+        null
+      ],
+      "selectionMode": "initial-visual-unconfirmed",
+      "identityConfirmed": false,
+      "reason": "Rounded-end apex and side corner may have been confused; retain mismatch."
+    },
+    {
+      "id": "initial-road-join",
+      "pixels": [
+        [
+          931,
+          610
+        ],
+        [
+          1103,
+          710
+        ],
+        [
+          808,
+          550
+        ],
+        null
+      ],
+      "selectionMode": "initial-visual-unconfirmed",
+      "identityConfirmed": false,
+      "reason": "Different selected foot/top edges or camera levels; no mean ground height."
+    },
+    {
+      "id": "initial-east-curve",
+      "pixels": [
+        [
+          930,
+          605
+        ],
+        [
+          1101,
+          707
+        ],
+        [
+          878,
+          550
+        ],
+        [
+          605,
+          600
+        ]
+      ],
+      "selectionMode": "initial-visual-unconfirmed",
+      "identityConfirmed": false,
+      "reason": "Cross-view curve correspondence unresolved."
+    },
+    {
+      "id": "rejected-paving-interior",
+      "pixels": [
+        [
+          807,
+          610
+        ],
+        [
+          845,
+          737
+        ],
+        [
+          810,
+          550
+        ],
+        [
+          752,
+          602
+        ]
+      ],
+      "selectionMode": "initial-visual-rejected-after-close-inspection",
+      "identityConfirmed": false,
+      "reason": "B[845,737] is paving interior rather than an established kerb corner. A low residual cannot establish semantic identity."
+    },
+    {
+      "id": "guided-west-turn",
+      "pixels": [
+        [
+          818,
+          598
+        ],
+        [
+          855,
+          695
+        ],
+        [
+          810,
+          545
+        ],
+        [
+          754,
+          600
+        ]
+      ],
+      "selectionMode": "two-ray-guided-followup-not-blind",
+      "guidedCameraIds": [
+        "a",
+        "nw"
+      ],
+      "identityConfirmed": false,
+      "reason": "B/D visual hypothesis projects near A818/NW754. Those guided selections are not independent blind correspondence validation. Relative-height spread still fails unchanged gate."
+    }
+  ],
+  "observedTopology": {
+    "roundedCapVisible": true,
+    "loweredCrossingVisible": true,
+    "westernKerbHeightChangesVisible": true,
+    "uniformRaisedSlabSupported": false,
+    "physicalRampLengthsMetres": null,
+    "physicalRampHeightsMetres": null,
+    "closedKerbContour": null,
+    "groundDatum": null,
+    "stopLineClassified": false,
+    "realSignalTimingKnown": false
+  },
+  "access": {
+    "medianPublicApproachObserved": true,
+    "sharedWalkDriveSurfaceImplemented": false,
+    "collisionAndServerGroundingReviewed": false
+  },
+  "runtimeActivationAllowed": false,
+  "medianPolygonCreated": false,
+  "currentAppearanceAccepted": false,
+  "nativeOwnershipAssigned": false,
+  "rights": "Google Street View / Google Maps research only. Original construction must be authored separately; full source frames remain in ignored cache, never runtime textures.",
+  "currentSourceSearch": {
+    "reviewed": "2026-11-03",
+    "queries": [
+      "\"Liberia Road\" \"Accra\" \"2026\" photo",
+      "\"Starlets\" \"Liberia Road\" Accra street crossing"
+    ],
+    "scope": "One bounded search for newer, site-specific capture evidence; not exhaustive provider coverage.",
+    "acceptedCurrentGeometrySource": null,
+    "candidateResultsNotUsedForGeometry": [
+      {
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-urban-roads-to-restore-defective-traffic-lights-by-dec.html",
+        "reason": "Historical reporting names the junction; the search result supplies no current dated cap/ramp geometry."
+      },
+      {
+        "url": "https://greenroadstech.com/2024/08/08/accra-streets-deathtrap-for-motorists-traffic-lights-dead/",
+        "publicationDate": "2024-08-08",
+        "captureDate": null,
+        "reason": "Historical traffic-light reporting; no accepted photo of this exact median perimeter or present condition."
+      },
+      {
+        "url": "https://www.chale.news/aston-university-to-offer-ghanaians-4-000-tuition-discount-at-accra-open-day/",
+        "captureDate": null,
+        "reason": "2026 event/address result, not a dated image of the median. A year in article text is not a construction capture date."
+      }
+    ],
+    "result": "No current cap/ramp appearance source accepted from these results; September2024 remains historical context only."
+  }
+}

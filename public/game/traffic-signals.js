@@ -1,3 +1,5 @@
+import {vehicleSpec} from './vehicle-catalog.js';
+import {suppressGenericRoadExtras} from './road-presentation.js';
 import {inAirportCorridor} from './airport-corridor-data.js';
 import {MALL_ROUNDABOUT} from './mall-roundabout-data.js';
 import {distanceMetres,bearingTo,offsetMetres} from './motion.js';
@@ -17,6 +19,7 @@ export function junctionSignals(features,position){
    const key=point.map(n=>n.toFixed(5)).join(',');let node=nodes.get(key);
    if(!node){node={key,point,arms:[],major:false};nodes.set(key,node)}
    node.major||=['primary','secondary'].includes(p.class);
+   node.holdGeneric ||= suppressGenericRoadExtras(f.id,point);
    for(const j of [i-1,i+1])if(line[j]&&distanceMetres(point,line[j])>1){
     const heading=bearingTo(line[j],point),existing=node.arms.find(a=>angleGap(a.heading,heading)<30);
     if(existing)existing.width=Math.max(existing.width,roadWidth(p.class));else node.arms.push({heading,width:roadWidth(p.class)});
@@ -32,7 +35,8 @@ export function junctionSignals(features,position){
   if(selected.some(n=>distanceMetres(n.point,node.point)<85))continue;
   selected.push(node);const offset=stableHash(node.key)%44;
   const setback=Math.max(9,...node.arms.map(a=>a.width/2+3));
-  for(const arm of node.arms){
+  // Retain the junction density slot; do not grow substitute poles nearby.
+  for(const arm of node.holdGeneric?[]:node.arms){
    const r=arm.heading*Math.PI/180,stop=offsetMetres(node.point,-Math.sin(r)*setback,-Math.cos(r)*setback),pole=offsetMetres(stop,Math.cos(r)*(arm.width/2+1),-Math.sin(r)*(arm.width/2+1));
    signals.push({id:`signal:${node.key}:${Math.round(arm.heading)}`,junction:node.key,kind:'signal',position:pole,stop,heading:arm.heading,offset,width:arm.width});
   }
@@ -40,4 +44,9 @@ export function junctionSignals(features,position){
  }
  return signals;
 }
-export function signalSpeedLimit(position,heading,signals,now=Date.now()){let limit=Infinity;for(const signal of signals){if(signalPhase(signal,now)==='green'||Math.abs(((signal.heading-heading+540)%360)-180)>40)continue;const r=signal.heading*Math.PI/180,east=(signal.stop[0]-position[0])*111320*Math.cos(position[1]*Math.PI/180),north=(signal.stop[1]-position[1])*111320,along=east*Math.sin(r)+north*Math.cos(r),lateral=Math.abs(east*Math.cos(r)-north*Math.sin(r));if(along>=-1&&along<38&&lateral<signal.width/2+1)limit=Math.min(limit,Math.sqrt(2*3.5*Math.max(0,along-3)))}return limit}
+export function signalSpeedLimit(position,heading,signals,now=Date.now(),roadId=null,kind='car'){let limit=Infinity;for(const signal of signals){if(signal.roadIds&&(roadId==null||!signal.roadIds.some(id=>String(id)===String(roadId))))continue;if(signalPhase(signal,now)==='green'||Math.abs(((signal.heading-heading+540)%360)-180)>40)continue;const r=signal.heading*Math.PI/180,east=(signal.stop[0]-position[0])*111320*Math.cos(position[1]*Math.PI/180),north=(signal.stop[1]-position[1])*111320,along=east*Math.sin(r)+north*Math.cos(r),lateral=Math.abs(east*Math.cos(r)-north*Math.sin(r));if(along>=-1&&along<(signal.roadIds?120:38)&&lateral<signal.width/2+1)limit=Math.min(limit,Math.sqrt(2*3.5*Math.max(0,along-(signal.roadIds?Math.max(3,vehicleSpec(kind).length/2+.5):3))))}return limit}
+
+export function scenerySignals(scenery){return scenery?.signals??scenery?.items?.filter(i=>i.kind==='signal')??[];}
+
+// Posted native map tags bound the selected junction approaches only.
+export function signalRoadSpeedLimit(signals,roadId){if(roadId==null)return Infinity;let limit=Infinity;for(const s of signals){const v=s.speedLimits?.[String(roadId)];if(Number.isFinite(v)&&v>0)limit=Math.min(limit,v);}return limit;}

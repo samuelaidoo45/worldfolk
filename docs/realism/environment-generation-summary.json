@@ -1,0 +1,3511 @@
+{
+  "version": "6113120dada3c968",
+  "sourceLandcoverRecords": 498,
+  "attempted": 55739,
+  "proposed": 18991,
+  "protectedCount": 610,
+  "duplicateCount": 0,
+  "rejected": {
+    "building": 62,
+    "road": 471,
+    "water": 49,
+    "waterway": 7
+  },
+  "thinned": 0,
+  "chunks": 629,
+  "counts": [
+    15411,
+    1636,
+    1355
+  ],
+  "compressedBytes": 271853,
+  "perSource": [
+    {
+      "id": 23584448,
+      "class": "wood",
+      "name": "",
+      "proposed": 21,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 27950592,
+      "class": "wood",
+      "name": "Achimota Forest Reserve",
+      "proposed": 47,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 472351818,
+      "class": "wood",
+      "name": "",
+      "proposed": 60,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 472351820,
+      "class": "wood",
+      "name": "",
+      "proposed": 343,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 477043098,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 511638682,
+      "class": "wood",
+      "name": "",
+      "proposed": 30,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 600576110,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 632283520,
+      "class": "grass",
+      "name": "",
+      "proposed": 18,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 713557322,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 732377720,
+      "class": "wood",
+      "name": "",
+      "proposed": 1333,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 732385618,
+      "class": "wood",
+      "name": "",
+      "proposed": 10597,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 732385734,
+      "class": "wood",
+      "name": "",
+      "proposed": 37,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 754239742,
+      "class": "wood",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 754239744,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 788504962,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1096935766,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1096935768,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1132157188,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1137754732,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1157322990,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1157322992,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1157322994,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1168408790,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1168408792,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1171837618,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1171837620,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1171871112,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911224,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911228,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911230,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911234,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911236,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911240,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911242,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1204911246,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207022064,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045590,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045592,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045594,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045596,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045598,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045600,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207045602,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099824,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099826,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099828,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099830,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099832,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099836,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099838,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099860,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099874,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1207099876,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1211885508,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1214355996,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1215911126,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 17263439,
+      "class": "grass",
+      "name": "",
+      "proposed": 13,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491948,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491950,
+      "class": "grass",
+      "name": "",
+      "proposed": 13,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491954,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491958,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491986,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491988,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491990,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491992,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491994,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491996,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243491998,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243492000,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243492002,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1243492004,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1248056972,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1248056974,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1258972976,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1288965730,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1288978140,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1288978142,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1303355382,
+      "class": "grass",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1303355386,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1309417134,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317095782,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317098930,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317098932,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317100566,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317100568,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317100570,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317100572,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317100578,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317102556,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317108606,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317108608,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317108610,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317108612,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317111276,
+      "class": "grass",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317111278,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1317185056,
+      "class": "wood",
+      "name": "",
+      "proposed": 17,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323371036,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323371046,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323378736,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323386414,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323386416,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 18397527,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323426038,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323426040,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1323455508,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1330527342,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1330527344,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1330527346,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1336898966,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1341042538,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1341042540,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1341042544,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 18652381,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1341042554,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1376091402,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1388816404,
+      "class": "wood",
+      "name": "",
+      "proposed": 18,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1388816408,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1388816410,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1388816412,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1388816414,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1393757396,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1410383744,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1419295260,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1430176100,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481558992,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481558994,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481558996,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481558998,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481559000,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481561908,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481561910,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481561912,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481561914,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481572512,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481572514,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1481572516,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482054750,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482054752,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482054754,
+      "class": "scrub",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482632296,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482632298,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482632300,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482632302,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482632304,
+      "class": "grass",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482632306,
+      "class": "grass",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1482637064,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002770,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002772,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002774,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002776,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002778,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002780,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002782,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002784,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483002786,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483003430,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483005994,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876386,
+      "class": "scrub",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876388,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876390,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876392,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876394,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876396,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876398,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483876400,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881346,
+      "class": "scrub",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881348,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881352,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881354,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881356,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881358,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1483881360,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484069258,
+      "class": "wood",
+      "name": "",
+      "proposed": 12,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484070008,
+      "class": "grass",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484071832,
+      "class": "grass",
+      "name": "",
+      "proposed": 38,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484073166,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484074130,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484076332,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484076338,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484076340,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484076566,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484077680,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484077682,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484077684,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484078650,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484078652,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484078832,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484078834,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484078836,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484079896,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484079898,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484079900,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484079902,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484079904,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484080056,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484080058,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081312,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081314,
+      "class": "grass",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081316,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081318,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081894,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081896,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484081898,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083494,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083496,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083498,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083500,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083502,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083504,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083506,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083508,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083510,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083512,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083514,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083678,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083680,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083682,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083684,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083686,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083688,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083690,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083988,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083990,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083992,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083994,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083996,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484083998,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484084398,
+      "class": "grass",
+      "name": "",
+      "proposed": 14,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484084820,
+      "class": "grass",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484084822,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484085314,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484673348,
+      "class": "scrub",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484673352,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484673354,
+      "class": "scrub",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484673356,
+      "class": "scrub",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484674278,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484674280,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484674282,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484674284,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484674286,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1484674288,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487237416,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487237418,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487239950,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487239952,
+      "class": "wood",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487239954,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243012,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243014,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243016,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243018,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243020,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243022,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1487243166,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500897124,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500914000,
+      "class": "wood",
+      "name": "",
+      "proposed": 15,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500914002,
+      "class": "wood",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500914004,
+      "class": "wood",
+      "name": "",
+      "proposed": 23,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500914006,
+      "class": "wood",
+      "name": "",
+      "proposed": 32,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500917830,
+      "class": "wood",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500917832,
+      "class": "grass",
+      "name": "",
+      "proposed": 29,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500923624,
+      "class": "wood",
+      "name": "",
+      "proposed": 60,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500940026,
+      "class": "wood",
+      "name": "",
+      "proposed": 282,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1500944660,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501011794,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501023492,
+      "class": "wood",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501023494,
+      "class": "wood",
+      "name": "",
+      "proposed": 21,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501025716,
+      "class": "grass",
+      "name": "",
+      "proposed": 25,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501025718,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501025876,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1501025878,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545111216,
+      "class": "wood",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545242978,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545242980,
+      "class": "grass",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545242982,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545242984,
+      "class": "grass",
+      "name": "",
+      "proposed": 13,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545252230,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545252232,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545252234,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545262994,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545262996,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545262998,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545263000,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545347490,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545351054,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545351056,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545690344,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545690346,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1545719336,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1546120066,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1549071706,
+      "class": "grass",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1550868764,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1550868766,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1550875520,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1550880780,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1550880788,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1550880798,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278420,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278422,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278424,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278426,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278428,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278430,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551278432,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551285040,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551285042,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551285044,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551720842,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551859014,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1551868232,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1554812236,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1558247710,
+      "class": "wood",
+      "name": "",
+      "proposed": 19,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1759375422,
+      "class": "scrub",
+      "name": "Ridge Roundabout",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1764757982,
+      "class": "scrub",
+      "name": "",
+      "proposed": 71,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1801001496,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1801694490,
+      "class": "wood",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1806142068,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1809205472,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1828468356,
+      "class": "wood",
+      "name": "",
+      "proposed": 23,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 1873400304,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2006605102,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2006605104,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2008305292,
+      "class": "wood",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2008305294,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2008305296,
+      "class": "wood",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2008305346,
+      "class": "wood",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2009557130,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2010069508,
+      "class": "wood",
+      "name": "",
+      "proposed": 29,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2010069524,
+      "class": "wood",
+      "name": "",
+      "proposed": 10,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2010069684,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2016463456,
+      "class": "wood",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2016463458,
+      "class": "wood",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784778,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784780,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784834,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784836,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784838,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784840,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2018784842,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2020143928,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2298638820,
+      "class": "wood",
+      "name": "",
+      "proposed": 101,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2309005324,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2359679514,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2423618750,
+      "class": "wood",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2423618768,
+      "class": "wood",
+      "name": "",
+      "proposed": 20,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2478982282,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2479080546,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480056430,
+      "class": "wood",
+      "name": "",
+      "proposed": 66,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480056432,
+      "class": "wood",
+      "name": "",
+      "proposed": 138,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652052,
+      "class": "wood",
+      "name": "",
+      "proposed": 108,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652058,
+      "class": "wood",
+      "name": "",
+      "proposed": 16,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652060,
+      "class": "wood",
+      "name": "",
+      "proposed": 11,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652062,
+      "class": "wood",
+      "name": "",
+      "proposed": 17,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652064,
+      "class": "wood",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652070,
+      "class": "wood",
+      "name": "",
+      "proposed": 85,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652072,
+      "class": "wood",
+      "name": "",
+      "proposed": 74,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652078,
+      "class": "wood",
+      "name": "",
+      "proposed": 16,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2480652082,
+      "class": "wood",
+      "name": "",
+      "proposed": 65,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 34439913,
+      "class": "grass",
+      "name": "",
+      "proposed": 68,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 34547621,
+      "class": "wood",
+      "name": "",
+      "proposed": 531,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2510471500,
+      "class": "wood",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2524923716,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2573540992,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2597095670,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2597095672,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2597095674,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2614411488,
+      "class": "wood",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2614411490,
+      "class": "scrub",
+      "name": "",
+      "proposed": 53,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2614411492,
+      "class": "wood",
+      "name": "",
+      "proposed": 37,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2614411494,
+      "class": "wood",
+      "name": "",
+      "proposed": 80,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2614411496,
+      "class": "scrub",
+      "name": "",
+      "proposed": 186,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2649335556,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2649668544,
+      "class": "grass",
+      "name": "Exhibition Roundabout",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2663156188,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2665017784,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218160,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 36590343,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218172,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218178,
+      "class": "grass",
+      "name": "",
+      "proposed": 8,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218182,
+      "class": "grass",
+      "name": "",
+      "proposed": 10,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218184,
+      "class": "grass",
+      "name": "",
+      "proposed": 11,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218186,
+      "class": "grass",
+      "name": "",
+      "proposed": 18,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218222,
+      "class": "grass",
+      "name": "",
+      "proposed": 6,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2669218224,
+      "class": "wood",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2673930316,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2673930386,
+      "class": "scrub",
+      "name": "",
+      "proposed": 6,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2673930394,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2673930404,
+      "class": "scrub",
+      "name": "",
+      "proposed": 115,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2673930420,
+      "class": "scrub",
+      "name": "",
+      "proposed": 153,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 36637789,
+      "class": "grass",
+      "name": "",
+      "proposed": 255,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2673930488,
+      "class": "scrub",
+      "name": "",
+      "proposed": 575,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2674343314,
+      "class": "grass",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 36668683,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2675940202,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2690182546,
+      "class": "scrub",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2694598638,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2695226046,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2768825688,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2778381784,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2778381786,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2778382260,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2781045694,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2781056772,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2784494940,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2784494942,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2786671148,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2786671150,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2786774232,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2786774234,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2788863258,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2790563932,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2790688622,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2790688624,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2790735278,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2825011060,
+      "class": "grass",
+      "name": "Dansoman Roundabout",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2825015144,
+      "class": "grass",
+      "name": "Nima Roundabout",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2825016120,
+      "class": "grass",
+      "name": "Kawukudi Roundabout",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2825019032,
+      "class": "grass",
+      "name": "Kingsby Roundabout",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2825020398,
+      "class": "grass",
+      "name": "Mile Seven Roundabout",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2870110546,
+      "class": "grass",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2885204298,
+      "class": "wood",
+      "name": "",
+      "proposed": 12,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2885401990,
+      "class": "wood",
+      "name": "forest",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2885401992,
+      "class": "wood",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2885401998,
+      "class": "wood",
+      "name": "",
+      "proposed": 4,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886386116,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 39460393,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 39460395,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886396118,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423520,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423522,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423524,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 39460757,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423528,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423530,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423532,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423534,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2886423536,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2895227634,
+      "class": "wood",
+      "name": "",
+      "proposed": 7,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2896926496,
+      "class": "wood",
+      "name": "",
+      "proposed": 47,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2908449394,
+      "class": "scrub",
+      "name": "",
+      "proposed": 130,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2908449420,
+      "class": "scrub",
+      "name": "",
+      "proposed": 8,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2908449422,
+      "class": "scrub",
+      "name": "",
+      "proposed": 6,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2908449436,
+      "class": "scrub",
+      "name": "",
+      "proposed": 62,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399504,
+      "class": "grass",
+      "name": "",
+      "proposed": 9,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399506,
+      "class": "grass",
+      "name": "",
+      "proposed": 31,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399508,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399510,
+      "class": "grass",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399512,
+      "class": "grass",
+      "name": "",
+      "proposed": 12,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399514,
+      "class": "grass",
+      "name": "",
+      "proposed": 155,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399516,
+      "class": "grass",
+      "name": "",
+      "proposed": 44,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399518,
+      "class": "grass",
+      "name": "",
+      "proposed": 207,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399520,
+      "class": "grass",
+      "name": "",
+      "proposed": 9,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399522,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399524,
+      "class": "grass",
+      "name": "",
+      "proposed": 58,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399526,
+      "class": "grass",
+      "name": "",
+      "proposed": 22,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399528,
+      "class": "grass",
+      "name": "",
+      "proposed": 9,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399530,
+      "class": "grass",
+      "name": "",
+      "proposed": 41,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399532,
+      "class": "grass",
+      "name": "",
+      "proposed": 165,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933399534,
+      "class": "grass",
+      "name": "",
+      "proposed": 5,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933431930,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2933431936,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2942227738,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2942227744,
+      "class": "wood",
+      "name": "",
+      "proposed": 10,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2942227746,
+      "class": "wood",
+      "name": "",
+      "proposed": 16,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2942227750,
+      "class": "wood",
+      "name": "",
+      "proposed": 11,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2979622004,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2993603480,
+      "class": "wood",
+      "name": "",
+      "proposed": 3,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 2993603482,
+      "class": "wood",
+      "name": "",
+      "proposed": 14,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605572,
+      "class": "wood",
+      "name": "",
+      "proposed": 24,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605584,
+      "class": "wood",
+      "name": "",
+      "proposed": 10,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605586,
+      "class": "wood",
+      "name": "",
+      "proposed": 6,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605602,
+      "class": "scrub",
+      "name": "",
+      "proposed": 268,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605614,
+      "class": "scrub",
+      "name": "",
+      "proposed": 33,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605620,
+      "class": "wood",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3000605622,
+      "class": "wood",
+      "name": "",
+      "proposed": 8,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3005131364,
+      "class": "wood",
+      "name": "",
+      "proposed": 110,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3005131370,
+      "class": "wood",
+      "name": "",
+      "proposed": 71,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3005131380,
+      "class": "wood",
+      "name": "",
+      "proposed": 162,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3005131384,
+      "class": "wood",
+      "name": "",
+      "proposed": 88,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3005131386,
+      "class": "wood",
+      "name": "",
+      "proposed": 555,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3056543642,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3062868238,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3062868292,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3071920308,
+      "class": "scrub",
+      "name": "",
+      "proposed": 131,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743954,
+      "class": "scrub",
+      "name": "",
+      "proposed": 14,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743960,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743962,
+      "class": "grass",
+      "name": "",
+      "proposed": 1,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743964,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743970,
+      "class": "grass",
+      "name": "",
+      "proposed": 2,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743972,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3109743974,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3116560564,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3116563392,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3116579936,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3123540316,
+      "class": "grass",
+      "name": "",
+      "proposed": 8,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3123540334,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3123540336,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3123540338,
+      "class": "grass",
+      "name": "",
+      "proposed": 0,
+      "status": "inferred-not-surveyed"
+    },
+    {
+      "id": 3126190688,
+      "class": "wood",
+      "name": "",
+      "proposed": 49,
+      "status": "inferred-not-surveyed"
+    }
+  ],
+  "status": "generated-estimated; runtime/shared-physics acceptance pending"
+}

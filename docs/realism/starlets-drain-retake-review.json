@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "starlets-drain-matched-frame-retake",
+  "reviewed": "2026-11-04T21:53:46.449Z",
+  "referenceId": "starlets-west-office-2024",
+  "ownerId": "independence-west-south",
+  "sourceIds": [
+    23967999,
+    1762890724,
+    1762890726,
+    1762890730
+  ],
+  "supersedes": "Only the task to reacquire D and the provisional control selections. Original rejected captures/calculations are retained in starlets-drain-and-fence-review.json; no historic rejection is overwritten.",
+  "frames": [
+    {
+      "id": "b",
+      "url": "https://www.google.com/maps/@5.551131,-0.1972174,26a,90y,213h,90t/data=!3m7!1e1!3m5!1sNmjowFWSSjV6WbYAAD7PWw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DNmjowFWSSjV6WbYAAD7PWw%26yaw%3D213!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-drain-retake/b.jpg",
+      "sha256": "f54d198a50856f596ed0a354ac0acaccdd76b66040376354032f90e532738d84",
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research comparison only. No redistribution or runtime texture licence granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T21:47:19.204Z",
+      "offeredCaptureMonths": null
+    },
+    {
+      "id": "c",
+      "url": "https://www.google.com/maps/@5.551119,-0.1973145,26a,90y,110h,90t/data=!3m7!1e1!3m5!1sRsZmCHs5D56Kva5iYfcL_Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DRsZmCHs5D56Kva5iYfcL_Q%26yaw%3D110!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-drain-retake/c.jpg",
+      "sha256": "bc43c92837c3ac5820962fffae64fd3d3bede55ecff61d2670986edf6a3f2fe9",
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research comparison only. No redistribution or runtime texture licence granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T21:49:21.985Z",
+      "offeredCaptureMonths": null
+    },
+    {
+      "id": "d",
+      "url": "https://www.google.com/maps/@5.5511348,-0.1971253,26a,90y,235h,90t/data=!3m7!1e1!3m5!1sL61NOoPJViXXGyZXaeMRzA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DL61NOoPJViXXGyZXaeMRzA%26yaw%3D235!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-drain-retake/d.jpg",
+      "sha256": "217cfb2a1f61012103dd9abbddfdf65f10ba94a9555e4185112b42c428d68d09",
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research comparison only. No redistribution or runtime texture licence granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T21:42:02.756Z",
+      "offeredCaptureMonths": null
+    },
+    {
+      "id": "d-retake-history",
+      "url": "https://www.google.com/maps/@5.5511348,-0.1971253,26a,90y,235h,90t/data=!3m8!1e1!3m6!1sL61NOoPJViXXGyZXaeMRzA!2e0!5s20240801T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DL61NOoPJViXXGyZXaeMRzA%26yaw%3D235!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-drain-retake/d-retake-history.jpg",
+      "sha256": "c9123dcc13d158b4c4c47f843d881712d364ca3350051a948983cd35f285f93d",
+      "beforeViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "afterViewport": {
+        "devicePixelRatio": 1,
+        "height": 902,
+        "width": 1728
+      },
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Local research comparison only. No redistribution or runtime texture licence granted.",
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T21:46:41.815Z",
+      "offeredCaptureMonths": [
+        "2024-08",
+        "2016-02"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "id": "B",
+      "position": [
+        -0.1972174,
+        5.551131
+      ],
+      "headingDegrees": 213,
+      "pano": "NmjowFWSSjV6WbYAAD7PWw"
+    },
+    {
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "id": "D",
+      "position": [
+        -0.1971253,
+        5.5511348
+      ],
+      "headingDegrees": 235,
+      "pano": "L61NOoPJViXXGyZXaeMRzA"
+    },
+    {
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "id": "C",
+      "position": [
+        -0.1973145,
+        5.551119
+      ],
+      "headingDegrees": 110,
+      "pano": "RsZmCHs5D56Kva5iYfcL_Q"
+    }
+  ],
+  "pixels": [
+    [
+      927,
+      597
+    ],
+    [
+      950,
+      518
+    ],
+    [
+      1023,
+      606
+    ]
+  ],
+  "selectionStatus": "Manual tentative visual centres of the recessed road-edge opening; matching dimensions do not establish correspondence or calibrated optics.",
+  "opticsStatus": "90y is a labelled estimated vertical FOV only. Camera locations, camera-level datum and optical calibration remain unverified.",
+  "gates": {
+    "maximumHorizontalResidualMetres": 0.2,
+    "maximumRelativeHeightSpreadMetres": 0.25,
+    "unchanged": true
+  },
+  "pairBC": {
+    "position": [
+      -0.19726393402159878,
+      5.551077629854616
+    ],
+    "horizontalResidualsMetres": [
+      4.440892098500626e-16,
+      8.881784197001252e-16
+    ],
+    "maxHorizontalResidualMetres": 8.881784197001252e-16,
+    "independentThirdRay": false,
+    "perCamera": [
+      {
+        "cameraId": "B",
+        "forwardMetres": 7.790769948606192,
+        "relativeHeightMetres": -2.522067433473401
+      },
+      {
+        "cameraId": "C",
+        "forwardMetres": 6.839841474737366,
+        "relativeHeightMetres": -2.350721571140336
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.17134586233306504,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "threeView": {
+    "status": "rejected-correspondence-or-optics",
+    "error": "Inconsistent control; inspect correspondence rather than force a fit",
+    "runtimeActivationAllowed": false
+  },
+  "nativeRoadCheck": {
+    "roadId": 514454853,
+    "distanceFromCenterlineMetres": 2.463849222292326,
+    "estimatedHalfWidthMetres": 4.5,
+    "candidateInsideNativeRoad": true
+  },
+  "decision": "All four retaken frames pass raw-header versus before/after viewport checks at1728×902. The independent three-ray correspondence still fails the unchanged0.2m consistency gate; the two-ray point still overlaps the native road estimate. Do not force pixels, average a polygon, narrow the road, activate an open pit/closed-lid substitute or assign a negative visual-only floor. Seek independently identifiable shared controls and road/kerb datum evidence. Continue other source-visible exterior components of these same native properties meanwhile.",
+  "newRuntimeGeometry": false,
+  "groundHeightAssigned": null,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "wholeAreaAccepted": false,
+  "privateAdmissionGranted": false
+}

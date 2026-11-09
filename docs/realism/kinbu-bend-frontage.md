@@ -1,0 +1,13 @@
+# Starlets ’91 bend and department frontage
+
+5 November 2026. Osu OSU-01, ACC-287.
+
+The cream gable with the Department of Community Development plaque follows August 2024 Street View on OSM way 607815913, published ID 1215631826. The photographed sign aligns 0.61 m from the native facade. The department lists its national headquarters in Accra and its contact address on Starlet 91 Street. The nearby screened wing and separate rear service roof use their own native plates 1767274386 and 1215631832. The screened wing follows the dated street view. The rear roof uses undated overhead context, with neutral elevations. The buildings retain native contours and closed collision. [Sources, dates and rights](kinbu-bend-source.json)
+
+The two paved strips extend the walk past the gate. The strips meet the previous apron at the same 9.5 cm elevation and step down to street level across the mapped service road. The raised surfaces clear the nominal Starlets carriageway by 0.49 m and the service road by 0.87 m. The fitted gateposts are 9.18 m apart. The leaves sit open to the sides as in the dated views, and the existing service access remains physically clear. A roadside watch point is outside the enclosure. Three-origin controls place the verge tree and the passable surface grate. Other bollards and covers remain held where their fits overlap the nominal road. Below-grade drainage, current admission and the full extent of the historical curb remain open. [Geometry and road audit](kinbu-bend-review.json)
+
+The same tree root seen in two rotations exposed the field-of-view error in the preceding Kinbu estimates. Treating the recorded 75° angle as vertical gives a 0.17° disagreement between those views. Both prior Kinbu source records now use the calibrated vertical angle. Their facade fits, trees and grates were recomputed, and the raised curb was bounded to the released road clearance. The corrected grate positions sit on the rendered road surface because the observed curb and nominal road edge differ. The movement test takes the clear path around the relocated tree.
+
+The connected regression walks both aprons, crosses the service entrance at street level, resolves the department view and returns. It also checks the solid tree and gate fixtures against the clear grate. Signed-in activity stop and persistence are still open.
+
+Chrome displayed the near and packed streetscape and the overhead model with its adjoining roofs. 605 connected tests and 837 smoke tests passed. All 144 public arrival rows are identical. The connected models use 494,286 / 500,000 near vertices and 6,494,504 / 6,500,000 gzip bytes. Signed-in gameplay and device checks remain open.

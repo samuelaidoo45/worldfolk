@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "nativeId": 1202583874,
+  "osmId": 601291937,
+  "mapGeometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.1982296,
+          5.5509611
+        ],
+        [
+          -0.1982212,
+          5.5509405
+        ],
+        [
+          -0.19815,
+          5.5509689
+        ],
+        [
+          -0.1981331,
+          5.5509268
+        ],
+        [
+          -0.1982444,
+          5.5508825
+        ],
+        [
+          -0.1982696,
+          5.5509451
+        ],
+        [
+          -0.1982296,
+          5.5509611
+        ]
+      ]
+    ]
+  },
+  "aerial": {
+    "captureDate": "2025-04-11",
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "resolutionMetres": 0.31,
+    "accuracyMetres": 8.47,
+    "credit": "Esri World Imagery / Vantor WV03 Vivid Advanced",
+    "rights": "Research only; source pixels remain in ignored cache, never runtime textures.",
+    "tileUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261855",
+    "metadataUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19820865%2C5.55093748&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+    "tileSha256": "142dfaa876e86b5c52861c139cf03176e2d6b102e9c54b859880474f9838b8b9",
+    "metadataSha256": "b6aea04497357b81ce1b7be842145f610cde8c0a1b85d39e1edc792caf73787c",
+    "frame": {
+      "kind": "web-mercator-cached-display-tiles",
+      "level": 19,
+      "tileSize": 256,
+      "originTile": [
+        261855,
+        254047
+      ]
+    },
+    "providerAttributes": {
+      "OBJECTID": 4596062,
+      "SRC_DATE": 20250411,
+      "SRC_RES": 0.31,
+      "SRC_ACC": 8.47,
+      "SAMP_RES": 0.3,
+      "SRC_DESC": "WV03",
+      "MinMapLevel": 19,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1744329600000,
+      "NICE_DESC": "Vantor",
+      "Shape_Length": 115891.86027783684,
+      "Shape_Area": 130154989,
+      "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    }
+  },
+  "visible": "Small red/brown roof mass north of the larger tan L-shaped office. Trees and roof parallax obscure exact eaves. Native concave L is retained whole, including its recess.",
+  "estimates": [
+    "Hip planes/ridge/pitch are provisional; image does not survey exact roof assembly.",
+    "3.2m eaves/4.5m peak estimated; legacy height4.5 is retained separately.",
+    "Hidden elevations neutral, no doors/windows/tenant/private admission inferred."
+  ],
+  "currentAppearanceAccepted": false
+}

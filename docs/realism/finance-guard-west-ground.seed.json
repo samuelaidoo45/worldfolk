@@ -1,0 +1,120 @@
+{
+  "id": "finance-guard-west-ground",
+  "zone": "finance",
+  "sourceId": 1215731864,
+  "ownerSourceId": 16546541,
+  "referenceId": "finance-guard-west-ground-2016",
+  "roadIds": [
+    11691142,
+    607815920
+  ],
+  "maxVertices": 250,
+  "weathering": true,
+  "pieces": [
+    {
+      "id": "loose-concrete-end",
+      "role": "loose-cover",
+      "kind": "paving",
+      "height": 0.085,
+      "whole": true,
+      "colour": "#b3afa1",
+      "localRing": [
+        [
+          2.35,
+          0.42
+        ],
+        [
+          2.55,
+          0.24
+        ],
+        [
+          3.13,
+          0.25
+        ],
+        [
+          3.52,
+          0.48
+        ],
+        [
+          3.38,
+          0.79
+        ],
+        [
+          2.65,
+          0.87
+        ],
+        [
+          2.35,
+          0.42
+        ]
+      ]
+    },
+    {
+      "id": "bare-wall-edge",
+      "role": "bare-apron",
+      "kind": "earth",
+      "height": 0.018,
+      "colour": "#a4987e",
+      "localRing": [
+        [
+          0.3,
+          0.2
+        ],
+        [
+          2.6,
+          0.2
+        ],
+        [
+          3.3,
+          0.2
+        ],
+        [
+          4.7,
+          0.2
+        ],
+        [
+          6.9,
+          0.28
+        ],
+        [
+          6.9,
+          0.82
+        ],
+        [
+          5.6,
+          0.69
+        ],
+        [
+          4.9,
+          0.8
+        ],
+        [
+          3.8,
+          0.64
+        ],
+        [
+          2.55,
+          0.91
+        ],
+        [
+          1.4,
+          0.66
+        ],
+        [
+          0.3,
+          0.61
+        ],
+        [
+          0.3,
+          0.2
+        ]
+      ]
+    }
+  ],
+  "sourceLimits": [
+    "Jan2016 b3tMpFUmKsPwIcMgO7f6vg, front/ground rotations saved28October and re-inspected29October2026. Capture day, publication and upload unknown.",
+    "Single observed loose pale flat fragment beside wall pier and bare foundation strip only. Local wall-frame position, irregular outline, colour and thickness are estimates, not surveyed ground or a current full drain connection.",
+    "No road realignment, blanket pavement, hidden channel/outfall, underground roots, private admission or new obstruction across native607815920. Existing ground and native obstacles have priority.",
+    "Native1275502160 and1017661994 remain unbound; current OSM ways637751080 and508830997 reviewed29October still only building=yes with no facade/roof/height evidence."
+  ]
+}

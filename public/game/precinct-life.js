@@ -1,3 +1,8 @@
+import {STATE_ACTIVITIES} from './state-house-data.js';
+import {AICC_ACTIVITIES} from './aicc-data.js';
+import {GEESE_ACTIVITIES} from './geese-frontage-data.js';
+import {CASTLE_EAST_ACTIVITIES,castleEastPeople} from './castle-east-data.js';
+import {OSU_CASTLE,OSU_CASTLE_ACTIVITIES,osuCastlePeople} from './osu-castle-data.js';
 import {CIVIC_ACTIVITIES,civicPeople,CIVIC_VISITS} from './independence-neighbourhood-data.js';
 import {OSU_ACTIVITIES,osuPeople,nearbyOsu} from './osu-oxford-data.js';
 import {SKY_ACTIVITIES} from './senchi-skyline-data.js';
@@ -47,11 +52,12 @@ export const PRECINCT_ACTIVITIES=stands.map((stand,i)=>{
  {id:'photo-arch',kind:'photo',label:'Photograph Independence Arch',position:precinctPoint(square,0,49),target:arch.position,elevation:0},
  {id:'photo-memorial',kind:'photo',label:'Photograph the Unknown Soldier Memorial',position:precinctPoint(square,-12,-59),target:memorial.position,elevation:0},
  {id:'square-gathering',kind:'watch',label:'Watch the visitors in the square',position:precinctPoint(square,20,-5),target:precinctPoint(square,10,-5),elevation:0},
-]).concat(CIVIC_ACTIVITIES,OSU_ACTIVITIES,SKY_ACTIVITIES,BOUND_ACTIVITIES,AREA_ACTIVITIES,MAHAMA_ACTIVITIES,POLO_ACTIVITIES,REGENT_ROADSIDE_ACTIVITIES,SHANGRI_ACTIVITIES,RESIDENTIAL_ACTIVITIES,OAK_ACTIVITIES,VILLA_ACTIVITIES,LANCASTER_ACTIVITIES,HOTEL_ACTIVITIES,ANNEX_ACTIVITIES,T3_ACCESS_ACTIVITIES,AIRPORT_ISLAND_ACTIVITIES,AIRPORT_STOP_ACTIVITIES,BUSINESS_ACTIVITIES,AIRPORT_CITY_ACTIVITIES,T2_ACTIVITIES,T3_ACTIVITIES,KOFI_ACTIVITIES,NEIGHBOUR_ACTIVITIES,INTERCHANGE_ACTIVITIES,GALLERIA_ACTIVITIES,GHUD_ACTIVITIES,FRONTAGE_ACTIVITIES,BUS_STOP_ACTIVITIES,TERMINAL_ACTIVITIES,[ROUNDABOUT_ACTIVITY],SPANNER_ACTIVITIES,PARK_ACTIVITIES,SIGNATURE_ACTIVITIES,VILLAGGIO_ACTIVITIES,GALLERY_ACTIVITIES).map(p=>({...p,heading:p.heading??bearingTo(p.position,p.target)}));
+]).concat(STATE_ACTIVITIES,AICC_ACTIVITIES,GEESE_ACTIVITIES,CASTLE_EAST_ACTIVITIES,OSU_CASTLE_ACTIVITIES,CIVIC_ACTIVITIES,OSU_ACTIVITIES,SKY_ACTIVITIES,BOUND_ACTIVITIES,AREA_ACTIVITIES,MAHAMA_ACTIVITIES,POLO_ACTIVITIES,REGENT_ROADSIDE_ACTIVITIES,SHANGRI_ACTIVITIES,RESIDENTIAL_ACTIVITIES,OAK_ACTIVITIES,VILLA_ACTIVITIES,LANCASTER_ACTIVITIES,HOTEL_ACTIVITIES,ANNEX_ACTIVITIES,T3_ACCESS_ACTIVITIES,AIRPORT_ISLAND_ACTIVITIES,AIRPORT_STOP_ACTIVITIES,BUSINESS_ACTIVITIES,AIRPORT_CITY_ACTIVITIES,T2_ACTIVITIES,T3_ACTIVITIES,KOFI_ACTIVITIES,NEIGHBOUR_ACTIVITIES,INTERCHANGE_ACTIVITIES,GALLERIA_ACTIVITIES,GHUD_ACTIVITIES,FRONTAGE_ACTIVITIES,BUS_STOP_ACTIVITIES,TERMINAL_ACTIVITIES,[ROUNDABOUT_ACTIVITY],SPANNER_ACTIVITIES,PARK_ACTIVITIES,SIGNATURE_ACTIVITIES,VILLAGGIO_ACTIVITIES,GALLERY_ACTIVITIES).map(p=>({...p,heading:p.heading??bearingTo(p.position,p.target)}));
 // Only the square's own activities can spawn visitors in its grandstands.
 const squareActivityIds=new Set([...stands.map((_,i)=>`seat-${i}`),'photo-arch','photo-memorial','square-gathering']);
 export function nearPrecinctActivity(position,elevation=0){return PRECINCT_ACTIVITIES.map(p=>({...p,distance:distanceMetres(position,p.position)})).filter(p=>p.distance<2&&Math.abs(elevation-p.elevation)<.1).sort((a,b)=>a.distance-b.distance)[0]||null}
 export function precinctAmbience(position,actors=[],minute=720){
+ if(distanceMetres(position,OSU_CASTLE.position)<130)return {wind:.018,surf:.025,traffic:.008,crowd:.003};
  if(CIVIC_VISITS.some(v=>distanceMetres(position,v.position)<70))return {wind:.015,surf:position[1]<5.547?.025:0,traffic:.012,crowd:.008};
  if(nearbyOsu(position))return {wind:.008,surf:0,traffic:.022,crowd:.012};
  if(inMahama(position))return {wind:.018,surf:0,traffic:.028,crowd:.003};
@@ -87,6 +93,8 @@ export function precinctAmbience(position,actors=[],minute=720){
 export function createPrecinctLife(){
  const names=['Ama','Kojo','Esi','Yaw','Abena','Kwesi'];let actors=[];
  function tick(seconds,position,minute=720,transit=null){
+  const castleEast=castleEastPeople(seconds,position);if(castleEast){actors=castleEast;return actors;}
+  const castle=osuCastlePeople(seconds,position);if(castle){actors=castle;return actors;}
   const civic=civicPeople(seconds,position);if(civic){actors=civic;return actors;}
   const osu=osuPeople(seconds,position,minute);if(osu){actors=osu;return actors;}
   const bypass=mahamaPeople(seconds,position);if(bypass){actors=bypass;return actors;}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceId": 10518689,
+  "osmType": "relation",
+  "osmId": 5259344,
+  "sources": [
+    {
+      "referenceId": "ministries-courtyard-west-2024",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wpz8UpA7vE59UpTeEczRzg&heading=80&pitch=0",
+      "cameraPosition": [
+        -0.1987187,
+        5.5514678
+      ],
+      "requestedHeading": 80,
+      "captureMonth": "2024-09",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "inspected": "Wide and zoomed west/southwest frontage; pale piers/open understory and timber-coloured shaded upper walls visible, tree occlusion retained as a gap.",
+      "rights": "Google Street View research only; no source pixels shipped."
+    },
+    {
+      "referenceId": "ministries-courtyard-overhead-unbound-date",
+      "url": "https://www.google.com/maps/@5.55165,-0.19829,214m/data=!3m1!1e3",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "inspected": "Courtyard outer/hole shape and Liberia/Starlets road relations align with released native plate. Label not current tenant verification.",
+      "rights": "Google imagery Airbus/CNES/Maxar as displayed; research only, not runtime textures."
+    }
+  ],
+  "activityScope": "Two selected player roadside view/photo actions; source shows the exterior, not a hosted event, current occupant, software persistence or permission to enter.",
+  "placementEstimated": true,
+  "sharedElevation": 0,
+  "publicAdmissionGranted": false,
+  "currentAppearanceAccepted": false,
+  "newSourcePixels": false,
+  "roadTagReview": {
+    "reviewed": "2026-11-02",
+    "preparedLayer": ".cache/city-production/accra-20261022-retained-candidate/layers.json",
+    "sha256": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5",
+    "activated": false,
+    "dataThrough": "2026-10-22T20:21:33Z",
+    "rights": "OpenStreetMap contributors / ODbL1.0; pinned prepared source metadata, not an image capture",
+    "roads": [
+      {
+        "layer": "road",
+        "id": 11155713,
+        "properties": {
+          "class": "secondary",
+          "name": "Starlets '91 Road",
+          "surface": "asphalt",
+          "oneway": 1,
+          "structure": "none",
+          "layer": 0,
+          "surface_source": "mapped tag",
+          "surface_raw": "asphalt",
+          "width": 0,
+          "lanes": 2,
+          "sidewalk": "",
+          "sidewalk:left": "",
+          "sidewalk:right": "",
+          "sidewalk:both": "",
+          "sidewalk:surface": "",
+          "source:geometry": "",
+          "source:date": "",
+          "coverage_scope": "region",
+          "accounting_scope": "region",
+          "osm_type": "way",
+          "osm_id": 11155713
+        }
+      },
+      {
+        "layer": "road",
+        "id": 522486265,
+        "properties": {
+          "class": "primary",
+          "name": "Liberia Avenue",
+          "surface": "asphalt",
+          "oneway": 1,
+          "structure": "none",
+          "layer": 0,
+          "surface_source": "mapped tag",
+          "surface_raw": "asphalt",
+          "width": 0,
+          "lanes": 2,
+          "sidewalk": "",
+          "sidewalk:left": "",
+          "sidewalk:right": "",
+          "sidewalk:both": "",
+          "sidewalk:surface": "",
+          "source:geometry": "",
+          "source:date": "",
+          "coverage_scope": "region",
+          "accounting_scope": "region",
+          "osm_type": "way",
+          "osm_id": 522486265
+        }
+      }
+    ],
+    "finding": "Both roads retain width0 missing-value sentinel, two lanes and empty sidewalk/source-date fields. This does not supply an actual width or pavement polygon. The held pavement remains unbuilt."
+  },
+  "groundHold": "The entire original pavement ring remains held; missing widths/sidewalks do not remove the released road-margin conflict. No new pavement, grass, soil or drain geometry.",
+  "wholePropertyAccepted": false
+}

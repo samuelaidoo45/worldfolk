@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "status": "saved-reference-lineage-witnessed-not-accepted",
+  "mapActivationAccepted": false,
+  "playerDataRead": false,
+  "catalogSha256": "c6dcc335154ce2fd4c51a62c8777271ad62d9c6194de2b28f1cf8666c2d36888",
+  "inputSha256": {
+    "catalogue": "f48e7edc94e66aa860b41c8e7a0cd1af2a5426cf46722ab0f87b1f4abc3228c6",
+    "homeSourceAudit": "25fe877fcbc63ec24984170c9c8af5e3dd8150b1d1da743ad4d5225a18405a56",
+    "activeManifest": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+    "activePlaces": "15a9dca0746f0539bd9ea3b2add5c637ea7b6c523843be82046b775d0921f2e2",
+    "candidateSource": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55",
+    "candidatePlaces": "83f65b3c23eb4546b509f21c6d25b3798d66f8ea70bc209aaf53a7382b5401ff",
+    "bundleManifest": "14e039b567d112a8e5b851e7fd0ea977de69a1a06b3d032d9e666e970afb8e3c",
+    "sourcePin": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "lineageRecipe": "fd4863748c3b0dc155f0d0dae4c1a54c4c596ad114f2cc234a37c17cdb38e884",
+    "comparisonRecipe": "2eeaa41877e53e05fb06b227f7150fecb0bec5eb4c52e7aff9f7607110af6b6d"
+  },
+  "sourceAuditInputsVerified": {
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "public/maps/accra-v1/source-landuse-0.geojson.gz": "7495f4bce47555cc01e1950b37215adbc36205e90e7e43e1a95d93b6620c0135",
+    "public/maps/accra-v1/source-place-0.geojson.gz": "1325e48e492d4270ca7df24a6247e3413231da69cad8b4534615c5fe4ecf7ef9",
+    "public/maps/accra-v1/source-poi-0.geojson.gz": "4d580b90f100ddea5f7c7cf30bd38bbbd748a406d0bfdedd4536dcae83cc044f",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    "public/maps/accra-v1/source-water-0.geojson.gz": "fe4a14932a5b51a8c6dac84243f4e103dd2fccc595444787c9214412cc0c7048",
+    "public/maps/accra-v1/source-waterway-0.geojson.gz": "6aa79b2dcac3b49650c9a846754de9ebf7be9b19905bb045417885cf220aa787",
+    ".cache/city-production/accra-20261022-retained-candidate/layers.json": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5"
+  },
+  "targetSourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "targetDataThrough": "2026-10-22T20:21:33Z",
+  "homes": [
+    {
+      "id": "starter",
+      "buildingId": 1760778408,
+      "nativeReference": {
+        "type": "way",
+        "id": 880389204
+      },
+      "sourceStatus": "source-compatible",
+      "runtimeContourSha256": "4c236a814c7fde04388bb4b9717a373ab3bbde25ccebb930add03357e4f36145",
+      "runtimeMatchesActiveContour": true,
+      "runtimeMatchesTargetContour": true,
+      "position": [
+        -0.1968372,
+        5.5696553
+      ],
+      "ownFootprintClearance": {
+        "insideOwnFootprint": false,
+        "ownFootprintEdgeDistanceMetres": 2.0037,
+        "ownFootprintCircleClear": true,
+        "completePositionAccessAccepted": false
+      },
+      "accepted": false
+    },
+    {
+      "id": "osu-flat",
+      "buildingId": 585967844,
+      "nativeReference": {
+        "type": "way",
+        "id": 292983922
+      },
+      "sourceStatus": "source-compatible",
+      "runtimeContourSha256": "516b4aa359014a949567b7ee6b72adcf34c9406b274339a7e88cadf717b04a6d",
+      "runtimeMatchesActiveContour": true,
+      "runtimeMatchesTargetContour": true,
+      "position": [
+        -0.1832439,
+        5.5579365
+      ],
+      "ownFootprintClearance": {
+        "insideOwnFootprint": false,
+        "ownFootprintEdgeDistanceMetres": 2.002,
+        "ownFootprintCircleClear": true,
+        "completePositionAccessAccepted": false
+      },
+      "accepted": false
+    },
+    {
+      "id": "legon-house",
+      "buildingId": 2298638794,
+      "nativeReference": {
+        "type": "way",
+        "id": 1149319397
+      },
+      "sourceStatus": "enriched-physical-tags",
+      "runtimeContourSha256": "94e5f2d750f0e16b325db2ab8a10b40e325505f7fd72f6d1d655d5c72b1c8aa3",
+      "runtimeMatchesActiveContour": true,
+      "runtimeMatchesTargetContour": true,
+      "position": [
+        -0.1600396,
+        5.6409081
+      ],
+      "ownFootprintClearance": {
+        "insideOwnFootprint": false,
+        "ownFootprintEdgeDistanceMetres": 1.9991,
+        "ownFootprintCircleClear": true,
+        "completePositionAccessAccepted": false
+      },
+      "accepted": false
+    },
+    {
+      "id": "coastal-villa",
+      "buildingId": 588469660,
+      "nativeReference": {
+        "type": "way",
+        "id": 294234830
+      },
+      "sourceStatus": "source-compatible",
+      "runtimeContourSha256": "59b7cb6321b27205312f444ac120d347c09ee26e67f1f17531b989b8241343ab",
+      "runtimeMatchesActiveContour": true,
+      "runtimeMatchesTargetContour": true,
+      "position": [
+        -0.137201,
+        5.5693329
+      ],
+      "ownFootprintClearance": {
+        "insideOwnFootprint": false,
+        "ownFootprintEdgeDistanceMetres": 2.005,
+        "ownFootprintCircleClear": true,
+        "completePositionAccessAccepted": false
+      },
+      "accepted": false
+    }
+  ],
+  "namedGridAliases": [
+    {
+      "id": "g_-1828_55468",
+      "name": "Osu Castle",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-1918_55516",
+      "name": "Accra Sports Stadium",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-1821_55612",
+      "name": "Frankie's",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 105479527
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1735_56163",
+      "name": "Accra Polo Club",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-1732_56200",
+      "name": "Accra Mall Bus Terminal",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "way",
+        "id": 300519834
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1679_55876",
+      "name": "Home Touch",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 30730090
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1965_56132",
+      "name": "Palace Chinese Restaurant",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 30777603
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1819_55637",
+      "name": "Monsoon - Food Court",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 105793283
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1578_55930",
+      "name": "Garrison Methodist Presbyterian Church",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 372592427
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2074_56082",
+      "name": "Charity Baptist Church",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1375249824
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1886_55680",
+      "name": "Assemblies of God Church",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1376298384
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1842_55603",
+      "name": "Presbiterian Church of Ghana",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1376298461
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1806_55717",
+      "name": "Cantonment Mosque",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 101447835
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2210_56085",
+      "name": "Abelenkpe Central Mosque",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1385354119
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1643_56420",
+      "name": "East Legon Central Mosque",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 3133734834
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1568_56404",
+      "name": "Umar al Mukhtar Mosque",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 4211327853
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1596_55885",
+      "name": "Garrison Basic School",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 372584500
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2187_56226",
+      "name": "Achimota Preparatory/Junior High School",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 372806897
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1899_56170",
+      "name": "Fanida International School",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1206246956
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1926_55998",
+      "name": "Little Treasures Montessori School",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1244717920
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2277_56207",
+      "name": "Shalom Shopping Mall",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 3495826831
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1804_55913",
+      "name": "Max Mart Shopping Center",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 10559533306
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1532_56322",
+      "name": "A&C Corner",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 12690662796
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2210_55366",
+      "name": "Bukom Boxing Arena",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 5327077421
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1732_55864",
+      "name": "El-Wak Stadium",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "way",
+        "id": 11951674
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2564_56081",
+      "name": "Chantan New Market",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 2148020792
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2138_56393",
+      "name": "Kisseman Market",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 2148020840
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2377_55523",
+      "name": "Sabon Zongo Market",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 2148021097
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1569_55608",
+      "name": "La Main Market",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 2151944575
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1812_55643",
+      "name": "Absa",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 105456790
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1816_55610",
+      "name": "Standard Chartered",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 105457591
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1875_55996",
+      "name": "Zenith Bank",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1215470069
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2086_55960",
+      "name": "Ecobank",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "node",
+        "id": 1276372938
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2060_55414",
+      "name": "Holy Trinity Cathedral",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-1896_55907",
+      "name": "Ghana National Mosque",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-2027_55444",
+      "name": "Kwame Nkrumah Mausoleum",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "way",
+        "id": 316143864
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2121_55331",
+      "name": "Jamestown Lighthouse",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-1870_56520",
+      "name": "The Balme Library",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "relation",
+        "id": 7304886
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2365_55662",
+      "name": "Kaneshie Market Complex",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-2060_55413",
+      "name": "Cathedral Church of the Most Holy Trinity",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-2069_55625",
+      "name": "Holy Spirit Cathedral",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "way",
+        "id": 426158380
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-2066_55607",
+      "name": "National Museum",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-1885_55798",
+      "name": "Jubilee House",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    },
+    {
+      "id": "g_-2026_55549",
+      "name": "Movenpick Ambassador Hotel",
+      "activeNamedMatches": 1,
+      "targetNamedMatches": 1,
+      "accepted": false,
+      "status": "named-position-retained-legacy-namespace-unproven",
+      "targetNativeReference": {
+        "type": "way",
+        "id": 175996663
+      },
+      "exactSourcePositionRetained": true
+    },
+    {
+      "id": "g_-1962_55537",
+      "name": "Kempinski Hotel Gold Coast City",
+      "activeNamedMatches": 0,
+      "targetNamedMatches": 0,
+      "accepted": false,
+      "status": "authored-or-missing-alias-review-required"
+    }
+  ],
+  "limitations": [
+    "Own-footprint clearance is not a complete collision, public approach, fence, water, terrain or property access review.",
+    "The old named search has no native namespaces. A unique named/grid/position match cannot prove historical native identity.",
+    "Game homes, assignments and air terminals are fictional systems. No ownership/invite, current-photo, actual saved position, journey or migration acceptance is issued."
+  ]
+}

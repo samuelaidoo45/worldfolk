@@ -1,0 +1,2686 @@
+{
+  "schemaVersion": 1,
+  "areaId": "AREA-0fdc669012ca",
+  "areaName": "Osu",
+  "reviewed": "2026-10-30",
+  "scope": "All intersecting features of the pinned municipal candidate enclosure; not a full Osu boundary or address denominator.",
+  "municipalRelationId": 12759085,
+  "boundaryAccepted": false,
+  "candidateFeatureCounts": {
+    "building": 13818,
+    "landuse": 270,
+    "place": 24,
+    "poi": 1423,
+    "road": 2413,
+    "surface": 29,
+    "vegetation": 1085,
+    "water": 5,
+    "waterway": 25
+  },
+  "resolvedNativeFeatureCounts": {
+    "building": 13818,
+    "landuse": 270,
+    "place": 12,
+    "poi": 711,
+    "road": 2413,
+    "surface": 29,
+    "vegetation": 1085,
+    "water": 3,
+    "waterway": 25
+  },
+  "derivedWaterFeatures": 2,
+  "sourceRecordPartition": {
+    "prepared-v3:building": {
+      "scanned": 692178,
+      "intersectingRecords": 13818,
+      "outsideRecords": 678360
+    },
+    "prepared-v3:landuse": {
+      "scanned": 4212,
+      "intersectingRecords": 270,
+      "outsideRecords": 3942
+    },
+    "prepared-v3:place": {
+      "scanned": 580,
+      "intersectingRecords": 12,
+      "outsideRecords": 568
+    },
+    "prepared-v3:poi": {
+      "scanned": 11888,
+      "intersectingRecords": 711,
+      "outsideRecords": 11177
+    },
+    "prepared-v3:road": {
+      "scanned": 110178,
+      "intersectingRecords": 2413,
+      "outsideRecords": 107765
+    },
+    "prepared-v3:surface": {
+      "scanned": 290,
+      "intersectingRecords": 29,
+      "outsideRecords": 261
+    },
+    "prepared-v3:vegetation": {
+      "scanned": 7218,
+      "intersectingRecords": 1085,
+      "outsideRecords": 6133
+    },
+    "prepared-v3:water": {
+      "scanned": 816,
+      "intersectingRecords": 4,
+      "outsideRecords": 812
+    },
+    "prepared-v3:waterway": {
+      "scanned": 2849,
+      "intersectingRecords": 25,
+      "outsideRecords": 2824
+    },
+    "released-v1:building": {
+      "scanned": 664218,
+      "intersectingRecords": 13814,
+      "outsideRecords": 650404
+    },
+    "released-v1:landuse": {
+      "scanned": 2744,
+      "intersectingRecords": 183,
+      "outsideRecords": 2561
+    },
+    "released-v1:place": {
+      "scanned": 451,
+      "intersectingRecords": 12,
+      "outsideRecords": 439
+    },
+    "released-v1:poi": {
+      "scanned": 11587,
+      "intersectingRecords": 712,
+      "outsideRecords": 10875
+    },
+    "released-v1:road": {
+      "scanned": 99969,
+      "intersectingRecords": 2412,
+      "outsideRecords": 97557
+    },
+    "released-v1:water": {
+      "scanned": 682,
+      "intersectingRecords": 4,
+      "outsideRecords": 678
+    },
+    "released-v1:waterway": {
+      "scanned": 2638,
+      "intersectingRecords": 25,
+      "outsideRecords": 2613
+    }
+  },
+  "candidateCells": 209,
+  "existingPilotLinkedFeatures": 31,
+  "unresolvedLegacyPointIdentities": 724,
+  "repeatedIdenticalGeometryRecords": 0,
+  "decoderPeakBufferCharacters": 120748,
+  "completionPercent": null,
+  "fullTownAccepted": false,
+  "currentAppearanceAccepted": false,
+  "mapActivated": false,
+  "runtimeAssetsChanged": false,
+  "sourceDates": {
+    "released-v1": {
+      "generatedAt": "2026-10-08T12:12:15.241Z",
+      "dataThrough": null,
+      "captureDate": null
+    },
+    "prepared-v3": {
+      "dataThrough": "2026-10-22T20:21:33Z",
+      "reviewed": "2026-10-30",
+      "captureDate": null,
+      "activated": false
+    }
+  },
+  "inputSha256": {
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "public/maps/accra-v1/source-landuse-0.geojson.gz": "7495f4bce47555cc01e1950b37215adbc36205e90e7e43e1a95d93b6620c0135",
+    "public/maps/accra-v1/source-place-0.geojson.gz": "1325e48e492d4270ca7df24a6247e3413231da69cad8b4534615c5fe4ecf7ef9",
+    "public/maps/accra-v1/source-poi-0.geojson.gz": "4d580b90f100ddea5f7c7cf30bd38bbbd748a406d0bfdedd4536dcae83cc044f",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    "public/maps/accra-v1/source-water-0.geojson.gz": "fe4a14932a5b51a8c6dac84243f4e103dd2fccc595444787c9214412cc0c7048",
+    "public/maps/accra-v1/source-waterway-0.geojson.gz": "6aa79b2dcac3b49650c9a846754de9ebf7be9b19905bb045417885cf220aa787",
+    "public/maps/accra-v1/manifest.json": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+    ".cache/city-production/regional-boundaries.json": "95715940a703d39ea81b6c67ceccc10b85e803a9787ad47a0e1142f1d8a5c231",
+    ".cache/city-production/accra-20261022-retained-candidate/layers.json": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5",
+    ".cache/city-production/accra-20261022-retained-candidate/source.json": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55",
+    "docs/realism/map-source-candidate.json": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "docs/realism/areas/osu-existing-ownership.json": "74e42e5376a51374e42fc7f7d58e187732dd66c5c12557ee28efabe6c4963602",
+    "docs/realism/areas/osu-planning-review.json": "5fb7f7d1ca60b1e5aab9a252be7f01a1657ee1dd516ac706a7218dbf080ea5ab",
+    "docs/realism/blocks/osu-finance-drive-close.prepared.json": "2014784c11bac158adcece59ef3eebc4def42f6d59547f463c2276cac1ccea5a",
+    "scripts/city/json_layers.py": "2b4cd8251e73583cf57abd242bf9258ea6337ed6b5304a6415f39862843162ca"
+  },
+  "configSha256": "be2846cf5df4b403623976a93cd0d92b7c810e32a800926618d84c1eb3befa79",
+  "builderSha256": "54f2439caf4e2338a8e912e6e141f3db1fa8307c9eb443b8e9d112f3d51362cc",
+  "gaps": [
+    "Osu production/local-plan polygon and property/address denominator unresolved; the municipal enclosure contains adjoining localities.",
+    "Historical/traditional or production Osu scopes may cross this municipal enclosure. Features outside it remain unresolved; it is not asserted to contain every Osu property.",
+    "Current official municipal/legal boundaries are not established by OSM or the 2021 census comparison.",
+    "Mapped features are not all physical properties; unnamed, unmapped, demolished/new properties and building parts need image-led block reconciliation.",
+    "Full source geometry is not clipped or replaced. Crossing municipal/grid records remain candidates, not excluded properties.",
+    "Legacy point identities remain unresolved unless explicitly tagged; a centroid is not assumed to be an OSM node.",
+    "Ordinary roofs/facades, doors, pavements, bare earth/grass extents, vegetation, utilities, drainage connections and everyday life require native-matched references and connected reviews.",
+    "Existing Finance assigned/context holds remain partial, with current imagery, visual visits, persistence and whole-property acceptance open.",
+    "No percentage can be calculated from these candidate counts or indexed grid cells; no town or map activation accepted."
+  ],
+  "attribution": "OpenStreetMap contributors / ODbL 1.0. Research planning sources retain their separate rights.",
+  "cells": [
+    {
+      "id": "87_64",
+      "candidateFeatures": 63,
+      "layers": {
+        "building": 31,
+        "landuse": 1,
+        "poi": 6,
+        "road": 20,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 16,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_64",
+      "candidateFeatures": 42,
+      "layers": {
+        "building": 19,
+        "road": 9,
+        "vegetation": 14
+      },
+      "existingPilotLinks": 10,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_65",
+      "candidateFeatures": 86,
+      "layers": {
+        "building": 40,
+        "road": 24,
+        "vegetation": 22
+      },
+      "existingPilotLinks": 4,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_65",
+      "candidateFeatures": 87,
+      "layers": {
+        "building": 38,
+        "landuse": 6,
+        "place": 2,
+        "poi": 10,
+        "road": 18,
+        "vegetation": 13
+      },
+      "existingPilotLinks": 1,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "77_67",
+      "candidateFeatures": 13,
+      "layers": {
+        "building": 3,
+        "road": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "77_68",
+      "candidateFeatures": 9,
+      "layers": {
+        "building": 7,
+        "road": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "78_67",
+      "candidateFeatures": 34,
+      "layers": {
+        "building": 11,
+        "poi": 6,
+        "road": 17
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "78_68",
+      "candidateFeatures": 125,
+      "layers": {
+        "building": 95,
+        "landuse": 2,
+        "poi": 6,
+        "road": 12,
+        "vegetation": 7,
+        "waterway": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "78_69",
+      "candidateFeatures": 54,
+      "layers": {
+        "building": 41,
+        "road": 4,
+        "vegetation": 8,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "78_70",
+      "candidateFeatures": 9,
+      "layers": {
+        "building": 5,
+        "landuse": 1,
+        "road": 1,
+        "vegetation": 1,
+        "water": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "78_72",
+      "candidateFeatures": 1,
+      "layers": {
+        "water": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "78_73",
+      "candidateFeatures": 9,
+      "layers": {
+        "building": 2,
+        "poi": 4,
+        "road": 2,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_67",
+      "candidateFeatures": 96,
+      "layers": {
+        "building": 62,
+        "landuse": 2,
+        "road": 11,
+        "vegetation": 21
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_68",
+      "candidateFeatures": 172,
+      "layers": {
+        "building": 158,
+        "poi": 2,
+        "road": 10,
+        "vegetation": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_69",
+      "candidateFeatures": 185,
+      "layers": {
+        "building": 159,
+        "landuse": 1,
+        "poi": 2,
+        "road": 15,
+        "vegetation": 8
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_70",
+      "candidateFeatures": 204,
+      "layers": {
+        "building": 187,
+        "landuse": 1,
+        "poi": 2,
+        "road": 7,
+        "vegetation": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_71",
+      "candidateFeatures": 197,
+      "layers": {
+        "building": 186,
+        "poi": 2,
+        "road": 6,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_72",
+      "candidateFeatures": 206,
+      "layers": {
+        "building": 181,
+        "landuse": 1,
+        "poi": 8,
+        "road": 16
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "79_73",
+      "candidateFeatures": 130,
+      "layers": {
+        "building": 99,
+        "landuse": 2,
+        "poi": 10,
+        "road": 19
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_65",
+      "candidateFeatures": 49,
+      "layers": {
+        "building": 37,
+        "road": 5,
+        "vegetation": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_66",
+      "candidateFeatures": 121,
+      "layers": {
+        "building": 109,
+        "landuse": 1,
+        "road": 9,
+        "vegetation": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_67",
+      "candidateFeatures": 128,
+      "layers": {
+        "building": 96,
+        "landuse": 3,
+        "poi": 4,
+        "road": 15,
+        "vegetation": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_68",
+      "candidateFeatures": 240,
+      "layers": {
+        "building": 216,
+        "poi": 8,
+        "road": 11,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_69",
+      "candidateFeatures": 128,
+      "layers": {
+        "building": 108,
+        "poi": 10,
+        "road": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_70",
+      "candidateFeatures": 139,
+      "layers": {
+        "building": 113,
+        "place": 2,
+        "poi": 18,
+        "road": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_71",
+      "candidateFeatures": 168,
+      "layers": {
+        "building": 149,
+        "poi": 12,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_72",
+      "candidateFeatures": 165,
+      "layers": {
+        "building": 131,
+        "landuse": 1,
+        "poi": 16,
+        "road": 17
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "80_73",
+      "candidateFeatures": 107,
+      "layers": {
+        "building": 70,
+        "landuse": 1,
+        "poi": 4,
+        "road": 29,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_65",
+      "candidateFeatures": 120,
+      "layers": {
+        "building": 65,
+        "landuse": 1,
+        "poi": 2,
+        "road": 25,
+        "vegetation": 27
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_66",
+      "candidateFeatures": 117,
+      "layers": {
+        "building": 78,
+        "poi": 14,
+        "road": 11,
+        "vegetation": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_67",
+      "candidateFeatures": 101,
+      "layers": {
+        "building": 61,
+        "landuse": 2,
+        "poi": 20,
+        "road": 17,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_68",
+      "candidateFeatures": 188,
+      "layers": {
+        "building": 156,
+        "landuse": 3,
+        "poi": 12,
+        "road": 12,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_69",
+      "candidateFeatures": 182,
+      "layers": {
+        "building": 158,
+        "landuse": 2,
+        "poi": 6,
+        "road": 14,
+        "vegetation": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_70",
+      "candidateFeatures": 218,
+      "layers": {
+        "building": 209,
+        "poi": 2,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_71",
+      "candidateFeatures": 189,
+      "layers": {
+        "building": 165,
+        "poi": 10,
+        "road": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_72",
+      "candidateFeatures": 150,
+      "layers": {
+        "building": 110,
+        "poi": 20,
+        "road": 20
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_73",
+      "candidateFeatures": 139,
+      "layers": {
+        "building": 121,
+        "poi": 6,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "81_74",
+      "candidateFeatures": 19,
+      "layers": {
+        "building": 9,
+        "poi": 4,
+        "road": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_65",
+      "candidateFeatures": 122,
+      "layers": {
+        "building": 102,
+        "landuse": 1,
+        "poi": 6,
+        "road": 13
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_66",
+      "candidateFeatures": 108,
+      "layers": {
+        "building": 69,
+        "landuse": 3,
+        "place": 2,
+        "poi": 20,
+        "road": 10,
+        "vegetation": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_67",
+      "candidateFeatures": 185,
+      "layers": {
+        "building": 144,
+        "landuse": 4,
+        "poi": 16,
+        "road": 13,
+        "vegetation": 8
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_68",
+      "candidateFeatures": 138,
+      "layers": {
+        "building": 109,
+        "landuse": 3,
+        "poi": 8,
+        "road": 18
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_69",
+      "candidateFeatures": 111,
+      "layers": {
+        "building": 95,
+        "landuse": 1,
+        "poi": 6,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_70",
+      "candidateFeatures": 97,
+      "layers": {
+        "building": 88,
+        "poi": 2,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_71",
+      "candidateFeatures": 173,
+      "layers": {
+        "building": 155,
+        "poi": 8,
+        "road": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_72",
+      "candidateFeatures": 102,
+      "layers": {
+        "building": 81,
+        "landuse": 1,
+        "poi": 16,
+        "road": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_73",
+      "candidateFeatures": 146,
+      "layers": {
+        "building": 130,
+        "place": 2,
+        "poi": 4,
+        "road": 9,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "82_74",
+      "candidateFeatures": 61,
+      "layers": {
+        "building": 50,
+        "poi": 10,
+        "road": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_65",
+      "candidateFeatures": 111,
+      "layers": {
+        "building": 88,
+        "poi": 12,
+        "road": 6,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_66",
+      "candidateFeatures": 154,
+      "layers": {
+        "building": 132,
+        "landuse": 1,
+        "poi": 6,
+        "road": 11,
+        "surface": 1,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_67",
+      "candidateFeatures": 74,
+      "layers": {
+        "building": 50,
+        "landuse": 2,
+        "road": 11,
+        "vegetation": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_68",
+      "candidateFeatures": 75,
+      "layers": {
+        "building": 33,
+        "landuse": 4,
+        "poi": 10,
+        "road": 24,
+        "surface": 2,
+        "vegetation": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_69",
+      "candidateFeatures": 46,
+      "layers": {
+        "building": 27,
+        "poi": 4,
+        "road": 15
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_70",
+      "candidateFeatures": 56,
+      "layers": {
+        "building": 28,
+        "poi": 2,
+        "road": 26
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_71",
+      "candidateFeatures": 107,
+      "layers": {
+        "building": 74,
+        "poi": 10,
+        "road": 23
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_72",
+      "candidateFeatures": 74,
+      "layers": {
+        "building": 68,
+        "poi": 2,
+        "road": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_73",
+      "candidateFeatures": 169,
+      "layers": {
+        "building": 142,
+        "poi": 4,
+        "road": 23
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "83_74",
+      "candidateFeatures": 110,
+      "layers": {
+        "building": 85,
+        "poi": 20,
+        "road": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_64",
+      "candidateFeatures": 15,
+      "layers": {
+        "landuse": 1,
+        "road": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_65",
+      "candidateFeatures": 65,
+      "layers": {
+        "building": 25,
+        "landuse": 2,
+        "poi": 6,
+        "road": 26,
+        "surface": 1,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_66",
+      "candidateFeatures": 96,
+      "layers": {
+        "building": 36,
+        "landuse": 5,
+        "poi": 16,
+        "road": 27,
+        "surface": 1,
+        "vegetation": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_67",
+      "candidateFeatures": 115,
+      "layers": {
+        "building": 36,
+        "landuse": 3,
+        "poi": 10,
+        "road": 44,
+        "vegetation": 22
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_68",
+      "candidateFeatures": 62,
+      "layers": {
+        "building": 34,
+        "landuse": 3,
+        "poi": 4,
+        "road": 15,
+        "vegetation": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_69",
+      "candidateFeatures": 44,
+      "layers": {
+        "building": 33,
+        "place": 2,
+        "poi": 2,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_70",
+      "candidateFeatures": 71,
+      "layers": {
+        "building": 53,
+        "poi": 2,
+        "road": 16
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_71",
+      "candidateFeatures": 57,
+      "layers": {
+        "building": 47,
+        "poi": 4,
+        "road": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_72",
+      "candidateFeatures": 121,
+      "layers": {
+        "building": 109,
+        "poi": 6,
+        "road": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_73",
+      "candidateFeatures": 123,
+      "layers": {
+        "building": 111,
+        "poi": 6,
+        "road": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "84_74",
+      "candidateFeatures": 131,
+      "layers": {
+        "building": 87,
+        "poi": 22,
+        "road": 21,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_62",
+      "candidateFeatures": 58,
+      "layers": {
+        "building": 43,
+        "landuse": 1,
+        "road": 2,
+        "vegetation": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_63",
+      "candidateFeatures": 124,
+      "layers": {
+        "building": 53,
+        "landuse": 4,
+        "poi": 6,
+        "road": 19,
+        "vegetation": 42
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_64",
+      "candidateFeatures": 91,
+      "layers": {
+        "building": 56,
+        "landuse": 1,
+        "poi": 6,
+        "road": 22,
+        "surface": 1,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_65",
+      "candidateFeatures": 64,
+      "layers": {
+        "building": 14,
+        "landuse": 7,
+        "poi": 4,
+        "road": 26,
+        "surface": 1,
+        "vegetation": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_66",
+      "candidateFeatures": 54,
+      "layers": {
+        "building": 11,
+        "landuse": 5,
+        "poi": 6,
+        "road": 21,
+        "vegetation": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_67",
+      "candidateFeatures": 77,
+      "layers": {
+        "building": 21,
+        "landuse": 16,
+        "poi": 6,
+        "road": 25,
+        "vegetation": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_68",
+      "candidateFeatures": 46,
+      "layers": {
+        "building": 28,
+        "poi": 4,
+        "road": 9,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_69",
+      "candidateFeatures": 37,
+      "layers": {
+        "building": 19,
+        "landuse": 5,
+        "poi": 4,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_70",
+      "candidateFeatures": 60,
+      "layers": {
+        "building": 31,
+        "poi": 2,
+        "road": 27
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_71",
+      "candidateFeatures": 33,
+      "layers": {
+        "building": 15,
+        "poi": 2,
+        "road": 11,
+        "vegetation": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_72",
+      "candidateFeatures": 93,
+      "layers": {
+        "building": 63,
+        "landuse": 1,
+        "poi": 8,
+        "road": 13,
+        "surface": 1,
+        "vegetation": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_73",
+      "candidateFeatures": 142,
+      "layers": {
+        "building": 122,
+        "landuse": 1,
+        "poi": 14,
+        "road": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_74",
+      "candidateFeatures": 112,
+      "layers": {
+        "building": 86,
+        "poi": 14,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "85_75",
+      "candidateFeatures": 19,
+      "layers": {
+        "building": 5,
+        "poi": 10,
+        "road": 3,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_62",
+      "candidateFeatures": 171,
+      "layers": {
+        "building": 160,
+        "road": 2,
+        "vegetation": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_63",
+      "candidateFeatures": 76,
+      "layers": {
+        "building": 54,
+        "poi": 2,
+        "road": 6,
+        "vegetation": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_64",
+      "candidateFeatures": 92,
+      "layers": {
+        "building": 58,
+        "landuse": 1,
+        "poi": 4,
+        "road": 29
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_65",
+      "candidateFeatures": 80,
+      "layers": {
+        "building": 32,
+        "poi": 6,
+        "road": 26,
+        "vegetation": 16
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_66",
+      "candidateFeatures": 69,
+      "layers": {
+        "building": 20,
+        "poi": 18,
+        "road": 25,
+        "vegetation": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_67",
+      "candidateFeatures": 44,
+      "layers": {
+        "building": 12,
+        "landuse": 4,
+        "poi": 10,
+        "road": 18
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_68",
+      "candidateFeatures": 48,
+      "layers": {
+        "building": 14,
+        "landuse": 3,
+        "place": 2,
+        "poi": 8,
+        "road": 21
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_69",
+      "candidateFeatures": 35,
+      "layers": {
+        "building": 14,
+        "landuse": 1,
+        "poi": 2,
+        "road": 18
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_70",
+      "candidateFeatures": 51,
+      "layers": {
+        "building": 20,
+        "landuse": 2,
+        "poi": 2,
+        "road": 27
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_71",
+      "candidateFeatures": 65,
+      "layers": {
+        "building": 41,
+        "landuse": 1,
+        "road": 9,
+        "vegetation": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_72",
+      "candidateFeatures": 71,
+      "layers": {
+        "building": 34,
+        "landuse": 3,
+        "poi": 2,
+        "road": 8,
+        "surface": 1,
+        "vegetation": 23
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_73",
+      "candidateFeatures": 71,
+      "layers": {
+        "building": 58,
+        "landuse": 2,
+        "poi": 4,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_74",
+      "candidateFeatures": 96,
+      "layers": {
+        "building": 58,
+        "poi": 16,
+        "road": 19,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "86_75",
+      "candidateFeatures": 80,
+      "layers": {
+        "building": 23,
+        "poi": 2,
+        "road": 12,
+        "vegetation": 43
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_63",
+      "candidateFeatures": 5,
+      "layers": {
+        "building": 2,
+        "poi": 2,
+        "road": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_66",
+      "candidateFeatures": 52,
+      "layers": {
+        "building": 30,
+        "landuse": 1,
+        "poi": 2,
+        "road": 19
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_67",
+      "candidateFeatures": 43,
+      "layers": {
+        "building": 19,
+        "landuse": 4,
+        "poi": 10,
+        "road": 9,
+        "surface": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_68",
+      "candidateFeatures": 32,
+      "layers": {
+        "building": 18,
+        "road": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_69",
+      "candidateFeatures": 67,
+      "layers": {
+        "building": 23,
+        "landuse": 4,
+        "poi": 8,
+        "road": 32
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_70",
+      "candidateFeatures": 48,
+      "layers": {
+        "building": 36,
+        "landuse": 2,
+        "poi": 2,
+        "road": 8
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_71",
+      "candidateFeatures": 66,
+      "layers": {
+        "building": 49,
+        "landuse": 3,
+        "poi": 2,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_72",
+      "candidateFeatures": 72,
+      "layers": {
+        "building": 59,
+        "landuse": 1,
+        "poi": 4,
+        "road": 7,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_73",
+      "candidateFeatures": 52,
+      "layers": {
+        "building": 44,
+        "landuse": 1,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_74",
+      "candidateFeatures": 73,
+      "layers": {
+        "building": 55,
+        "landuse": 1,
+        "poi": 8,
+        "road": 8,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "87_75",
+      "candidateFeatures": 62,
+      "layers": {
+        "building": 31,
+        "landuse": 1,
+        "poi": 10,
+        "road": 19,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_62",
+      "candidateFeatures": 1,
+      "layers": {
+        "road": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_63",
+      "candidateFeatures": 4,
+      "layers": {
+        "road": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_66",
+      "candidateFeatures": 48,
+      "layers": {
+        "building": 27,
+        "landuse": 3,
+        "poi": 4,
+        "road": 8,
+        "vegetation": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_67",
+      "candidateFeatures": 64,
+      "layers": {
+        "building": 19,
+        "landuse": 10,
+        "road": 10,
+        "surface": 9,
+        "vegetation": 16
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_68",
+      "candidateFeatures": 64,
+      "layers": {
+        "building": 31,
+        "place": 2,
+        "road": 10,
+        "vegetation": 21
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_69",
+      "candidateFeatures": 35,
+      "layers": {
+        "building": 20,
+        "landuse": 1,
+        "poi": 2,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_70",
+      "candidateFeatures": 63,
+      "layers": {
+        "building": 36,
+        "poi": 2,
+        "road": 25
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_71",
+      "candidateFeatures": 54,
+      "layers": {
+        "building": 24,
+        "landuse": 2,
+        "poi": 10,
+        "road": 18
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_72",
+      "candidateFeatures": 49,
+      "layers": {
+        "building": 38,
+        "landuse": 4,
+        "road": 6,
+        "surface": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_73",
+      "candidateFeatures": 37,
+      "layers": {
+        "building": 21,
+        "landuse": 2,
+        "place": 2,
+        "poi": 2,
+        "road": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_74",
+      "candidateFeatures": 72,
+      "layers": {
+        "building": 47,
+        "landuse": 7,
+        "poi": 2,
+        "road": 16
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "88_75",
+      "candidateFeatures": 45,
+      "layers": {
+        "building": 32,
+        "landuse": 1,
+        "poi": 4,
+        "road": 8
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_63",
+      "candidateFeatures": 26,
+      "layers": {
+        "building": 5,
+        "landuse": 3,
+        "poi": 2,
+        "road": 13,
+        "surface": 1,
+        "waterway": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_64",
+      "candidateFeatures": 47,
+      "layers": {
+        "building": 6,
+        "landuse": 9,
+        "place": 2,
+        "poi": 4,
+        "road": 22,
+        "surface": 1,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_65",
+      "candidateFeatures": 69,
+      "layers": {
+        "building": 17,
+        "landuse": 7,
+        "poi": 2,
+        "road": 20,
+        "surface": 4,
+        "vegetation": 19
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_66",
+      "candidateFeatures": 33,
+      "layers": {
+        "building": 9,
+        "landuse": 1,
+        "road": 14,
+        "vegetation": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_67",
+      "candidateFeatures": 71,
+      "layers": {
+        "building": 12,
+        "landuse": 2,
+        "poi": 4,
+        "road": 14,
+        "vegetation": 39
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_68",
+      "candidateFeatures": 104,
+      "layers": {
+        "building": 12,
+        "poi": 4,
+        "road": 12,
+        "vegetation": 76
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_69",
+      "candidateFeatures": 45,
+      "layers": {
+        "building": 26,
+        "landuse": 3,
+        "road": 15,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_70",
+      "candidateFeatures": 74,
+      "layers": {
+        "building": 51,
+        "landuse": 7,
+        "poi": 4,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_71",
+      "candidateFeatures": 56,
+      "layers": {
+        "building": 43,
+        "landuse": 2,
+        "poi": 4,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_72",
+      "candidateFeatures": 38,
+      "layers": {
+        "building": 18,
+        "landuse": 5,
+        "poi": 2,
+        "road": 13
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_73",
+      "candidateFeatures": 57,
+      "layers": {
+        "building": 42,
+        "landuse": 2,
+        "road": 13
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_74",
+      "candidateFeatures": 56,
+      "layers": {
+        "building": 43,
+        "landuse": 1,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "89_75",
+      "candidateFeatures": 25,
+      "layers": {
+        "building": 22,
+        "road": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_63",
+      "candidateFeatures": 9,
+      "layers": {
+        "building": 2,
+        "landuse": 1,
+        "road": 2,
+        "waterway": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_64",
+      "candidateFeatures": 14,
+      "layers": {
+        "building": 5,
+        "landuse": 2,
+        "road": 6,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_65",
+      "candidateFeatures": 82,
+      "layers": {
+        "building": 56,
+        "landuse": 2,
+        "poi": 8,
+        "road": 14,
+        "surface": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_66",
+      "candidateFeatures": 61,
+      "layers": {
+        "building": 24,
+        "landuse": 3,
+        "poi": 6,
+        "road": 18,
+        "surface": 1,
+        "vegetation": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_67",
+      "candidateFeatures": 57,
+      "layers": {
+        "building": 5,
+        "landuse": 2,
+        "road": 7,
+        "vegetation": 43
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_68",
+      "candidateFeatures": 38,
+      "layers": {
+        "building": 13,
+        "landuse": 2,
+        "poi": 4,
+        "road": 8,
+        "vegetation": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_69",
+      "candidateFeatures": 75,
+      "layers": {
+        "building": 45,
+        "landuse": 3,
+        "poi": 2,
+        "road": 25
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_70",
+      "candidateFeatures": 69,
+      "layers": {
+        "building": 54,
+        "poi": 4,
+        "road": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_71",
+      "candidateFeatures": 61,
+      "layers": {
+        "building": 41,
+        "landuse": 2,
+        "poi": 4,
+        "road": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_72",
+      "candidateFeatures": 54,
+      "layers": {
+        "building": 40,
+        "landuse": 4,
+        "poi": 4,
+        "road": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_73",
+      "candidateFeatures": 38,
+      "layers": {
+        "building": 27,
+        "landuse": 2,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_74",
+      "candidateFeatures": 72,
+      "layers": {
+        "building": 33,
+        "landuse": 5,
+        "poi": 8,
+        "road": 26
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "90_75",
+      "candidateFeatures": 2,
+      "layers": {
+        "road": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_63",
+      "candidateFeatures": 4,
+      "layers": {
+        "building": 1,
+        "road": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_64",
+      "candidateFeatures": 34,
+      "layers": {
+        "building": 23,
+        "landuse": 2,
+        "poi": 4,
+        "road": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_65",
+      "candidateFeatures": 130,
+      "layers": {
+        "building": 113,
+        "landuse": 2,
+        "poi": 4,
+        "road": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_66",
+      "candidateFeatures": 165,
+      "layers": {
+        "building": 134,
+        "poi": 16,
+        "road": 14,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_67",
+      "candidateFeatures": 87,
+      "layers": {
+        "building": 60,
+        "poi": 4,
+        "road": 2,
+        "vegetation": 21
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_68",
+      "candidateFeatures": 37,
+      "layers": {
+        "building": 34,
+        "road": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_69",
+      "candidateFeatures": 75,
+      "layers": {
+        "building": 67,
+        "road": 5,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_70",
+      "candidateFeatures": 44,
+      "layers": {
+        "building": 38,
+        "poi": 2,
+        "road": 2,
+        "vegetation": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_71",
+      "candidateFeatures": 86,
+      "layers": {
+        "building": 71,
+        "landuse": 1,
+        "poi": 8,
+        "road": 5,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_72",
+      "candidateFeatures": 115,
+      "layers": {
+        "building": 87,
+        "landuse": 4,
+        "place": 2,
+        "poi": 10,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_73",
+      "candidateFeatures": 63,
+      "layers": {
+        "building": 51,
+        "landuse": 2,
+        "poi": 6,
+        "road": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "91_74",
+      "candidateFeatures": 27,
+      "layers": {
+        "building": 13,
+        "landuse": 2,
+        "poi": 4,
+        "road": 8
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_63",
+      "candidateFeatures": 11,
+      "layers": {
+        "building": 9,
+        "road": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_64",
+      "candidateFeatures": 141,
+      "layers": {
+        "building": 115,
+        "poi": 2,
+        "road": 24
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_65",
+      "candidateFeatures": 216,
+      "layers": {
+        "building": 191,
+        "poi": 10,
+        "road": 14,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_66",
+      "candidateFeatures": 274,
+      "layers": {
+        "building": 252,
+        "poi": 6,
+        "road": 13,
+        "vegetation": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_67",
+      "candidateFeatures": 142,
+      "layers": {
+        "building": 126,
+        "landuse": 1,
+        "poi": 8,
+        "road": 6,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_68",
+      "candidateFeatures": 150,
+      "layers": {
+        "building": 143,
+        "poi": 2,
+        "road": 5
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_69",
+      "candidateFeatures": 82,
+      "layers": {
+        "building": 66,
+        "landuse": 1,
+        "poi": 6,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_70",
+      "candidateFeatures": 118,
+      "layers": {
+        "building": 97,
+        "landuse": 2,
+        "poi": 10,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_71",
+      "candidateFeatures": 111,
+      "layers": {
+        "building": 98,
+        "poi": 6,
+        "road": 7
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_72",
+      "candidateFeatures": 109,
+      "layers": {
+        "building": 98,
+        "poi": 8,
+        "road": 3
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_73",
+      "candidateFeatures": 103,
+      "layers": {
+        "building": 66,
+        "landuse": 1,
+        "poi": 24,
+        "road": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "92_74",
+      "candidateFeatures": 1,
+      "layers": {
+        "road": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_63",
+      "candidateFeatures": 16,
+      "layers": {
+        "building": 10,
+        "poi": 2,
+        "road": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_64",
+      "candidateFeatures": 75,
+      "layers": {
+        "building": 56,
+        "landuse": 2,
+        "poi": 2,
+        "road": 15
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_65",
+      "candidateFeatures": 213,
+      "layers": {
+        "building": 184,
+        "landuse": 1,
+        "poi": 6,
+        "road": 10,
+        "vegetation": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_66",
+      "candidateFeatures": 215,
+      "layers": {
+        "building": 135,
+        "place": 2,
+        "poi": 8,
+        "road": 20,
+        "vegetation": 50
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_67",
+      "candidateFeatures": 151,
+      "layers": {
+        "building": 90,
+        "poi": 12,
+        "road": 16,
+        "vegetation": 33
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_68",
+      "candidateFeatures": 140,
+      "layers": {
+        "building": 122,
+        "poi": 8,
+        "road": 9,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_69",
+      "candidateFeatures": 109,
+      "layers": {
+        "building": 91,
+        "poi": 8,
+        "road": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_70",
+      "candidateFeatures": 112,
+      "layers": {
+        "building": 84,
+        "poi": 14,
+        "road": 10,
+        "vegetation": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_71",
+      "candidateFeatures": 146,
+      "layers": {
+        "building": 128,
+        "poi": 9,
+        "road": 7,
+        "vegetation": 1,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_72",
+      "candidateFeatures": 143,
+      "layers": {
+        "building": 103,
+        "landuse": 1,
+        "poi": 30,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "93_73",
+      "candidateFeatures": 49,
+      "layers": {
+        "building": 30,
+        "poi": 10,
+        "road": 8,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_64",
+      "candidateFeatures": 64,
+      "layers": {
+        "building": 60,
+        "road": 3,
+        "water": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_65",
+      "candidateFeatures": 285,
+      "layers": {
+        "building": 259,
+        "poi": 2,
+        "road": 13,
+        "vegetation": 11
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_66",
+      "candidateFeatures": 240,
+      "layers": {
+        "building": 184,
+        "landuse": 1,
+        "poi": 14,
+        "road": 11,
+        "vegetation": 30
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_67",
+      "candidateFeatures": 186,
+      "layers": {
+        "building": 136,
+        "poi": 20,
+        "road": 11,
+        "vegetation": 19
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_68",
+      "candidateFeatures": 187,
+      "layers": {
+        "building": 148,
+        "poi": 22,
+        "road": 16,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_69",
+      "candidateFeatures": 157,
+      "layers": {
+        "building": 104,
+        "place": 2,
+        "poi": 42,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_70",
+      "candidateFeatures": 202,
+      "layers": {
+        "building": 107,
+        "landuse": 1,
+        "poi": 76,
+        "road": 14,
+        "vegetation": 4
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_71",
+      "candidateFeatures": 219,
+      "layers": {
+        "building": 103,
+        "poi": 98,
+        "road": 6,
+        "vegetation": 12
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "94_72",
+      "candidateFeatures": 60,
+      "layers": {
+        "building": 23,
+        "landuse": 2,
+        "poi": 14,
+        "road": 20,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_64",
+      "candidateFeatures": 58,
+      "layers": {
+        "building": 52,
+        "poi": 2,
+        "road": 2,
+        "water": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_65",
+      "candidateFeatures": 166,
+      "layers": {
+        "building": 147,
+        "poi": 6,
+        "road": 13
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_66",
+      "candidateFeatures": 160,
+      "layers": {
+        "building": 133,
+        "poi": 12,
+        "road": 14,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_67",
+      "candidateFeatures": 184,
+      "layers": {
+        "building": 163,
+        "poi": 10,
+        "road": 9,
+        "vegetation": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_68",
+      "candidateFeatures": 130,
+      "layers": {
+        "building": 115,
+        "poi": 8,
+        "road": 6,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_69",
+      "candidateFeatures": 125,
+      "layers": {
+        "building": 103,
+        "landuse": 1,
+        "poi": 12,
+        "road": 8,
+        "vegetation": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_70",
+      "candidateFeatures": 209,
+      "layers": {
+        "building": 162,
+        "landuse": 1,
+        "poi": 22,
+        "road": 5,
+        "vegetation": 19
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_71",
+      "candidateFeatures": 179,
+      "layers": {
+        "building": 112,
+        "poi": 18,
+        "road": 14,
+        "vegetation": 35
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "95_72",
+      "candidateFeatures": 24,
+      "layers": {
+        "building": 15,
+        "poi": 4,
+        "road": 4,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_64",
+      "candidateFeatures": 5,
+      "layers": {
+        "building": 4,
+        "road": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_65",
+      "candidateFeatures": 117,
+      "layers": {
+        "building": 103,
+        "road": 13,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_66",
+      "candidateFeatures": 124,
+      "layers": {
+        "building": 107,
+        "poi": 8,
+        "road": 9
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_67",
+      "candidateFeatures": 136,
+      "layers": {
+        "building": 104,
+        "poi": 4,
+        "road": 7,
+        "vegetation": 20,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_68",
+      "candidateFeatures": 36,
+      "layers": {
+        "building": 18,
+        "road": 4,
+        "vegetation": 14
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_69",
+      "candidateFeatures": 15,
+      "layers": {
+        "building": 8,
+        "road": 1,
+        "vegetation": 6
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_70",
+      "candidateFeatures": 52,
+      "layers": {
+        "building": 38,
+        "landuse": 1,
+        "poi": 4,
+        "road": 2,
+        "vegetation": 6,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "96_71",
+      "candidateFeatures": 49,
+      "layers": {
+        "building": 25,
+        "poi": 4,
+        "road": 5,
+        "vegetation": 13,
+        "waterway": 2
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "97_65",
+      "candidateFeatures": 10,
+      "layers": {
+        "building": 10
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    },
+    {
+      "id": "97_66",
+      "candidateFeatures": 10,
+      "layers": {
+        "building": 6,
+        "road": 3,
+        "waterway": 1
+      },
+      "existingPilotLinks": 0,
+      "wholeBlockAccepted": false
+    }
+  ],
+  "ledgerSha256": "7bb2082ba1e8523d248801234ef2f940121781e5e7adb779234401fc92d7a34d",
+  "queueSha256": "ca33dd55cc83ba5d9028eea8d3cf4fe168efa8ebb7542d9d1c309bf67ad17d59",
+  "nextCivicPacketSha256": "7c866873f5db4ef359aa8284541871591244a6b5f7e81f5f8b5b5af43b71d354"
+}

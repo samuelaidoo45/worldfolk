@@ -1,0 +1,435 @@
+{
+  "origin": [
+    -0.19618,
+    5.5512
+  ],
+  "auditBounds": [
+    -0.1965,
+    5.55096,
+    -0.19566,
+    5.55152
+  ],
+  "roadIds": [
+    352410323,
+    11155713,
+    447598493,
+    123266665,
+    448570479
+  ],
+  "captures": [
+    {
+      "id": "east",
+      "url": "https://www.google.com/maps/@5.551275,-0.1958622,25a,75y,278h,90t/data=!3m7!1e1!3m5!1snPudDL7OWYV8ck0NP7sArw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DnPudDL7OWYV8ck0NP7sArw%26yaw%3D278!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-junction/east.jpg",
+      "sha256": "101580c622a7188b184738b741b6ff546271e44a49051eddc24ff61d036ef63b",
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider pixels or mark imagery shipped.",
+      "observation": "East approach shows the long low planted divider, alternating large and small spiky foliage and the distant zebra markings."
+    },
+    {
+      "id": "approach",
+      "url": "https://www.google.com/maps/@5.5512352,-0.1961409,25a,75y,278h,90t/data=!3m7!1e1!3m5!1sk__BgSsmuSfY35l-nYP1JQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dk__BgSsmuSfY35l-nYP1JQ%26yaw%3D278!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-junction/approach.jpg",
+      "sha256": "2a0b36f6793241083c36203532fdd8b9a0c2ec7d389c764b73c4d58700f9ea1e",
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider pixels or mark imagery shipped.",
+      "observation": "Facing west from the south carriageway. Both zebra legs are visible, with paved central refuge, black-and-white bollards and a raised planted bed behind it."
+    },
+    {
+      "id": "reverse",
+      "url": "https://www.google.com/maps/@5.5512234,-0.1962176,25a,75y,93h,90t/data=!3m7!1e1!3m5!1st3Og5hWRcQrUxjP-pZN4xQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dt3Og5hWRcQrUxjP-pZN4xQ%26yaw%3D93!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-junction/reverse.jpg",
+      "sha256": "6392c96762f618387476897646d0fe99db0df301ec39f7d1871532fb50f0ab78",
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider pixels or mark imagery shipped.",
+      "observation": "Facing east from the west end. Shows the kerb and interlocking paving outside the historic Hedge sign, central refuge and the eastern planted strip."
+    },
+    {
+      "id": "junction",
+      "url": "https://www.google.com/maps/@5.5512234,-0.1962176,25a,75y,278h,90t/data=!3m7!1e1!3m5!1st3Og5hWRcQrUxjP-pZN4xQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dt3Og5hWRcQrUxjP-pZN4xQ%26yaw%3D278!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-junction/junction.jpg",
+      "sha256": "94b557204d035576cfb2f130dbc28392b695f03448306c0403cec109c123294a",
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider pixels or mark imagery shipped.",
+      "observation": "Same west-end panorama facing west. Shows the gap for turning traffic, the raised tapered western portion, solar lights, and drains on the south apron."
+    },
+    {
+      "id": "farwest",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,75y,90h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D90!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-junction/farwest.jpg",
+      "sha256": "e15eefd2fca18eb8c661d54730ef7f10dbfc74fd8f65879bc8b652d52658cc4a",
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider pixels or mark imagery shipped.",
+      "observation": "Overview facing east. The separate tree-lined island beyond the turn stays outside this construction batch."
+    },
+    {
+      "id": "plan",
+      "url": "https://www.google.com/maps/@5.55124,-0.19609,134m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-starlets-junction/plan.jpg",
+      "sha256": "c5be472bd3339543ddbed9a21ec830307195248694a268a9e15da3247f5e67d1",
+      "captureMonth": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Airbus and Maxar Technologies via Google Maps",
+      "rights": "Reference only. No provider pixels or mark imagery shipped.",
+      "observation": "North-up imagery shows both zebra legs, the split refuge, eastern taper, the signed office and separate CLOGSAG markers. The markers are identity leads and do not survey the gates."
+    },
+    {
+      "id": "office-south",
+      "file": ".cache/city-starlets-west/office.jpg",
+      "sha256": "04ba32db55f1c6057e93dbf45f4790062315bb023b2d9b7987508e913a3452e6",
+      "position": [
+        -0.1957007,
+        5.5512971
+      ],
+      "headingDegrees": 196,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "viewport": [
+        1712,
+        813
+      ],
+      "pano": "rrO15uFNh080yR6LjwWi1g",
+      "url": "https://www.google.com/maps/@5.5512971,-0.1957007,25a,75y,196h,90t/data=!3m7!1e1!3m5!1srrO15uFNh080yR6LjwWi1g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DrrO15uFNh080yR6LjwWi1g%26yaw%3D196!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original meshes and materials. No provider pixels shipped.",
+      "description": "South view separating the main grate and the first picket bays.",
+      "observation": "Three-quarter view of the end of the older office frontage and its fence piers."
+    }
+  ],
+  "plan": {
+    "crop": {
+      "x": 475,
+      "y": 260,
+      "width": 1125,
+      "height": 590
+    },
+    "anchors": [
+      {
+        "pixel": [
+          801,
+          445
+        ],
+        "position": [
+          -0.196174,
+          5.551248
+        ]
+      },
+      {
+        "pixel": [
+          1120,
+          410
+        ],
+        "position": [
+          -0.195747,
+          5.551295
+        ]
+      },
+      {
+        "pixel": [
+          690,
+          620
+        ],
+        "position": [
+          -0.196323,
+          5.551014
+        ]
+      },
+      {
+        "pixel": [
+          1210,
+          630
+        ],
+        "position": [
+          -0.195626,
+          5.551001
+        ]
+      }
+    ],
+    "refuge": [
+      [
+        294,
+        178
+      ],
+      [
+        343,
+        172
+      ],
+      [
+        346,
+        191
+      ],
+      [
+        300,
+        199
+      ]
+    ],
+    "eastMedian": [
+      [
+        343,
+        172
+      ],
+      [
+        421,
+        167
+      ],
+      [
+        519,
+        159
+      ],
+      [
+        620,
+        151
+      ],
+      [
+        654,
+        151
+      ],
+      [
+        640,
+        161
+      ],
+      [
+        551,
+        172
+      ],
+      [
+        451,
+        182
+      ],
+      [
+        346,
+        191
+      ]
+    ],
+    "westMedian": [
+      [
+        248,
+        183
+      ],
+      [
+        294,
+        178
+      ],
+      [
+        300,
+        199
+      ],
+      [
+        254,
+        203
+      ],
+      [
+        245,
+        198
+      ]
+    ],
+    "southApron": [
+      [
+        277,
+        258
+      ],
+      [
+        316,
+        250
+      ],
+      [
+        349,
+        241
+      ],
+      [
+        377,
+        236
+      ],
+      [
+        434,
+        230
+      ],
+      [
+        453,
+        242
+      ],
+      [
+        415,
+        258
+      ],
+      [
+        398,
+        275
+      ],
+      [
+        372,
+        289
+      ],
+      [
+        327,
+        289
+      ],
+      [
+        300,
+        279
+      ],
+      [
+        282,
+        275
+      ]
+    ],
+    "northLanding": [
+      [
+        297,
+        103
+      ],
+      [
+        339,
+        100
+      ],
+      [
+        369,
+        103
+      ],
+      [
+        374,
+        118
+      ],
+      [
+        338,
+        126
+      ],
+      [
+        304,
+        130
+      ],
+      [
+        291,
+        123
+      ]
+    ],
+    "stripes": [
+      {
+        "id": "south",
+        "way": 352410323,
+        "ends": [
+          [
+            313,
+            251
+          ],
+          [
+            318,
+            193
+          ]
+        ],
+        "length": 3.2,
+        "count": 8
+      },
+      {
+        "id": "north",
+        "way": 11155713,
+        "ends": [
+          [
+            326,
+            173
+          ],
+          [
+            329,
+            116
+          ]
+        ],
+        "length": 3.4,
+        "count": 8
+      }
+    ],
+    "plants": [
+      [
+        259,
+        186
+      ],
+      [
+        275,
+        185
+      ],
+      [
+        287,
+        184
+      ],
+      [
+        355,
+        177
+      ],
+      [
+        373,
+        175
+      ],
+      [
+        392,
+        173
+      ],
+      [
+        412,
+        171
+      ],
+      [
+        435,
+        169
+      ]
+    ]
+  },
+  "context": [
+    {
+      "url": "https://clogsag.org.gh/clogsag/static/docs/hedge_tier2_form.pdf",
+      "publisher": "CLOGSAG-hosted Hedge Pensions Trust application",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05",
+      "rights": "Text reference only.",
+      "observation": "Names the CLOGSAG Building, Accra Ministries as a delivery address for Hedge Pensions Trust. The document does not date a facade, identify a public gate or establish exclusive tenancy."
+    }
+  ],
+  "limits": [
+    "The overhead capture date and absolute image accuracy are unknown. The controls register coordinates in the map UI; they do not measure surveyed property or street geometry.",
+    "The applied curb limits and paint are historical visual estimates aligned to the released carriageways. Neither local traffic priority nor legal access changes.",
+    "Other street signs, facilities, access, street furniture and under-surface drainage remain open."
+  ],
+  "southOfficeControls": {
+    "frameIds": [
+      "east",
+      "office-south",
+      "reverse"
+    ],
+    "westBuildingCorner": [
+      474,
+      1628,
+      1615
+    ],
+    "westFencePost": [
+      405,
+      1575,
+      1280
+    ]
+  }
+}

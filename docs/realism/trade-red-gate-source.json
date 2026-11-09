@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1981808,
+        5.5500995
+      ],
+      "headingDegrees": 285,
+      "verticalFovDegreesEstimated": 90,
+      "pano": "2xiP0FDatJWKdfNAaMKZsg",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "rights": "Google Street View research only; no source pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=285&pitch=0",
+      "imageSha256": "cb819c36970d5bedb432274d7d97084c94fb4c4534f6d9c349d1a18ae31ec000"
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1982133,
+        5.5501825
+      ],
+      "headingDegrees": 305.52707155790284,
+      "verticalFovDegreesEstimated": 75,
+      "pano": "83E0_ynPjp-KPWAfCsvUsw",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "rights": "Google Street View research only; no source pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=83E0_ynPjp-KPWAfCsvUsw&heading=305.52707155790284&pitch=0",
+      "imageSha256": "23999746a99772fb0a28e68fc83c4ffdde03001eabbbbe0df60627db7e1da5ad"
+    },
+    {
+      "id": "c",
+      "position": [
+        -0.1982455,
+        5.5502639
+      ],
+      "headingDegrees": 277.0484942578639,
+      "verticalFovDegreesEstimated": 75,
+      "pano": "Pi1sfwPPAhcSrW9_ww-ACA",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "rights": "Google Street View research only; no source pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Pi1sfwPPAhcSrW9_ww-ACA&heading=277.0484942578639&pitch=0",
+      "imageSha256": "81a5cfed13ba9b61224cb0091720c1a2f0d566e99ac9d8f979d54e13a229af4f"
+    }
+  ],
+  "controls": [
+    {
+      "id": "wall-south",
+      "meaning": "Selected cream-wall meeting point beside grey frontage; two-view estimate, no independent third-ray check.",
+      "pixelsX": [
+        806,
+        null,
+        168
+      ]
+    },
+    {
+      "id": "gate-south",
+      "meaning": "Southern cream gate-pillar centre",
+      "pixelsX": [
+        934,
+        522,
+        534
+      ]
+    },
+    {
+      "id": "gate-north",
+      "meaning": "Northern cream gate-pillar centre",
+      "pixelsX": [
+        989,
+        662,
+        732
+      ]
+    }
+  ],
+  "projection": "Local horizontal sightline least squares, with explicit estimated vertical pinhole FOV from the displayed camera settings. This is an optical hypothesis, not vendor calibration or surveyed ground control. Small residuals test relative consistency only; GPS, stitching, pixel selection, lens convention and absolute registration uncertainty remain unknown.",
+  "maximumResidualMetres": 0.2,
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false,
+  "nativeBoundaryId": null,
+  "unreliableNorthWallEndpointHeld": true,
+  "knownDistinctNativeGate": {
+    "osmType": "node",
+    "osmId": 9901764852,
+    "position": [
+      -0.1984446,
+      5.5500962
+    ],
+    "parentWay": 1080265814,
+    "notAssignedToThisModel": true
+  },
+  "rejectedControl": {
+    "id": "wall-north",
+    "pixelsX": [
+      1151,
+      917,
+      1192
+    ],
+    "maxResidualMetres": 1.1262518718152013,
+    "alternativeUncertainPixelsX": [
+      1151,
+      885,
+      1192
+    ],
+    "alternativeMaxResidualMetres": 2.3152698843447865,
+    "held": true,
+    "reason": "Far endpoint correspondence is unreliable; neither tested selection passes0.2m relative consistency. Do not tune pixels to force a fit."
+  }
+}

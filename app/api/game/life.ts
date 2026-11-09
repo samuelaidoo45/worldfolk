@@ -1,11 +1,13 @@
+import {mapIdentity} from '../../../public/game/map-release.js';
+import {persistentPrecinctActivity,precinctActivityStartError} from '../../../public/game/persistent-precinct-activity.js';
+import {assertSavedMap,savedMapIdentity,stampSavedMapLife,savedMapCompatible} from '../../../public/game/map-save.js';
 import {FRONTAGE_PLACE,atFrontageCounter} from '../../../public/game/mall-frontage-data.js';
 import {MALL_TERMINAL,TERMINAL_SERVICES,terminalBoardingPoint,terminalDeparture} from '../../../public/game/mall-terminal-data.js';
-import {MALL_ARRIVAL} from '../../../public/game/accra-mall-data.js';
+import {PUBLIC_PLACE_COORDS} from '../../../public/game/place-coordinates.js';
 import {CASUAL_OUTFITS} from '../../../public/game/outfit-catalog.js';
 import {inAccra} from '../../../public/game/map-region.js';
 import {EXPERIENCES,shiftCanMove,canUseVehicle,taskSeconds,workStep,workReady,restoreWorkVehicle,jobPay} from '../../../public/game/work-catalog.js';
 import {MAX_RIDE_PROGRESS_SPEED} from '../../../public/game/ride-speed.js';
-import {CITY_DESTINATIONS} from '../../../public/game/city-destinations.js';
 import {canShopHere} from '../../../server/maps/venues';
 import {routePoint} from '../../../public/game/transit.js';
 import {STREET_SERVICES,exchangeMoMo} from '../../../public/game/street-services.js';
@@ -15,15 +17,14 @@ import {pedestrianDamage} from '../../../public/game/street-safety.js';
 import transit from '../../../public/game/transit-routes.json';
 import {crashDamage} from '../../../public/game/motion.js';
 import {GOODS,HOMES,JOBS,TERMINALS,propertyId} from '../../../public/game/life-catalog.js';
-export type LifePlayer={id:string;name:string;life_json:string;revision:number;money:number;energy:number;hunger:number;fun:number;social:number;hygiene:number;xp:number;jobs_done:number;job:string;place_id:string;pos_lng:number|null;pos_lat:number|null;driving:number;last_action_at:number};
-type Flight={from:string;to:string;startedAt:number;endsAt:number};
+export type LifePlayer={id:string;name:string;life_json:string;revision:number;money:number;energy:number;hunger:number;fun:number;social:number;hygiene:number;xp:number;jobs_done:number;job:string;place_id:string;pos_lng:number|null;pos_lat:number|null;driving:number;last_move_at:number;last_action_at:number};
+type Flight={mapRelease?:{id:string;sourceSha256:string};from:string;to:string;startedAt:number;endsAt:number};
 type WorkShift={jobId:string;endsAt:number;drove?:boolean;version?:number;id?:string;step?:number;nextTaskAt?:number;vehicle?:string;previousVehicle?:string};
-type Life={elevation?:number;rest:{kind:'sleep'|'relax';placeId:string;startedAt:number}|null;explorationPending?:boolean;startPlaceId?:string|null;autoDriveRate:number;lastDriveSkipAt:number;career:Record<string,{shifts:number;earned:number}>;lastServiceAt:number;wanted:number;arrested:boolean;arrests:number;lastTheftAt:number;momo:number;health:number;deaths:number;lastTrafficHitAt:number;lastVitalAt:number;lastCrashAt:number;drivingSince:number;transit:Ride|null;home:string;inventory:Record<string,number>;vehicles:string[];vehicle:string;properties:string[];job:string|null;shift:WorkShift|null;flight:Flight|null;outfit:string|null;device?:string|null;furnished:string[]};
-export function readLife(p:LifePlayer):Life {let saved;try{saved=JSON.parse(p.life_json||'{}')}catch{saved={}}return {rest:null,autoDriveRate:1,lastDriveSkipAt:0,career:{},lastServiceAt:0,wanted:0,arrested:false,arrests:0,lastTheftAt:0,momo:0,health:100,deaths:0,lastTrafficHitAt:0,lastVitalAt:0,lastCrashAt:0,drivingSince:0,transit:null,home:'starter',inventory:{},vehicles:['car'],vehicle:'car',properties:['starter'],job:null,shift:null,flight:null,outfit:null,furnished:[],...saved}}
+type Life={precinctActivity?:{id:string;startedAt:number}|null;mapRelease:{id:string;sourceSha256:string};elevation?:number;rest:{kind:'sleep'|'relax';placeId:string;startedAt:number}|null;explorationPending?:boolean;startPlaceId?:string|null;autoDriveRate:number;lastDriveSkipAt:number;career:Record<string,{shifts:number;earned:number}>;lastServiceAt:number;wanted:number;arrested:boolean;arrests:number;lastTheftAt:number;momo:number;health:number;deaths:number;lastTrafficHitAt:number;lastVitalAt:number;lastCrashAt:number;drivingSince:number;transit:Ride|null;home:string;inventory:Record<string,number>;vehicles:string[];vehicle:string;properties:string[];job:string|null;shift:WorkShift|null;flight:Flight|null;outfit:string|null;device?:string|null;furnished:string[]};
+export function readLife(p:LifePlayer):Life {let saved;try{saved=JSON.parse(p.life_json||'{}')}catch{saved={}}if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={};return {mapRelease:savedMapIdentity(saved),precinctActivity:null,rest:null,autoDriveRate:1,lastDriveSkipAt:0,career:{},lastServiceAt:0,wanted:0,arrested:false,arrests:0,lastTheftAt:0,momo:0,health:100,deaths:0,lastTrafficHitAt:0,lastVitalAt:0,lastCrashAt:0,drivingSince:0,transit:null,home:'starter',inventory:{},vehicles:['car'],vehicle:'car',properties:['starter'],job:null,shift:null,flight:null,outfit:null,furnished:[],...saved}}
 export function lifeView(p:LifePlayer){const life=readLife(p);return {...life,homeId:propertyId(p.id,life.home),homeName:HOMES.find(h=>h.id===life.home)?.name,apartment:p.id.slice(0,6).toUpperCase()}}
 export const metres=(a:number[],b:number[])=>Math.hypot((a[0]-b[0])*111320*Math.cos(a[1]*Math.PI/180),(a[1]-b[1])*111320);
-const publicCoords:Record<string,number[]>={arts:[-.2033,5.5464],theatre:[-.2047,5.5516],dubois:[-.1698,5.5815],home:[-.1949,5.5682],makola:[-.2141,5.5485],kaneshie:[-.2346,5.5724],osu:[-.1819,5.5598],mall:MALL_ARRIVAL,airport:[-.1787,5.6093],labadi:[-.140846,5.561955],legon:[-.1874,5.651]};
-for(const place of CITY_DESTINATIONS)publicCoords[place.id]=[place.lng,place.lat];
+const publicCoords=PUBLIC_PLACE_COORDS;
 const here=(p:LifePlayer,place:string)=>place===FRONTAGE_PLACE.id?atFrontageCounter(p):!p.driving&&!!publicCoords[place]&&metres([p.pos_lng??-.1949,p.pos_lat??5.5682],publicCoords[place])<=85;
 const fail=(message:string,status=400)=>Response.json({error:message},{status,headers:{'Cache-Control':'no-store'}});
 export async function propertyInfo(db:D1Database,id:string){const match=/^p_([a-f0-9-]{36})_([a-z-]+)$/.exec(id);if(!match)return null;const owner=await db.prepare('SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?').bind(match[1]).first<LifePlayer>();const home=HOMES.find(h=>h.id===match[2]);if(!owner||!home||!readLife(owner).properties.includes(home.id))return null;return {id,ownerId:owner.id,ownerName:owner.name,home,coords:[home.lng,home.lat] as [number,number]}}
@@ -31,16 +32,32 @@ export async function canEnter(db:D1Database,p:LifePlayer,id:string){const prope
 export async function residences(db:D1Database,ownerId?:string){const rows=await db.prepare('SELECT id,name,life_json FROM players WHERE id=? UNION ALL SELECT id,name,life_json FROM (SELECT id,name,life_json FROM players WHERE id!=? ORDER BY last_seen_at DESC LIMIT 60)').bind(ownerId||'',ownerId||'').all<LifePlayer>();return rows.results.flatMap(p=>readLife(p).properties.map(id=>{const h=HOMES.find(h=>h.id===id);return h?{...h,id:propertyId(p.id,id),ownerId:p.id,ownerName:p.name,name:`${p.name} · ${h.name}`} :null}).filter(Boolean))}
 async function hash(code:string){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code)))).map(x=>x.toString(16).padStart(2,'0')).join('')}
 export async function handleLife(db:D1Database,p:LifePlayer,input:Record<string,unknown>,view:(p:any)=>unknown):Promise<Response|null>{
- const type=String(input.type),life=readLife(p),now=Date.now();
- const kinds=['outfit-change','rest-end','drive-speed','drive-skip','momo','buy','consume','equip','furnish','vehicle-select','job-apply','shift-start','work-task','experience-buy','shift-complete','shift-cancel','property-buy','home-set','pass-create','pass-redeem','pass-revoke','flight-book','flight-arrive','cook-inventory','vitals','crash','respawn','recover','terminal-board','ride-book','ride-progress','ride-skip','ride-exit','ride-social','bus-board','bus-arrive','traffic-hit'];
+ assertSavedMap(p.life_json);
+ const type=String(input.type),life=stampSavedMapLife(readLife(p)) as Life,now=Date.now();
+ const kinds=['precinct-activity-start','precinct-activity-end','outfit-change','rest-end','drive-speed','drive-skip','momo','buy','consume','equip','furnish','vehicle-select','job-apply','shift-start','work-task','experience-buy','shift-complete','shift-cancel','property-buy','home-set','pass-create','pass-redeem','pass-revoke','flight-book','flight-arrive','cook-inventory','vitals','crash','respawn','recover','terminal-board','ride-book','ride-progress','ride-skip','ride-exit','ride-social','bus-board','bus-arrive','traffic-hit'];
  if(!kinds.includes(type))return null;
- if((life.health<=0||life.arrested)&&!['respawn','vitals'].includes(type))return fail('Restart at home to continue');
- if(life.transit&&!['respawn','bus-arrive','ride-progress','ride-skip','ride-exit','ride-social','vitals'].includes(type))return fail('Your bus is travelling');
- if(life.flight&&!['respawn','flight-arrive','vitals'].includes(type))return fail('Finish your flight before doing this');
+ if((life.health<=0||life.arrested)&&!['precinct-activity-end','respawn','vitals'].includes(type))return fail('Restart at home to continue');
+ if(life.transit&&!['precinct-activity-end','respawn','bus-arrive','ride-progress','ride-skip','ride-exit','ride-social','vitals'].includes(type))return fail('Your bus is travelling');
+ if(life.flight&&!['precinct-activity-end','respawn','flight-arrive','vitals'].includes(type))return fail('Finish your flight before doing this');
  const next={...p};let event='',extra:Record<string,unknown>={};
  async function homeAccess(){const property=await propertyInfo(db,p.place_id);return !!property&&!p.driving&&metres([p.pos_lng??0,p.pos_lat??0],property.coords)<=85&&await canEnter(db,p,p.place_id)}
  async function save(touchAction=true){const result=await db.prepare('UPDATE players SET money=?,life_json=?,place_id=?,energy=?,hunger=?,fun=?,social=?,hygiene=?,xp=?,job=?,jobs_done=?,revision=revision+1,last_action_at=?,last_seen_at=? WHERE id=? AND revision=?').bind(next.money,JSON.stringify(life),next.place_id,next.energy,next.hunger,next.fun,next.social,next.hygiene,next.xp,next.job,next.jobs_done,touchAction?now:p.last_action_at,now,p.id,p.revision).run();if(!result.meta.changes)return fail('Your state changed. Please try again.',409);const updated=await db.prepare('SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?').bind(p.id).first();return Response.json({self:view(updated),event,...extra},{headers:{'Cache-Control':'no-store'}})}
 
+ if(type==='precinct-activity-end'){
+  if(!life.precinctActivity)return Response.json({self:view(p),event:'Ready to explore'},{headers:{'Cache-Control':'no-store'}});
+  life.precinctActivity=null;event='Activity stopped. Continue exploring.';return save(false);
+ }
+ if(type==='precinct-activity-start'){
+  if(life.precinctActivity)return fail('Stop your current outdoor activity first');
+  const spot=persistentPrecinctActivity(input.activityId),error=precinctActivityStartError(spot,p,life);
+  if(error)return fail(error);
+  life.precinctActivity={id:spot.id,startedAt:now};
+  // A late movement must not start an activity at the position read earlier.
+  const result=await db.prepare('UPDATE players SET life_json=?,heading=?,last_seen_at=?,revision=revision+1 WHERE id=? AND revision=? AND last_move_at=? AND pos_lng=? AND pos_lat=?').bind(JSON.stringify(life),spot.heading,now,p.id,p.revision,p.last_move_at,p.pos_lng,p.pos_lat).run();
+  if(!result.meta.changes)return fail('Your position changed. Approach the activity again.',409);
+  const updated=await db.prepare('SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?').bind(p.id).first();
+  return Response.json({self:view(updated),event:spot.kind==='sit'?'Seated. Choose Stand up when ready.':spot.label+' · choose Stop activity when finished.'},{headers:{'Cache-Control':'no-store'}});
+ }
  if(type==='outfit-change'){
   if(life.explorationPending)return fail('Choose a starting place before using your home wardrobe');
   const outfit=CASUAL_OUTFITS.find(o=>o.id===input.outfitId);if(!outfit)return fail('Choose an outfit from your wardrobe');
@@ -86,7 +103,7 @@ export async function handleLife(db:D1Database,p:LifePlayer,input:Record<string,
  if(type==='traffic-hit'||type==='crash'){event='Contact · no health lost';return save(false)}
  if(type==='recover'){if(!p.place_id.startsWith(`p_${p.id}_`)||!await homeAccess())return fail('Rest inside your own home to recover');if(life.health>=100)return fail('You are already healthy');life.health=100;event='Rested and recovered at home';return save()}
  if(type==='respawn'){
-  if(life.health>0&&!life.arrested)return fail('You are still alive');life.wanted=0;life.arrested=false;life.rest=null;const home=HOMES.find(h=>h.id===life.home)!;life.health=100;restoreWorkVehicle(life);life.shift=null;life.flight=null;life.transit=null;life.drivingSince=0;life.autoDriveRate=1;life.lastVitalAt=now;
+  if(life.health>0&&!life.arrested)return fail('You are still alive');life.wanted=0;life.arrested=false;life.rest=null;life.precinctActivity=null;const home=HOMES.find(h=>h.id===life.home)!;life.health=100;restoreWorkVehicle(life);life.shift=null;life.flight=null;life.transit=null;life.drivingSince=0;life.autoDriveRate=1;life.lastVitalAt=now;
   const result=await db.prepare('UPDATE players SET life_json=?,pos_lng=?,pos_lat=?,place_id=?,driving=0,energy=80,hunger=80,last_move_at=?,last_action_at=?,last_seen_at=?,revision=revision+1 WHERE id=? AND revision=?').bind(JSON.stringify(life),home.lng,home.lat,propertyId(p.id,home.id),now,now,now,p.id,p.revision).run();if(!result.meta.changes)return fail('Please try again',409);const updated=await db.prepare('SELECT *, (SELECT username FROM accounts WHERE player_id=players.id) AS handle FROM players WHERE id=?').bind(p.id).first();return Response.json({self:view(updated),event:'A new day at home. Your belongings are safe.'});
  }
  if(type==='ride-social'){
@@ -103,9 +120,9 @@ export async function handleLife(db:D1Database,p:LifePlayer,input:Record<string,
   const approach=terminalDeparture(service);let route;try{route=await roadRoute(approach.at(-1)!,service.destination)}catch(error){console.warn('Terminal road routing unavailable',error);return fail('This road service is unavailable. Please try again.',503)}
   if(metres(approach.at(-1)!,route.coordinates[0])>15)return fail('The terminal road connection is unavailable. Please try again.',503);
   const coordinates=[...approach,...route.coordinates.slice(1)],rideId=crypto.randomUUID(),departure=now+8000;
-  life.transit={routeId:'pickup',rideId,kind:'trotro',vehicle:'minibus',vehicleColor:service.color,terminalId:MALL_TERMINAL.id,serviceId:service.id,destinationId:service.place,name:service.name,fare,progress:0,progressAt:departure,coordinates,startedAt:departure,endsAt:departure+(route.seconds+30)*1000};
+  life.transit={mapRelease:mapIdentity(),routeId:'pickup',rideId,kind:'trotro',vehicle:'minibus',vehicleColor:service.color,terminalId:MALL_TERMINAL.id,serviceId:service.id,destinationId:service.place,name:service.name,fare,progress:0,progressAt:departure,coordinates,startedAt:departure,endsAt:departure+(route.seconds+30)*1000};
   const waiting=await db.prepare("SELECT life_json FROM players WHERE last_seen_at>? AND place_id LIKE 'ride_%' LIMIT 50").bind(now-60000).all<LifePlayer>();
-  for(const other of waiting.results){const trip=readLife(other).transit;if(trip?.terminalId===MALL_TERMINAL.id&&trip.serviceId===service.id&&trip.startedAt>now+2000){life.transit={...trip,fare};break}}
+  for(const other of waiting.results){const trip=readLife(other).transit;if(savedMapCompatible(other.life_json)&&trip?.terminalId===MALL_TERMINAL.id&&trip.serviceId===service.id&&trip.startedAt>now+2000){life.transit={...trip,fare};break}}
   next.money-=fare;next.place_id=`ride_${life.transit.rideId}`;event=`Boarded bay ${service.bay} for ${service.name} · ₵${fare} in game. Departure in ${Math.ceil((life.transit.startedAt-now)/1000)} seconds.`;return save();
  }
  if(type==='ride-book'){
@@ -118,11 +135,11 @@ export async function handleLife(db:D1Database,p:LifePlayer,input:Record<string,
   const gate=await db.prepare('UPDATE players SET last_action_at=? WHERE id=? AND revision=? AND last_action_at<?').bind(now,p.id,p.revision,now-2000).run();if(!gate.meta.changes)return fail('A ride request is already being processed',429);
   let route;try{route=await roadRoute(from,[lng,lat])}catch{return fail('No road pickup route is available here. Try a nearby street.',503)}
   const name=String(input.name||'Your destination').slice(0,70),rideId=crypto.randomUUID();
-  life.transit={routeId:'pickup',rideId,kind,name,fare,progress:0,progressAt:now+15000,coordinates:route.coordinates,startedAt:now+15000,endsAt:now+15000+route.seconds*1000};
+  life.transit={mapRelease:mapIdentity(),routeId:'pickup',rideId,kind,name,fare,progress:0,progressAt:now+15000,coordinates:route.coordinates,startedAt:now+15000,endsAt:now+15000+route.seconds*1000};
   // Nearby tro-tro bookings can share a vehicle while it is waiting for departure.
   if(kind==='trotro'){
    const waiting=await db.prepare("SELECT life_json FROM players WHERE last_seen_at>? AND place_id LIKE 'ride_%' LIMIT 50").bind(now-60000).all<LifePlayer>();
-   for(const other of waiting.results){const trip=readLife(other).transit,coords=trip?.coordinates;if(trip?.kind==='trotro'&&trip.startedAt>now+3000&&coords&&metres(from,coords[0])<40&&metres([lng,lat],coords[coords.length-1])<100){life.transit={...trip,fare};break}}
+   for(const other of waiting.results){const trip=readLife(other).transit,coords=trip?.coordinates;if(savedMapCompatible(other.life_json)&&trip?.kind==='trotro'&&trip.startedAt>now+3000&&coords&&metres(from,coords[0])<40&&metres([lng,lat],coords[coords.length-1])<100){life.transit={...trip,fare};break}}
   }
   next.money-=fare;next.place_id=`ride_${life.transit.rideId}`;event=`${kind==='taxi'?'Taxi':'Tro-tro'} booked · ₵${fare}. Pickup in ${Math.ceil((life.transit.startedAt-now)/1000)} seconds.`;return save();
  }
@@ -137,7 +154,7 @@ export async function handleLife(db:D1Database,p:LifePlayer,input:Record<string,
   const route=transit.routes.find(r=>r.id===input.routeId);if(!route)return fail('Choose a bus route');const stop=transit.stops.find(s=>s.id===route.from)!;
   if(p.driving||life.shift||metres([p.pos_lng??0,p.pos_lat??0],[stop.lng,stop.lat])>85)return fail('Walk to this bus stop before boarding');if(p.money<route.fare)return fail('A ticket costs ₵10');
   const destination=transit.stops.find(s=>s.id===route.to)!;let detailed;try{detailed=await roadRoute([stop.lng,stop.lat],[destination.lng,destination.lat])}catch{return fail('Road routing is unavailable. Please try again.',503)}
-  next.money-=route.fare;const departure=Math.ceil((now+2000)/30000)*30000;life.transit={routeId:route.id,startedAt:departure,endsAt:departure+detailed.seconds*1000,coordinates:detailed.coordinates,progress:0,progressAt:departure};event='Ticket purchased. Boarded the tro-tro; departure within 30 seconds.';return save();
+  next.money-=route.fare;const departure=Math.ceil((now+2000)/30000)*30000;life.transit={mapRelease:mapIdentity(),routeId:route.id,startedAt:departure,endsAt:departure+detailed.seconds*1000,coordinates:detailed.coordinates,progress:0,progressAt:departure};event='Ticket purchased. Boarded the tro-tro; departure within 30 seconds.';return save();
  }
  if(type==='bus-arrive'||type==='ride-exit'||type==='ride-skip'){
   const trip=life.transit;if(type==='ride-skip'&&(!trip||input.rideId!==(trip.rideId||String(trip.startedAt))))return fail('This ride is no longer active');const route=transit.routes.find(r=>r.id===trip?.routeId);if(!trip||(!route&&!trip.coordinates)||type==='bus-arrive'&&(trip.progress===undefined?now<trip.endsAt:trip.progress<1))return fail('Your vehicle has not arrived');const to=route?transit.stops.find(s=>s.id===route.to)!:{id:trip.destinationId||'home',name:trip.name||'Your destination'},coords=trip.coordinates||route!.coordinates,point=type==='ride-exit'?routePoint(coords,trip.progress??Math.max(0,(now-trip.startedAt)/(trip.endsAt-trip.startedAt))).position:coords[coords.length-1];life.transit=null;
@@ -195,7 +212,7 @@ export async function handleLife(db:D1Database,p:LifePlayer,input:Record<string,
  }
  if(type==='pass-redeem'){const code=String(input.code||'').trim().toUpperCase();if(!/^[A-F0-9]{16}$/.test(code))return fail('Enter a valid invitation pass');const digest=await hash(code);const result=await db.prepare('UPDATE property_invites SET guest_id=? WHERE code_hash=? AND guest_id IS NULL AND expires_at>?').bind(p.id,digest,now).run();if(!result.meta.changes)return fail('That pass is expired or has already been used');const pass=await db.prepare('SELECT property_id FROM property_invites WHERE code_hash=? AND guest_id=?').bind(digest,p.id).first<{property_id:string}>();return Response.json({event:'Guest access granted for 24 hours from issue.',propertyId:pass?.property_id})}
  if(type==='flight-book'){
-  if(life.shift)return fail('Finish or cancel your shift before travelling');const from=TERMINALS.find(t=>here(p,t.id)),to=TERMINALS.find(t=>t.id===input.destination);if(!from||!to||from.id===to.id)return fail('Visit a game air terminal and choose another terminal');if(p.money<65)return fail('A shuttle ticket costs ₵65');next.money-=65;life.flight={from:from.id,to:to.id,startedAt:now,endsAt:now+60000};event='Boarded the city air shuttle · 60 seconds to arrival';return save();
+  if(life.shift)return fail('Finish or cancel your shift before travelling');const from=TERMINALS.find(t=>here(p,t.id)),to=TERMINALS.find(t=>t.id===input.destination);if(!from||!to||from.id===to.id)return fail('Visit a game air terminal and choose another terminal');if(p.money<65)return fail('A shuttle ticket costs ₵65');next.money-=65;life.flight={mapRelease:mapIdentity(),from:from.id,to:to.id,startedAt:now,endsAt:now+60000};event='Boarded the city air shuttle · 60 seconds to arrival';return save();
  }
  if(type==='flight-arrive'){
   if(!life.flight)return fail('No flight is in progress');if(now<life.flight.endsAt)return fail('The aircraft has not arrived yet');const to=TERMINALS.find(t=>t.id===life.flight!.to)!;life.flight=null;

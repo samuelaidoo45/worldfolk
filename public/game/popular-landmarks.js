@@ -107,9 +107,6 @@ export function createPopularLandmark(data){
   for(let x=-w*.34;x<w*.35;x+=3.2)for(const z of [-d*.34,d*.34])box(cream,.7,18,.5,x,14,z);
   for(let y=7;y<24;y+=3)box(cream,w*.7,.5,d*.7,0,y,0);
   const s=new THREE.Shape();s.moveTo(-w*.48,5);s.quadraticCurveTo(0,-8,w*.48,5);s.lineTo(w*.48,7);s.quadraticCurveTo(0,-5,-w*.48,7);s.closePath();add(new THREE.ExtrudeGeometry(s,{depth:d*.72,bevelEnabled:false}),ochre,0,24,-d*.36);break;}
- case 'castle':
-  facade(10,{material:white,spacing:7,windowW:1,windowH:1.7,floors:2});roof(w*.7,d*.2,0,10,-d*.28);roof(w*.7,d*.2,0,10,d*.28);
-  for(const x of [-w*.4,w*.4])for(const z of [-d*.38,d*.38]){box(white,10,14,10,x,7,z);box(stone,10.5,.5,10.5,x,14,z)}break;
  case 'hotel':
   facade(28,{material:cream,spacing:3.6,windowW:2.6,windowH:2.1,floors:7,balcony:true});box(white,w*.86,1,d*.86,0,28.7,0);sign('MÖVENPICK',26,0,26,d*.5+.9);break;
  case 'courtyard-hotel':

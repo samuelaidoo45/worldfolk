@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "starlets-south-road-presentation",
+  "blockId": "osu-finance-drive-close",
+  "bounds": [
+    -0.1985,
+    5.55099,
+    -0.1981,
+    5.55109
+  ],
+  "roadIds": [
+    1096884134
+  ],
+  "reviewedOn": "2026-11-02",
+  "mapReview": "docs/realism/starlets-road-access-review.json",
+  "referenceIds": [
+    "starlets-south-carriageway-2024"
+  ],
+  "policy": "Hold unsupported procedural continuous pavement/kerb/centre/edge paint, synthetic wear and unbound lamp/billboard/simulated signal candidates only for this native way within the review envelope. Keep the exact native carriageway, authored/mapped objects and service records. This is not proof of physical absence or a surveyed boundary.",
+  "sourceLimits": [
+    "Pinned raw tags establish two lanes, one-way and asphalt; no width or sidewalk geometry. Existing9m class-default width stays unchanged and unverified.",
+    "August2024 view is historical. Foreground paint belongs to the opposite carriageway; the selected southern edge is partly tree-obscured. No current or complete street-feature census.",
+    "No mapped barrier was found in the bounded native-way/node review; the photographed wall still exists as historical evidence, and its entire placement candidate remains held.",
+    "Work bounds delimit source-review presentation only, not real kerbs, paving/grass/soil/drain extents or admission. Opposite/unreviewed ways and outside segments retain their prior behavior."
+  ],
+  "currentAppearanceVerified": false,
+  "physicalAbsenceVerified": false,
+  "activeMapChanged": false
+}

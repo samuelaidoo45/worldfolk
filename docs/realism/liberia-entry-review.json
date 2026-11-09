@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "registration": {
+    "imageSize": [
+      1728,
+      958
+    ],
+    "origin": [
+      -0.198612,
+      5.550879
+    ],
+    "originPixel": [
+      700,
+      420
+    ],
+    "xAxisMetres": [
+      0.07423465094841042,
+      0.00006746666655624956
+    ],
+    "yAxisMetres": [
+      2.3288576454488616e-15,
+      -0.07404466666660496
+    ],
+    "longitudeScale": 110797.9864901597,
+    "metresPerPixel": [
+      0.07423468160626424,
+      0.07404466666660496
+    ],
+    "maximumMetresPerPixel": 0.07424047047282091,
+    "anisotropy": 0.002566220474931047,
+    "orthogonality": 0.0009088294728837578,
+    "withheld": [
+      {
+        "pixel": [
+          500,
+          650
+        ],
+        "position": [
+          -0.198746,
+          5.550726
+        ],
+        "residualMetres": 0.011806666622625528
+      }
+    ],
+    "maxWithheldResidualMetres": 0.011806666622625528,
+    "absoluteAccuracyMetres": null,
+    "independentSurvey": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "comparison": {
+    "completeNativeLine": [
+      [
+        -0.198624,
+        5.5509299
+      ],
+      [
+        -0.1983879,
+        5.5503308
+      ],
+      [
+        -0.1983257,
+        5.550188
+      ],
+      [
+        -0.1982966,
+        5.5501132
+      ],
+      [
+        -0.1981014,
+        5.5496479
+      ],
+      [
+        -0.1980215,
+        5.5493894
+      ],
+      [
+        -0.1979016,
+        5.549038
+      ],
+      [
+        -0.1978585,
+        5.5488442
+      ],
+      [
+        -0.1978236,
+        5.548668
+      ],
+      [
+        -0.1977139,
+        5.548169
+      ],
+      [
+        -0.197692,
+        5.5480553
+      ],
+      [
+        -0.1976826,
+        5.5480049
+      ],
+      [
+        -0.1976654,
+        5.5479198
+      ]
+    ],
+    "segmentIndex": 0,
+    "edgePixels": [
+      [
+        [
+          617,
+          292
+        ],
+        [
+          636,
+          325
+        ],
+        [
+          652,
+          357
+        ],
+        [
+          665,
+          388
+        ],
+        [
+          674,
+          418
+        ],
+        [
+          680,
+          434
+        ],
+        [
+          692,
+          465
+        ],
+        [
+          707,
+          500
+        ],
+        [
+          721,
+          537
+        ]
+      ],
+      [
+        [
+          719,
+          319
+        ],
+        [
+          725,
+          326
+        ],
+        [
+          733,
+          339
+        ],
+        [
+          752,
+          381
+        ],
+        [
+          772,
+          431
+        ],
+        [
+          792,
+          484
+        ],
+        [
+          813,
+          535
+        ]
+      ]
+    ],
+    "samples": [
+      {
+        "nativeFraction": 0,
+        "centre": [
+          -0.198624,
+          5.5509299
+        ],
+        "signedEdgeOffsetsMetres": [
+          -2.4572031729609756,
+          3.4464054521393472
+        ],
+        "perEdgeSelectionAllowancesMetres": [
+          0.4710815287766145,
+          0.9875985514143415
+        ],
+        "widthSelectionAllowanceMetres": 1.458680080190956,
+        "selectedEdgeSpanMetres": 5.903608625100323,
+        "pixelSelectionOnlyIntervalMetres": [
+          4.4449285449093665,
+          7.362288705291279
+        ],
+        "retainedWidthMetres": 11,
+        "defaultWiderThanSelectionAllowance": true
+      },
+      {
+        "nativeFraction": 0.05,
+        "centre": [
+          -0.198612195,
+          5.550899945
+        ],
+        "signedEdgeOffsetsMetres": [
+          -2.4653396936896423,
+          3.771322073257105
+        ],
+        "perEdgeSelectionAllowancesMetres": [
+          0.5036871046917659,
+          0.42275849463038395
+        ],
+        "widthSelectionAllowanceMetres": 0.9264455993221499,
+        "selectedEdgeSpanMetres": 6.236661766946748,
+        "pixelSelectionOnlyIntervalMetres": [
+          5.310216167624597,
+          7.163107366268898
+        ],
+        "retainedWidthMetres": 11,
+        "defaultWiderThanSelectionAllowance": true
+      },
+      {
+        "nativeFraction": 0.1,
+        "centre": [
+          -0.19860039,
+          5.55086999
+        ],
+        "signedEdgeOffsetsMetres": [
+          -2.595891800149426,
+          3.838833349764404
+        ],
+        "perEdgeSelectionAllowancesMetres": [
+          0.48585179388829913,
+          0.40091826153653726
+        ],
+        "widthSelectionAllowanceMetres": 0.8867700554248363,
+        "selectedEdgeSpanMetres": 6.43472514991383,
+        "pixelSelectionOnlyIntervalMetres": [
+          5.5479550944889935,
+          7.321495205338667
+        ],
+        "retainedWidthMetres": 11,
+        "defaultWiderThanSelectionAllowance": true
+      },
+      {
+        "nativeFraction": 0.14,
+        "centre": [
+          -0.198590946,
+          5.550846026
+        ],
+        "signedEdgeOffsetsMetres": [
+          -2.5565500067160647,
+          3.830109322003705
+        ],
+        "perEdgeSelectionAllowancesMetres": [
+          0.4557402149911787,
+          0.3949623974224904
+        ],
+        "widthSelectionAllowanceMetres": 0.8507026124136692,
+        "selectedEdgeSpanMetres": 6.3866593287197695,
+        "pixelSelectionOnlyIntervalMetres": [
+          5.5359567163061,
+          7.237361941133439
+        ],
+        "retainedWidthMetres": 11,
+        "defaultWiderThanSelectionAllowance": true
+      }
+    ],
+    "pixelSelectionUncertainty": 4,
+    "widthSelectionAllowanceMetres": 1.458680080190956,
+    "uncertaintyIncludesGeoreferencing": false,
+    "sourceCentrelineMoved": false,
+    "sourceRoadNarrowed": false,
+    "recommendedRoadWidthMetres": null,
+    "pavingPolygonCreated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "sections": [
+    {
+      "t": 0,
+      "left": -3.4464054521393472,
+      "right": 2.4572031729609756,
+      "pixelSelectionOnlyAllowanceMetres": 1.458680080190956
+    },
+    {
+      "t": 0.05,
+      "left": -3.771322073257105,
+      "right": 2.4653396936896423,
+      "pixelSelectionOnlyAllowanceMetres": 0.9264455993221499
+    },
+    {
+      "t": 0.1,
+      "left": -3.838833349764404,
+      "right": 2.595891800149426,
+      "pixelSelectionOnlyAllowanceMetres": 0.8867700554248363
+    },
+    {
+      "t": 0.14,
+      "left": -3.830109322003705,
+      "right": 2.5565500067160647,
+      "pixelSelectionOnlyAllowanceMetres": 0.8507026124136692
+    }
+  ],
+  "predecessor": {
+    "id": 521717607,
+    "class": "primary",
+    "oneway": 1,
+    "structure": "none",
+    "layer": 0,
+    "coordinates": [
+      [
+        -0.1986637,
+        5.5510308
+      ],
+      [
+        -0.198624,
+        5.5509299
+      ]
+    ]
+  },
+  "sourceGeometryChanged": false,
+  "groundHeight": 0,
+  "physicalMedianConstructed": false,
+  "currentAppearanceAccepted": false,
+  "wholeJunctionAccepted": false,
+  "inputSha256": {
+    "docs/realism/liberia-entry-source.json": "59509a785625bae236774a34207d1f2c8ea01e65bd684ec2d4aa09ae55477554",
+    "docs/realism/liberia-median-outline-source.json": "24650759d5e44d720a6fe4f19d726de5c80aded0e73bd31ccaa815c2bbe8b4fa",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    ".cache/city-liberia-entry/source.jpg": "466042ef5f5e2624c69be31c333574159f44da4529a8a2d1566ef7069869d5ea",
+    ".cache/city-liberia-entry/control-check.jpg": "b465445a2d39594ab8334d6d7a53462a92f3c5040caf24e241aa929b60ae1c68",
+    "scripts/realism/build-liberia-entry.mjs": "fdd26950519b4ef0eaac4781983afdbf2e4e58bd295ad74b363e0bb5032961eb",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351"
+  }
+}

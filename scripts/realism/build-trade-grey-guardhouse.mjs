@@ -1,0 +1,28 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import pc from 'polygon-clipping';
+import {fitPanoramaControl} from '../city/panorama-sightlines.mjs';
+import {areaLocal} from '../../public/game/mahama-neighbourhood-data.js';
+import {distanceMetres} from '../../public/game/motion.js';
+import {roadWidth} from '../../public/game/street-safety.js';
+import {profiledRoadWidth} from '../../public/game/road-elevation.js';
+import {roadStrip} from '../../public/game/road-geometry.js';
+const seedFile='docs/realism/trade-grey-guardhouse.seed.json',sourceFile='docs/realism/trade-grey-guardhouse-source.json',nativeFile='docs/realism/trade-grey-guardhouse-native-review.json';
+const seed=JSON.parse(fs.readFileSync(seedFile)),source=JSON.parse(fs.readFileSync(sourceFile)),native=JSON.parse(fs.readFileSync(nativeFile)),sha=b=>createHash('sha256').update(b).digest('hex');
+if(seed.sourceIds.length||seed.nativeBuildingId!==null||seed.vehicleGateConstructed||seed.fenceConstructed||seed.groundConstructed)throw Error('Unreviewed booth scope');
+const controls=Object.fromEntries(source.controls.map(c=>[c.id,fitPanoramaControl(source.cameras,c.pixelsX,{maximumResidualMetres:source.maximumResidualMetres})]));
+const a=controls.near.position,b=controls['front-end'].position,d=controls['side-end'].position,e=b.map((n,i)=>n+d[i]-a[i]),rings=[[a,b,e,d,a]],geometry={type:'Polygon',coordinates:rings};
+if(sha(Buffer.from(JSON.stringify(geometry)))!==native.estimatedBody.geometrySha256||native.preparedSourceActivated||native.nativeBuildingId!==null||native.versions.some(v=>v.bodyIntersections.length))throw Error('Native absence/correspondence review is stale');
+const front=distanceMetres(a,b),side=distanceMetres(a,d);if(front<2||front>6||side<2||side>6)throw Error('Unreviewed booth dimensions');
+const point=(u,v)=>a.map((n,i)=>n+(b[i]-n)*u+(d[i]-n)*v),o=seed.overhang;
+const roof=[point(-o.sideStart/front,-o.front/side),point(1+o.sideEnd/front,-o.front/side),point(1+o.sideEnd/front,1+o.back/side),point(-o.sideStart/front,1+o.back/side)];roof.push(roof[0]);
+const position=a.map((n,i)=>(n+b[i]+d[i]+e[i])/4),frame={position},colliders=[{id:seed.id+':body',rings,minHeight:0,height:seed.upperRoofHeight,noDoor:true},{id:seed.id+':canopy',rings:[roof],minHeight:seed.bodyHeight,height:seed.bodyHeight+seed.canopyThickness,noDoor:true}];
+const files=fs.readdirSync('public/maps/accra-v1').filter(n=>/^source-(road|building)-.*\.geojson\.gz$/.test(n)).sort(),conflicts=[];let roadSegmentsChecked=0,buildingPolygonsChecked=0;
+for(const file of files)for(const f of JSON.parse(gunzipSync(fs.readFileSync('public/maps/accra-v1/'+file))).features){const g=f.geometry;if(file.startsWith('source-road')){const width=profiledRoadWidth(f.id,roadWidth(f.properties.class));for(const line of g.type==='LineString'?[g.coordinates]:g.type==='MultiLineString'?g.coordinates:[])for(let i=1;i<line.length;i++){if(Math.min(line[i-1][0],line[i][0])>position[0]+.003||Math.max(line[i-1][0],line[i][0])<position[0]-.003||Math.min(line[i-1][1],line[i][1])>position[1]+.003||Math.max(line[i-1][1],line[i][1])<position[1]-.003)continue;roadSegmentsChecked++;if(colliders.some(c=>pc.intersection(c.rings,[roadStrip(line[i-1],line[i],width+.6)]).length))conflicts.push(['road',f.id]);}}else{for(const p of g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[]){buildingPolygonsChecked++;if(colliders.some(c=>pc.intersection(c.rings,p).length))conflicts.push(['building',f.id]);}}}
+if(!conflicts.length||conflicts.some(([kind,id])=>kind!=='road'||id!==1084626406))throw Error('Guardhouse conflict set changed; independent review required: '+JSON.stringify(conflicts));
+const points=roof.map(p=>areaLocal(frame,p)),width=Math.max(...points.map(p=>p[0]))-Math.min(...points.map(p=>p[0]))+1,depth=Math.max(...points.map(p=>p[1]))-Math.min(...points.map(p=>p[1]))+1;
+const inputs=[seedFile,sourceFile,nativeFile,'scripts/realism/build-trade-grey-guardhouse.mjs','scripts/city/panorama-sightlines.mjs','docs/realism/trade-grey-frontage-roads.json',...files.map(n=>'public/maps/accra-v1/'+n)];
+const site={...seed,activationAllowed:false,runtimeActivated:false,constructed:false,runtimeColliders:[],position,rotation:0,width,depth,height:seed.upperRoofHeight,rings,canopyRings:[roof],controls,candidateColliders:colliders,frontMetres:front,sideMetres:side,inputSha256:Object.fromEntries(inputs.map(p=>[p,sha(fs.readFileSync(p))])),safety:{conflicts,roadSegmentsChecked,buildingPolygonsChecked,roadMarginMetres:.6,sourceRoadsTranslatedClippedOrNarrowed:false}};
+fs.writeFileSync('public/game/trade-grey-guardhouse-prepared-data.js','// HELD whole exterior estimate. Not registered in the world; no runtime colliders.\nexport const TRADE_GREY_GUARDHOUSE_PREPARED='+JSON.stringify(site)+';\n');
+console.log(JSON.stringify({id:site.id,frontMetres:front,sideMetres:side,controls,safety:site.safety}));

@@ -1,0 +1,110 @@
+{
+  "sourceFile": "docs/realism/valco-roadside-paving-source.json",
+  "inputs": {
+    "docs/realism/valco-roadside-paving-source.json": "9e3ef537f83da826ac1e8add4633df145d0c6568216fbf6ea6f6a060c59883ba",
+    "docs/realism/valco-finite-kerb-review.json": "c5def87739432ba764e424e098bcc1537055f496da1598e67f498f543d379a27",
+    "docs/realism/valco-finite-kerb-source.json": "90c9d7ae49f52e7ab8335c3941593d0adce74629c6e7a49389235321c97258e4",
+    "docs/realism/valco-main-forecourt-source.json": "79ddccd14de55a3ca19e8faaba81ccb9b45994dc1e338e7f29937fe3b26033e2",
+    ".cache/city-valco-kerb/east-west.jpg": "a7d6a8eafde4bb272f6cfec6b4ed74ea7563adaa785d9ded988474900a6c6921",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416",
+    ".cache/city-valco-main-porch/entrance-wide.jpg": "1e73b7e94b36ab67b802a34626bcbf40ab3967c8840076280c369d1312f34715",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    "scripts/realism/build-valco-roadside-paving.mjs": "8798426d413a269f12c0e2ff3d47051b4cdb64feac15b7d708250973d6ebd9ab",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "public/game/civic-roadside-map.js": "5076a4be8c3ce57d8f1ddd69b5a6ac3289f79f4786052b0b6c501662473f839e",
+    "public/game/valco-main-forecourt-data.js": "b6e99fae88e9e422d78213d24aca488f3575ccab1bd9168b3333d38669db71bc",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/game/road-elevation.js": "03f7039b6dfef0c464dad6621ff96c94fe147c7f8daf7d2804cb20d732912336",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "package-lock.json": "59238d077396c0cab932135844abb5613e97f299107b07ae0a80b02a3bc1c78c",
+    "docs/realism/valco-outer-forecourt-review.json": "b5395090a3ac2c3082eeb54a0e0c5be9b05bebcf2f691a90dd298b227916cc24",
+    "public/game/valco-supermarket-main-data.js": "6e1143e608ad45d65f2e256f2f85eceb4d8031237fc69c2a7ccad27cbaff8efc",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  },
+  "output": "public/game/valco-roadside-paving-data.js",
+  "outputSha256": "ae38a299ddc587241f5ca733633c095bb7d47f3439bffc428c7b62e9c4844242",
+  "reviewed": "2026-11-09",
+  "selectedFrame": [
+    [
+      -0.19691436280342206,
+      5.551106692676454
+    ],
+    [
+      -0.1969573078780949,
+      5.551101653370947
+    ],
+    [
+      -0.1969530809031133,
+      5.55106596807115
+    ],
+    [
+      -0.19691013582844047,
+      5.551071007376657
+    ],
+    [
+      -0.19691436280342206,
+      5.551106692676454
+    ]
+  ],
+  "rawAreaMetres2": 267.01306775514354,
+  "originalRoadsideFrameAreaMetres2": 19.164720698264283,
+  "unbuiltTreeWorkHold": [
+    [
+      [
+        -0.1968789960194184,
+        5.551031537957825
+      ],
+      [
+        -0.19682484338941966,
+        5.551031537957825
+      ],
+      [
+        -0.19682484338941966,
+        5.551085436628324
+      ],
+      [
+        -0.1968789960194184,
+        5.551085436628324
+      ],
+      [
+        -0.1968789960194184,
+        5.551031537957825
+      ]
+    ]
+  ],
+  "retainedAreaMetres2": 112.60855521261443,
+  "roadCuts": [
+    {
+      "id": 514454853,
+      "width": 9,
+      "removedAreaMetres2": 10.679737303889407
+    },
+    {
+      "id": 514454853,
+      "width": 9,
+      "removedAreaMetres2": 1.4045949120152879
+    }
+  ],
+  "roadNodeCuts": [
+    {
+      "id": 514454853,
+      "node": [
+        -0.1969104,
+        5.5511321
+      ],
+      "radiusMetres": 4.843321918853821,
+      "removedAreaMetres2": 0.09023667399276467
+    }
+  ],
+  "surfaceCount": 5,
+  "groundFloorUnchanged": true,
+  "textureReused": true,
+  "physicalOuterBoundaryVerified": false,
+  "currentConditionAccepted": false,
+  "sourcePixelsShipped": false
+}

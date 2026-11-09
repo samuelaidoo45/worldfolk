@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-north-median-signal",
+  "name": "Liberia / Starlets junction \u00b7 northern median signal (prepared)",
+  "reviewed": "2026-11-03",
+  "source": "docs/realism/liberia-north-signal-source.json",
+  "sourceSha256": "f621881343f34100da7ee179410c414bb2810aff83c5ab223fc62cac8066c20e",
+  "height": 3.0,
+  "poleRadius": 0.065,
+  "poleHeight": 2.08,
+  "housing": {
+    "width": 0.42,
+    "height": 1.12,
+    "depth": 0.18,
+    "centerY": 2.44
+  },
+  "lensCentersY": [
+    2.78,
+    2.41,
+    2.04
+  ],
+  "lensRadius": 0.145,
+  "hoodRadius": 0.17,
+  "hoodThickness": 0.008,
+  "hoodStartZ": 0.1,
+  "hoodEndZ": 0.3,
+  "hoodSegments": 8,
+  "lensSegments": 16,
+  "faceBearingDegreesEstimated": 159,
+  "width": 0.6,
+  "depth": 0.6,
+  "geometryEstimated": true,
+  "hiddenMountingEstimated": true,
+  "groundHeight": null,
+  "timingBasis": "Prepared game simulation uses the existing44-second green/amber/red cycle. Real controller/timing and stop line are unverified. No NPC or signal-list activation.",
+  "nativeSource": "docs/realism/liberia-wave-native.json",
+  "nativeSourceSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "runtimeActivated": false,
+  "medianConstructed": false,
+  "trafficControlEnabled": false,
+  "colours": {
+    "pole": "#24533d",
+    "housing": "#252a26",
+    "off": "#1d2724",
+    "red": "#ec3a32",
+    "amber": "#eab638",
+    "green": "#38ca65"
+  }
+}

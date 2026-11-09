@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-31",
+  "status": "unbound-research-leads-not-construction-evidence",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "rights": "Public official pages/publications remain reference-only; no source pixels redistributed or used as runtime textures.",
+  "leads": [
+    {
+      "url": "https://moc.gov.gh/gallery/",
+      "candidateNativeIds": [
+        23967999
+      ],
+      "inspection": "Search result metadata only; image pixels not inspected. Ministry name/address/floor text does not establish this native plate or current tenancy."
+    },
+    {
+      "url": "https://mlnr.gov.gh/contact-us/",
+      "candidateNativeIds": [
+        413669996
+      ],
+      "inspection": "Search result metadata only; no native-matched dated exterior or admission established."
+    },
+    {
+      "url": "https://mlnr.gov.gh/media/",
+      "candidateNativeIds": [
+        413669996
+      ],
+      "inspection": "Search result metadata only; newsletter publication/file date is not image capture. No facade copied."
+    },
+    {
+      "url": "https://luspa.gov.gh/gallery/",
+      "candidateNativeIds": [
+        413669902
+      ],
+      "inspection": "Search result metadata only. Existing undated head-office image remains native-unbound; Ministries/West Airport moves must not be conflated."
+    },
+    {
+      "url": "https://www.mofep.gov.gh/sites/default/files/newsletters/May-2025-Newsletter.pdf",
+      "candidateNativeIds": [
+        16546541
+      ],
+      "editionMonth": "2025-05",
+      "inspection": "Official PDF text and edition metadata read through web tool; image pixels not inspected. Capture/publication/upload dates and original plot/camera binding remain unknown. Not current appearance or 2026 occupant evidence."
+    }
+  ],
+  "constructionReferenceBindingsGranted": false,
+  "currentAppearanceAccepted": false
+}

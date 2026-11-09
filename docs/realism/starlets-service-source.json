@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "sourceId": 1202583866,
+  "osmType": "way",
+  "osmId": 601291933,
+  "nativeFile": "public/maps/accra-v1/source-building-0.geojson.gz",
+  "nativeFileSha256": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+  "nativeGeometrySha256": "c02ebbdac08b3057c86741c9541ebacf2bb2865888e8d5158d755be91fb4da2d",
+  "rawWayTags": {
+    "osmType": "way",
+    "osmId": 601291933,
+    "tags": {
+      "building": "yes"
+    },
+    "nodeIds": [
+      5715121480,
+      5715121479,
+      8197605255,
+      8197605254,
+      5715121478,
+      5715121477,
+      5715121476,
+      5715121474,
+      5715121473,
+      5715121475,
+      5715121480
+    ],
+    "version": 2,
+    "lastMapEdit": "2020-12-05 22:23:36+00:00"
+  },
+  "rawSourcePin": "docs/realism/map-source-candidate.json",
+  "aerial": {
+    "metadataUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1978244%2C5.5506656&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+    "metadataSha256": "b6aea04497357b81ce1b7be842145f610cde8c0a1b85d39e1edc792caf73787c",
+    "attributes": {
+      "OBJECTID": 4596062,
+      "SRC_DATE": 20250411,
+      "SRC_RES": 0.31,
+      "SRC_ACC": 8.47,
+      "SAMP_RES": 0.3,
+      "SRC_DESC": "WV03",
+      "MinMapLevel": 19,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1744329600000,
+      "NICE_DESC": "Vantor",
+      "Shape_Length": 115891.86027783684,
+      "Shape_Area": 130154989,
+      "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "frame": {
+      "kind": "web-mercator-cached-display-tiles",
+      "level": 19,
+      "tileSize": 256,
+      "originTile": [
+        261855,
+        254047
+      ]
+    },
+    "tiles": [
+      {
+        "level": 19,
+        "x": 261855,
+        "y": 254047,
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261855",
+        "sha256": "142dfaa876e86b5c52861c139cf03176e2d6b102e9c54b859880474f9838b8b9"
+      },
+      {
+        "level": 19,
+        "x": 261856,
+        "y": 254047,
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261856",
+        "sha256": "ffcd8b3492293d32e9015fe5349ae7ff945c68611ccb564d31528b680fa63c83"
+      }
+    ],
+    "selectedRoofPixels": [
+      [
+        203,
+        105
+      ],
+      [
+        251,
+        102
+      ],
+      [
+        266,
+        211
+      ],
+      [
+        211,
+        216
+      ],
+      [
+        203,
+        105
+      ]
+    ],
+    "selection": "Approximate manual full red-roof outer-edge hypothesis. White perimeter/parallax and image resolution make exact eaves uncertain; never a surveyed ground footprint.",
+    "rights": "Esri/Vantor WV03 research only; image pixels remain in ignored cache. No runtime texture licence or redistribution.",
+    "captureDate": "2025-04-11",
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "imageSize": [
+      512,
+      256
+    ]
+  },
+  "otherSources": [
+    {
+      "kind": "street",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jZUHUcATarY-R-d_xwsJ-Q&heading=180&pitch=0",
+      "camera": [
+        -0.1978414,
+        5.5510731
+      ],
+      "captureMonth": "2024-08",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "availableCaptureMonthsObserved": [
+        "2024-08",
+        "2016-02"
+      ],
+      "imageSha256": "15524cf28e7f2b239d42f111056728b79aebef8c9bc11ec64883814add940b95",
+      "visible": "Public Starlets Road approach and foreground previously modeled yellow office; target facade behind it remains obscured.",
+      "rights": "Google Street View research only; no source pixels redistributed."
+    },
+    {
+      "kind": "overhead-context",
+      "url": "https://www.google.com/maps/@5.5506656,-0.1978003,67m/data=!3m1!1e3",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "imageSha256": "cd1711e315b0f262cf418b59babd12b77afd60ae771559089593be0fd5ae7c00",
+      "visible": "A second display source shows the wider red roof mass and adjoining compound. Capture date and independence from the Esri/Vantor acquisition are unverified; labels do not establish present tenant or admission.",
+      "rights": "Google / Airbus / Maxar research only; no source pixels redistributed.",
+      "independentAcquisitionVerified": false
+    },
+    {
+      "kind": "street-context",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sEQWsQZm3QhQX5k82hRdpw&heading=270&pitch=0",
+      "camera": [
+        -0.196863,
+        5.5504069
+      ],
+      "captureMonth": "2016-01",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "imageSha256": "81b3b791bcb738cb3adafb938c1e1b659c257fe32a35bbce6087dea725f1f2db",
+      "visible": "Distant eastern public Valco Drive view; trees and intervening structures prevent an unambiguous target facade binding.",
+      "rights": "Google Street View research only; no source pixels redistributed."
+    }
+  ],
+  "assessment": {
+    "status": "requires-independent-plan-and-roof-correspondence",
+    "planCorrespondenceAccepted": false,
+    "currentAppearanceAccepted": false,
+    "activationAllowed": false,
+    "nativeOwnershipAdded": false,
+    "groundConstructed": false,
+    "publicAdmissionGranted": false,
+    "wholePropertyAccepted": false,
+    "reason": "The full red-roof mass differs from the thin northern projection/recesses of the unshifted native plate. Wider roof/overhang, changed building extent, parallax and source alignment are unresolved alternatives, not established facts.",
+    "requiredEvidence": [
+      "Independent roof/body/ground plan controls with known frame and uncertainty.",
+      "Dated facade/oblique view matching this native structure, including hidden north projection.",
+      "Evidence-backed public approach/access and actual pavement/drain/soil/planting extents."
+    ]
+  },
+  "reviewArtifacts": {
+    "nativeComparisonSha256": "7bbf2a32e8cef80adc5f7872d90e4e25461902a9aeb20824c3a90fb45acaaf91",
+    "sourcePixelsRedistributed": false
+  },
+  "nativeSourceRights": "OpenStreetMap contributors / ODbL1.0; complete released coordinates retained unchanged",
+  "activeMapVersion": "accra-v1",
+  "activeMapDataThrough": null,
+  "rawComparedDataThrough": "2026-10-22T20:21:33Z"
+}

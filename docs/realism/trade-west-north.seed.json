@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "sourceFile": "public/maps/accra-v1/source-building-1.geojson.gz",
+  "sourceSha256": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+  "sites": [
+    {
+      "id": "osu-liberia-west-notched-building",
+      "name": "Liberia Road · notched building exterior",
+      "sourceId": 1275502116,
+      "osmType": "way",
+      "osmId": 637751058,
+      "geometrySha256": "9fb6d9488904809f886b59f3266f18fce87f63c4a526b33fc04b733412ab3208",
+      "position": [
+        -0.1987987,
+        5.5507859
+      ],
+      "roofKind": "hip",
+      "wallHeight": 3.3,
+      "roofRise": 1.8,
+      "wallColor": "#bcb9ac",
+      "roofColor": "#565b59",
+      "referenceIds": [
+        "trade-west-north-roofs-overhead-unknown",
+        "trade-west-north-esri-context-2025"
+      ],
+      "heightEstimated": true,
+      "roofAssemblyUnverified": true,
+      "hiddenFacadesNeutral": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false,
+      "fasciaColor": "#c8c8bd",
+      "fasciaHeight": 0.12,
+      "fasciaHeightEstimated": true
+    },
+    {
+      "id": "osu-liberia-west-pale-annex",
+      "name": "Liberia Road · pale western annex exterior",
+      "sourceId": 1275502132,
+      "osmType": "way",
+      "osmId": 637751066,
+      "geometrySha256": "84fe66cf703dd27f966140be9eb29f963894a774b07eaff24e44e62a5e8c4d50",
+      "position": [
+        -0.19887349999999998,
+        5.55075705
+      ],
+      "roofKind": "flat-estimate",
+      "wallHeight": 2.8,
+      "roofRise": 0,
+      "wallColor": "#bcb9ac",
+      "roofColor": "#c4c0ae",
+      "referenceIds": [
+        "trade-west-north-roofs-overhead-unknown",
+        "trade-west-north-esri-context-2025"
+      ],
+      "heightEstimated": true,
+      "roofAssemblyUnverified": true,
+      "hiddenFacadesNeutral": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false
+    }
+  ],
+  "contextOnlyNativeIds": [
+    1275502118
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-29",
+  "identityEncoding": "legacy-osmium-area",
+  "targetIds": [
+    1275502160,
+    1017661994
+  ],
+  "sampleHeights": [
+    2,
+    4.5,
+    7,
+    10
+  ],
+  "heightOverrides": [
+    {
+      "id": 1275502162,
+      "top": 14.5,
+      "basis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey"
+    },
+    {
+      "id": 585974960,
+      "top": 17.3,
+      "basis": "Existing authored12.8m body +4.4m hip +0.1m cap, roof envelope estimate"
+    }
+  ],
+  "cameras": [
+    {
+      "id": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "position": [
+        -0.1971073742272528,
+        5.549305425196546
+      ],
+      "height": 2.5,
+      "positionBasis": "Google public Embed a map textbox observed29Oct2026; nominal panorama GPS, not surveyed",
+      "heightBasis": "assumed2.5m, capture height/datum unknown",
+      "capturedOn": null,
+      "capturedMonth": "2016-01",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=F3UNXXgySSQ0qn5S7pDGWQ&heading=170&pitch=8&fov=50"
+    },
+    {
+      "id": "5AfUqo-W4OTxtecKUx4hvQ",
+      "position": [
+        -0.19702,
+        5.5492952
+      ],
+      "height": 2.5,
+      "positionBasis": "Previously bound public panorama GPS in existing frontage brief; not surveyed",
+      "heightBasis": "assumed2.5m, capture height/datum unknown",
+      "capturedOn": null,
+      "capturedMonth": "2016-01",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5AfUqo-W4OTxtecKUx4hvQ&heading=180&pitch=8&fov=50"
+    }
+  ],
+  "limitations": [
+    "Two saved Jan2016 frames show a small gable in front of larger offices, but no camera-calibrated pixel/height correspondence binds it to either target.",
+    "Native footprint intersections are diagnostics; canopy/foreground sheds/walls are not in this map inventory.",
+    "No runtime geometry, ownership, current tenant, admission, source height, saved state or acceptance changes."
+  ],
+  "rights": "Google Street View research only; screenshots private, no source pixels redistributed. Original native-geometry diagnostic code/report.",
+  "nextViews": [
+    {
+      "targetId": 1275502160,
+      "suggestedStreet": "Liberia Road southern/western gap",
+      "reason": "Northern Finance Drive baselines cross native1017661994 or1275502162; seek an independent side/southern baseline clear of nearer footprints and canopy. Access/camera availability unverified."
+    },
+    {
+      "targetId": 1017661994,
+      "suggestedStreet": "Finance Drive two existing camera baselines",
+      "reason": "Compare exact gable pixel bearing, apparent roof height, native plate and nearer unrecorded sheds. Do not copy it onto rear1275502160."
+    }
+  ]
+}

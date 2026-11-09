@@ -85,6 +85,24 @@ Follow the [place workflow](docs/contributing/places.md). For a changed location
 
 Do not invent a hidden facade/interior or claim a private area is publicly accessible. Research imagery is not a texture licence. No extra GPU contexts, lights, shadow passes, unbounded crowds or frame-loop survey work without measured justification. Geometry limits are not proof of smooth FPS. Physical-phone acceptance and frame-time spikes remain separate work; see the [benchmark](docs/realism/mobile-performance-benchmark.md).
 
+For ongoing whole-city production, resume [production state](docs/realism/city-production-state.json)
+and read the [pipeline](docs/realism/city-production.md) / [source policy](docs/realism/city-source-policy.json).
+The maintainer's **24 October construction-first priority** supersedes earlier
+performance-first sequencing. Follow [town-by-town construction](docs/realism/town-by-town-construction.md)
+and `npm run city:production -- next`: finish the active area's structures,
+infrastructure, environment and life before opening another area. Current area:
+Osu, beginning with its unfinished civic/coastal batch. Keep basic budgets and
+repair blocking crashes/input/save/access regressions; defer dedicated profiling
+and broad optimization. Construction completion and later performance acceptance
+are distinct, evidence-backed states. Do not certify old imagery as current or
+infer area completion from generated footprints.
+Fresh candidate map and DEM assets are prepared, not activated gameplay. Do not
+silently replace saved geography, certify inferred vegetation or enable visual-only
+terrain: ground, roads/bridges, objects, cameras, collision and server movement must
+agree. Preserve explicit source gaps, datum/no-data masks and current image dates.
+Save review proof and close completed agent-created rendering tabs to release
+their GPU contexts before gameplay/performance captures.
+
 ## Security and repository operations
 
 - Follow [SECURITY.md](SECURITY.md) and the [publication audit](docs/security-audit.md). Never copy credentials, recovery codes, cookies, private chat, personal uploads or raw private conversation into docs, code, logs or PRs.

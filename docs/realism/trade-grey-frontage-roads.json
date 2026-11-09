@@ -1,0 +1,164 @@
+{
+  "reviewed": "2026-11-03",
+  "sourceFile": ".cache/city-production/sources/ghana-261022.osm.pbf",
+  "sourceUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+  "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "sourceDataThrough": "2026-10-22T20:21:33Z",
+  "bounds": [
+    -0.19895,
+    5.54995,
+    -0.19835,
+    5.5506
+  ],
+  "rights": "OpenStreetMap contributors / ODbL1.0",
+  "scope": "Full native barrier ways intersecting review rectangle, three complete frontage road ways, and every way sharing gate node9901764852. Relations and untagged physical boundaries are not reconstructed. Map edit dates are not image capture/current condition. No map activation or admission.",
+  "selectedNodeBudget": 500000,
+  "selectedNodes": 25615,
+  "missingCoordinateWays": [],
+  "ways": [
+    {
+      "osmType": "way",
+      "osmId": 522486267,
+      "nodeIds": [
+        104595101,
+        4455195534,
+        4369634558,
+        3579274493,
+        102671098
+      ],
+      "tags": {
+        "alt_name": "North Liberia Road",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "Liberia Avenue",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 2,
+      "lastMapEdit": "2023-11-01 15:57:44+00:00",
+      "coordinates": [
+        [
+          -0.1978794,
+          5.5492516
+        ],
+        [
+          -0.1980075,
+          5.5495985
+        ],
+        [
+          -0.1981131,
+          5.5498979
+        ],
+        [
+          -0.1982936,
+          5.5503265
+        ],
+        [
+          -0.1985725,
+          5.5510335
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 1080265814,
+      "nodeIds": [
+        9901764859,
+        9901764858,
+        9901764857,
+        9901764856,
+        9901764855,
+        9901764854,
+        9901764852,
+        9901764853
+      ],
+      "tags": {
+        "highway": "service",
+        "maxspeed": "30"
+      },
+      "version": 2,
+      "lastMapEdit": "2024-09-12 16:46:38+00:00",
+      "coordinates": [
+        [
+          -0.1990843,
+          5.5497145
+        ],
+        [
+          -0.19869,
+          5.5498506
+        ],
+        [
+          -0.1986404,
+          5.5498934
+        ],
+        [
+          -0.1985774,
+          5.5499615
+        ],
+        [
+          -0.1985223,
+          5.5500269
+        ],
+        [
+          -0.1984888,
+          5.5500643
+        ],
+        [
+          -0.1984446,
+          5.5500962
+        ],
+        [
+          -0.1983257,
+          5.550188
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 1084626406,
+      "nodeIds": [
+        9939117211,
+        9939117210,
+        9939117209
+      ],
+      "tags": {
+        "highway": "service",
+        "maxspeed": "30"
+      },
+      "version": 2,
+      "lastMapEdit": "2024-09-12 16:46:38+00:00",
+      "coordinates": [
+        [
+          -0.1982966,
+          5.5501132
+        ],
+        [
+          -0.1984714,
+          5.5499414
+        ],
+        [
+          -0.1986109,
+          5.5498199
+        ]
+      ]
+    }
+  ],
+  "barrierNodes": [
+    {
+      "osmType": "node",
+      "osmId": 9901764852,
+      "position": [
+        -0.1984446,
+        5.5500962
+      ],
+      "tags": {
+        "barrier": "gate"
+      },
+      "version": 2,
+      "lastMapEdit": "2022-08-08 11:29:40+00:00"
+    }
+  ],
+  "activated": false
+}

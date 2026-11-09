@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-04",
+  "status": "compiled-shared-query-pending-connected-runtime-checks",
+  "queryOutlineVertices": 159,
+  "queryRoundingMetres": 0.00001,
+  "queryArtificialCutJoinHalfLengthMetres": 0.0001,
+  "queryJoinNormalInsetMetres": 0.00005,
+  "maximumQueryRoundingDisplacementMetres": 0.000007071067811865476,
+  "maximumQueryVertices": 256,
+  "renderedRoadVertices": 996,
+  "maximumRenderedRoadVertices": 1024,
+  "queryPolygonCount": 1,
+  "nativeRoadIds": [
+    514875713,
+    521717607,
+    522486267,
+    515937845,
+    521717608,
+    447600245
+  ],
+  "newNativeOwnership": false,
+  "runtimePolygonClipping": false,
+  "physicalKerbConstructed": false,
+  "currentAppearanceAccepted": false,
+  "inputSha256": {
+    "public/game/liberia-turn-prepared-data.js": "f71234617f74f1842a4dfa2125f7ae9fabfe95793a9a40727bc43f7aeb6e4b0e",
+    "public/game/liberia-road-exclusion-data.js": "bc55b467f339a0494b22e03e3b11fc41f17b69af0b2a0b40748655aff5ff5186",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/road-guide-geometry.js": "32d2ad0fd37d1d545254761cef415766fff4636008effd3b5c1a105442325024",
+    "scripts/realism/build-liberia-turn-runtime.mjs": "36a3f681a6f04f3d7b3ff224866955c4407e46ae2ed0c53c07270aca81c33243",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  }
+}

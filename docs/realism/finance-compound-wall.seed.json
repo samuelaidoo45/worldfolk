@@ -1,0 +1,124 @@
+{
+  "id": "finance-compound-west-wall",
+  "zone": "finance",
+  "ownerSourceId": 16546541,
+  "anchorSourceId": 1215731864,
+  "referenceIds": [
+    "finance-compound-west-wall-2016",
+    "finance-compound-boundary-aerial"
+  ],
+  "frame": {
+    "id": "finance-compound-boundary-aerial",
+    "url": "https://www.google.com/maps/@?api=1&map_action=map&center=5.54936,-0.19643&zoom=20&basemap=satellite",
+    "projection": "north-up-local-linear",
+    "viewport": [
+      1280,
+      720
+    ],
+    "alignmentUncertaintyPixels": 8,
+    "controls": [
+      {
+        "pixel": [
+          809,
+          405
+        ],
+        "position": [
+          -0.1962063,
+          5.5493137
+        ]
+      },
+      {
+        "pixel": [
+          844,
+          441
+        ],
+        "position": [
+          -0.1961562,
+          5.5492647
+        ]
+      },
+      {
+        "pixel": [
+          579,
+          333
+        ],
+        "position": [
+          -0.1965146,
+          5.5494168
+        ]
+      }
+    ],
+    "retainedScreenshotProofVerified": true,
+    "retainedScreenshotGap": "Superseded wide/close PNGs were unloaded. Replacement single-capture PNG was emitted, saved unchanged and inspected locally: guardhouse NW/SE and canopy NW picks now refer to its visible1280x720 frame. All ground/parallax/GPS/image-age errors remain estimated.",
+    "supersededUnloadedFrame": {
+      "url": "https://www.google.com/maps/@5.54936,-0.19643,53m/data=!3m1!1e3",
+      "controls": [
+        {
+          "pixel": [
+            979,
+            450
+          ],
+          "position": [
+            -0.1962063,
+            5.5493137
+          ]
+        },
+        {
+          "pixel": [
+            1045,
+            524
+          ],
+          "position": [
+            -0.1961562,
+            5.5492647
+          ]
+        },
+        {
+          "pixel": [
+            525,
+            319
+          ],
+          "position": [
+            -0.1965146,
+            5.5494168
+          ]
+        }
+      ],
+      "wallEndPixel": [
+        425,
+        452
+      ],
+      "retainedScreenshotProofVerified": false
+    }
+  },
+  "wallEndPixel": [
+    530,
+    399
+  ],
+  "anchorCorner": 3,
+  "startClearanceMetres": 0.2,
+  "bayWidth": 2.9,
+  "width": 0.24,
+  "baseHeight": 1.05,
+  "bandTop": 1.7,
+  "capHeight": 1.82,
+  "postHeight": 1.88,
+  "postWidth": 0.26,
+  "stoneColour": "#dedbd0",
+  "paintColour": "#dedcd3",
+  "previousArrival": [
+    -0.19632,
+    5.5492840676
+  ],
+  "previousPhoto": [
+    -0.19635,
+    5.5492840676
+  ],
+  "publicOutsetMetres": 1.3,
+  "sourceLimits": [
+    "January2016 public Street View only; aerial capture/publication/upload unknown, review28Oct2026.",
+    "Rechecked loaded1280x720aerial: native roof controls fit with1.395px maximum residual plus8px estimated alignment uncertainty; ground/parallax/GPS/image-date error unmeasured.",
+    "Only visible central/eastern selected run; western gate, returns, whole compound, current fence works and admission remain unresolved.",
+    "Former FINANCE outline/gate below canopy are superseded/held, not a new public/private gate. No current occupant or service inferred."
+  ]
+}

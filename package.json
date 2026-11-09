@@ -28,7 +28,16 @@
     "security:files": "node scripts/security/repository-files.mjs",
     "security:check": "npm run security:files && node scripts/security/scan.mjs files",
     "security:history": "node scripts/security/scan.mjs history",
-    "benchmark:physics": "node scripts/benchmarks/physics-hotpaths.mjs"
+    "benchmark:physics": "node scripts/benchmarks/physics-hotpaths.mjs",
+    "city:production": "node scripts/city/production.mjs",
+    "city:index": "node scripts/city/build-production-index.mjs",
+    "city:environment": "node scripts/city/build-environment.mjs",
+    "city:terrain": "python3 scripts/city/build-terrain.py",
+    "city:map-audit": "node scripts/city/audit-map-candidate.mjs",
+    "test:d1": "node --test tests/d1-map-transition.test.mjs",
+    "city:block": "node scripts/city/block-build.mjs",
+    "city:reference-frames": "node scripts/city/audit-reference-frames.mjs",
+    "city:area": "node scripts/city/area-inventory.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",
@@ -84,7 +93,8 @@
     "vite": "8.0.13",
     "vt-pbf": "3.1.3",
     "wrangler": "4.92.0",
-    "ws": "^8.18.0"
+    "ws": "^8.18.0",
+    "es-module-lexer": "2.1.0"
   },
   "type": "module",
   "overrides": {

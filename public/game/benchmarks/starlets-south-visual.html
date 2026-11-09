@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Worldfolk Starlets south stepped exterior construction fixture</title>
+<style>html,body{margin:0;height:100%;background:#ccd7dc}canvas{display:block;width:100%;height:100%}p{position:absolute;left:16px;top:8px;background:#17342ee8;color:white;padding:12px;font:14px sans-serif;max-width:590px}</style>
+<canvas aria-label="Historical stepped Starlets south native office exterior"></canvas><p>August2024 north-view estimate · one stepped native property. Two selected roof dishes added; sizes/tilts and facade/roof details estimated. Wall candidate held against mapped road margin; current condition/private access unverified. Isolated fixture; neutral ground is not surveyed paving.</p>
+<script type="module">
+import * as T from '../three.module.js';import{createStarletsSouth}from'../starlets-south.js';import{STARLETS_SOUTH as site}from'../starlets-south-data.js';import{areaLocal}from'../mahama-neighbourhood-data.js';
+const canvas=document.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(1);renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;
+const scene=new T.Scene();scene.background=new T.Color('#ccd7dc');scene.add(new T.HemisphereLight('#ffffff','#9a937e',2));const sun=new T.DirectionalLight('#fff6df',2);sun.position.set(-20,35,-40);scene.add(sun);scene.add(createStarletsSouth().group);
+const ground=new T.Mesh(new T.PlaneGeometry(140,140),new T.MeshStandardMaterial({color:'#b9b4a3'}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;scene.add(ground);
+const camera=new T.PerspectiveCamera(45,innerWidth/innerHeight,.1,300),p=areaLocal(site,[-.1983185,5.5511651]),target=areaLocal(site,[-.19818,5.55083]);camera.position.set(p[0],1.7,p[1]);camera.lookAt(target[0],4.6,target[1]);renderer.render(scene,camera);
+</script></html>

@@ -1,0 +1,46 @@
+{
+  "id": "finance-guard-gate-furniture",
+  "zone": "west-south",
+  "sourceId": 1215731864,
+  "referenceId": "finance-guard-gate-furniture-2016",
+  "face": 2,
+  "mappedGate": {
+    "nativeId": "node/5759914279",
+    "position": [
+      -0.1961218,
+      5.5492599
+    ],
+    "wayId": 607815920,
+    "access": "permissive"
+  },
+  "post": {
+    "along": -0.8,
+    "outset": 0,
+    "base": 0,
+    "width": 0.34,
+    "depth": 0.38,
+    "height": 2.06,
+    "capWidth": 0.45,
+    "capDepth": 0.48,
+    "capHeight": 0.1,
+    "colour": "#d4d3bf"
+  },
+  "tyre": {
+    "along": -0.46,
+    "outset": 0.25,
+    "base": 0,
+    "radius": 0.33,
+    "innerRadius": 0.195,
+    "depth": 0.15,
+    "leanDegrees": 10,
+    "segments": 16,
+    "colour": "#45433d"
+  },
+  "sourceLimits": [
+    "Saved Jan2016 Street View b3tMpFUmKsPwIcMgO7f6vg, east and ground rotations; re-inspected29October2026. Exact capture day, publication and upload dates unknown.",
+    "The cream capped pier and resting old tyre are visible beside the guardhouse south-east corner. Relative position, dimensions, lean and material colours are estimates; not a surveyed gate span.",
+    "Current OSM gate node5759914279locates the service-line gate but does not verify the historic pier coordinate, present opening state, hinge, hours or appearance.",
+    "No gate leaf, closed road, unrestricted public admission, notice pixels, tyre branding or active vehicle wheel is created.",
+    "Pier centre estimated0.80m east of the guardhouse corner, within unmeasured single-view uncertainty. A preliminary0.85m estimate clipped the retained service-road cap buffer and is not used. No native road, width safety margin or building moved."
+  ]
+}

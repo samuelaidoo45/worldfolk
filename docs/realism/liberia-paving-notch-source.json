@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "area": "Osu / OSU-01",
+  "id": "osu-liberia-paving-tree-notch-study",
+  "parentCoverSource": "docs/realism/liberia-kerb-cover-perimeter-source.json",
+  "parentCoverSourceSha256": "2fd0090d45932d4da4f2597a90c310baa737040963b64da7353ee35ea60d07fa",
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1985121,
+        5.5508167
+      ],
+      "headingDegrees": 270,
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5508167,-0.1985121,27a,45y,270h,90t/data=!3m7!1e1!3m5!1sPSDcKfrbcwdjmZwc2-Jvwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DPSDcKfrbcwdjmZwc2-Jvwg%26yaw%3D270!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "d1219f0dbdf4b28c8de1de5e20a78ca08abe88b21b59b9e121269a9c15c31e01",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-paving-extent/camera-a.jpg",
+      "frameMetadataFile": ".cache/city-liberia-paving-extent/camera-a-frame.json"
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1985474,
+        5.5509078
+      ],
+      "headingDegrees": 205,
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 45,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5509078,-0.1985474,27a,45y,205h,90t/data=!3m7!1e1!3m5!1smepjaLZgnNEtJqV2oknsYw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DmepjaLZgnNEtJqV2oknsYw%26yaw%3D205!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "d080214ad01f140fb6863746e30ecd613548214f4c1967d97564a9b607301508",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-paving-extent/camera-b.jpg",
+      "frameMetadataFile": ".cache/city-liberia-paving-extent/camera-b-frame.json"
+    },
+    {
+      "id": "d",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "position": [
+        -0.1985924,
+        5.5508389
+      ],
+      "headingDegrees": 210,
+      "verticalFovDegreesEstimated": 90,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels redistributed/runtime textures.",
+      "url": "https://www.google.com/maps/@5.5508389,-0.1985924,27a,90y,210h,90t/data=!3m7!1e1!3m5!1suXgeYwdZPiJdXzRu1HTDKg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DuXgeYwdZPiJdXzRu1HTDKg%26yaw%3D210!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+      "imageSha256": "b6eb66d017bf4a43cee630ac22d039c0649d6c37e15587a046116f69614b4fba",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 958,
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "beforeAfterObserved": true
+      },
+      "imageFile": ".cache/city-liberia-paving-extent/camera-d.jpg",
+      "frameMetadataFile": ".cache/city-liberia-paving-extent/camera-d-frame.json"
+    }
+  ],
+  "controls": [
+    {
+      "id": "south-front",
+      "pixels": [
+        [
+          581,
+          719
+        ],
+        [
+          935,
+          664
+        ],
+        [
+          757,
+          698
+        ]
+      ]
+    },
+    {
+      "id": "north-front",
+      "pixels": [
+        [
+          710,
+          710
+        ],
+        [
+          1000,
+          661
+        ],
+        [
+          829,
+          719
+        ]
+      ]
+    },
+    {
+      "id": "north-back",
+      "pixels": [
+        [
+          667,
+          675
+        ],
+        [
+          1030,
+          649
+        ],
+        [
+          925,
+          654
+        ]
+      ]
+    }
+  ],
+  "rejectedCorrespondences": [
+    {
+      "id": "south-back-provisional",
+      "pixels": [
+        [
+          556,
+          693
+        ],
+        [
+          910,
+          644
+        ],
+        [
+          820,
+          638
+        ]
+      ],
+      "reason": "No reliably identified sharp fourth corner; inconsistent three-origin fit. Preserve rejection rather than forcing a polygon."
+    }
+  ],
+  "maximumResidualMetres": 0.2,
+  "maximumHeightSpreadMetres": 0.25,
+  "pixelSelectionUncertaintyEstimated": 3,
+  "captureMonth": "2024-09",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "rights": "Google Street View research only. No source pixels in runtime/Git textures.",
+  "semantics": "Block paving has an irregular bare-soil opening around the tree. Three visible turns are independently matched; do not close the fourth corner or infer a complete soil/paving perimeter from them.",
+  "nativePavingId": null,
+  "sourceIds": [],
+  "nativeRoadContextIds": [
+    514875713
+  ],
+  "constructed": false,
+  "fullPerimeterRegistered": false,
+  "physicalLevelMeasured": false,
+  "groundHeightAssigned": null,
+  "currentAppearanceAccepted": false,
+  "wholeVergeAccepted": false,
+  "drainNetworkConnectionKnown": false
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-29",
+  "status": "manual-saved-pixel-correspondence-not-source-binding",
+  "observedFeature": "Small pale gabled structure roof apex seen above lower sheds; visually selected approximate pixel centres, not a surveyed object/control point.",
+  "views": [
+    {
+      "id": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "position": [
+        -0.1971073742272528,
+        5.549305425196546
+      ],
+      "height": 2.5,
+      "positionBasis": "Google public Embed a map textbox observed29Oct2026; nominal panorama GPS, not surveyed",
+      "heightBasis": "assumed2.5m, capture height/datum unknown",
+      "capturedOn": null,
+      "capturedMonth": "2016-01",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=F3UNXXgySSQ0qn5S7pDGWQ&heading=170&pitch=8&fov=50",
+      "requestedHeading": 170,
+      "requestedPitch": 8,
+      "requestedFov": 50,
+      "viewport": [
+        1280,
+        720
+      ],
+      "observedPixel": [
+        683,
+        344
+      ],
+      "pixelSelectionUncertainty": 8,
+      "frameFile": "review-artifacts/finance-remaining-source-gap-20261029.png",
+      "frameSha256": "3a11f3ab49d0696f39d6bfef0fb09c31db5c2c3861b48bf7e85e7de25a2621ff",
+      "observedHeading": null,
+      "observedPitch": null,
+      "observedFov": null
+    },
+    {
+      "id": "5AfUqo-W4OTxtecKUx4hvQ",
+      "position": [
+        -0.19702,
+        5.5492952
+      ],
+      "height": 2.5,
+      "positionBasis": "Previously bound public panorama GPS in existing frontage brief; not surveyed",
+      "heightBasis": "assumed2.5m, capture height/datum unknown",
+      "capturedOn": null,
+      "capturedMonth": "2016-01",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5AfUqo-W4OTxtecKUx4hvQ&heading=180&pitch=8&fov=50",
+      "requestedHeading": 180,
+      "requestedPitch": 8,
+      "requestedFov": 50,
+      "viewport": [
+        1280,
+        720
+      ],
+      "observedPixel": [
+        793,
+        332
+      ],
+      "pixelSelectionUncertainty": 8,
+      "frameFile": "review-artifacts/finance-remaining-source-second-20261029.png",
+      "frameSha256": "ce3bd4137846d936351104d6442d49333d43ca9c5a0ec623520b9b175397bc7f",
+      "observedHeading": null,
+      "observedPitch": null,
+      "observedFov": null
+    }
+  ],
+  "targetIds": [
+    1275502160,
+    1017661994
+  ],
+  "fit": {
+    "minFov": 10,
+    "maxFov": 100,
+    "stepFov": 0.1,
+    "maxSharedHeadingBias": 10,
+    "maxResidualDegrees": 0.5
+  },
+  "assumptions": [
+    "Two frames share a rectilinear projection/FOV, their requested relative yaw and pitch, one common heading bias and nominal GPS positions. These conditions are NOT established by the screenshots or requested URLs.",
+    "Unknown independent camera errors, focal/projection differences, stitch/roll errors, datum, GPS and visually chosen apex pixels can change the result.",
+    "Candidate samples are native corners/edge midpoints/centres; none is an observed surveyed roof vertex or proof that the selected apex belongs to a native building.",
+    "HistoricalJan2016 only; exactcapture/publication/upload unknown. No photo pixels are redistributed; private source frames are hash-pinned."
+  ],
+  "urlParameterDocumentation": "https://developers.google.com/maps/documentation/urls/get-started#street-view-action",
+  "rights": "Google Street View research only; original numeric annotations and diagnostic code, no image pixels redistributed."
+}

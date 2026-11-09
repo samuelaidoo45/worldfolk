@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "sourceId": 1202583866,
+  "osmType": "way",
+  "osmId": 601291933,
+  "completeNativeGeometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.1978474,
+          5.5507073
+        ],
+        [
+          -0.1978581,
+          5.5508336
+        ],
+        [
+          -0.1978179,
+          5.550837
+        ],
+        [
+          -0.1978072,
+          5.5507107
+        ],
+        [
+          -0.1977732,
+          5.5507136
+        ],
+        [
+          -0.1977587,
+          5.5505424
+        ],
+        [
+          -0.1978033,
+          5.5505387
+        ],
+        [
+          -0.1978014,
+          5.5505164
+        ],
+        [
+          -0.1978687,
+          5.5505107
+        ],
+        [
+          -0.1978851,
+          5.5507041
+        ],
+        [
+          -0.1978474,
+          5.5507073
+        ]
+      ]
+    ]
+  },
+  "sourceProperties": {
+    "height": 4.5,
+    "min_height": 0,
+    "class": "yes",
+    "name": "",
+    "amenity": "",
+    "shop": "",
+    "religion": ""
+  },
+  "rawWayTags": {
+    "osmType": "way",
+    "osmId": 601291933,
+    "tags": {
+      "building": "yes"
+    },
+    "nodeIds": [
+      5715121480,
+      5715121479,
+      8197605255,
+      8197605254,
+      5715121478,
+      5715121477,
+      5715121476,
+      5715121474,
+      5715121473,
+      5715121475,
+      5715121480
+    ],
+    "version": 2,
+    "lastMapEdit": "2020-12-05 22:23:36+00:00"
+  },
+  "heightMeasured": false,
+  "legacyHeightProvenance": "Released4.5m value retained; raw way has no height/levels tags",
+  "comparison": {
+    "units": "display-pixels-squared",
+    "nativePixels": [
+      [
+        [
+          221.143003590405,
+          133.61200796067715
+        ],
+        [
+          217.15375445783138,
+          86.30211316794157
+        ],
+        [
+          232.14140074700117,
+          85.02852915972471
+        ],
+        [
+          236.13064988702536,
+          132.33842422813177
+        ],
+        [
+          248.80676864087582,
+          131.2521322146058
+        ],
+        [
+          254.2127604559064,
+          195.38081021606922
+        ],
+        [
+          237.58467526733875,
+          196.76676858961582
+        ],
+        [
+          238.29304660856724,
+          205.11997698247433
+        ],
+        [
+          213.2017880231142,
+          207.25510194152594
+        ],
+        [
+          207.08742485195398,
+          134.81067499518394
+        ],
+        [
+          221.143003590405,
+          133.61200796067715
+        ]
+      ]
+    ],
+    "roofPixels": [
+      [
+        203,
+        105
+      ],
+      [
+        251,
+        102
+      ],
+      [
+        266,
+        211
+      ],
+      [
+        211,
+        216
+      ],
+      [
+        203,
+        105
+      ]
+    ],
+    "sourceImageSize": [
+      512,
+      256
+    ],
+    "nativeFullyInsideFrame": true,
+    "nativeArea": 3618.452138363671,
+    "selectedRoofArea": 5711,
+    "overlapArea": 3348.440621109028,
+    "selectedRoofOutsideNativeArea": 2362.5593788909755,
+    "selectedRoofOutsideNativeFraction": 0.4136857606182762,
+    "nativeOutsideSelectionArea": 270.0115172546448,
+    "nativeOutsideSelectionFraction": 0.07462072370445912,
+    "citation": {
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-11-03",
+      "ageDays": 571,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    },
+    "nativeGeometryChanged": false,
+    "absolutePlanAccuracyMetres": null,
+    "footprintRevisionAuthorized": false,
+    "currentAppearanceAccepted": false,
+    "activationAllowed": false,
+    "note": "Diagnostic differences are not evidence of demolition, extension or a surveyed roof/ground edge. Even exact image overlap cannot authorize activation or certify current conditions."
+  },
+  "assessment": {
+    "status": "requires-independent-plan-and-roof-correspondence",
+    "planCorrespondenceAccepted": false,
+    "currentAppearanceAccepted": false,
+    "activationAllowed": false,
+    "nativeOwnershipAdded": false,
+    "groundConstructed": false,
+    "publicAdmissionGranted": false,
+    "wholePropertyAccepted": false,
+    "reason": "The full red-roof mass differs from the thin northern projection/recesses of the unshifted native plate. Wider roof/overhang, changed building extent, parallax and source alignment are unresolved alternatives, not established facts.",
+    "requiredEvidence": [
+      "Independent roof/body/ground plan controls with known frame and uncertainty.",
+      "Dated facade/oblique view matching this native structure, including hidden north projection.",
+      "Evidence-backed public approach/access and actual pavement/drain/soil/planting extents."
+    ]
+  },
+  "sourceUrls": [
+    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1978244%2C5.5506656&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261855",
+    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261856",
+    "https://www.google.com/maps/@?api=1&map_action=pano&pano=jZUHUcATarY-R-d_xwsJ-Q&heading=180&pitch=0",
+    "https://www.google.com/maps/@5.5506656,-0.1978003,67m/data=!3m1!1e3",
+    "https://www.google.com/maps/@?api=1&map_action=pano&pano=sEQWsQZm3QhQX5k82hRdpw&heading=270&pitch=0"
+  ],
+  "imagePixelsBundled": false,
+  "runtimeChanged": false,
+  "nativeOwnershipAdded": false,
+  "constructed": false,
+  "publicAdmissionGranted": false,
+  "countsAsCompletedProperty": false,
+  "inputSha256": {
+    "docs/realism/starlets-service-source.json": "2137e5ce85bf012138ff06dc4056962de5ebffdf16fd2711c33ca4f2fe00314c",
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "docs/realism/map-source-candidate.json": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "scripts/city/aerial-plan-review.mjs": "5c4347285f3720f891e6a01475cf413b5cc7d301fd5712d9481f7c633445e0f5",
+    "scripts/city/imagery-citation.mjs": "f5d2559b456e68c582b67c7f78999d30720d87f3a04ee6c1b797430490dddb38",
+    "scripts/city/audit-starlets-service.mjs": "9db3e221234f17e4a39f20cacd12caf87cef6cd48612abbe70db3dbf6a36a36d"
+  }
+}

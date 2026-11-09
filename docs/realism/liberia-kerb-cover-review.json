@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "two-view-candidate-independent-counterpart-required",
+  "object": "Rectangular pavement/kerb-side recess or cover beside the pruned tree; inlet function is provisional.",
+  "selectedCameraIds": [
+    "a",
+    "d"
+  ],
+  "control": {
+    "position": [
+      -0.19859895436070554,
+      5.550791973450706
+    ],
+    "horizontalResidualsMetres": [
+      0,
+      1.7763568394002505e-15
+    ],
+    "maxHorizontalResidualMetres": 1.7763568394002505e-15,
+    "independentThirdRay": false,
+    "perCamera": [
+      {
+        "cameraId": "a",
+        "forwardMetres": 9.623289300985862,
+        "relativeHeightMetres": -2.197780039914731
+      },
+      {
+        "cameraId": "d",
+        "forwardMetres": 4.8871034914513185,
+        "relativeHeightMetres": -2.1455576303932613
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.052222409521469615,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "relativeRootHeightDiagnostics": [
+    {
+      "cameraId": "a",
+      "heightDifferenceFromRootHypothesisMetres": -0.01210182975117835
+    },
+    {
+      "cameraId": "d",
+      "heightDifferenceFromRootHypothesisMetres": -0.009795352592945061
+    }
+  ],
+  "unobservedViewSuggestions": [
+    {
+      "cameraId": "b",
+      "conditionalHorizontalPixel": 84.24247678185401,
+      "observedPixel": null,
+      "usedAsIndependentObservation": false
+    },
+    {
+      "cameraId": "c",
+      "conditionalHorizontalPixel": 683.8997029882214,
+      "observedPixel": null,
+      "usedAsIndependentObservation": false
+    }
+  ],
+  "rejectedCorrespondences": [
+    {
+      "id": "wrong-third-curb-feature",
+      "status": "rejected-inconsistent-control",
+      "reason": "The initial C selection does not provide a consistent counterpart; its identity remains unconfirmed. Preserve the discrepancy instead of forcing or averaging an activation polygon."
+    }
+  ],
+  "nativeRoadContext": {
+    "sourceId": 514875713,
+    "nativeFraction": 0.2136698150231949,
+    "nominalDistanceOutsideSelectedCarriagewayMetres": 0.6978005358457606,
+    "diagnosticOnly": true,
+    "roadMovedOrNarrowed": false
+  },
+  "cornersRegistered": 0,
+  "physicalLevelMeasured": false,
+  "geometryCreated": false,
+  "pavingPolygonCreated": false,
+  "grassInferred": false,
+  "drainNetworkConnectionKnown": false,
+  "nativeCoverId": null,
+  "nativeDrainId": null,
+  "sourceIds": [],
+  "constructed": false,
+  "runtimeActivationAllowed": false,
+  "currentAppearanceAccepted": false,
+  "wholeVergeAccepted": false,
+  "demActivated": false,
+  "limitations": [
+    "Only a provisional centre, not a surveyed cover or road edge.",
+    "Two rays intersect exactly by construction; third-view identity is not established.",
+    "Suggested horizontal pixels are computed search diagnostics, never independently observed points.",
+    "Root-relative camera-height differences do not set a real cover depth, pavement grade or shared floor.",
+    "September2024 captures and uncalibrated optics do not certify current condition or absolute accuracy."
+  ],
+  "frames": [
+    {
+      "cameraId": "a",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "b",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "c",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "inputSha256": {
+    "docs/realism/liberia-kerb-cover-source.json": "2b346bf7cbe5ad640436ada31b441dce931130bc2b3c5917e2ddc3e2df34bc6b",
+    "docs/realism/liberia-verge-tree-source.json": "ab242d6b783be6c279eee20b5cf0957920c764634a8d28a8aa34d7e7cf8bc9db",
+    "scripts/realism/build-liberia-kerb-cover.mjs": "bf741edcc7646bcfe9ce380e94abfbff6ed1ae323ee98c7170ece69b694e93fa",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    ".cache/city-liberia-road-section/tree-a.jpg": "71cef2b0fee8762e3049479950497a89f052b7bf8b9833896cea0f4fbdfb1d2e",
+    ".cache/city-liberia-road-section/tree-b.jpg": "03a9591e5fa063a247388ef18fc14a6b8e42c15381907d9c9bb9e34205fed2c6",
+    ".cache/city-liberia-road-section/tree-c.jpg": "36dd017855b883dae1f85f4ebeefb8f46474a74d7a27ded34df7c0c81c3f7805",
+    ".cache/city-liberia-road-section/tree-d.jpg": "b5fc85028dbd2bcd32728c71e5cda5db63b27c99f1452eafaeb60f494646097c"
+  }
+}

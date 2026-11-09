@@ -1,0 +1,127 @@
+{
+  "id": "finance-guard-base",
+  "zone": "west-south",
+  "sourceId": 1215731864,
+  "referenceId": "finance-guard-base-2016",
+  "face": 2,
+  "base": {
+    "bottom": 0.025,
+    "top": 0.97,
+    "outset": 0.024,
+    "sideInset": 0.34,
+    "panels": 5,
+    "colour": "#dedbd0",
+    "trimTop": 1.025,
+    "trimOutset": 0.045,
+    "rows": 2
+  },
+  "lamps": {
+    "centreInset": 0.65,
+    "width": 0.28,
+    "bracketBottom": 2.52,
+    "bracketTop": 2.65,
+    "headBackTop": 2.8,
+    "headFrontTop": 2.73,
+    "frontOutset": 0.39,
+    "bodyColour": "#c5bead",
+    "faceColour": "#dedcd3"
+  },
+  "tube": {
+    "width": 2.8,
+    "bottom": 2.29,
+    "top": 2.35,
+    "backOutset": 0.17,
+    "frontOutset": 0.29,
+    "colour": "#e0e0d4"
+  },
+  "ground": {
+    "id": "finance-guard-ground",
+    "zone": "west-south",
+    "sourceId": 1215731864,
+    "referenceId": "finance-guard-base-2016",
+    "maxVertices": 180,
+    "pieces": [
+      {
+        "id": "foundation-bare",
+        "role": "bare-apron",
+        "kind": "earth",
+        "height": 0.018,
+        "colour": "#9d937c",
+        "localRing": [
+          [
+            0.08,
+            0.04
+          ],
+          [
+            5.65,
+            0.04
+          ],
+          [
+            5.65,
+            0.32
+          ],
+          [
+            4.4,
+            0.45
+          ],
+          [
+            3.7,
+            0.34
+          ],
+          [
+            2.6,
+            0.58
+          ],
+          [
+            1.5,
+            0.4
+          ],
+          [
+            0.08,
+            0.38
+          ],
+          [
+            0.08,
+            0.04
+          ]
+        ]
+      },
+      {
+        "id": "asphalt-approach",
+        "role": "bare-apron",
+        "kind": "paving",
+        "height": 0.018,
+        "colour": "#a4a597",
+        "localRing": [
+          [
+            0.08,
+            0.04
+          ],
+          [
+            5.65,
+            0.04
+          ],
+          [
+            5.65,
+            3.5
+          ],
+          [
+            0.08,
+            3.5
+          ],
+          [
+            0.08,
+            0.04
+          ]
+        ]
+      }
+    ]
+  },
+  "sourceLimits": [
+    "January2016 Street View; capture day/publication/upload unknown, reviewed28Oct2026; current condition unverified.",
+    "Only the south-facing lower stone infill/cream trim and visible facade fixtures are assigned. Hidden east/north/west base remains unassigned.",
+    "Ground polygons, top/base dimensions and fixture shape are estimates, not surveyed cracks or current asphalt condition. No raised pavement is inferred.",
+    "Gate/post/tyre/drain returns and access remain separate. Do not close native607815920 or invent compound admission from an old photo.",
+    "The asphalt selection extends to the retained native-road exclusion rather than ending at an arbitrary rectangular edge. The estimated road-width safety margin and full surface join remain explicit gaps, not surveyed continuity."
+  ]
+}

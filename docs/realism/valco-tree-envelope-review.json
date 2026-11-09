@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "docs/realism/valco-tree-envelope-source.json",
+  "inputs": {
+    "docs/realism/valco-tree-envelope-source.json": "22a0f693a66f67a0f46102ca23e4fe41b9d4b2446fc3bb8c5813cfef537b56f3",
+    "scripts/realism/build-valco-tree-envelope.mjs": "ef29aa4ea18d040e38488b32fe22a0fb6c9a1e5cf5a88401183691983394e530",
+    "scripts/city/panorama-intervals.mjs": "a9133d21cea663ef532bc9359ac24a19efd45b40741220f21e4a8e3bff1b80cd",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/realism/civic-branch-tree.mjs": "22f8337cc21fc8e02cace0ffbccd0d1a0e1846508913d4674f8170cf5b38a834",
+    "public/game/motion.js": "1da47d552091a166ef666e92c7cd100f0804697c57f98cfc9593237b3bd116e4",
+    "public/game/civic-street-style.js": "b6af4fafddee7f47125e7b14197fb99327e04581cbea692c4f3937eea419db17",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "package-lock.json": "59238d077396c0cab932135844abb5613e97f299107b07ae0a80b02a3bc1c78c",
+    "docs/realism/valco-outer-forecourt-source.json": "4bbf3c300347d396584b96bec1163fcbb2276319f5bb5190c2fa737c3ce4b165",
+    "docs/realism/valco-outer-forecourt-review.json": "b5395090a3ac2c3082eeb54a0e0c5be9b05bebcf2f691a90dd298b227916cc24",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416"
+  },
+  "reviewed": "2026-11-09",
+  "bounds": {
+    "rings": [
+      [
+        [
+          -0.19684779514736472,
+          5.551049830172629
+        ],
+        [
+          -0.1968441272179964,
+          5.551058571293895
+        ],
+        [
+          -0.19685386607567495,
+          5.551063758971022
+        ],
+        [
+          -0.1968557672315014,
+          5.551060217660197
+        ],
+        [
+          -0.19685146816106108,
+          5.551052025645671
+        ],
+        [
+          -0.19684779514736472,
+          5.551049830172629
+        ]
+      ]
+    ],
+    "diagnosticCentroid": [
+      -0.19685004174649912,
+      5.551057137349301
+    ],
+    "areaMetres2": 1.0655816240230216,
+    "diameterMetres": 1.6901687060267139,
+    "centroidRadiusMetres": 0.8506684356463365,
+    "independentOrigins": 3,
+    "perCamera": [
+      {
+        "cameraId": "east-south",
+        "rectangle": [
+          1033,
+          599,
+          1110,
+          619
+        ],
+        "relativeRootHeightRangeMetres": [
+          -2.5328463415618065,
+          -1.94594415363333
+        ]
+      },
+      {
+        "cameraId": "west-southeast",
+        "rectangle": [
+          397,
+          565,
+          447,
+          590
+        ],
+        "relativeRootHeightRangeMetres": [
+          -2.743210815015139,
+          -1.9333101817994371
+        ]
+      },
+      {
+        "cameraId": "middle-south",
+        "rectangle": [
+          469,
+          561,
+          557,
+          583
+        ],
+        "relativeRootHeightRangeMetres": [
+          -2.6718136733408917,
+          -1.9363207101808193
+        ]
+      }
+    ],
+    "status": "conditional-silhouette-support-only",
+    "calibratedOptics": false,
+    "absoluteAccuracyMetres": null,
+    "groundHeightAssigned": null,
+    "acceptedTreePosition": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "priorPointFitStillRejected": true,
+  "originalTreePreparation": {
+    "packet": ".cache/city-valco-tree-envelope/prepared.json",
+    "packetSha256": "fe3a07d2a0e80b568e77d61934b14e13a6b5b739f7be980c60064fd2868a77d4",
+    "nearVertices": 488,
+    "mediumVertices": 380,
+    "actualMinHeight": 2.3841858265427618e-8,
+    "actualMaxHeight": 14.51075,
+    "colliders": 25,
+    "basalBands": 1,
+    "nativeBasalIntersections": [],
+    "dimensionsEstimated": true,
+    "speciesVerified": false,
+    "sourcePixelsShipped": false
+  },
+  "activation": {
+    "allowed": false,
+    "reason": "Conditional optics/datum and source uncertainty remain; prepared original model is not active construction. Live budget replacement and matching route/save/collision review must precede activation."
+  },
+  "currentConditionAccepted": false,
+  "wholePropertyAccepted": false,
+  "runtimeChanged": false
+}

@@ -2,16 +2,15 @@ import {buildingDesign,buildingDistance} from './building-design.js';
 import {createRoadGeometry} from './road-geometry.js';
 import {distanceMetres} from './motion.js';
 import {lineMayBeNear} from './road-proximity.js';
+import {bundledTileQuery} from './native-tile-bounds.js';
 export const BUILDING_LAYER='accralife-real-buildings';
 export function installRealBuildings(map){
  if(!map.getSource('accralife-streets'))throw new Error('OpenStreetMap tiles are not configured');
  if(!map.getLayer('accralife-collision-footprints'))map.addLayer({id:'accralife-collision-footprints',type:'fill',source:'accralife-streets','source-layer':'building',paint:{'fill-opacity':0}});
  if(!map.getLayer(BUILDING_LAYER))map.addLayer({id:BUILDING_LAYER,type:'fill-extrusion',source:'accralife-streets','source-layer':'building',minzoom:14,filter:['!=',['get','extrude'],'false'],paint:{'fill-extrusion-color':['match',['get','class'],['commercial','office'],'#b5c1c5',['house','residential','apartments'],'#cfc2ac',['church','mosque'],'#e3d9c5','#c5baa8'],'fill-extrusion-height':['case',['boolean',['feature-state','detailed'],false],0,['>', ['coalesce',['get','height'],0],0],['max',3,['get','height']],5],'fill-extrusion-base':['case',['boolean',['feature-state','detailed'],false],0,['coalesce',['get','min_height'],0]],'fill-extrusion-opacity':1}},'worldfolk-road-labels');
- // Street-width strokes follow the real road centre lines. Native labels remain above them.
- const width=['interpolate',['exponential',2],['zoom'],15,2.4,18,19.2,21,153.6,24,1228.8];
- const roadFilter=['all',['in',['get','class'],['literal',['motorway','trunk','primary','secondary','tertiary','street','street_limited','service']]],['!=',['get','structure'],'tunnel']];
+ // Surface polygons and road paint share the same reviewed native spans.
  const roadGeometry=createRoadGeometry(map);
- map.addLayer({id:'worldfolk-road-markings',type:'line',source:'accralife-streets','source-layer':'road',minzoom:17,filter:['all',roadFilter,['!=',['get','surface'],'unpaved'],['in',['get','class'],['literal',['motorway','trunk','primary','secondary','tertiary','street','street_limited']]]],paint:{'line-color':'#fff8df','line-width':['interpolate',['exponential',2],['zoom'],17,.6,21,3,24,24],'line-dasharray':[4,5],'line-opacity':1}},'worldfolk-road-labels');
+ map.addLayer({id:'worldfolk-road-markings',type:'line',source:'worldfolk-road-surfaces',minzoom:17,filter:['==',['get','roadMarking'],true],paint:{'line-color':'#fff8df','line-width':['interpolate',['exponential',2],['zoom'],17,.6,21,3,24,24],'line-dasharray':[4,5],'line-opacity':1}},'worldfolk-road-labels');
  return roadGeometry;
 }
 // Facade detailing is procedural; footprints and available heights come from the self-hosted OpenStreetMap extract.
@@ -26,8 +25,9 @@ export function createArchitecture(map, getPlaces = () => []) {
       let features;
       try { features = map.querySourceFeatures('accralife-streets', {sourceLayer: 'building'}); }
       catch { return; }
-      const found = new Map(), places = getPlaces();
+      const found = new Map(), places = getPlaces(),tileMayBeNear=bundledTileQuery(position,650);
       for (const feature of features) {
+        if (!tileMayBeNear(feature.tile)) continue;
         if (Number(feature.properties?.min_height) > 0 || String(feature.properties?.extrude) === 'false') continue;
         const polygons = feature.geometry.type === 'Polygon' ? [feature.geometry.coordinates] : feature.geometry.type === 'MultiPolygon' ? feature.geometry.coordinates : [];
         for (const rings of polygons) {

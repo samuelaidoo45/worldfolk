@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AICC · exterior review</title>
+<style>body{margin:0;background:#c5d7e2;color:#fff;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;left:16px;top:16px;padding:14px;background:#163a35ed;max-width:375px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{margin:6px 0}button{padding:8px;margin:5px 3px 0 0}output{display:block;margin-top:8px;font-size:12px;white-space:pre-wrap}</style>
+<canvas aria-label="Accra International Conference Centre exterior"></canvas><header><h1>AICC · exterior and viewing approach</h1><p>Native footprint; dated November 2022 frontal photograph and August 2025 map photo. Estimated heights and hidden details. Event access and hall interiors deferred.</p><p>Fixture lighting and flat context differ from gameplay.</p><button data-view="front">Front</button><button data-view="overview">Overview</button><button data-view="stairs">Stairs / canopy</button><button data-view="medium">Distant model</button><output>Preparing model…</output></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {AICC,AICC_ROADS,AICC_WALK,aiccLocal} from '../aicc-data.js';
+import {AICC_FRAME} from '../aicc-map.js';
+import {createCityLandmark} from '../city-landmarks.js';
+import {createStaticLandmarkLoader} from '../static-landmark-loader.js';
+import {loadStaticLod,STATIC_LODS} from '../lod-assets.js';
+import {modelCost} from '../world-streaming.js';
+const scene=new T.Scene();scene.background=new T.Color('#c7d9e3');
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+scene.add(new T.HemisphereLight(0xe5f1ff,0x887a64,2));const sun=new T.DirectionalLight(0xffedda,2.5);sun.position.set(-65,90,-55);scene.add(sun);
+const start=performance.now(),loader=createStaticLandmarkLoader(),worker=loader.canLoad(AICC.id),near=worker?await loader.load(AICC.id):createCityLandmark(AICC),construction=loader.snapshot();loader.close();scene.add(near.group);const far=await loadStaticLod(AICC.id);far.group.visible=false;scene.add(far.group);
+const angle=Math.atan2(AICC_FRAME.axis[1],AICC_FRAME.axis[0]),point=(x,y,z)=>new T.Vector3(x,y,z).applyAxisAngle(new T.Vector3(0,1,0),angle);
+const ground=new T.Mesh(new T.PlaneGeometry(1200,1200),new T.MeshStandardMaterial({color:'#9b9c7c',roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-.06;scene.add(ground);
+const roadMat=new T.MeshStandardMaterial({color:'#666c6b',roughness:1});
+for(const road of AICC_ROADS.filter(f=>f.geometry.type==='LineString')){const ps=road.geometry.coordinates.map(aiccLocal);for(let i=1;i<ps.length;i++){const a=ps[i-1],b=ps[i],dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),m=new T.Mesh(new T.PlaneGeometry(len,road.properties.class==='secondary'?10:6),roadMat);m.rotation.x=-Math.PI/2;m.rotation.z=-Math.atan2(dz,dx);m.position.copy(point((a[0]+b[0])/2,-.015,(a[1]+b[1])/2));m.rotateZ(angle);scene.add(m);}}
+const camera=new T.PerspectiveCamera(46,innerWidth/innerHeight,.25,1800),views={front:{camera:[3,9,-112],target:[3,9,-28]},overview:{camera:[115,105,-165],target:[0,3,-35]},stairs:{camera:[26,5,-73],target:[3,3,-48]},medium:{camera:[3,23,-205],target:[3,8,-28]}};
+let view='front';function draw(next=view){view=next;camera.position.copy(point(...views[view].camera));camera.lookAt(point(...views[view].target));near.group.visible=view!=='medium';far.group.visible=view==='medium';renderer.render(scene,camera);}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(b.dataset.view));let frames=0;function warm(){draw();if(++frames<3)requestAnimationFrame(warm);else{const out=document.querySelector('output'),a=modelCost(near.group),b=modelCost(far.group),metrics={near:a,far:b,worker,construction,lod:STATIC_LODS[AICC.id],readyMs:performance.now()-start,renderer:renderer.info.render};out.dataset.metrics=JSON.stringify(metrics);out.textContent=`${a.vertices.toLocaleString()} near vertices · ${a.draws} draws\n${b.vertices.toLocaleString()} distant vertices · ${b.draws} draws · ${metrics.lod.compressedBytes.toLocaleString()} gzip bytes\nWorker ${construction.lastBuildMs.toFixed(1)} ms · hydrate ${construction.lastHydrateMs.toFixed(1)} ms. Not a gameplay FPS test.`;}}requestAnimationFrame(warm);
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw();});
+</script></html>

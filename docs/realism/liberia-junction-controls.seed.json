@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "id": "osu-liberia-starlets-junction-control",
+  "nativeSource": "docs/realism/liberia-junction-native.json",
+  "mapRelease": {
+    "id": "accra-v1",
+    "sourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c"
+  },
+  "setbackMetres": 9,
+  "setbackBasis": "Retained game junction setback; not surveyed paint, physical signal pole position or present controller operation.",
+  "suppressionRadiusMetres": 55,
+  "phaseOffset": 0,
+  "phaseBasis": "Existing44-second simulated two-axis cycle and two-second all-red clearance. Real timing/operation unverified.",
+  "approaches": [
+    {
+      "id": "north",
+      "nodeId": 102665939,
+      "roadId": 525669425,
+      "nodeIndex": 1,
+      "roadIds": [
+        525669426,
+        525669425
+      ]
+    },
+    {
+      "id": "east",
+      "nodeId": 102670902,
+      "roadId": 846061877,
+      "nodeIndex": 1,
+      "roadIds": [
+        11155713,
+        846061877
+      ]
+    },
+    {
+      "id": "south",
+      "nodeId": 102671098,
+      "roadId": 522486267,
+      "nodeIndex": 4,
+      "roadIds": [
+        522486267
+      ]
+    },
+    {
+      "id": "west",
+      "nodeId": 3579274496,
+      "roadId": 521717608,
+      "nodeIndex": 1,
+      "roadIds": [
+        447600245,
+        521717608
+      ]
+    }
+  ],
+  "sourceImages": [
+    "liberia-north-signal-three-origin-2024",
+    "liberia-median-northwest-cap-crossing-2024"
+  ],
+  "physicalMedianConstructed": false,
+  "physicalPolePositionAccepted": false,
+  "paintedStopLineAccepted": false,
+  "realControllerAccepted": false,
+  "currentAppearanceAccepted": false
+}

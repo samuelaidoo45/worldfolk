@@ -1,0 +1,203 @@
+{
+  "captures": [
+    {
+      "id": "upper-north",
+      "url": "https://www.google.com/maps/@5.5507979,-0.1966255,26a,75y,90t/data=!3m7!1e1!3m5!1s50-P_8BqzaLQlCKCjeAoJw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3D50-P_8BqzaLQlCKCjeAoJw%26yaw%3D0!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-west/upper-north.jpg",
+      "sha256": "626cc5a1f7ce9ad3da39c9e52b222bd79bc920e71c62d5b40b948927203f22c5",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1966255,
+        5.5507979
+      ],
+      "headingDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "pano": "50-P_8BqzaLQlCKCjeAoJw",
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "observation": "Northbound view from the upper Valco panorama. Repeated steel rails, adjoining slabs, a farther open break, a bare apron and an opposite asphalt-to-earth seam are visible."
+    }
+  ],
+  "borrowedCaptures": [
+    "north-southwest",
+    "upper-west",
+    "north-south"
+  ],
+  "roadId": 123266665,
+  "segmentIndex": 5,
+  "activeRoadFile": "public/maps/accra-v1/source-road-0.geojson.gz",
+  "candidateRoadFile": ".cache/city-production/bundles/accra-20261022-v3/source-road-0.geojson.gz",
+  "cameraHeightEstimate": 2.55,
+  "drainControls": {
+    "southSlabs": [
+      [
+        "north-southwest",
+        437,
+        609
+      ],
+      [
+        "upper-west",
+        804,
+        776
+      ]
+    ],
+    "southSteelRail": [
+      [
+        "north-southwest",
+        629,
+        681
+      ],
+      [
+        "upper-north",
+        630,
+        726
+      ]
+    ],
+    "northSteelRail": [
+      [
+        "north-southwest",
+        841,
+        741
+      ],
+      [
+        "upper-north",
+        842,
+        625
+      ]
+    ],
+    "northSlabEnd": [
+      [
+        "north-southwest",
+        1025,
+        810
+      ],
+      [
+        "upper-north",
+        928,
+        580
+      ]
+    ],
+    "farOpenEnd": [
+      [
+        "north-southwest",
+        1250,
+        888
+      ],
+      [
+        "upper-north",
+        956,
+        568
+      ]
+    ]
+  },
+  "eastSeamPicks": {
+    "north-south": [
+      [
+        465,
+        840
+      ],
+      [
+        584,
+        720
+      ],
+      [
+        701,
+        605
+      ],
+      [
+        750,
+        550
+      ]
+    ],
+    "upper-north": [
+      [
+        1566,
+        797
+      ],
+      [
+        1445,
+        687
+      ],
+      [
+        1385,
+        599
+      ],
+      [
+        1320,
+        560
+      ]
+    ]
+  },
+  "apronTrace": {
+    "camera": "north-southwest",
+    "pixels": [
+      [
+        460,
+        602
+      ],
+      [
+        492,
+        587
+      ],
+      [
+        586,
+        595
+      ],
+      [
+        755,
+        591
+      ],
+      [
+        834,
+        576
+      ],
+      [
+        898,
+        568
+      ],
+      [
+        982,
+        560
+      ],
+      [
+        1039,
+        591
+      ],
+      [
+        1060,
+        652
+      ],
+      [
+        1058,
+        728
+      ],
+      [
+        1020,
+        798
+      ],
+      [
+        841,
+        729
+      ],
+      [
+        632,
+        674
+      ]
+    ]
+  },
+  "held": [
+    "Open drain cut and water depth",
+    "Steel rails and northern covers",
+    "Current condition and public access",
+    "Yellow wing footprint and stair landing"
+  ],
+  "status": "historical-ground-estimate-only"
+}

@@ -1,0 +1,3 @@
+import fs from 'node:fs/promises';import{spawn}from'node:child_process';import{fileURLToPath}from'node:url';import{withProductionLease}from'./block-runner.mjs';
+const root=fileURLToPath(new URL('../../',import.meta.url));process.chdir(root);
+await withProductionLease(root,'inspect-starlets-barriers',async()=>{await fs.mkdir('.cache/city-starlets-alignment',{recursive:true});await new Promise((resolve,reject)=>{const p=spawn('.cache/city-map-tools/bin/python',['scripts/city/inspect-starlets-barriers.py'],{stdio:'inherit',env:{...process.env,PYTHONDONTWRITEBYTECODE:'1'}});p.once('error',reject);p.once('exit',c=>c===0?resolve():reject(Error('Native source inspection failed: '+c)));});});

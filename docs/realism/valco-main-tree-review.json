@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "docs/realism/valco-main-tree-source.json",
+  "inputs": {
+    "docs/realism/valco-main-tree-source.json": "3585500bd7955ee5f9de4272d4538793885c5ef9cbdec22bb2b3b4dc9e98c335",
+    "docs/realism/valco-tree-envelope-review.json": "0113ae1dc835254051eea41994fac3bce0c8ee185cd91ff1ff81118df20c8358",
+    ".cache/city-valco-tree-envelope/prepared.json": "fe3a07d2a0e80b568e77d61934b14e13a6b5b739f7be980c60064fd2868a77d4",
+    "scripts/realism/build-valco-main-tree.mjs": "84dc24b066eeddae071aab807ec906ada006064660ff0e628ea746f1412448c4",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "docs/realism/osu-civic-roadside-survey.json": "8c6ff755c8a87c7e4077a12789f9ade3c29044497f4d0d0466e7a4558bb00a6a"
+  },
+  "reviewed": "2026-11-09",
+  "output": "public/game/valco-main-tree-data.js",
+  "outputSha256": "1e65fb2e933621bb07eecc72799e1d5a69801fda95f93e36a9c27bc183d29d42",
+  "id": "valco-main-forecourt-tree",
+  "position": [
+    -0.19685004174649912,
+    5.551057137349301
+  ],
+  "positionEstimated": true,
+  "absoluteAccuracyMetres": null,
+  "priorPointFitStillRejected": true,
+  "nearPreparedVertices": 488,
+  "mediumPreparedVertices": 380,
+  "woodColliders": 25,
+  "neutralContextFacadeIds": [
+    878693886,
+    1215781786,
+    1215781788,
+    1215781790
+  ],
+  "currentConditionAccepted": false,
+  "wholePropertyAccepted": false,
+  "runtimeActivated": true,
+  "workHoldMaterialUnchanged": true
+}

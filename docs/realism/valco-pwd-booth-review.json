@@ -1,0 +1,165 @@
+{
+  "sourceFile": "docs/realism/valco-pwd-booth-source.json",
+  "inputs": {
+    "docs/realism/valco-pwd-booth-source.json": "88153ecd464a4ae5a27cb3607183073a1f0734744ea71b1384ec5df61af0ccfb",
+    "docs/realism/valco-pwd-gate-source.json": "2bf432241bf4c79e670f4ca7cce580e7c64bd77424b0d80af00b237689766476",
+    "docs/realism/valco-pwd-link-source.json": "251bf3e1c90ef57c3aa9154cfd7b2f93d0279595d2e85e3efae44afe7173d5ee",
+    "docs/realism/valco-pwd-gate-review.json": "eaf546c51bdf695f14f7e26df6e9efdc603a7d0b9945a11a577d3cfe9160cd54",
+    ".cache/city-valco-west/north-southwest.jpg": "85d6d558391de9411d5bd0bf86b94767c069430d52404ac1d51197c6c2a847d2",
+    ".cache/city-valco-west/upper-west.jpg": "b5b642d11c93804118aa1f2f29523b39ce0500d0b9136af86a53255e1fbcb3b8",
+    ".cache/city-valco-west/aerial.jpg": "0ad6ce4efe7af5187fae9d8c3aaa07b67dec8acd28c5a68f07c833c75a0c2c95",
+    ".cache/city-valco-pwd-gate/south-east.jpg": "ca33f9bc54e791be9774f8780435e903e457d6d16dae9dc5e351cf380e7c09b7",
+    ".cache/city-valco-pwd-gate/centre-east.jpg": "5ca1c671af70ea7634c523254ae333abf1e5efad2fe4a5bb213ac6700724fe12",
+    ".cache/city-valco-pwd-gate/centre-southeast.jpg": "901c7e1357f499eb410130c606946693ed59d7746a46b3f6688f6f4d08a5bd81",
+    ".cache/city-valco-pwd-gate/north-southeast.jpg": "e22dbb6dabd6d218c4602c971d09996094463115642599d226f3b6cb7525012f",
+    ".cache/city-valco-pwd/mid-west.jpg": "ebae88b7dd50795ca20cd352cfc8762c4242d55c0fe0957ada72d5bf6d44168e",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz": "aba42ebe69d78e298cecd3230c4d4fd2243249a4fccd81c4be8303c238c9ea60"
+  },
+  "controls": {
+    "westNorth": {
+      "position": [
+        -0.19671611759161112,
+        5.55087258800512
+      ],
+      "residuals": [
+        0.013200846656695298,
+        0.010174690928302255,
+        0.009065789372924016
+      ],
+      "maxResidualMetres": 0.013200846656695298,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "westSouth": {
+      "position": [
+        -0.19670717637342558,
+        5.550791518890223
+      ],
+      "residuals": [
+        1.2212453270876722e-15,
+        1.7763568394002505e-15
+      ],
+      "maxResidualMetres": 1.7763568394002505e-15,
+      "independentThirdRay": false,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "boothNorth": {
+      "position": [
+        -0.19667222928173547,
+        5.550617382597341
+      ],
+      "residuals": [
+        0,
+        1.7763568394002505e-15
+      ],
+      "maxResidualMetres": 1.7763568394002505e-15,
+      "independentThirdRay": false,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "boothSouth": {
+      "position": [
+        -0.19669906895711564,
+        5.550567013305066
+      ],
+      "residuals": [
+        0.12377765750196668,
+        0.08428533363260016,
+        0.1265786806960607
+      ],
+      "maxResidualMetres": 0.1265786806960607,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "boothRearSouthEave": {
+      "position": [
+        -0.19666877480818426,
+        5.550554913612816
+      ],
+      "residuals": [
+        4.440892098500626e-16,
+        0
+      ],
+      "maxResidualMetres": 4.440892098500626e-16,
+      "independentThirdRay": false,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "pedestrianPier": {
+      "position": [
+        -0.1967142804464798,
+        5.550556546410803
+      ],
+      "residuals": [
+        0.18767439184998724,
+        0.1662766466565495,
+        0.21154653321748462
+      ],
+      "maxResidualMetres": 0.21154653321748462,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    }
+  },
+  "west": {
+    "sourceId": 1762890722,
+    "osmId": 881445361,
+    "activeAndCandidateMatch": true,
+    "northCornerDistanceMetres": 0.2546358507243052,
+    "southCornerDistanceMetres": 6.085686718022808,
+    "estimatedVisibleWidthMetres": 9.078825945169472,
+    "nativeRoadsideEdgeMetres": 2.731747575520547,
+    "fullFootprintAccepted": false,
+    "stairsPlaced": false
+  },
+  "booth": {
+    "front": [
+      [
+        -0.19669906895711564,
+        5.550567013305066
+      ],
+      [
+        -0.19667222928173547,
+        5.550617382597341
+      ]
+    ],
+    "depth": 2.25,
+    "frontWidth": 6.346894274430041,
+    "intoCompound": 117.93966577167436,
+    "wallHeight": 2.25,
+    "rise": 0.22,
+    "windowWidth": 0.5,
+    "windowHeight": 0.56,
+    "rearEaveFromFront": 3.596396322653076,
+    "depthEstimated": true
+  },
+  "pedestrian": {
+    "from": [
+      -0.19671592999864926,
+      5.550545381390046
+    ],
+    "to": [
+      -0.1967142804464798,
+      5.550556546410803
+    ],
+    "pierSpacing": 1.2562562090612766
+  },
+  "currentAppearanceAccepted": false,
+  "privateAccessAdded": false,
+  "held": [
+    "west building full footprint",
+    "west stair width, landing and public access",
+    "main IN tree/native building clearance",
+    "current conditions"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "batch": "OSU-01",
+  "reviewed": "2026-11-05",
+  "status": "historical-visible-boundary-estimate",
+  "currentAppearanceAccepted": false,
+  "captures": [
+    {
+      "url": "https://www.google.com/maps/@5.5509415,-0.1940887,24a,90y,5.67h,90t/data=!3m7!1e1!3m5!1scndyGRY4eUD3g2Wsnz62PQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DcndyGRY4eUD3g2Wsnz62PQ%26yaw%3D5.670084257189387!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T13:31:06.892Z",
+      "id": "malam-boundary-a",
+      "pano": "cndyGRY4eUD3g2Wsnz62PQ",
+      "position": [
+        -0.1940887,
+        5.5509415
+      ],
+      "headingDegrees": 5.67,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565673,
+      "file": ".cache/city-malam-awudu-boundary/a.jpg",
+      "sha256": "ab382fceeb0dcefd026c47c316d760ecf8c6c10e2004c449cf919712f5635cc7",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signs or labels reproduced in the game.",
+      "observation": "Street-facing low white plinths, taller square end posts and a main blue double gate with diagonal braces. A separate narrower leaf is farther north."
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5509721,-0.1941708,24a,75y,5.67h,90t/data=!3m7!1e1!3m5!1slPIYdbWWFsW-AGef0h_fRQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DlPIYdbWWFsW-AGef0h_fRQ%26yaw%3D5.67!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T13:38:58.204Z",
+      "id": "malam-boundary-middle",
+      "pano": "lPIYdbWWFsW-AGef0h_fRQ",
+      "position": [
+        -0.1941708,
+        5.5509721
+      ],
+      "headingDegrees": 5.67,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 46.09025474021226,
+      "file": ".cache/city-malam-awudu-boundary/middle.jpg",
+      "sha256": "ba86534440b862c0427a604c81fce9c2d306a1dbb757010175055a8abc67a281",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signs or labels reproduced in the game.",
+      "observation": "The low wall and gate are in front of the older, taller back wall. The blue gate across the road is a separate object."
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5510036,-0.1942507,24a,75y,5.67h,90t/data=!3m7!1e1!3m5!1skKBkOdz4KpqcUHUS4LOPzw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DkKBkOdz4KpqcUHUS4LOPzw%26yaw%3D5.67!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T13:38:16.988Z",
+      "id": "malam-boundary-c",
+      "pano": "kKBkOdz4KpqcUHUS4LOPzw",
+      "position": [
+        -0.1942507,
+        5.5510036
+      ],
+      "headingDegrees": 5.67,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 46.09025474021226,
+      "file": ".cache/city-malam-awudu-boundary/c.jpg",
+      "sha256": "c623aaef8917f860640ed0dea43bca1208165df185956425bac3d6f6da0f9391",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signs or labels reproduced in the game.",
+      "observation": "The corner return, low blue rail and higher vented back wall appear separately. Foliage and the pole obscure the two main hinge lines."
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5509375,-0.1940736,24a,75y,5.67h,90t/data=!3m8!1e1!3m6!1sLsW_9ch17gAOUKrAx6B9cQ!2e0!5s20160201T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DLsW_9ch17gAOUKrAx6B9cQ%26yaw%3D5.67!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T13:33:12.585Z",
+      "id": "malam-boundary-historical",
+      "file": ".cache/city-malam-awudu-boundary/historical.jpg",
+      "sha256": "79c3a571c333a3c82c80ca358df2b09a080288fb8b423ea57bbcc7cc23a9ba6d",
+      "capturedOn": null,
+      "capturedMonth": "2016-02",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signs or labels reproduced in the game.",
+      "observation": "Older installation and taller vented masonry already visible. Road line and wall forms differ from later construction."
+    },
+    {
+      "url": "https://www.google.com/maps/@5.5509415,-0.1940887,24a,90y,235h,90t/data=!3m7!1e1!3m5!1scndyGRY4eUD3g2Wsnz62PQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DcndyGRY4eUD3g2Wsnz62PQ%26yaw%3D235!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T13:43:02.069Z",
+      "id": "malam-boundary-opposite",
+      "file": ".cache/city-malam-awudu-boundary/opposite.jpg",
+      "sha256": "4dfbd2b4f9b9beb3f09000440b7b9f161a66d20605754b074947dab07e20e3c7",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source imagery, signs or labels reproduced in the game.",
+      "observation": "Unreconciled low pale opposite building with dark louvres and shallow weathered green roof. Retain as a lead for the next batch."
+    }
+  ],
+  "frontageNativeContext": 1767274390,
+  "roadNativeId": 169135203,
+  "mainRoadNativeId": 11155713,
+  "aerialContext": "docs/realism/malam-awudu-source.json",
+  "sightlines": {
+    "corner": [
+      659,
+      1006,
+      null
+    ],
+    "southHinge": [
+      693,
+      1015,
+      null
+    ],
+    "northHinge": [
+      761,
+      1043,
+      null
+    ],
+    "backWallCandidate": [
+      651,
+      877,
+      1341
+    ]
+  },
+  "singleViewContinuation": {
+    "pedestrianSlotSouth": 799,
+    "pedestrianSlotNorth": 813,
+    "visibleEnd": 835
+  },
+  "limits": [
+    "August 2024 is the latest view shown in the Street View timeline. The exact current appearance, extent and opening rules are unverified.",
+    "Only the low roadside wall, its short return, blue rails, closed gate leaves and a narrow concrete footing are reconstructed. No access point, equipment, warning signs, roadworks or cross-road gate are inferred.",
+    "Two-view intersections anchor the hinge positions and corner. Foreshortening, vehicle camera calibration and the single visible continuation limit absolute accuracy. The concrete footing height is a game estimate without a survey datum.",
+    "The taller wall behind the enclosure has an uncertain position and extent. Its candidate is recorded for further review. The opposite louvred building requires footprint reconciliation."
+  ]
+}

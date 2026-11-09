@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "status": "missing-source-keys-witnessed-not-disposed",
+  "mapActivationAccepted": false,
+  "candidateSourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "dataThrough": "2026-10-22T20:21:33Z",
+  "inputSha256": {
+    "comparison": "14c77df8c476ead3f5768a15fa6837fee565271cd0e69c991b28285da3fe586c",
+    "changes": "33dc3f2912460d71b9e3fd6bc7a6e853ceeead2acad6f39672ea7ed7e6f68332",
+    "sourcePin": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "nativeSource": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+    "recipe": "2d5dce49085ab00de9c7b8e2fcab603c3edc8babe40dd9f4215d97642e400cdc"
+  },
+  "missingRecordsExamined": 773,
+  "nativeKeysExamined": 778,
+  "nativeObjectsFound": 7,
+  "nativeNodeReferencesExamined": 47,
+  "statusCounts": {
+    "building": {
+      "absent-from-examined-pinned-native-keys": 57,
+      "native-building-tag-absent-or-no": 3
+    },
+    "road": {
+      "absent-from-examined-pinned-native-keys": 706
+    },
+    "landuse": {
+      "absent-from-examined-pinned-native-keys": 1
+    },
+    "water": {
+      "absent-from-examined-pinned-native-keys": 1
+    },
+    "poi": {
+      "absent-from-examined-pinned-native-keys": 1,
+      "legacy-point-native-lineage-unresolved": 4
+    }
+  },
+  "foundHighwayTagCounts": {},
+  "examples": {
+    "building:absent-from-examined-pinned-native-keys": [
+      {
+        "publishedId": 1181728560,
+        "examinedNativeKeys": [
+          "way:590864280"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1274267136,
+        "examinedNativeKeys": [
+          "way:637133568"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1333973694,
+        "examinedNativeKeys": [
+          "way:666986847"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1671081158,
+        "examinedNativeKeys": [
+          "way:835540579"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1671081162,
+        "examinedNativeKeys": [
+          "way:835540581"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1775645468,
+        "examinedNativeKeys": [
+          "way:887822734"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1775645470,
+        "examinedNativeKeys": [
+          "way:887822735"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 1775645474,
+        "examinedNativeKeys": [
+          "way:887822737"
+        ],
+        "found": []
+      }
+    ],
+    "building:native-building-tag-absent-or-no": [
+      {
+        "publishedId": 2488124320,
+        "examinedNativeKeys": [
+          "way:1244062160"
+        ],
+        "found": [
+          {
+            "type": "way",
+            "id": 1244062160,
+            "version": 2,
+            "tags": {},
+            "nodeCount": 18,
+            "closed": true,
+            "bounds": [
+              -0.1768704,
+              5.6341124,
+              -0.1764134,
+              5.634974
+            ]
+          }
+        ]
+      },
+      {
+        "publishedId": 2761979074,
+        "examinedNativeKeys": [
+          "way:1380989537"
+        ],
+        "found": [
+          {
+            "type": "way",
+            "id": 1380989537,
+            "version": 2,
+            "tags": {},
+            "nodeCount": 5,
+            "closed": true,
+            "bounds": [
+              -0.023075,
+              5.6521495,
+              -0.0229082,
+              5.6522466
+            ]
+          }
+        ]
+      },
+      {
+        "publishedId": 2765039696,
+        "examinedNativeKeys": [
+          "way:1382519848"
+        ],
+        "found": [
+          {
+            "type": "way",
+            "id": 1382519848,
+            "version": 2,
+            "tags": {},
+            "nodeCount": 5,
+            "closed": true,
+            "bounds": [
+              -0.01803,
+              5.6478048,
+              -0.0179397,
+              5.6479389
+            ]
+          }
+        ]
+      }
+    ],
+    "road:absent-from-examined-pinned-native-keys": [
+      {
+        "publishedId": 42825194,
+        "examinedNativeKeys": [
+          "way:42825194"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 205113422,
+        "examinedNativeKeys": [
+          "way:205113422"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 205115897,
+        "examinedNativeKeys": [
+          "way:205115897"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 236174683,
+        "examinedNativeKeys": [
+          "way:236174683"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 236174693,
+        "examinedNativeKeys": [
+          "way:236174693"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 247296400,
+        "examinedNativeKeys": [
+          "way:247296400"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 247651766,
+        "examinedNativeKeys": [
+          "way:247651766"
+        ],
+        "found": []
+      },
+      {
+        "publishedId": 254406014,
+        "examinedNativeKeys": [
+          "way:254406014"
+        ],
+        "found": []
+      }
+    ],
+    "landuse:absent-from-examined-pinned-native-keys": [
+      {
+        "publishedId": 2492011120,
+        "examinedNativeKeys": [
+          "way:1246005560"
+        ],
+        "found": []
+      }
+    ],
+    "water:absent-from-examined-pinned-native-keys": [
+      {
+        "publishedId": 35464775,
+        "examinedNativeKeys": [
+          "relation:17732387"
+        ],
+        "found": []
+      }
+    ],
+    "poi:absent-from-examined-pinned-native-keys": [
+      {
+        "publishedId": 2600944507,
+        "examinedNativeKeys": [
+          "node:2600944507",
+          "relation:1300472253"
+        ],
+        "found": []
+      }
+    ],
+    "poi:legacy-point-native-lineage-unresolved": [
+      {
+        "publishedId": 5955276880,
+        "examinedNativeKeys": [
+          "node:5955276880",
+          "way:2977638440"
+        ],
+        "found": [
+          {
+            "type": "node",
+            "id": 5955276880,
+            "version": 3,
+            "tags": {
+              "amenity": "pub"
+            },
+            "bounds": [
+              -0.2320133,
+              5.5893968,
+              -0.2320133,
+              5.5893968
+            ]
+          }
+        ]
+      },
+      {
+        "publishedId": 7018339261,
+        "examinedNativeKeys": [
+          "node:7018339261",
+          "relation:3509169630"
+        ],
+        "found": [
+          {
+            "type": "node",
+            "id": 7018339261,
+            "version": 3,
+            "tags": {
+              "amenity": "drinking_water"
+            },
+            "bounds": [
+              -0.2012515,
+              5.5863448,
+              -0.2012515,
+              5.5863448
+            ]
+          }
+        ]
+      },
+      {
+        "publishedId": 1253767736,
+        "examinedNativeKeys": [
+          "node:1253767736",
+          "way:626883868"
+        ],
+        "found": [
+          {
+            "type": "way",
+            "id": 626883868,
+            "version": 6,
+            "tags": {
+              "construction": "building;parking;hotel",
+              "landuse": "construction"
+            },
+            "nodeCount": 19,
+            "closed": true,
+            "bounds": [
+              -0.1745955,
+              5.601337,
+              -0.173272,
+              5.6035259
+            ]
+          }
+        ]
+      },
+      {
+        "publishedId": 2592813364,
+        "examinedNativeKeys": [
+          "node:2592813364",
+          "way:1296406682"
+        ],
+        "found": [
+          {
+            "type": "way",
+            "id": 1296406682,
+            "version": 2,
+            "tags": {
+              "leisure": "pitch"
+            },
+            "nodeCount": 5,
+            "closed": true,
+            "bounds": [
+              -0.3528029,
+              5.7403315,
+              -0.3526371,
+              5.7405119
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "detailsSha256": "fdc0f71a6a165b73d40c876a49259d51a7fbeeff1d4296b4f23515d95a3f07a8",
+  "limitations": [
+    "Snapshot absence is not evidence of demolition or a current closed street.",
+    "Legacy point aliases are probes, not proof of their historical native lineage.",
+    "Source construction/proposed/raceway tags require distinct representation and route rules, not a normal public drivable road.",
+    "Still-tagged missing areas require geometry/topology/extraction review; do not copy old geometry as current.",
+    "No source, selector, authored model, terrain or saved life was changed."
+  ],
+  "detailsFile": ".cache/city-production/map-missing-source-v3.csv"
+}

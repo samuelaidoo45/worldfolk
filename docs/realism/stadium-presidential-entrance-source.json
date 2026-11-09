@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-05",
+  "scope": "Osu OSU-01 / ACC-163 / ACC-287",
+  "frames": [
+    {
+      "key": "photo1",
+      "url": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-entrance-2744633457?dd_referrer=",
+      "imageUrl": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-600w-2744633457.jpg",
+      "credit": "Delali Adogla-Bessa / Shutterstock",
+      "captureDate": "2026-02-27",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.175Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Oblique public facade: pale fascia, gray cheeks and heavy horizontal canopy.",
+      "file": ".cache/city-stadium-presidential-entrance/photo1.jpg",
+      "sha256": "374046745fc2e23506a0a8243f82048138e499f5725240d5cdac623d164ec058",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "photo2",
+      "url": "https://www.shutterstock.com/image-photo/accra-ghana-february-27-2026-entrance-2744633455",
+      "imageUrl": "https://www.shutterstock.com/shutterstock/photos/2744633455/display_1500/stock-photo-accra-ghana-february-the-entrance-to-the-accra-sports-stadium-2744633455.jpg",
+      "credit": "Delali Adogla-Bessa / Shutterstock",
+      "captureDate": "2026-02-27",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.244Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Front view confirms two piers, gray soffit and upper venue-name lettering. Temporary tournament graphics are excluded.",
+      "file": ".cache/city-stadium-presidential-entrance/photo2.jpg",
+      "sha256": "51dbc0b58e9a4bced7a7ca1007dee8bbd2e1050dac00b881bb4a4e1e8e556055",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "street",
+      "url": "https://www.google.com/maps/@5.5508392,-0.1938111,23a,90y,29h,95t/data=!3m7!1e1!3m5!1sWquk8iWA2b4I210ACFpogQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DWquk8iWA2b4I210ACFpogQ%26yaw%3D29!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "credit": "Google Street View",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:09:11.091Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "Roadside context identifies the portal beyond the planted island. The May 9 memorial is visible to the west. Gate state and historical road surface are context only.",
+      "file": ".cache/city-stadium-presidential-entrance/street.jpg",
+      "sha256": "4185ac0420c88d09d80769a3f479352e75c96ca0a7f887cc8be5b519c1760c49",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "key": "aerial",
+      "url": "https://www.google.com/maps/@5.5510424,-0.1936981,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "imageUrl": null,
+      "credit": "Google Maps",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T10:08:13.775Z",
+      "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+      "purpose": "North-up overhead, showing the roof line crossing the mapped approach, adjoining roofs and the forecourt. Capture date and roof parallax are unknown.",
+      "file": ".cache/city-stadium-presidential-entrance/aerial.jpg",
+      "sha256": "e63cd6b19208e0e6a73098f64258c246bc0fd6d2c512c539e84fd2d76b9eea27",
+      "displayDevicePixelRatio": 2,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "native": {
+    "source": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+    "sha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+    "dataThrough": "2026-10-22T20:21:33Z",
+    "rights": "OpenStreetMap contributors / ODbL via Geofabrik",
+    "gate": {
+      "id": 1803019793,
+      "loc": [
+        -0.1936981,
+        5.5510424
+      ],
+      "tags": {
+        "barrier": "gate",
+        "entrance": "main"
+      },
+      "version": 4,
+      "updated": "2017-06-07 14:14:42+00:00"
+    },
+    "approach": {
+      "id": 169135212,
+      "refs": [
+        1803019791,
+        1803019793,
+        1803019794,
+        11413978664
+      ],
+      "locs": [
+        [
+          -0.1940136,
+          5.5509285
+        ],
+        [
+          -0.1936981,
+          5.5510424
+        ],
+        [
+          -0.1928192,
+          5.5512441
+        ],
+        [
+          -0.1927348,
+          5.5512659
+        ]
+      ],
+      "tags": {
+        "highway": "service",
+        "maxspeed": "30",
+        "surface": "asphalt"
+      },
+      "version": 4,
+      "updated": "2024-09-17 15:32:23+00:00"
+    },
+    "stadiumAreaWay": 11526929,
+    "stadiumPublishedAreaId": 23053858,
+    "adjacentBuildingAreaIds": [
+      1759525656,
+      1810179374
+    ]
+  },
+  "portal": {
+    "id": "stadium-presidential-entrance",
+    "nativeGate": 1803019793,
+    "approachWay": 169135212,
+    "position": [
+      -0.1936871,
+      5.5510449
+    ],
+    "rotation": -77,
+    "width": 8.5,
+    "depth": 4.7,
+    "underside": 4.15,
+    "slabHeight": 0.55,
+    "supports": [
+      {
+        "x": -3.7,
+        "width": 0.8,
+        "depth": 3.6
+      },
+      {
+        "x": 3.7,
+        "width": 0.8,
+        "depth": 3.6
+      }
+    ]
+  },
+  "registration": {
+    "controls": [
+      {
+        "pixel": [
+          1220,
+          600
+        ],
+        "longitudeLatitude": [
+          -0.193459,
+          5.550943
+        ]
+      },
+      {
+        "pixel": [
+          600,
+          520
+        ],
+        "longitudeLatitude": [
+          -0.193875,
+          5.550996
+        ]
+      },
+      {
+        "pixel": [
+          990,
+          300
+        ],
+        "longitudeLatitude": [
+          -0.193614,
+          5.551143
+        ]
+      }
+    ],
+    "independentResidualPixels": 2.14,
+    "nativeGatePixel": [
+      863.6490384615086,
+      449.9622641494965
+    ],
+    "portalCentrePixel": [
+      880.0432692307559,
+      446.1886792439373
+    ],
+    "note": "Displayed north-up map controls calibrate the screen, not surveyed ground or photogrammetric optics. The roof is centred roughly 1.2 m inward from the shared gate/approach node. The service-road direction sets the model axis. The roof appears roughly 8.5 by 4.7 m in plan; underside and support sizes are visual estimates. Surrounding roofs and access use require independent evidence."
+  },
+  "limits": [
+    "Permanent portal envelope and frontal treatment only. Geometry, paint shades and overhead clearance are estimates.",
+    "Existing approach, venue routing, native parcel and two flanking footprint owners are retained. No gate state or access permission inferred from an open photographic view.",
+    "The memorial and its garden, tree island, side buildings, gate leaves and interior are separate construction targets."
+  ]
+}

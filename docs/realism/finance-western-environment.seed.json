@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "status": "historical-estimate-local-runtime-connected-review-open",
+  "blockId": "osu-finance-drive-close",
+  "adjacentNativeAreaIds": [
+    585974964,
+    585974966
+  ],
+  "contextRoadId": 514454856,
+  "contextRoadChanges": false,
+  "reference": {
+    "id": "finance-west-roadside-2024",
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MMrSYQ_RQyCGsn2sqRKNaA&heading=135&pitch=-15&fov=55",
+    "panoramaId": "MMrSYQ_RQyCGsn2sqRKNaA",
+    "cameraPosition": [
+      -0.1977732,
+      5.5488791
+    ],
+    "capturedOn": null,
+    "capturedMonth": "2024-09",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "firstReviewedOn": "2026-10-27",
+    "savedFrameReviewedOn": "2026-10-28",
+    "rights": "Google Maps / Google Street View; research viewing only. No source pixels are included in runtime assets or redistributed by this seed.",
+    "sourceCurrent": false,
+    "frameFile": "review-artifacts/finance-west-environment-source-down135-20261027.png",
+    "dateEvidenceFile": "review-artifacts/finance-west-environment-dates-20261027.png",
+    "calibration": {
+      "viewportPixels": [
+        1280,
+        720
+      ],
+      "headingDegrees": 135,
+      "pitchDegrees": -15,
+      "effectiveFocalPixelsEstimated": 725,
+      "cameraHeightMetresAssumed": 2.5,
+      "wallBaseControlPixels": [
+        [
+          240,
+          322
+        ],
+        [
+          800,
+          223
+        ]
+      ],
+      "groundDatumSurveyed": false,
+      "note": "Inverse pinhole ground intersections under assumed camera height, pitch, focal length, GPS and flat local datum. Approximate source-visible selected stretch, not a boundary survey or whole-compound extent. Widths, heights and colours are authored estimates.",
+      "postBaseControlsPixelsApprox": [
+        [
+          380,
+          355
+        ],
+        [
+          560,
+          307
+        ],
+        [
+          660,
+          280
+        ],
+        [
+          730,
+          267
+        ]
+      ],
+      "revision": "28October: actual visible post bases support approx3.7m fence outset; previous3.1m and tree shadow proxy were inconsistent. Grass/soil/path transitions revised accordingly; all remain estimated under the same assumed camera/flat datum."
+    }
+  },
+  "seed": {
+    "id": "finance-west-roadside",
+    "zone": "west-south",
+    "referenceId": "finance-west-roadside-2024",
+    "a": [
+      -0.197655854715291,
+      5.5488464715016725
+    ],
+    "b": [
+      -0.1976071228674818,
+      5.548621929199493
+    ],
+    "normal": [
+      -0.9774556799179459,
+      -0.211140696683861
+    ],
+    "whiteWall": {
+      "width": 0.18,
+      "height": 1.35,
+      "colour": "#c8c8ba"
+    },
+    "chain": {
+      "outset": 3.7,
+      "postWidth": 0.1,
+      "height": 1.4,
+      "spacing": 3,
+      "colour": "#898e8d"
+    },
+    "ground": [
+      {
+        "id": "verge",
+        "inner": 0.2,
+        "outer": 3.2,
+        "kind": "planting",
+        "height": 0.025,
+        "colour": "#5d653e"
+      },
+      {
+        "id": "worn-edge",
+        "inner": 3.2,
+        "outer": 4,
+        "kind": "earth",
+        "height": 0.018,
+        "colour": "#776b50"
+      },
+      {
+        "id": "footway",
+        "inner": 4,
+        "outer": 6.65,
+        "kind": "paving",
+        "height": 0.12,
+        "colour": "#8a877b",
+        "pavingPattern": "block"
+      },
+      {
+        "id": "kerb",
+        "inner": 6.65,
+        "outer": 7.15,
+        "kind": "paving",
+        "height": 0.12,
+        "colour": "#b2b0a5",
+        "pavingPattern": "plain"
+      }
+    ]
+  },
+  "held": [
+    "Current condition; September 2024 is outside the 365-day source window.",
+    "Unseen boundary returns, gates, barbed wire, underground drains, private admission and changes to the context road.",
+    "Other tree positions and the second tank; see finance-west-nature.seed.json for one historically bound tree and foreground tank with hidden-base uncertainty.",
+    "Three ordinary native properties1215731844/1215731864/1275502160 still need independent reference bindings.",
+    "Built source/near/medium/overhead comparison and signed-in connected approach/activity/persistence acceptance remain pending."
+  ]
+}

@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Worldfolk Lands frontage construction fixture</title>
+<style>html,body{margin:0;height:100%;background:#cddce0}canvas{display:block;width:100%;height:100%}p{position:absolute;left:16px;top:8px;background:#17342ee8;color:white;padding:12px;font:14px sans-serif;max-width:570px}</style>
+<canvas aria-label="Historical Lands Ministry south frontage construction fixture"></canvas><p>August 2024 south-frontage estimate · current condition, roof and hidden sides unverified. Native footprint preserved. This fixture is not a gameplay or performance test.</p>
+<script type="module">
+import * as T from '../three.module.js';import {createLandsFrontage} from '../lands-frontage.js';
+import {LANDS_FRONTAGE,LANDS_PUBLIC_WALK,landsBoundaryFrame} from '../lands-frontage-data.js';import {areaLocal} from '../mahama-neighbourhood-data.js';
+const canvas=document.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(1);renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;
+const scene=new T.Scene();scene.background=new T.Color('#cddce0');scene.add(new T.HemisphereLight('#ffffff','#858773',2));const sun=new T.DirectionalLight('#fff6df',2);sun.position.set(-20,35,40);scene.add(sun);scene.add(createLandsFrontage().group);
+const ground=new T.Mesh(new T.PlaneGeometry(160,100),new T.MeshStandardMaterial({color:'#b9b4a3'}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;scene.add(ground);
+const camera=new T.PerspectiveCamera(48,innerWidth/innerHeight,.1,300);camera.position.set(-2,5,80);camera.lookAt(0,4,0);if(new URLSearchParams(location.search).get('view')==='public-walk'){
+ const frame=landsBoundaryFrame(),u=(LANDS_PUBLIC_WALK.span[0]+LANDS_PUBLIC_WALK.span[1])/2;
+ const target=areaLocal(LANDS_FRONTAGE,frame.at(u,LANDS_PUBLIC_WALK.outwardOffset));
+ const eye=areaLocal(LANDS_FRONTAGE,frame.at(u,LANDS_PUBLIC_WALK.outwardOffset+13));
+ camera.position.set(eye[0],5,eye[1]);camera.lookAt(target[0],.6,target[1]);
+ document.querySelector('p').textContent='Selected public-side walk · line/width/rise estimated from August 2024. Unfilled surrounding ground and private access remain unverified. Construction fixture only.';
+}
+renderer.render(scene,camera);
+</script></html>

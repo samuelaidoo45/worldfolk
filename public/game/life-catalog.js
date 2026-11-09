@@ -1,3 +1,4 @@
+import {mapIdentity} from './map-release.js';
 import {REGUS_PLACE,REGUS_STOCK} from './airport-residential-data.js';
 import {OAK_PLACE,OAK_STOCK} from './oak-plaza-data.js';
 import {VILLA_PLACE,VILLA_STOCK} from './villa-monticello-data.js';
@@ -68,5 +69,5 @@ export const STARTING_LIVES=[
  {id:'wealthy',name:'Wealthy start',money:STARTING_BALANCE,home:'coastal-villa',inventory:{water:8,groceries:8,phone:1,shirt:1},vehicles:['car','motorcycle'],furnished:['sofa','television','bed']}
 ];
 /** @param {{id:string,lng:number,lat:number}|null} place */
-export function startingLife(roll,spawnRoll,place=null){const start=STARTING_LIVES[roll<.5?0:roll<.85?1:2],home=place?[...HOMES].sort((a,b)=>Math.hypot(a.lng-place.lng,a.lat-place.lat)-Math.hypot(b.lng-place.lng,b.lat-place.lat))[0]:HOMES[0];return {money:start.money,lng:place?.lng??home.lng,lat:place?.lat??home.lat,life:{explorationPending:!place,startPlaceId:place?.id||null,background:start.name,home:home.id,properties:[home.id],inventory:{...start.inventory},vehicles:[...start.vehicles],vehicle:start.vehicles[0]||'car',furnished:[...start.furnished]}}}
+export function startingLife(roll,spawnRoll,place=null){const start=STARTING_LIVES[roll<.5?0:roll<.85?1:2],home=place?[...HOMES].sort((a,b)=>Math.hypot(a.lng-place.lng,a.lat-place.lat)-Math.hypot(b.lng-place.lng,b.lat-place.lat))[0]:HOMES[0];return {money:start.money,lng:place?.lng??home.lng,lat:place?.lat??home.lat,life:{mapRelease:mapIdentity(),explorationPending:!place,startPlaceId:place?.id||null,background:start.name,home:home.id,properties:[home.id],inventory:{...start.inventory},vehicles:[...start.vehicles],vehicle:start.vehicles[0]||'car',furnished:[...start.furnished]}}}
 export function rideFare(metres,kind){return Math.max(0,Math.ceil(kind==='taxi'?15+metres/1000*5:5+metres/1000*1.5))}

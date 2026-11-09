@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "four-native-approaches-bound-to-active-release-game-simulation",
+  "nativeControlNodes": 4,
+  "activeRoadBindings": [
+    {
+      "id": 11155713,
+      "vertices": 37
+    },
+    {
+      "id": 447600245,
+      "vertices": 3
+    },
+    {
+      "id": 521717608,
+      "vertices": 2
+    },
+    {
+      "id": 522486267,
+      "vertices": 5
+    },
+    {
+      "id": 525669425,
+      "vertices": 3
+    },
+    {
+      "id": 525669426,
+      "vertices": 20
+    },
+    {
+      "id": 846061877,
+      "vertices": 3
+    }
+  ],
+  "nativeIdsAndCoordinatesPreserved": true,
+  "setbackMetres": 9,
+  "setbackEstimated": true,
+  "phaseBasis": "Existing44-second simulated two-axis cycle and two-second all-red clearance. Real timing/operation unverified.",
+  "noPhysicalPoleOrMedianPlacement": true,
+  "realControllerAccepted": false,
+  "currentAppearanceAccepted": false,
+  "inputSha256": {
+    "docs/realism/liberia-junction-native.json": "90e0a308dafd33273342176d5eb27e83c63a9a01d3ee4dfe460be08e78a8f8fc",
+    "docs/realism/liberia-junction-controls.seed.json": "960e6928c41ed268bf4e231c0cc7d3a61c0100806bff994a158f232e64592a3e",
+    "docs/realism/map-source-candidate.json": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "scripts/realism/build-liberia-junction-controls.mjs": "0376cc88a96886d3e230380c4450e5d7707bded6c2819eef58c83c38a6b289e3",
+    "public/game/map-release.js": "9e1db26a3b443e988867cfbf292a4c59a23b927f02ffa774cb1d0cf132eb25cb",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  }
+}

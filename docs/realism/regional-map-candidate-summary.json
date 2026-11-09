@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 2,
+  "status": "staged-not-activated",
+  "dataThrough": "2026-10-22T20:21:33Z",
+  "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "candidateDirectory": ".cache/city-production/accra-20261022-retained-candidate",
+  "candidateSource": {
+    "sha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+    "source": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+    "source_file": "ghana-261022.osm.pbf",
+    "extractor_sha256": "1c1bcfff467faa6c84956dedc89390925241c5e961c51fe55f55098f32554a06",
+    "geometry_recipe_sha256": "1c1925d2ad70e73944c9b397cd0ff47a4f25b32efce1943620ea5f3a5db622a6",
+    "feature_id_scheme": {
+      "area": "osmium area.id = 2 * osm_id + (1 for relation, 0 for way)",
+      "road_and_waterway": "native way ID",
+      "node": "native node ID"
+    },
+    "native_identity_properties": [
+      "osm_type",
+      "osm_id"
+    ],
+    "regionBounds": [
+      -0.5197049,
+      5.4706519,
+      0.6722593,
+      6.1076145
+    ],
+    "accountingRegionSha256": "95715940a703d39ea81b6c67ceccc10b85e803a9787ad47a0e1142f1d8a5c231",
+    "coverageBounds": [
+      -0.5197049,
+      5.4,
+      0.6722593,
+      6.1076145
+    ],
+    "legacySupport": {
+      "bounds": [
+        -0.4,
+        5.4,
+        0.12,
+        5.83
+      ],
+      "manifestSha256": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+      "sourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c",
+      "note": "Support envelope only. Every retained feature is read from the fresh pinned source, not copied from the legacy snapshot."
+    },
+    "accountingCounts": {
+      "place": {
+        "region": 532,
+        "legacy-support": 48
+      },
+      "poi": {
+        "region": 11830,
+        "legacy-support": 58
+      },
+      "vegetation": {
+        "region": 7215,
+        "legacy-support": 3
+      },
+      "road": {
+        "region": 105912,
+        "legacy-support": 2915,
+        "crosses-region": 249,
+        "connector-context": 1102
+      },
+      "waterway": {
+        "region": 2832,
+        "crosses-region": 11,
+        "legacy-support": 6
+      },
+      "water": {
+        "region": 811,
+        "crosses-region": 4,
+        "context-water": 1
+      },
+      "surface": {
+        "region": 283,
+        "legacy-support": 7
+      },
+      "landuse": {
+        "region": 4039,
+        "legacy-support": 125,
+        "crosses-region": 48
+      },
+      "building": {
+        "region": 689935,
+        "legacy-support": 2226,
+        "crosses-region": 17
+      }
+    },
+    "displayBounds": [
+      -0.5467906973251515,
+      5.37305066475027,
+      0.6993450973251516,
+      6.134563835249731
+    ],
+    "graphBounds": [
+      -0.5232319,
+      5.4660622,
+      0.6656509,
+      6.1162969
+    ],
+    "roadContextMetres": 500,
+    "offshoreContextMetres": 3000,
+    "ocean": {
+      "status": "directed-coastline-derived-not-surveyed",
+      "coastlineWayIds": [
+        4177880,
+        4178367,
+        4178607,
+        4178608,
+        4178610,
+        4179110,
+        4179112,
+        4179114,
+        4179115,
+        4179119,
+        4179694,
+        4179695,
+        4179699,
+        4179701,
+        4179703,
+        77349354,
+        183371107,
+        246494691,
+        310627103,
+        336086077,
+        443765677,
+        443765678,
+        443765679,
+        443765680,
+        443765681,
+        443765682,
+        443765683,
+        443765684,
+        443765685,
+        443765686,
+        443765687,
+        443765688,
+        443765689,
+        443765690,
+        443765691,
+        443767160,
+        666974341,
+        846061871,
+        846061872,
+        846064983,
+        868877919,
+        925566772,
+        947353299,
+        948066723,
+        1326144606,
+        1495874162
+      ],
+      "rule": "Native coastline has land on the left and sea on the right",
+      "ruleSource": "https://wiki.openstreetmap.org/wiki/Tag:natural=coastline",
+      "seaFaces": 1,
+      "landFaces": 1,
+      "sideSamples": 6646,
+      "areaSquareMetres": 4220783072.6169157,
+      "cuts": 0,
+      "dangles": 0,
+      "invalidRings": 0
+    }
+  },
+  "bounds": [
+    -0.5197049,
+    5.4706519,
+    0.6722593,
+    6.1076145
+  ],
+  "nativeDistrictCount": 29,
+  "districts": [
+    {
+      "id": 12757780,
+      "name": "Ningo-Prampram District"
+    },
+    {
+      "id": 1991852,
+      "name": "Ashaiman Municipal District"
+    },
+    {
+      "id": 12758447,
+      "name": "Krowor Municipal District"
+    },
+    {
+      "id": 12758446,
+      "name": "Tema West Municipal District"
+    },
+    {
+      "id": 12758445,
+      "name": "Ga South Municipal District"
+    },
+    {
+      "id": 1991854,
+      "name": "Shai-Osudoku District"
+    },
+    {
+      "id": 12758450,
+      "name": "Kpone-Katamanso Municipal District"
+    },
+    {
+      "id": 1991856,
+      "name": "Ga West Municipal District"
+    },
+    {
+      "id": 12757781,
+      "name": "Ada West District"
+    },
+    {
+      "id": 1991853,
+      "name": "Ada East District"
+    },
+    {
+      "id": 1991858,
+      "name": "Tema Metropolitan District"
+    },
+    {
+      "id": 1991857,
+      "name": "Ledzokuku Municipal District"
+    },
+    {
+      "id": 12758448,
+      "name": "Ga Central Municipal District"
+    },
+    {
+      "id": 12759092,
+      "name": "Ablekuma West Municipal District"
+    },
+    {
+      "id": 12759090,
+      "name": "Ablekuma Central Municipal District"
+    },
+    {
+      "id": 12759085,
+      "name": "Korle-Klottey Municipal District"
+    },
+    {
+      "id": 1991809,
+      "name": "Weija-Gbawe Municipal District"
+    },
+    {
+      "id": 12759083,
+      "name": "Ayawaso East Municipal District"
+    },
+    {
+      "id": 12759087,
+      "name": "Ayawaso North Municipal District"
+    },
+    {
+      "id": 1991851,
+      "name": "Adenta Municipal District"
+    },
+    {
+      "id": 12758449,
+      "name": "La-Nkwantanang-Madina Municipal District"
+    },
+    {
+      "id": 12759084,
+      "name": "La-Dade-Kotopon Municipal District"
+    },
+    {
+      "id": 12759089,
+      "name": "Ayawaso Central Municipal District"
+    },
+    {
+      "id": 1991855,
+      "name": "Ga East Municipal District"
+    },
+    {
+      "id": 12758444,
+      "name": "Ga North Municipal District"
+    },
+    {
+      "id": 12759086,
+      "name": "Ayawaso West Municipal District"
+    },
+    {
+      "id": 1991850,
+      "name": "Accra Metropolitan District"
+    },
+    {
+      "id": 12759088,
+      "name": "Okaikwei North Municipal District"
+    },
+    {
+      "id": 12759091,
+      "name": "Ablekuma North Municipal District"
+    }
+  ],
+  "featureCounts": {
+    "building": 692178,
+    "road": 110178,
+    "landuse": 4212,
+    "water": 816,
+    "waterway": 2849,
+    "vegetation": 7218,
+    "surface": 290,
+    "poi": 11888,
+    "place": 580
+  },
+  "featureAccountingScopes": {
+    "building": {
+      "region": 689935,
+      "legacy-support": 2226,
+      "crosses-region": 17
+    },
+    "road": {
+      "region": 105912,
+      "legacy-support": 2915,
+      "crosses-region": 249,
+      "connector-context": 1102
+    },
+    "landuse": {
+      "region": 4039,
+      "legacy-support": 125,
+      "crosses-region": 48
+    },
+    "water": {
+      "region": 811,
+      "crosses-region": 4,
+      "context-water": 1
+    },
+    "waterway": {
+      "region": 2832,
+      "crosses-region": 11,
+      "legacy-support": 6
+    },
+    "vegetation": {
+      "region": 7215,
+      "legacy-support": 3
+    },
+    "surface": {
+      "region": 283,
+      "legacy-support": 7
+    },
+    "poi": {
+      "region": 11830,
+      "legacy-support": 58
+    },
+    "place": {
+      "region": 532,
+      "legacy-support": 48
+    }
+  },
+  "regionIntersectingFeatureCounts": {
+    "building": 689952,
+    "road": 106161,
+    "landuse": 4087,
+    "water": 815,
+    "waterway": 2843,
+    "vegetation": 7215,
+    "surface": 283,
+    "poi": 11830,
+    "place": 532
+  },
+  "legacyOnlyFeatureCounts": {
+    "building": 2226,
+    "road": 2915,
+    "landuse": 125,
+    "water": 0,
+    "waterway": 6,
+    "vegetation": 3,
+    "surface": 7,
+    "poi": 58,
+    "place": 48
+  },
+  "roadCoverageScopes": {
+    "region": 105912,
+    "legacy-support": 2915,
+    "crosses-region": 249,
+    "connector-context": 1102
+  },
+  "roadRawSurfaceTags": {
+    "asphalt": 6914,
+    "UNKNOWN": 96743,
+    "unpaved": 1993,
+    "paved": 1208,
+    "concrete": 251,
+    "paving_stones": 351,
+    "compacted": 680,
+    "ground": 365,
+    "dirt": 1210,
+    "sand": 181,
+    "gravel": 35,
+    "grass": 7,
+    "unhewn_cobblestone": 1,
+    "mud": 5,
+    "earth": 4,
+    "sett": 60,
+    "pebblestone": 14,
+    "fine_gravel": 63,
+    "concrete:plates": 76,
+    "metal": 1,
+    "Bing": 1,
+    "rock": 3,
+    "wood": 10,
+    "grass_paver": 1,
+    "metal_grate": 1
+  },
+  "roadSurfaceTags": {
+    "asphalt": 6914,
+    "UNKNOWN": 96743,
+    "unpaved": 3788,
+    "paved": 1208,
+    "concrete": 251,
+    "paving_stones": 351,
+    "compacted": 680,
+    "grass": 7,
+    "unhewn_cobblestone": 1,
+    "mud": 5,
+    "sett": 60,
+    "pebblestone": 14,
+    "fine_gravel": 63,
+    "concrete:plates": 76,
+    "metal": 1,
+    "Bing": 1,
+    "rock": 3,
+    "wood": 10,
+    "grass_paver": 1,
+    "metal_grate": 1
+  },
+  "roadsWithMappedWidth": 67,
+  "roadsWithSidewalkTags": 1048,
+  "vegetationClasses": {
+    "tree": 7197,
+    "tree_row": 16,
+    "hedge": 5
+  },
+  "surfacePolygons": 290,
+  "decoderPeakBufferCharacters": 120748,
+  "note": "Native map tags are evidence, not proof of current photographic condition. Unknown surfaces remain unknown. Wider extent and changed extraction prevent interpreting count differences as new construction. Existing map URLs, graph and saved lives remain unchanged."
+}

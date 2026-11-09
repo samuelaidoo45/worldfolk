@@ -13,6 +13,24 @@ test('travel/disposal invalidates queued and completing jobs without hanging cal
 test('preparation errors leave the queue usable and are reported',async()=>{
  const q=createPreparationQueue(),a=q.enqueue('bad',()=>{throw Error('driver unavailable')});q.pump();assert.equal(await a,false);await flush();const b=q.enqueue('good',()=>{});q.pump();assert.equal(await b,true);await flush();assert.equal(q.snapshot().failed,1);
 });
+test('opt-in job attribution separates submission from asynchronous wait and stays bounded',async()=>{
+ let time=0,done;
+ const q=createPreparationQueue({now:()=>time,captureSubmissions:true});
+ const first=q.enqueue('asset-key',()=>{time+=20;return new Promise(r=>done=r)},()=>true,'shaders:landmark:mall:near');
+ q.pump();time+=900;done();await first;await flush();
+ assert.equal(q.snapshot().lastSubmitMs,20);assert.equal(q.snapshot().lastMs,920);
+ assert.deepEqual(q.snapshot().recentSubmissions,[{label:'shaders:landmark:mall:near',submittedAtMs:0,submitMs:20}]);
+ for(let i=0;i<24;i++){
+  const p=q.enqueue(i,()=>{time+=30+i},()=>true,'texture-upload');q.pump();await p;await flush();
+ }
+ const snapshot=q.snapshot();assert.equal(snapshot.recentSubmissions.length,8);assert.equal(snapshot.slowestSubmissions.length,8);
+ assert.equal(snapshot.slowestSubmissions[0].submitMs,53);
+ snapshot.slowestSubmissions[0].label='mutated';assert.equal(q.snapshot().slowestSubmissions[0].label,'texture-upload');
+ const secret=q.enqueue({},()=>{time+=100},()=>true,'https://host/?token=private');q.pump();await secret;await flush();
+ assert.equal(q.snapshot().recentSubmissions.at(-1).label,'graphics');assert.ok(!JSON.stringify(q.snapshot()).includes('private'));
+ const normal=createPreparationQueue({now:()=>time}),job=normal.enqueue('plain',()=>{time+=100});normal.pump();await job;await flush();
+ assert.equal(normal.snapshot().recentSubmissions,undefined,'ordinary gameplay does not retain attribution history');
+});
 test('building-edge and human LOD thresholds have hysteresis and protect close views',()=>{
  const building={width:80,depth:60};assert.equal(landmarkDetail(building,80,'medium'),'near');assert.equal(landmarkDetail(building,145,'near'),'near');assert.equal(landmarkDetail(building,145,'medium'),'medium');assert.equal(landmarkDetail(building,200),'medium');assert.equal(landmarkDetail(building,140,'near',{mobile:true}),'medium');
  assert.equal(humanDetail(10,'medium'),'near');assert.equal(humanDetail(30,'near'),'near');assert.equal(humanDetail(30,'medium'),'medium');assert.equal(humanDetail(40),'medium');

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-main-forecourt-tree",
+  "reviewed": "2026-11-09",
+  "preparedReview": "docs/realism/valco-tree-envelope-review.json",
+  "positionBasis": "Diagnostic centroid used only as an explicitly estimated game placement within historical silhouette support; neither surveyed nor certified current. Root cap meets shared retained game floor0.",
+  "neutralContextFacadeIds": [
+    878693886,
+    1215781786,
+    1215781788,
+    1215781790
+  ],
+  "gameplayFloorMetres": 0,
+  "workHoldMaterialChanged": false,
+  "currentConditionAccepted": false,
+  "privateAccessAdded": false,
+  "runtimeActivated": true,
+  "sourceUncertaintyRetained": true
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-08",
+  "sourceIds": [
+    1762890730,
+    1762890722
+  ],
+  "nativeWayIds": [
+    881445365,
+    881445361
+  ],
+  "capture": {
+    "id": "entrance-wide-2018",
+    "url": "https://www.google.com/maps/place/Clogsag+Supermarket/@5.551015,-0.1966434,3a,75y,225h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIC4t5TLRA!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U9qW74tYIL8K74D_0uQ9IfCDHjs5CNEGwtvR8t3TZVOmLoFwBsR895l6Mj7lE_rG9Kx4Luxe9Ie30Nzj1QsHVX1f2QMm1Uv50LZJT0VDXWYz0mIM6gktyarCMDAgiBhgcsDhFLm%3Dw900-h600-k-no-pi0-ya346-ro0-fo100!7i8704!8i4352!4m9!3m8!1s0xfdf91afb1580a8d:0xc983758cd084c9c6!8m2!3d5.5508594!4d-0.196849!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11fcsqfv1k?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+    "position": [
+      -0.1966434,
+      5.551015
+    ],
+    "headingDegrees": 225,
+    "verticalFovDegreesEstimated": 75,
+    "pitchDegrees": 0,
+    "viewport": [
+      1728,
+      902
+    ],
+    "pixelFrame": {
+      "beforeViewport": [
+        1728,
+        902
+      ],
+      "afterViewport": [
+        1728,
+        902
+      ],
+      "imageWidth": 1728,
+      "imageHeight": 902,
+      "note": "Actual saved frame is1728x902. Earlier private958-high calculation is rejected and is not an accepted construction control."
+    },
+    "pano": "CIHM0ogKEICAgIC4t5TLRA",
+    "captureMonth": "2018-11",
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewedAt": "2026-11-08",
+    "credit": "Daniel Apaloo / Google Maps",
+    "rights": "Research reference only; source pixels not licensed runtime assets.",
+    "file": ".cache/city-valco-main-porch/entrance-wide.jpg",
+    "sha256": "1e73b7e94b36ab67b802a34626bcbf40ab3967c8840076280c369d1312f34715"
+  },
+  "mainPreparation": "docs/realism/valco-supermarket-main-preparation.json",
+  "mainCache": ".cache/city-valco-main/prepared.json",
+  "corroborationSources": [
+    "docs/realism/valco-supermarket-entrance-source.json",
+    "docs/realism/valco-pwd-booth-source.json",
+    "docs/realism/valco-north-section-source.json"
+  ],
+  "references": [
+    "valco-nov2018-entrance-straight",
+    "valco-nov2018-entrance-overview"
+  ],
+  "registration": {
+    "controls": [
+      {
+        "id": "east-wing-south-corner",
+        "position": [
+          -0.19670790137288555,
+          5.550791382266
+        ],
+        "pixelX": 609,
+        "basis": "Existing relative three-ray Jan2016 estimate; absolute accuracy unknown."
+      },
+      {
+        "id": "east-wing-north-corner",
+        "position": [
+          -0.1967153586323597,
+          5.550872258529207
+        ],
+        "pixelX": 751,
+        "basis": "Existing relative two-ray Jan2016 estimate; not an independent survey."
+      },
+      {
+        "id": "north-wing-northeast-corner",
+        "position": [
+          -0.1968354,
+          5.5509685
+        ],
+        "pixelX": 1259,
+        "basis": "Native1762890730 ring0 vertex2; approximate OSM contour."
+      }
+    ],
+    "validationControls": [
+      {
+        "id": "annex-northeast-corner",
+        "position": [
+          -0.1969278,
+          5.5509859
+        ],
+        "pixelX": 1366,
+        "basis": "Held out of fit; native1762890726 ring0 vertex0. Native contours are not surveyed absolute anchors."
+      }
+    ],
+    "pixelSelectionUncertainty": 2,
+    "maximumPositionCorrectionMetres": 5,
+    "maximumHeadingCorrectionDegrees": 3,
+    "maximumHeldOutPixels": 8,
+    "limitation": "Three controls determine three pose unknowns exactly. Held-out agreement and pixel sensitivity are relative diagnostics, not proof of true optics or absolute accuracy."
+  },
+  "entrance": {
+    "edgePixels2018": [
+      812,
+      1153
+    ],
+    "edgePixels2024": [
+      597,
+      846
+    ],
+    "supportPixels2018": [
+      897,
+      966,
+      1032
+    ],
+    "supportPixels2024": [
+      615,
+      660,
+      711
+    ],
+    "clearCandidateSupports": 3,
+    "fourthSupportResolved": false,
+    "correspondenceAccepted": false,
+    "edgeInterpretation": "The visible low roof edge may represent eave or wall attachment. Prepare both hypotheses; do not silently equate roof edge with recessed room wall.",
+    "dimensionsEstimated": {
+      "landingDepth": 1.8,
+      "stairRun": 1.5,
+      "rises": 6,
+      "rise": 0.15,
+      "flare": 0.6,
+      "canopyProjection": 1.75,
+      "canopyBackHeight": 3.1,
+      "canopyFrontHeight": 2.88
+    },
+    "groundDatum": "Existing game ground0; no DEM activation. All vertical dimensions are explicit estimates."
+  },
+  "rights": "Daniel Apaloo / Google Maps and Google Street View research references only. No source pixels may be shipped as runtime textures.",
+  "runtimeActivationAllowed": true,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "historicalConstruction": {
+    "selectedHypothesis": "visible-edge-as-wall-attachment",
+    "basis": "Three historical panorama origins and physical support containment favour this wall plane. All dimensions, provider optics and unmeasured fourth-post position remain estimated; no survey/current-condition acceptance.",
+    "thirdSupportCamera": "north-southwest",
+    "thirdSupportPixels": [
+      892,
+      916,
+      942
+    ],
+    "thirdSupportPickUncertaintyPixels": 2,
+    "thirdSupportObservation": "Thin foreground supports visible below the tree-obscured canopy in the original Jan2016 frame. Distinguish rear white jambs; first support has the largest residual and remains a relative estimate.",
+    "fourthSupport": {
+      "kind": "estimated-rhythm-continuation",
+      "spacingMetres": 2.4,
+      "independentCounterpartResolved": false
+    },
+    "canopyHipRunMetresEstimated": 0.65,
+    "frontage": {
+      "glassLow": 0.93,
+      "glassHigh": 2.86,
+      "openings": [
+        {
+          "fraction": 0.14,
+          "width": 1.05,
+          "kind": "closed-door"
+        },
+        {
+          "fraction": 0.37,
+          "width": 2.85,
+          "kind": "closed-display"
+        },
+        {
+          "fraction": 0.6,
+          "width": 1.05,
+          "kind": "closed-door"
+        },
+        {
+          "fraction": 0.81,
+          "width": 2.85,
+          "kind": "closed-display"
+        }
+      ],
+      "header": "CLOGSAG WELFARE SHOP",
+      "headerLow": 3.12,
+      "headerHigh": 3.42
+    },
+    "landingDepthReview": "Estimated1.8m landing contains all three relative registered front supports and the rhythm-estimated fourth. Six0.15m rises retain0.3m treads; unmeasured dimensions remain explicit."
+  },
+  "runtimeActivationBasis": "Historical estimated exterior eligible for integration; actual floor/collision/save/resource/build gates must still pass. Does not grant private admission or current-condition acceptance."
+}

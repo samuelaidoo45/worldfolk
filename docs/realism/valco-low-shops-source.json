@@ -1,0 +1,334 @@
+{
+  "reviewed": "2026-11-07",
+  "sourceId": 1762890732,
+  "nativeWayId": 881445366,
+  "nativeFile": "public/maps/accra-v1/source-building-2.geojson.gz",
+  "candidateFile": ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz",
+  "captures": [
+    {
+      "id": "approach-east-south",
+      "url": "https://www.google.com/maps/@5.5512439,-0.1967804,25a,75y,180h,90t/data=!3m7!1e1!3m5!1sUq7uIvpmPHtcNDzjsLfqow!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DUq7uIvpmPHtcNDzjsLfqow%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-low/approach-east-south.jpg",
+      "sha256": "7179a8c782601cb0e9b299f58424d386f48d5a6129302ea727277973b9f4faec",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1967804,
+        5.5512439
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels are excluded from runtime.",
+      "observation": "Public-road viewpoint of the white supermarket, phone shop, ministry frontage and connecting forecourt. Trees obscure some corners and the rear."
+    },
+    {
+      "id": "approach-west-south",
+      "url": "https://www.google.com/maps/@5.5512223,-0.1970956,25a,75y,180h,90t/data=!3m7!1e1!3m5!1sqCuXkLe7g-3JCxgd6pLZcQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DqCuXkLe7g-3JCxgd6pLZcQ%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-low/approach-west-south.jpg",
+      "sha256": "9ce0bf4f89d199d85512537f10163564c69e95cda9e00e3bb0ded317ae802756",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1970956,
+        5.5512223
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels are excluded from runtime.",
+      "observation": "Public-road viewpoint of the white supermarket, phone shop, ministry frontage and connecting forecourt. Trees obscure some corners and the rear."
+    },
+    {
+      "id": "close-west-south",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,180h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-low/close-west-south.jpg",
+      "sha256": "5a3e899e4aa85f346fd0c9e962a8a5b3f425261952737fdfcc8f79594eb5f776",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels are excluded from runtime.",
+      "observation": "CLOGSAG Supermarket white frontage and red hipped roof, phone-accessories container, forecourt paving, steps and the ministry gate booth."
+    },
+    {
+      "id": "close-east-southwest",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,225h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D225!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-low/close-east-southwest.jpg",
+      "sha256": "7dc8554b68e0700e44982b24c99e4fd060313c232b5a961d9134555bcb4189d1",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 225,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels are excluded from runtime.",
+      "observation": "Public-road viewpoint of the white supermarket, phone shop, ministry frontage and connecting forecourt. Trees obscure some corners and the rear."
+    }
+  ],
+  "overhead": {
+    "frame": {
+      "kind": "web-mercator-cached-display-tiles",
+      "level": 19,
+      "tileSize": 256,
+      "originTile": [
+        261856,
+        254046
+      ],
+      "viewport": [
+        768,
+        512
+      ]
+    },
+    "tiles": [
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254046/261856",
+        "file": ".cache/city-valco-low/254046-261856.jpg",
+        "x": 261856,
+        "y": 254046,
+        "sha256": "04598be5b24122d9857b92714b5697a40788a623c5b3c6518e16bca9a1df329c"
+      },
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254046/261857",
+        "file": ".cache/city-valco-low/254046-261857.jpg",
+        "x": 261857,
+        "y": 254046,
+        "sha256": "56f0b967ce35fb557fdb91872e6e590157b8ae57867ccdecc445b0684ee82e3c"
+      },
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254046/261858",
+        "file": ".cache/city-valco-low/254046-261858.jpg",
+        "x": 261858,
+        "y": 254046,
+        "sha256": "45157827a644e03654a4303fe33710b353b29e51653d83f7bdefabab0758f238"
+      },
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261856",
+        "file": ".cache/city-valco-low/254047-261856.jpg",
+        "x": 261856,
+        "y": 254047,
+        "sha256": "ffcd8b3492293d32e9015fe5349ae7ff945c68611ccb564d31528b680fa63c83"
+      },
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261857",
+        "file": ".cache/city-valco-low/254047-261857.jpg",
+        "x": 261857,
+        "y": 254047,
+        "sha256": "effd54fa3cf94f922a003c1990d79e674ea070e58f9efd4fb248755af9eed7ba"
+      },
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261858",
+        "file": ".cache/city-valco-low/254047-261858.jpg",
+        "x": 261858,
+        "y": 254047,
+        "sha256": "aeae8084a0fb0ad946860e741e131b8d0402e3e384f942850df7410eff15f855"
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1762890730,
+        "position": [
+          -0.19690790000000002,
+          5.55093275
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19690790000000002%2C5.55093275&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596062,
+            "SRC_DATE": 20250411,
+            "SRC_RES": 0.31,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "WV03",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1744329600000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 115891.86027783684,
+            "Shape_Area": 130154989,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      },
+      {
+        "id": 1762890728,
+        "position": [
+          -0.19694374999999997,
+          5.550805137499999
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19694374999999997%2C5.550805137499999&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596062,
+            "SRC_DATE": 20250411,
+            "SRC_RES": 0.31,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "WV03",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1744329600000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 115891.86027783684,
+            "Shape_Area": 130154989,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      },
+      {
+        "id": 1762890724,
+        "position": [
+          -0.19699792500000002,
+          5.55096345
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19699792500000002%2C5.55096345&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596062,
+            "SRC_DATE": 20250411,
+            "SRC_RES": 0.31,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "WV03",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1744329600000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 115891.86027783684,
+            "Shape_Area": 130154989,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      },
+      {
+        "id": 1762890726,
+        "position": [
+          -0.19694999999999996,
+          5.55096665
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19694999999999996%2C5.55096665&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596062,
+            "SRC_DATE": 20250411,
+            "SRC_RES": 0.31,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "WV03",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1744329600000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 115891.86027783684,
+            "Shape_Area": 130154989,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      }
+    ],
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewedAt": "2026-11-07",
+    "credit": "Esri World Imagery / Vantor, WV03",
+    "rights": "Reference only. Source pixels are excluded from runtime."
+  },
+  "mappedClusterIds": [
+    1762890730,
+    1762890728,
+    1762890724,
+    1762890726
+  ],
+  "clusterReview": "The outlines lie at or under the supermarket roof, attached roofs and tree cover. The images do not establish four independent complete buildings. Keep their native context while the connected roof/body correspondence is reviewed.",
+  "kioskCentrePicks": [
+    [
+      "close-west-south",
+      750
+    ],
+    [
+      "close-east-southwest",
+      1000
+    ]
+  ],
+  "kiosk": {
+    "identity": "CLOGSAG phone-accessories shop",
+    "identityCaptureMonth": "2024-08",
+    "heightSource": "estimated default",
+    "bodyColour": "#303a3b",
+    "roofColour": "#3c4647",
+    "plinthColour": "#675344",
+    "plinthHeightEstimated": 0.18,
+    "fasciaHeightEstimated": 0.72,
+    "roofThicknessEstimated": 0.15,
+    "northFace": 3,
+    "westFace": 2,
+    "frontLabel": "INFINIX",
+    "sideLabel": "CLOGSAG",
+    "frontLabelColour": "#efeee4",
+    "sideLabelColour": "#a8443d",
+    "sourceHeightMetres": 4.5,
+    "wallHeightEstimated": 2.75,
+    "modelHeightEvidence": "Single low container and fascia in Aug2024 views, below the supermarket eaves and similar to the adjoining low gate booth.2.75m is a photo estimate, not a surveyed dimension. Original4.5m native default retained separately. Shared civic collision uses this same model height."
+  },
+  "gaps": [
+    "2026 condition and tenant",
+    "Full supermarket footprint and shared roof",
+    "Precise kiosk dimensions and rotation",
+    "Admission, interiors, ground step elevations and parking operation"
+  ],
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "supersededShopAttribution": {
+    "sourceId": 1762890726,
+    "status": "phone-shop-identity-withheld",
+    "reason": "Prior estimate placed phone display on this plate. Independent closer origins instead register the phone container with native1762890732. Retain original context solid and its collision, remove duplicate identity only.",
+    "physicalEnvelopeChanged": false
+  }
+}

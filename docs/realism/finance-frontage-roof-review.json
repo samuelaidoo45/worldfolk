@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-30",
+  "scope": "Same Osu/OSU-01 Finance block; three native records and source-visible low roof only. Not a complete town/current-image census.",
+  "candidates": [
+    {
+      "sourceId": 585974960,
+      "osmType": "way",
+      "osmId": 292987480,
+      "decision": "construct-low-north-east-roof-historical-estimate",
+      "referenceId": "finance-opposite-hip-office-2016",
+      "capturedMonth": "2016-01",
+      "capturedOn": null,
+      "publishedOn": null,
+      "uploadedOn": null,
+      "limits": [
+        "span/depth/height/slope/corner estimated",
+        "no hidden facade/columns/door",
+        "no roof walking/private admission",
+        "current appearance unverified"
+      ]
+    },
+    {
+      "sourceId": 585974962,
+      "osmType": "way",
+      "osmId": 292987481,
+      "decision": "retain-tan-roof-context-no-new-facade",
+      "limits": [
+        "rear ridge/pitch and elevations not bound",
+        "foreground shed ownership not inferred",
+        "current appearance unverified"
+      ]
+    },
+    {
+      "sourceId": 1275502162,
+      "osmType": "way",
+      "osmId": 637751081,
+      "decision": "retain-existing-upper-north-face-no-foreground-shed-transfer",
+      "limits": [
+        "foreground small roof footprint unbound",
+        "lower/hidden facade/access open",
+        "current appearance unverified"
+      ]
+    }
+  ],
+  "commonsReview": {
+    "publicApiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=geosearch&ggscoord=5.5492%7C-0.1973&ggsradius=350&ggsnamespace=6&ggslimit=100&prop=imageinfo%7Ccoordinates&iiprop=timestamp%7Curl%7Cextmetadata&iiurlwidth=500&coprimary=all",
+    "provider": "Wikimedia Commons public Action API",
+    "rights": "Candidate metadata only; per-image rights do not establish current appearance or native binding",
+    "radiusMetres": 350,
+    "generatorLimit": 100,
+    "metadataRecords": 100,
+    "metadataPageRequests": 6,
+    "metadataPaginationExhausted": true,
+    "potential2025Or2026CaptureStrings": 0,
+    "catalogCappedNotExhaustiveCoverage": true,
+    "thumbnailsOrOriginalsVisuallyInspected": 0,
+    "sourceLocationOrCaptureNotIndependentlyVerified": true,
+    "newCurrentNativeBindings": 0
+  },
+  "rejectedSearchLeads": [
+    {
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Customs_Headquarters_Building.jpg",
+      "reason": "Hong Kong coordinates/title collision; not this Ghana block."
+    },
+    {
+      "pageUrl": "https://www.graphic.com.gh/news/general-news/kanor-assumes-command-of-gra-customs-division-pledges-integrity-and-innovation.html",
+      "publishedOn": "2026-02-26",
+      "captureDate": null,
+      "reason": "Previously inspected forecourt event photo does not bind these exact native records; publication/event dates are not capture metadata."
+    },
+    {
+      "pageUrl": "https://www.linkedin.com/posts/ghanarevenue_gra-ghanafirst-customs-activity-7462528697565274113-a8go",
+      "eventReportedOn": "2026-05-15",
+      "captureDate": null,
+      "reason": "Official visit text/venue name does not establish an inspected current exterior or exact native parcel."
+    }
+  ],
+  "proofSha256": {
+    ".cache/city-finance-frontage-roofs/commons-nearby-page-1.json": "c93a33c8cc1faf728035c479766405f74424c8ce40c70b915af48243d9861276",
+    ".cache/city-finance-frontage-roofs/commons-nearby-page-2.json": "86716a9091086952e9969b25674880022fd7e317c336d53acadd3cf5b93d6edf",
+    ".cache/city-finance-frontage-roofs/commons-nearby-page-3.json": "543e50f65937cf066c469d8e4ba86f9be8fbfbbe8553141c7c7f20eb17e9e626",
+    ".cache/city-finance-frontage-roofs/commons-nearby-page-4.json": "1ccc29bd0cb7db48e9c1e6308fc511c342c9542ef2f29ae6b27fc9904cc4e85b",
+    ".cache/city-finance-frontage-roofs/commons-nearby-page-5.json": "315f9a140b0ee07da12aaf40afca3f641196513bfa9c67f1489f52ed8f9b6328",
+    ".cache/city-finance-frontage-roofs/commons-nearby-raw.json": "32ffd124ef098be6b30cbfd3d4a8d28d8ec734c4797186c62ad0736ca8f53c55",
+    ".cache/city-finance-frontage-roofs/commons-nearby-review.json": "e5cd0282c337bca842cdf2bdb24d62db90e73bf5d72e5347a930b41d150a4433"
+  },
+  "currentAppearanceAccepted": false,
+  "publicOrPrivateAdmissionChanged": false
+}

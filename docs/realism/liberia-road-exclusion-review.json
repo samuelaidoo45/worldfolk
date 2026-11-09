@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "reference-bound-asphalt-exclusion-shared-grade-no-raised-median",
+  "changes": [
+    {
+      "roadId": 514875713,
+      "nativeVertices": 13,
+      "changedPolygons": 0,
+      "removedOverlappingAreaSquareMetres": 0,
+      "outerBoundaryStillEstimated": true
+    },
+    {
+      "roadId": 521717607,
+      "nativeVertices": 2,
+      "changedPolygons": 2,
+      "removedOverlappingAreaSquareMetres": 6.666159519510142,
+      "outerBoundaryStillEstimated": true
+    },
+    {
+      "roadId": 522486267,
+      "nativeVertices": 5,
+      "changedPolygons": 2,
+      "removedOverlappingAreaSquareMetres": 47.52580106730157,
+      "outerBoundaryStillEstimated": true
+    }
+  ],
+  "features": 69,
+  "presentationVertices": 877,
+  "vertexGate": 1024,
+  "remainingOverlapSquareMetres": 6.8814398623828765e-12,
+  "nativeAxisSamples": 2335,
+  "properAxisCrossings": 0,
+  "compiledConstraintCells": 31,
+  "runtimePolygonClipping": false,
+  "nativeGeometryChanged": false,
+  "roadGraphChanged": false,
+  "physicalMedianConstructed": false,
+  "pavingMaterialAssigned": false,
+  "groundHeight": 0,
+  "currentAppearanceAccepted": false,
+  "artificialReviewCutIsKerb": false,
+  "inputSha256": {
+    "docs/realism/liberia-road-exclusion.seed.json": "5e1365c384d76318e62ad7ba034184ce4636c5bff0d6bbe6acd6150e30d53dc0",
+    "docs/realism/liberia-median-outline-source.json": "24650759d5e44d720a6fe4f19d726de5c80aded0e73bd31ccaa815c2bbe8b4fa",
+    "docs/realism/liberia-median-outline-review.json": "ae67ce461e65a3a6bb871f2e66c49e7c289974cb94d8224c475356acdd3c850e",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    ".cache/city-liberia-median-outline/source.jpg": "65d19f4bfad227654c0f38bd9d9146263e24a07cdf789c0f5cec5c6476bf03ac",
+    "scripts/realism/build-liberia-road-exclusion.mjs": "79669ba2788d1bd220f90b0e35f3d4f06273335bdeee2f2aa05598cde6b8ab82",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-exclusion.js": "ddf8180a55ea08b83a829df739cc2b36e12485d11dc0d5ac589ea0c07f5da5a5",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/road-presentation.js": "58dfd6a18fb89186276d858e035f702fb5f06fa4d5193df9b2c31d574f07a6c3",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  }
+}

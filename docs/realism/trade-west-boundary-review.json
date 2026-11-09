@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "area": "Osu / OSU-01",
+  "status": "native-gate-connected-visual-boundaries-unregistered",
+  "nativeSnapshot": "docs/realism/trade-west-boundary-native.json",
+  "inputSha256": {
+    "docs/realism/trade-west-boundary-native.json": "f554dd816fb00868ae40471a8bcb8ce571a546d07c50639f5c5287b6cf57c157",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49"
+  },
+  "map": {
+    "url": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+    "dataThrough": "2026-10-22T20:21:33Z",
+    "reviewDate": "2026-11-02",
+    "rights": "OpenStreetMap contributors / ODbL1.0",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "mapEditIsImageCapture": false
+  },
+  "street": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=285&pitch=0",
+    "pano": "2xiP0FDatJWKdfNAaMKZsg",
+    "camera": [
+      -0.1981808,
+      5.5500995
+    ],
+    "heading": 285,
+    "oneZoomUsed": true,
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "rights": "Google Street View research only; no source pixels in repository or runtime textures.",
+    "imageSha256": "7eed0bdb1a5d6e146dc3c6954bb9fc8d15966bc0430e18ef16b3dccb87946965"
+  },
+  "observations": [
+    "Pinned raw map has no barrier-tagged way intersecting the bounded review rectangle. This does not establish physical absence: untagged walls, relations and obscured boundaries remain outside that query.",
+    "One exact barrier=gate node9901764852 at[-0.1984446,5.5500962] is node6 of full service way1080265814. This is node identity, not building-area ownership or a located red-gate facade.",
+    "September2024 panorama shows a grey barred frontage/guardhouse on the southern side and a separate red arched gate/cream boundary farther north. Do not bind both to the same mapped point.",
+    "Bearing from the panorama camera to native gate is269.27992178796205 degrees. This supports checking the southern grey frontage first; optical calibration and exact leaf/post/guardhouse correspondence remain unverified.",
+    "Raw service tags omit surface, width and access. Active-v1 calls it paved as a retained legacy classification; that value is not a surveyed paving extent or admission permission.",
+    "The service way endpoint is9.24029478405913m from the nearest point on the full primary centreline. These two ways share no native node. This is a native geometry/connectivity review gap, not a proven runtime-route failure or permission to extend/translate either way."
+  ],
+  "gate": {
+    "osmType": "node",
+    "osmId": 9901764852,
+    "position": [
+      -0.1984446,
+      5.5500962
+    ],
+    "parentWayIds": [
+      1080265814
+    ],
+    "pointIndex": 6,
+    "buildingSourceId": null,
+    "visualBinding": "unverified-southern-grey-frontage-candidate",
+    "redGateBindingAccepted": false,
+    "leafWidthMetres": null,
+    "leafHeightMetres": null,
+    "orientationDegrees": null,
+    "currentOpenClosedState": null,
+    "accessPermission": null,
+    "constructed": false
+  },
+  "roads": [
+    {
+      "osmType": "way",
+      "osmId": 522486267,
+      "sourceFile": "public/maps/accra-v1/source-road-0.geojson.gz",
+      "classWidthMetres": 11,
+      "widthVerified": false,
+      "rawSurface": "asphalt",
+      "legacySurface": "asphalt"
+    },
+    {
+      "osmType": "way",
+      "osmId": 1080265814,
+      "sourceFile": "public/maps/accra-v1/source-road-1.geojson.gz",
+      "classWidthMetres": 5,
+      "widthVerified": false,
+      "rawSurface": null,
+      "legacySurface": "paved"
+    }
+  ],
+  "unresolved": [
+    "Red gate and cream-wall geographic controls, wall thickness/height and continuous extent",
+    "Grey gate leaves/posts and guardhouse footprint/height correspondence",
+    "Public/private permission and current gate state; do not close an existing service route from a photograph",
+    "Service-to-Liberia approach surface and native connection review; no inferred road extension",
+    "Pavement, bare ground, planting and drain endpoints; no blanket compound fill",
+    "Current captures within source-policy age; September2024 remains historical"
+  ],
+  "safety": {
+    "activeMapChanged": false,
+    "sourceRoadsTranslatedClippedOrNarrowed": false,
+    "newBuildingOwnership": false,
+    "runtimeBarrierAdded": false,
+    "publicAdmissionGranted": false,
+    "newEnvironmentPoints": false,
+    "currentAppearanceAccepted": false,
+    "constructionCompletionIncreased": false
+  },
+  "nextAction": "Register the source-visible red gate/cream-wall run independently using overhead controls and the historical street view, then check complete extents against unchanged native roads. Check southern grey gate/guardhouse against node9901764852 and service1080265814 separately. Do not reuse the gate point for the red frontage, close the service road, or force clearance by changing roads."
+}

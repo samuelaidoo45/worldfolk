@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "id": "starlets-office-public-ground-review",
+  "reviewed": "2026-11-04T15:59:46.282Z",
+  "referenceId": "starlets-west-office-2024",
+  "sourceIds": [
+    23967999,
+    1762890724,
+    1762890726,
+    1762890730
+  ],
+  "source": {
+    "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,90y,205h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D205!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+    "provider": "Google Street View",
+    "credit": "Google",
+    "rights": "Google imagery; local research comparison only, no redistribution or runtime texture licence granted.",
+    "captureMonth": "2024-08",
+    "captureDay": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "offeredCaptureMonths": [
+      "2024-08",
+      "2016-02"
+    ],
+    "heading": 205,
+    "pitch": 0,
+    "frames": [
+      {
+        "view": "front",
+        "file": ".cache/city-preview-confirmation-20261104/starlets-ground-front.jpg",
+        "sha256": "735afee3c5d9b4500ff29ea6361177030c98068a544392fd46cef2cc8dafcc84",
+        "format": "jpeg",
+        "width": 1920,
+        "height": 958,
+        "beforeViewport": {
+          "devicePixelRatio": 2,
+          "height": 958,
+          "width": 1920
+        },
+        "afterViewport": {
+          "devicePixelRatio": 2,
+          "height": 958,
+          "width": 1920
+        },
+        "pixelControlsUsed": false
+      },
+      {
+        "view": "history",
+        "file": ".cache/city-preview-confirmation-20261104/starlets-ground-history.jpg",
+        "sha256": "79d2a2e176749c6acd222bc9ceaecef7055a24e8a71750eb9d21ca27d3289f2b",
+        "format": "jpeg",
+        "width": 1920,
+        "height": 958,
+        "beforeViewport": {
+          "devicePixelRatio": 2,
+          "height": 958,
+          "width": 1920
+        },
+        "afterViewport": {
+          "devicePixelRatio": 2,
+          "height": 958,
+          "width": 1920
+        },
+        "pixelControlsUsed": false
+      }
+    ]
+  },
+  "observations": [
+    "The selected August2024 view shows a bare sandy/gravel public margin outside the white/blue office fence, with a narrower vegetated strip near the fence.",
+    "The low-shop/kiosk foreground to the left has a different paved apron and visible kerb; it must not be uniformly extended along the office.",
+    "The whole closed perimeter, drain path and exact transitions are not established by this one view."
+  ],
+  "existingEstimatedGround": {
+    "a": [
+      -0.19738,
+      5.550973
+    ],
+    "b": [
+      -0.197047,
+      5.551002
+    ],
+    "width": 2,
+    "kind": "paving",
+    "possibleSurfaceMismatch": true,
+    "exactSourceRegistration": false
+  },
+  "decision": "Second-view construction review resolves the order of the existing narrow strip; retain paving, reposition the estimated bare verge to the fence side. Exact ground transition and full perimeter remain open.",
+  "newRuntimeGeometry": true,
+  "currentAppearanceAccepted": false,
+  "groundExtentAccepted": false,
+  "wholePropertyAccepted": false,
+  "wholeAreaAccepted": false,
+  "geometryAndCollisionUnchanged": false,
+  "followup": {
+    "reviewed": "2026-11-04T16:13:11.090Z",
+    "secondSource": {
+      "url": "https://www.google.com/maps/@5.551131,-0.1972174,26a,90y,205h,90t/data=!3m7!1e1!3m5!1sNmjowFWSSjV6WbYAAD7PWw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DNmjowFWSSjV6WbYAAD7PWw%26yaw%3D205!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1972174,
+        5.551131
+      ],
+      "pano": "NmjowFWSSjV6WbYAAD7PWw",
+      "heading": 205,
+      "pitch": 0,
+      "horizontalFovEstimated": 90,
+      "before": {
+        "devicePixelRatio": 2,
+        "height": 902,
+        "width": 1728
+      },
+      "after": {
+        "devicePixelRatio": 2,
+        "height": 902,
+        "width": 1728
+      },
+      "captureMonth": "2024-08",
+      "captureDay": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewed": "2026-11-04T16:09:45.488Z",
+      "qualitativeOrderOnly": true,
+      "frames": [
+        {
+          "view": "b",
+          "file": ".cache/city-starlets-public-ground/b.jpg",
+          "sha256": "4b6c0959551e64e19da1f258c9abc6c79024e42a90144b7d18f5755e20a547b6",
+          "format": "jpeg",
+          "width": 1728,
+          "height": 902,
+          "beforeViewport": {
+            "devicePixelRatio": 2,
+            "height": 902,
+            "width": 1728
+          },
+          "afterViewport": {
+            "devicePixelRatio": 2,
+            "height": 902,
+            "width": 1728
+          },
+          "frameAudit": {
+            "format": "jpeg",
+            "imageDimensions": [
+              1728,
+              902
+            ],
+            "viewport": [
+              1728,
+              902
+            ],
+            "frameMatches": true,
+            "opticsCalibrated": false
+          },
+          "pixelControlsUsed": false
+        },
+        {
+          "view": "b-history",
+          "file": ".cache/city-starlets-public-ground/b-history.jpg",
+          "sha256": "192d0366cc431d0e8db8add2eebb858873acf4c6f593109e92715a50bea3e8df",
+          "format": "jpeg",
+          "width": 1728,
+          "height": 902,
+          "beforeViewport": {
+            "devicePixelRatio": 2,
+            "height": 902,
+            "width": 1728
+          },
+          "afterViewport": {
+            "devicePixelRatio": 2,
+            "height": 902,
+            "width": 1728
+          },
+          "frameAudit": {
+            "format": "jpeg",
+            "imageDimensions": [
+              1728,
+              902
+            ],
+            "viewport": [
+              1728,
+              902
+            ],
+            "frameMatches": true,
+            "opticsCalibrated": false
+          },
+          "pixelControlsUsed": false
+        }
+      ],
+      "provider": "Google Street View",
+      "credit": "Google",
+      "rights": "Google imagery; local research comparison only, no redistribution or runtime texture licence granted.",
+      "offeredCaptureMonths": [
+        "2024-08",
+        "2016-02"
+      ]
+    },
+    "observations": [
+      "The closer independently located panorama resolves the narrow paved walk outside the bare/patchily planted strip.",
+      "Across both origins, the fixed white/blue office and fence identify the same margin; fence → verge → paving → road is the visible order.",
+      "The initial single-view impression that the paving itself should become soil is rejected. The low-shop/kiosk apron remains a separately paved area."
+    ],
+    "decision": "Retain the existing public paving and move only the selected bare-earth strip to the fence side. Offset/dimensions remain explicit native-frame estimates; no surveyed perimeter, uniform grass, kerb/drain reconstruction or new elevation is asserted.",
+    "pavingRetained": true,
+    "vergePositionEstimated": true,
+    "currentAppearanceAccepted": false,
+    "groundExtentAccepted": false,
+    "wholePropertyAccepted": false,
+    "previousDecision": "Hold material/extent/elevation changes until the existing strip is registered against independently identifiable ground controls. Preserve the separate kiosk/shop paving and native road. Do not turn this qualitative observation into a closed forecourt or uniform grass/kerb/drain.",
+    "placement": {
+      "method": "retain native-axis strip, move earth to the inner side of existing paving",
+      "estimatedOffsetFromPavingCenterMetres": -1.5,
+      "paving": {
+        "a": [
+          -0.19738,
+          5.550973
+        ],
+        "b": [
+          -0.197047,
+          5.551002
+        ],
+        "width": 2,
+        "kind": "paving",
+        "surfaceExtentEstimated": true
+      },
+      "verge": {
+        "a": [
+          -0.19737880353973145,
+          5.55095957805733
+        ],
+        "b": [
+          -0.19704580353967258,
+          5.55098857805733
+        ],
+        "width": 0.8,
+        "kind": "earth",
+        "surfaceExtentEstimated": true,
+        "placementNote": "Fence-side bare/patchily planted margin observed from August2024 panoramas KEj2StYl1HV8PtWikUke0g and NmjowFWSSjV6WbYAAD7PWw. The selected 0.8m strip is estimated, not the full verge or uniform lawn; public paving and ground datum retained."
+      },
+      "fenceOutsetMetres": 2.6,
+      "absoluteSurveyAccuracyMetres": null
+    }
+  },
+  "runtimeScope": "Only the existing selected earth-surface polygon moves; all building/fence/road/collider/activity geometry and shared elevation remain unchanged."
+}

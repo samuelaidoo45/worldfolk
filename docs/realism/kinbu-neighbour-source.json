@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "batch": "OSU-01",
+  "reviewed": "2026-11-05",
+  "currentAppearanceAccepted": false,
+  "frontId": 1215631824,
+  "rearId": 1767274384,
+  "osmWays": [
+    607815912,
+    883637192
+  ],
+  "roadIds": [
+    352410323,
+    11155713,
+    630245164,
+    1237979562,
+    1535129607
+  ],
+  "captures": [
+    {
+      "id": "east",
+      "url": "https://www.google.com/maps/@5.5512118,-0.1948377,24a,75y,195h,90t/data=!3m7!1e1!3m5!1sHoCwVzl-yAXYEVv0togjUQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DHoCwVzl-yAXYEVv0togjUQ%26yaw%3D195!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T15:15:12.613Z",
+      "file": ".cache/city-kinbu-neighbour/east.jpg",
+      "sha256": "b20d4faf91f81eda1c52466ff9e9dab1c807fb668a8629bbe21568d021310d4b",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source pixels, business logos or signs reproduced.",
+      "observation": "Three mature trees and the lower cream louvres appear between parked vehicles. The eastern hip starts above the narrow access-side opening.",
+      "viewport": [
+        1712,
+        869
+      ],
+      "pano": "HoCwVzl-yAXYEVv0togjUQ",
+      "position": [
+        -0.1948377,
+        5.5512118
+      ],
+      "headingDegrees": 195,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "id": "middle",
+      "url": "https://www.google.com/maps/@5.551249,-0.1949345,24a,75y,154h,90t/data=!3m7!1e1!3m5!1s0AXJFsjC2CP54sjVp-H5QQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3D0AXJFsjC2CP54sjVp-H5QQ%26yaw%3D154!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T15:17:12.553Z",
+      "file": ".cache/city-kinbu-neighbour/middle.jpg",
+      "sha256": "69e3ffd85c6338d57515777d3014f48dd31eddba211349960330674f9a3f86f8",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source pixels, business logos or signs reproduced.",
+      "observation": "Second origin looking east across the apron, tree bases, louvre band and corrugated roof.",
+      "viewport": [
+        1712,
+        869
+      ],
+      "pano": "0AXJFsjC2CP54sjVp-H5QQ",
+      "position": [
+        -0.1949345,
+        5.551249
+      ],
+      "headingDegrees": 154,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "id": "west",
+      "url": "https://www.google.com/maps/@5.5512729,-0.1949997,25a,75y,142h,90t/data=!3m7!1e1!3m5!1sdc5pVFpdw59zH6EfeMFzYA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Ddc5pVFpdw59zH6EfeMFzYA%26yaw%3D142!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T15:18:12.735Z",
+      "file": ".cache/city-kinbu-neighbour/west.jpg",
+      "sha256": "2c89fd5119ff54aa8e96812b7e63ec2e0c52c30e60458a9f8e87bd1be57f8592",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source pixels, business logos or signs reproduced.",
+      "observation": "Third origin facing east. Confirms the long low front, larger shoulder grate and curb beside minibuses.",
+      "viewport": [
+        1712,
+        869
+      ],
+      "pano": "dc5pVFpdw59zH6EfeMFzYA",
+      "position": [
+        -0.1949997,
+        5.5512729
+      ],
+      "headingDegrees": 142,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "id": "west-roof",
+      "url": "https://www.google.com/maps/@5.5512729,-0.1949997,25a,75y,213h,90t/data=!3m7!1e1!3m5!1sdc5pVFpdw59zH6EfeMFzYA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Ddc5pVFpdw59zH6EfeMFzYA%26yaw%3D213!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T15:18:56.822Z",
+      "file": ".cache/city-kinbu-neighbour/west-roof.jpg",
+      "sha256": "f0d399fc8b6246f41aaa068ba79a9651d9c9973aa73e29c8d4f675fc6ee4547d",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source pixels, business logos or signs reproduced.",
+      "observation": "Turn from the third origin shows the west roof termination, plinth and curb. This view supplies roof proportions, with no independent sightline.",
+      "viewport": [
+        1712,
+        869
+      ],
+      "pano": "dc5pVFpdw59zH6EfeMFzYA",
+      "position": [
+        -0.1949997,
+        5.5512729
+      ],
+      "headingDegrees": 213,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "id": "end",
+      "url": "https://www.google.com/maps/@5.5513047,-0.1951003,25a,75y,134h,90t/data=!3m7!1e1!3m5!1sAlwdt6eX4shj2AS5RmTJvw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DAlwdt6eX4shj2AS5RmTJvw%26yaw%3D134!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T15:22:28.491Z",
+      "file": ".cache/city-kinbu-neighbour/end.jpg",
+      "sha256": "0ee93cc5fa13d157a497f50ce6f207870514489a9968a38edbd61e032d9a1601",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No source pixels, business logos or signs reproduced.",
+      "observation": "Fourth origin confirms the distinct rectangular shoulder grate and the roadward edge of the paved apron.",
+      "viewport": [
+        1712,
+        869
+      ],
+      "pano": "Alwdt6eX4shj2AS5RmTJvw",
+      "position": [
+        -0.1951003,
+        5.5513047
+      ],
+      "headingDegrees": 134,
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 75
+    },
+    {
+      "id": "overhead",
+      "url": "https://www.google.com/maps/@5.55109,-0.19497,129m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T15:27:50.197Z",
+      "clip": {
+        "x": 470,
+        "y": 214,
+        "width": 645,
+        "height": 520
+      },
+      "file": ".cache/city-kinbu-neighbour/overhead.jpg",
+      "sha256": "9e87c34a0cd0f64e8f5672daed43da7ffb48f44a118fe3db4187ee2fc136e720",
+      "capturedOn": null,
+      "capturedMonth": null,
+      "publishedOn": null,
+      "uploadedOn": null,
+      "credit": "Google Maps / Airbus / Maxar",
+      "rights": "Reference study only. No source pixels, business logos or signs reproduced.",
+      "observation": "Undated overhead study shows the grey front/return roof and the separate ochre rear service roof. Trees obscure some roof joins and the compound floor.",
+      "viewport": [
+        645,
+        520
+      ]
+    }
+  ],
+  "streetViewHistory": {
+    "latestCaptureMonth": "2024-08",
+    "alsoOffered": [
+      "2016-03",
+      "2016-02"
+    ],
+    "view": "west-roof",
+    "reviewedOn": "2026-11-05"
+  },
+  "institutionalContext": {
+    "url": "https://www.ghaneps.gov.gh/epps/prepareViewCAOrganisation.do?id=19143",
+    "lastUpdatedOn": "2026-06-21",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "capturedOn": null,
+    "reviewedOn": "2026-11-05",
+    "scope": "Confirms only the wider GRA address off Starlets ’91 Road near the stadium. The observed adjoining native plates remain unnamed."
+  },
+  "dimensions": {
+    "streetFace": 2,
+    "roofSplitMetres": -9.8,
+    "wallFrontStart": 3.48,
+    "wallFrontEnd": 47.1
+  },
+  "controls": {
+    "frontEast": [
+      [
+        "east",
+        552
+      ],
+      [
+        "middle",
+        743
+      ]
+    ],
+    "treeEast": [
+      [
+        "east",
+        452
+      ],
+      [
+        "middle",
+        666
+      ],
+      [
+        "west",
+        728
+      ]
+    ],
+    "treeWest": [
+      [
+        "east",
+        1138
+      ],
+      [
+        "middle",
+        895
+      ],
+      [
+        "west",
+        854
+      ]
+    ],
+    "drain": [
+      [
+        "west",
+        1245
+      ],
+      [
+        "end",
+        812
+      ]
+    ]
+  },
+  "rejectedControl": {
+    "name": "middle tree",
+    "pixels": [
+      [
+        "east",
+        778
+      ],
+      [
+        "middle",
+        752
+      ],
+      [
+        "west",
+        829
+      ]
+    ],
+    "reason": "The selected third root is partly obscured. The fits differ in position and one pair puts the trunk over the mapped wall."
+  },
+  "trees": [
+    {
+      "controlName": "treeEast",
+      "radius": 0.28,
+      "height": 7.35,
+      "crownRadius": 2.36
+    },
+    {
+      "controlName": "treeWest",
+      "radius": 0.34,
+      "height": 8.2,
+      "crownRadius": 2.68
+    }
+  ],
+  "pavement": {
+    "elevation": 0.095,
+    "outline": [
+      [
+        -0.15,
+        0.12
+      ],
+      [
+        46.2,
+        0.12
+      ],
+      [
+        46.2,
+        1.87
+      ],
+      [
+        43.25,
+        2.45
+      ],
+      [
+        39,
+        3.32
+      ],
+      [
+        34,
+        3.98
+      ],
+      [
+        27,
+        4.04
+      ],
+      [
+        12,
+        4.09
+      ],
+      [
+        4,
+        3.99
+      ],
+      [
+        -0.15,
+        3.68
+      ],
+      [
+        -0.15,
+        0.12
+      ]
+    ],
+    "route": [
+      [
+        2.35,
+        3.03
+      ],
+      [
+        11.7,
+        3.78
+      ],
+      [
+        23,
+        3.16
+      ],
+      [
+        37,
+        2.91
+      ],
+      [
+        44.5,
+        1.66
+      ]
+    ]
+  },
+  "scope": [
+    "Two unchanged released native plates. Shallow grey hip and the cream louvre band follow August 2024 imagery. Roof joins, heights and repeating bays are estimates.",
+    "The ochre rear roof follows undated overhead context with a shallow original hip, a neutral body and inferred rear elevations. The source labels do not establish owners, tenants or admission.",
+    "The apron trace is bounded by released road margins. One two-origin shoulder grate is surface detail. Two tree bases use three distinct camera origins with estimated species, trunks and foliage.",
+    "The remaining trees, parking arrangement, solar pole and gates stay unverified. The watch spot is outdoors on the roadside. No formal crossing or official service is inferred."
+  ],
+  "calibration": "Recalibrated in the Starlets bend review by matching the same root in two rotations from one panorama. The URL angle is the vertical field of view for these screenshots."
+}

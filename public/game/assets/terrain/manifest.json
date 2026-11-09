@@ -1,0 +1,2339 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-not-gameplay-enabled",
+  "version": "d58cff9fb260e233",
+  "zoom": 12,
+  "gridSize": 257,
+  "encoding": "int32-le-decimetres",
+  "sampleLocation": "pixel-centre-east-south-overlap",
+  "bounds": [
+    -0.5197049,
+    5.4706519,
+    0.6722593,
+    6.1076145
+  ],
+  "tileRange": [
+    2042,
+    1978,
+    2055,
+    1985
+  ],
+  "chunks": [
+    {
+      "key": "2042/1978",
+      "x": 2042,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2042-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 53659,
+      "sha256": "54548d0407542e9ba78ab0e47dd157441a4bcbeba32c3664664cc106ee40ceb7",
+      "min": 182.0,
+      "max": 664.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1979",
+      "x": 2042,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2042-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 57842,
+      "sha256": "d918be35a2bc5cfba07220c1e8c648c77ae4c1264c95ecabfe3b84c01b5e494d",
+      "min": 120.0,
+      "max": 445.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1980",
+      "x": 2042,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2042-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 60746,
+      "sha256": "823f08721d4a8c66d1687d87ffff16b908c58981fc6b948bc49c439009e2f01f",
+      "min": 72.0,
+      "max": 401.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1981",
+      "x": 2042,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2042-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 55482,
+      "sha256": "9d0475c5b9a316b2f2a89153fb3e11d65c846374c174fa103695c7f92d6d52e0",
+      "min": 50.0,
+      "max": 398.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1982",
+      "x": 2042,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2042-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 50594,
+      "sha256": "f3097779e4694c3d033ee8b00f4bc22be2dce57d8ae16b575025a1e332d00587",
+      "min": 32.0,
+      "max": 252.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1983",
+      "x": 2042,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2042-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 49288,
+      "sha256": "042e5983d947ad3d2bab993043fa9c93c8fb1b2387f722e08e96561aea3f8d82",
+      "min": 32.0,
+      "max": 234.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1984",
+      "x": 2042,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2042-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 45535,
+      "sha256": "ef24ff725efeb61a27c40d89cd53fe694b14fbfd1036155b34778b01a5620fd4",
+      "min": 21.0,
+      "max": 215.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2042/1985",
+      "x": 2042,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2042-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41203,
+      "sha256": "0454a4b99bfe0148bd24a77621fa42494295e45faf63e93206ff4270ac81ffb1",
+      "min": -1.2,
+      "max": 88.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1978",
+      "x": 2043,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2043-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 48528,
+      "sha256": "ff6258876929acaa2ca315986b3dd957cbbcc81c7b9a2c04dbbd23585a89efc0",
+      "min": 158.0,
+      "max": 256.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1979",
+      "x": 2043,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2043-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 49810,
+      "sha256": "79964598ec76db6908fff1167bd887554b9e515276868c804f20eb29f8be402c",
+      "min": 75.0,
+      "max": 232.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1980",
+      "x": 2043,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2043-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 50510,
+      "sha256": "5ec0577a33960ee43bcd707ecd03ff07c4b963956c3cc6063562a4c29ddf1f35",
+      "min": 46.0,
+      "max": 301.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1981",
+      "x": 2043,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2043-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 56008,
+      "sha256": "fd25815c8d767e68d371435b90af299d6357865d181e6ff098b8e012c237eaa8",
+      "min": 29.0,
+      "max": 494.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1982",
+      "x": 2043,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2043-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 43502,
+      "sha256": "b42a8b0185237267e2580c14efa29ec6b2cf41833389772bf052cb0e6ae3d7f0",
+      "min": 21.0,
+      "max": 283.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1983",
+      "x": 2043,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2043-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 38895,
+      "sha256": "e20831687461caf3a79dc12954eb76970b3feba032697342f47911813f00b3dd",
+      "min": 11.0,
+      "max": 95.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1984",
+      "x": 2043,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2043-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 40702,
+      "sha256": "2152f895fabe416636481a51807c9f5b341a5ec76956355ac3f734fd4ae8d45f",
+      "min": 2.0,
+      "max": 181.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2043/1985",
+      "x": 2043,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2043-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 30332,
+      "sha256": "5f46e9b7e68adecef2ef522a15ad8ffd62ee47552a3ac8604e3227fcefbf9359",
+      "min": -4.0,
+      "max": 167.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1978",
+      "x": 2044,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2044-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 48505,
+      "sha256": "c7220be3d126d521e2092097f9d3f91448f9fe2983bfaf77037db77afc425eee",
+      "min": 126.0,
+      "max": 317.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1979",
+      "x": 2044,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2044-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 53567,
+      "sha256": "4682a8bdc641aed57b4d9469880906c9b7cb47442f4c2665ba2e3fa86a5ff359",
+      "min": 53.0,
+      "max": 207.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1980",
+      "x": 2044,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2044-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 55317,
+      "sha256": "9b74d157eaa0941a559716f595f2399ddc17fe84b0ebc831fa4f37eddbea0097",
+      "min": 39.0,
+      "max": 270.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1981",
+      "x": 2044,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2044-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 54223,
+      "sha256": "2dca46e1b6a64157c0dfbdce2b5ba7124897c4fb675fda10bb850b75281de664",
+      "min": 33.0,
+      "max": 259.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1982",
+      "x": 2044,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2044-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 49510,
+      "sha256": "70fd82579147e7190acb1373a41b82df35e350a075a8d7c1e7e86c2a4cf8bbbc",
+      "min": 26.0,
+      "max": 323.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1983",
+      "x": 2044,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2044-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 44595,
+      "sha256": "b5590854ee8e648d41000fb35980667562666845b0a3afcf6477ff607ac8248c",
+      "min": 11.0,
+      "max": 185.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1984",
+      "x": 2044,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2044-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 48381,
+      "sha256": "61716925b5488b5b2a2d6b357cd90bba43f3ae73bf991f3f37bb4a3fc9087f9d",
+      "min": -5.0,
+      "max": 193.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2044/1985",
+      "x": 2044,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2044-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 11432,
+      "sha256": "7771993951d93be1b049c0da3e4930612eab90185d05901171e1a493291e7483",
+      "min": -3.0,
+      "max": 130.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1978",
+      "x": 2045,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2045-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 63361,
+      "sha256": "ab2d45f15763a2d24423de3c384152045ce714512576570915264be6ed3cd3ac",
+      "min": 139.0,
+      "max": 568.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1979",
+      "x": 2045,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2045-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 60149,
+      "sha256": "c3d6060cd68b365d66deeb4a6bc305ceccd02e89bc5676d19f5e77aceab1f493",
+      "min": 57.0,
+      "max": 387.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1980",
+      "x": 2045,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2045-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 61384,
+      "sha256": "01a4b84d027695d4c18148664e8b771137ee66d60b3a34d1d1b152a4c2d3cbbf",
+      "min": 75.0,
+      "max": 417.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1981",
+      "x": 2045,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2045-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 67044,
+      "sha256": "fd5c8c393449b291b2acb344e1924334f62d925e45116505e616b34f164be97b",
+      "min": 94.0,
+      "max": 451.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1982",
+      "x": 2045,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2045-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 62178,
+      "sha256": "4d4ce8b81d9bf11b4efe512026834a0156a77986e66605bb88e5a39bd6a3a48c",
+      "min": 47.0,
+      "max": 384.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1983",
+      "x": 2045,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2045-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 43468,
+      "sha256": "eb24731953e5e835d3a4e4f1ab33cfda713555b97ae88f0a53e175f78092ca4a",
+      "min": 15.0,
+      "max": 185.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1984",
+      "x": 2045,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2045-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 39254,
+      "sha256": "4ce684804d63b71a9c78c1abcd0137088b00ae03f837a0752c8934df39be9c5f",
+      "min": -16.0,
+      "max": 71.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2045/1985",
+      "x": 2045,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2045-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 2615,
+      "sha256": "c88f3924ac5b6ee664b1cd7416cc8a9be23d196b99cb9761575802b3a3f409e4",
+      "min": -188.0,
+      "max": 149.0,
+      "noDataSamples": 1
+    },
+    {
+      "key": "2046/1978",
+      "x": 2046,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2046-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 51123,
+      "sha256": "be9b3f54c7f6cbd69d1e14898f86dbebfc4b6fe392cbefa24db6fbe8c05682e0",
+      "min": 109.0,
+      "max": 380.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1979",
+      "x": 2046,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2046-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 56759,
+      "sha256": "530fd9c92c151332784adb87203d3014b3d4aa2b696025fde331b7ce9c78f1ba",
+      "min": 138.0,
+      "max": 469.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1980",
+      "x": 2046,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2046-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 68466,
+      "sha256": "dfedcb6cd4b5ad18ce29c1e83ad4eb75e115501ca0d4dde152ffe17ed346cd3a",
+      "min": 57.0,
+      "max": 503.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1981",
+      "x": 2046,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2046-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 57929,
+      "sha256": "65efee14c7fe840230c5af6f3a8048acbfdb7452e20b330b7cdaaee4712a899f",
+      "min": 41.0,
+      "max": 482.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1982",
+      "x": 2046,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2046-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 39673,
+      "sha256": "8fa9bfa952d4c9484155b81dcf279e834357912dc81e034b911638258455e444",
+      "min": 30.0,
+      "max": 135.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1983",
+      "x": 2046,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2046-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 39333,
+      "sha256": "e7ed54f1ec1b9006d008ced76c0271c4ba596f118a1830973c830a6b2cac0742",
+      "min": 12.0,
+      "max": 93.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1984",
+      "x": 2046,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2046-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 27143,
+      "sha256": "70e6973afb3bccad0989ee1a0e0f0c04528d4ef7af23b7bb66f9430e57ca4077",
+      "min": -22.0,
+      "max": 78.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2046/1985",
+      "x": 2046,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2046-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2047/1978",
+      "x": 2047,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2047-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 70060,
+      "sha256": "97b9ea2530f3c7f3de08a1127cdd4e4706a7d47970420182f381a202aea86d00",
+      "min": 49.0,
+      "max": 563.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2047/1979",
+      "x": 2047,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2047-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 71910,
+      "sha256": "c80b219604b90ce8cbfae956646880119b2bf0f02586aa231e28f8e031c5d7ee",
+      "min": 54.0,
+      "max": 516.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2047/1980",
+      "x": 2047,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2047-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 51579,
+      "sha256": "d04a300d11dce4ad7fe55786920def43d4dbf3e7631f59a6a63abdb7d4f813d0",
+      "min": 25.0,
+      "max": 433.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2047/1981",
+      "x": 2047,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2047-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 36505,
+      "sha256": "5ce5b145c8e3a4ecb29d6bcd4937f392b4babfd0705d10ae1535cef6f684fe7d",
+      "min": 14.0,
+      "max": 74.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2047/1982",
+      "x": 2047,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2047-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 38227,
+      "sha256": "84c9555814b38673bdd28b7612f1fa854f33005df6209f834c9c301c63a2c259",
+      "min": 10.0,
+      "max": 78.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2047/1983",
+      "x": 2047,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2047-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 39492,
+      "sha256": "7ac5159bee2434bde73fbf28d6215a02b469574b0b4d15a1f6055fe89078d274",
+      "min": -2.0,
+      "max": 63.0,
+      "noDataSamples": 87
+    },
+    {
+      "key": "2047/1984",
+      "x": 2047,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2047-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 7546,
+      "sha256": "189f24fe7406b51ec93ea0baed0b5283a2c2e8eb4848155c782602f536bc71e8",
+      "min": -3.0,
+      "max": 39.0,
+      "noDataSamples": 771
+    },
+    {
+      "key": "2047/1985",
+      "x": 2047,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2047-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 625,
+      "sha256": "18db4a9c53cf714cd5b7c1e13c77bf771a88d6de59139b8e50f7e696114a9f8f",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 771
+    },
+    {
+      "key": "2048/1978",
+      "x": 2048,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2048-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 42483,
+      "sha256": "050bcc0c57e134a9120c76e19329f3e024694a11c50d69009895a0813c8ce5cc",
+      "min": 10.0,
+      "max": 330.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2048/1979",
+      "x": 2048,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2048-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41592,
+      "sha256": "abeed57fc7de2b8d875210ce030e4207eadd755be42829c13ddf9979658fd3cd",
+      "min": 32.0,
+      "max": 227.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2048/1980",
+      "x": 2048,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2048-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 46367,
+      "sha256": "1b292f6fe5884ae57d12f29154575a9e1aa51c488986dda844fa0e58d39bdf95",
+      "min": 24.0,
+      "max": 260.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2048/1981",
+      "x": 2048,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2048-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 40830,
+      "sha256": "dbfa344039f475b08280b39c9a6e9dad76d70c66573c7e8da352890a2db4f586",
+      "min": 7.0,
+      "max": 173.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2048/1982",
+      "x": 2048,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2048-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 40310,
+      "sha256": "e5f60c0ef9448bfa2162f945b8905d2cdd69113cbccc22cbe9fcd8d1d97defec",
+      "min": -6.0,
+      "max": 73.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2048/1983",
+      "x": 2048,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2048-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 23073,
+      "sha256": "a72270c4a48bfe2bffbd57355494be5d76aeb98aa538ebee549997f39a152e08",
+      "min": -5.0,
+      "max": 55.0,
+      "noDataSamples": 62
+    },
+    {
+      "key": "2048/1984",
+      "x": 2048,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2048-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 622,
+      "sha256": "5d7d086d09c0a7cdae096e9677af88a758dc52f4a937b3b12468525e17dccf3d",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 514
+    },
+    {
+      "key": "2048/1985",
+      "x": 2048,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2048-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 622,
+      "sha256": "5d7d086d09c0a7cdae096e9677af88a758dc52f4a937b3b12468525e17dccf3d",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 514
+    },
+    {
+      "key": "2049/1978",
+      "x": 2049,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2049-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 35450,
+      "sha256": "feae8576aa899f987b9e17bdf0e3b414dc3ef28e59898eb7d21a29922d2ffe1a",
+      "min": -26.0,
+      "max": 68.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1979",
+      "x": 2049,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2049-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41445,
+      "sha256": "e5151af38636aa12584349ad19d6e12556133bb52ce3849cd35c4a149ef5923e",
+      "min": 6.0,
+      "max": 181.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1980",
+      "x": 2049,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2049-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 38489,
+      "sha256": "22920e900445bd03510fdaab3c71b24dd1a88793ddd1c34c43822ba4669fdd8f",
+      "min": 28.0,
+      "max": 145.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1981",
+      "x": 2049,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2049-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 36699,
+      "sha256": "0c7cea6e454731cd69bedaaf98e4ff361c44ef7e3ffaabfe197d438f0b4c8f62",
+      "min": 1.0,
+      "max": 86.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1982",
+      "x": 2049,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2049-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 33456,
+      "sha256": "918c3bce35c704f0c86ad0f66fe0ffbad01fad57c48d2ac8a4b4b72d8632dad0",
+      "min": -10.0,
+      "max": 44.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1983",
+      "x": 2049,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2049-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 1159,
+      "sha256": "c83d9c48ad80bc38c6a757cf12d2653eb1fbd972fa6f7f0a9f12fbbe5757b669",
+      "min": -1.0,
+      "max": 11.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1984",
+      "x": 2049,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2049-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2049/1985",
+      "x": 2049,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2049-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1978",
+      "x": 2050,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2050-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 40930,
+      "sha256": "a3b646a41d62fa640eda370584693d689b803e60b53781f854086fb35d31ee25",
+      "min": -245.0,
+      "max": 396.0,
+      "noDataSamples": 2
+    },
+    {
+      "key": "2050/1979",
+      "x": 2050,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2050-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 42779,
+      "sha256": "0af8f45e86b2f770ddc125d949877d4da22d21d11c7a485d5b046156265384a7",
+      "min": -8.0,
+      "max": 407.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1980",
+      "x": 2050,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2050-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 37451,
+      "sha256": "f6870fd2df6a5c3c949de628ab760f5223fabf7981fb37ee9eef7e8c413e8378",
+      "min": -7.0,
+      "max": 100.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1981",
+      "x": 2050,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2050-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 37929,
+      "sha256": "62d766ed618598a6791d0b726557b7f3132a013d45f9f82077189f8645b04813",
+      "min": -2.0,
+      "max": 52.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1982",
+      "x": 2050,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2050-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 19589,
+      "sha256": "6d5b4f9f2c8e56dc4429f88aefbae1b97e4d2823a5c9f0ce71dd4bcb43a0a2a3",
+      "min": -28.0,
+      "max": 103.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1983",
+      "x": 2050,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2050-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1984",
+      "x": 2050,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2050-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2050/1985",
+      "x": 2050,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2050-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1978",
+      "x": 2051,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2051-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 38546,
+      "sha256": "3c7ea38e1de96abdd6fa16c8e0a7389b113a1e615d643a1a7bee76130ce58a77",
+      "min": -50.0,
+      "max": 123.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1979",
+      "x": 2051,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2051-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 35751,
+      "sha256": "ae1a1bb1443dbbf435a5338c30f9afecc05b8a7449f54f3de49238ee6bd7092f",
+      "min": -185.0,
+      "max": 142.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1980",
+      "x": 2051,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2051-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 40047,
+      "sha256": "be6485880db3ea9240c3a0cf872c0a3644e39d1e7a978c75661f709177b3ab21",
+      "min": -4.0,
+      "max": 63.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1981",
+      "x": 2051,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2051-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 42869,
+      "sha256": "eb5b8f092e17b3667856e8da5811a85e39f0a52f5c1ed14437c66df60bcdffe2",
+      "min": -44.0,
+      "max": 46.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1982",
+      "x": 2051,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2051-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 7739,
+      "sha256": "6b9c6a6f5bd94529ce2806ee86c09908129093ff2d5dbdfad1a8f0da3845a234",
+      "min": -12.0,
+      "max": 25.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1983",
+      "x": 2051,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2051-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1984",
+      "x": 2051,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2051-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2051/1985",
+      "x": 2051,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2051-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1978",
+      "x": 2052,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2052-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 35630,
+      "sha256": "f7aa30e0b11451fdedfef9745800bf5e58b021f843b72043d8b0a18b2addeb2d",
+      "min": -11.0,
+      "max": 42.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1979",
+      "x": 2052,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2052-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41611,
+      "sha256": "688606f579d96dc117b3af7964cbf36f6685790e54a818fe83ed1a41654c9ce6",
+      "min": -12.0,
+      "max": 46.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1980",
+      "x": 2052,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2052-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41444,
+      "sha256": "db00e1d319a7fc8d71e1821d96f95aa7cab169cd1487ac668b9003943eeccc87",
+      "min": -5.0,
+      "max": 63.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1981",
+      "x": 2052,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2052-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 36467,
+      "sha256": "21c7b8924de87c04cf764f836ab541c80d3fd2eb49aad04d1894c7fe3d7ac662",
+      "min": -41.0,
+      "max": 58.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1982",
+      "x": 2052,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2052-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 2559,
+      "sha256": "57af83526812ddeb37b12915ff0d13eedbd1a2c8fefa6eb373fdb54736d6514b",
+      "min": -9.0,
+      "max": 12.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1983",
+      "x": 2052,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2052-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1984",
+      "x": 2052,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2052-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2052/1985",
+      "x": 2052,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2052-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1978",
+      "x": 2053,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2053-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41757,
+      "sha256": "5a7d9e62ed2ceb3e4ad1463fbfa0f639fca565e71867c79ca8dcdae255162b7f",
+      "min": -11.0,
+      "max": 50.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1979",
+      "x": 2053,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2053-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 37203,
+      "sha256": "80645db255e35460b866ccbeb5c3e8553df707eb92a7efc9c321a194a943f304",
+      "min": -14.0,
+      "max": 72.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1980",
+      "x": 2053,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2053-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 37935,
+      "sha256": "7ebadd79d54f45d00817ec7c7b42a49d5cbe965cedc300bc68e722c8e318ab56",
+      "min": -1.0,
+      "max": 50.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1981",
+      "x": 2053,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2053-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 30428,
+      "sha256": "4faa6a3428ea5ce8e20eb3174c16120e239113247ffe462bda183369927dc82d",
+      "min": -98.0,
+      "max": 38.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1982",
+      "x": 2053,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2053-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 2076,
+      "sha256": "83d0fcd7c013132b8d2b4fe9a58d7e5f5848465dee57510fdfc1d6d72a928c1c",
+      "min": -14.0,
+      "max": 7.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1983",
+      "x": 2053,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2053-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1984",
+      "x": 2053,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2053-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2053/1985",
+      "x": 2053,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2053-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1978",
+      "x": 2054,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2054-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 40298,
+      "sha256": "82e765e7729412c229cf6da0b80edbd81286a0ce09d1ab397b488aafb9f14efc",
+      "min": -7.0,
+      "max": 64.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1979",
+      "x": 2054,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2054-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 39048,
+      "sha256": "55b9654ef3e698f8c21c589c885e5df5c6f0ac5e4524ce841e47879d52aa4bd0",
+      "min": -18.0,
+      "max": 84.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1980",
+      "x": 2054,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2054-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 37972,
+      "sha256": "87c6ff650b56bf25ed34a2e0a5d653a9166fbe3a9cb69e6760eb23ca40f2707a",
+      "min": -12.0,
+      "max": 41.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1981",
+      "x": 2054,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2054-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 36957,
+      "sha256": "e6c4309cf1f2a9de676b59ad526537f2eb04ad5071c91a37485b35312309a95d",
+      "min": -22.0,
+      "max": 23.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1982",
+      "x": 2054,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2054-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 7301,
+      "sha256": "589e444ad26c06d2f8789cf5bbb0a9e01a356b9984c8e63e76ae888ca1d8ba93",
+      "min": -11.0,
+      "max": 15.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1983",
+      "x": 2054,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2054-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1984",
+      "x": 2054,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2054-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2054/1985",
+      "x": 2054,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2054-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1978",
+      "x": 2055,
+      "y": 1978,
+      "url": "d58cff9fb260e233/2055-1978.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 41156,
+      "sha256": "67e55fcc0840466388a77b6773f86fa044a392b68b327107e51d2d834dd6e052",
+      "min": 5.0,
+      "max": 75.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1979",
+      "x": 2055,
+      "y": 1979,
+      "url": "d58cff9fb260e233/2055-1979.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 38194,
+      "sha256": "ad2ba814cb517dc54adb32c67c4bbcdee7c8c7309ed2e4bd7c8ca1843141fa36",
+      "min": -15.0,
+      "max": 46.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1980",
+      "x": 2055,
+      "y": 1980,
+      "url": "d58cff9fb260e233/2055-1980.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 38559,
+      "sha256": "f792dd0fbd0e6a228fc3575c7bc208d6d4462ed368d9e38b0b667c00cf29f5c9",
+      "min": -56.0,
+      "max": 57.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1981",
+      "x": 2055,
+      "y": 1981,
+      "url": "d58cff9fb260e233/2055-1981.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 39333,
+      "sha256": "70b0f1e39f8a27020711a471517abe4be42aa2ce5acae63384b0dc1e7787f0d9",
+      "min": -185.0,
+      "max": 44.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1982",
+      "x": 2055,
+      "y": 1982,
+      "url": "d58cff9fb260e233/2055-1982.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 9441,
+      "sha256": "39c9704f3088bc5313589e16066d2db681974c52aef070074f6ecedc421d39c9",
+      "min": -24.0,
+      "max": 25.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1983",
+      "x": 2055,
+      "y": 1983,
+      "url": "d58cff9fb260e233/2055-1983.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1984",
+      "x": 2055,
+      "y": 1984,
+      "url": "d58cff9fb260e233/2055-1984.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    },
+    {
+      "key": "2055/1985",
+      "x": 2055,
+      "y": 1985,
+      "url": "d58cff9fb260e233/2055-1985.bin.gz",
+      "bytes": 264196,
+      "compressedBytes": 289,
+      "sha256": "259ed407692ce420a3c27c9ed3515f5ba1e756c9ac279133e8a53cf21a4d3fd0",
+      "min": 0.0,
+      "max": 0.0,
+      "noDataSamples": 0
+    }
+  ],
+  "compressedBytes": 3601654,
+  "min": -245.0,
+  "max": 664.0,
+  "noDataValue": -2147483648,
+  "noDataSamplesIncludingSharedEdges": 2722,
+  "qualityGate": "Flag samples outside regional review range [-250,1500] m as missing; preserve source bytes. Investigate Greenwich seam artifacts before gameplay activation.",
+  "nominalSampleSpacingMetres": 38.02,
+  "source": {
+    "provider": "Mapzen / Tilezen Terrain Tiles, AWS Open Data",
+    "registry": "https://registry.opendata.aws/terrain-tiles/",
+    "encodingDocumentation": "https://github.com/tilezen/joerd/blob/master/docs/formats.md",
+    "rights": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "attribution": "Mapzen terrain; SRTM / GMTED2010 data courtesy of USGS; ETOPO1 courtesy of NOAA.",
+    "reviewed": "2026-10-23",
+    "acquisitionDate": null,
+    "verticalDatum": "Per-tile provenance not supplied; establish datum against surveyed control before accuracy acceptance.",
+    "modifications": "Terrarium RGB decoded to metres, quantized to 0.1 m (not 0.1 m accuracy), duplicated east/south edge samples, gzip packed.",
+    "sourcePins": [
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1978.png",
+        "sha256": "1fc72064c68bdc8d0e4f65037272e68fdaa161a3e35263a2c7798b1693c7dfd7",
+        "bytes": 37834,
+        "providerLastModified": "Wed, 15 Nov 2017 14:01:34 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1979.png",
+        "sha256": "d1c0cb50f4e2997ab2be58f635de36233fe7c4a8a90959d59c6c88f4fcd34bc8",
+        "bytes": 38388,
+        "providerLastModified": "Wed, 15 Nov 2017 14:01:40 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1980.png",
+        "sha256": "e19e924fbd7aed3f473851edb00d4bf1ff31815ecaab60ccfbdc86bae1ab2e71",
+        "bytes": 39431,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:47 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1981.png",
+        "sha256": "72513cbe4c3d70d85835000a34a49264836b00715f359c73cca8ac563e3976e6",
+        "bytes": 37627,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:51 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1982.png",
+        "sha256": "9762b7496812d9b4a7556b89e66b8d1cd49c0de1185610146a7f2756f8241b79",
+        "bytes": 33810,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:53 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1983.png",
+        "sha256": "fcf5e1441b745d323e27193ed98051473c5f765725f7d4e853da5160239c44c1",
+        "bytes": 32539,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:58 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1984.png",
+        "sha256": "0a5c5984545f91c4ecd3ce9141c316d56b3e2679966d1c2fe246cacc8dbbc5ce",
+        "bytes": 31517,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:11 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1985.png",
+        "sha256": "7a15461e6590c9fbcb98f26fe7639a0e50b83f5f1e12b907b79575448d8c6036",
+        "bytes": 29805,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:16 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2042/1986.png",
+        "sha256": "1e27842df1adae7a3cd7eed3681c2fa9f2203296dd472c78b4b6a544d35772ab",
+        "bytes": 24913,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:18 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1978.png",
+        "sha256": "74bbd573c62837400f196d877b52679d7a09fff47d9a4483f9483e1ec4abe944",
+        "bytes": 35590,
+        "providerLastModified": "Wed, 15 Nov 2017 14:01:36 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1979.png",
+        "sha256": "1c6d0b1315e212899cbb2cd3e025d910ba31c112651cf0c3698fd81515d51f83",
+        "bytes": 34980,
+        "providerLastModified": "Wed, 15 Nov 2017 14:01:38 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1980.png",
+        "sha256": "81ce0ad63ca57953c4e3c3759835f90997804bb7e43e774fa16c878c942e557b",
+        "bytes": 33835,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:48 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1981.png",
+        "sha256": "9f42a59070a767c46a47f2f31d69b4e7a6bf370d5e8cff0a463dc71b8333592f",
+        "bytes": 35973,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:50 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1982.png",
+        "sha256": "68cdcb587dde0c8a51939ab00669fb4c173ee1b003ea28457694a149ab3e2dd0",
+        "bytes": 31361,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:55 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1983.png",
+        "sha256": "215194ae064bc5f4632184c9d7c840ce65c150cb23956c5e0c2ef2f5d65181ce",
+        "bytes": 28641,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:56 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1984.png",
+        "sha256": "b0d4659614332f9a84aa60c4fcc14cab721cfd639b714c85c1019c25c656868b",
+        "bytes": 37692,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:13 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1985.png",
+        "sha256": "a71fd8cd2b4188dec3b9ade08ef011f578489f80c057829e6b057f1b4ef918cd",
+        "bytes": 27363,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:15 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2043/1986.png",
+        "sha256": "fc65b8b5f595e9c03003b52aa3faa548845537458512d50d4e249f94c3b0390f",
+        "bytes": 982,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:19 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1978.png",
+        "sha256": "ec12e5b2daae8ce1785bead7b1b08b435db4e16079fac13efca921553a6c05a3",
+        "bytes": 35048,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:08 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1979.png",
+        "sha256": "5e2a9bc8252f104f3e1f3d60cc429fbe99808a627ec81433180400470c9670c0",
+        "bytes": 35821,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:13 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1980.png",
+        "sha256": "b8a43fb5bc531dfe09fa6dcc5e3639c275a4eff5bbf92941f113c786c72a3473",
+        "bytes": 36119,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:14 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1981.png",
+        "sha256": "8eda49ee0edbe99b2a9e8d4db7bdcc027b5dad8859c3e0685b6c94f207991559",
+        "bytes": 34903,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:19 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1982.png",
+        "sha256": "945d6c8bbae5cde29d8eb17e8e1268034f78ae6a1b5822d2a26575055c878510",
+        "bytes": 32969,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:33 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1983.png",
+        "sha256": "e03b3b51d7978a138d0d1a7f40a5692368e31fdd7e0a2e7712d43fe6eafabb51",
+        "bytes": 29952,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:39 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1984.png",
+        "sha256": "849788e37419a0a7cb86ddd7faa64a5ebe87d99980fbf9572ed78d0a703cb6ca",
+        "bytes": 39425,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:29 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1985.png",
+        "sha256": "2c5243682f268cf0b088283d4cac322d76a4169b7ad5aa8439962a6150c98229",
+        "bytes": 14078,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:33 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2044/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:44 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1978.png",
+        "sha256": "9d495c0b21da3f33317b4e7178210c8d8dfb4027de317455f9aff74a03a51e93",
+        "bytes": 39983,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:09 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1979.png",
+        "sha256": "69fb90917160155b4f132a5845d7d6af088d40e10ea33e0b830e8044c503abff",
+        "bytes": 37418,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:11 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1980.png",
+        "sha256": "82912617427113244bd69af2d72856a019955b1ec77f471c2ef2c57250a27594",
+        "bytes": 38753,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:16 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1981.png",
+        "sha256": "42b44a5a1ac647165a2b34182f6c40111708e1ce887c82845350627162ac0f20",
+        "bytes": 39750,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:17 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1982.png",
+        "sha256": "34a8e55bdfd575c7dadff5391f779c453c2eb7de9cb37a14ae77e6d576d40f19",
+        "bytes": 37433,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:34 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1983.png",
+        "sha256": "360fcb79f0e2aa53567c9002231fb4597f500e1bf8e226cbb8b5c6707c5e1d0c",
+        "bytes": 29272,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:36 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1984.png",
+        "sha256": "1ee183e7173c3b010a0333f074f99c7486867b0e3cc8e36b9dea368d58ca6ecd",
+        "bytes": 31749,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:30 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1985.png",
+        "sha256": "4578226e97829c48ab8451f14d76ad5671325c4d3c0abba803dfbfa16c1a0958",
+        "bytes": 5100,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:32 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2045/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:45 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1978.png",
+        "sha256": "fb7c302e5e985cd492f48833cfd150b1b9cf4dc0bc1b3ab34839a0b0f226bf1d",
+        "bytes": 33562,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:01 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1979.png",
+        "sha256": "bab3dd9e1ada6aa7a42c913541b3592d1436e69755dfdad1cb154529a8ec3992",
+        "bytes": 35208,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:06 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1980.png",
+        "sha256": "694e975aaadd6e9e8ae5cb257c41b9668179d317dd8e143b6e5b0f76149b81b2",
+        "bytes": 41564,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:21 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1981.png",
+        "sha256": "dd64592398e8a59552f6af195f83df84a809cf9223f8ccc898986d09c10418df",
+        "bytes": 35765,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:25 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1982.png",
+        "sha256": "7de5398466cc787ea310d213a44a58bbb797d8be02a23b3cc04a6c8479efaf6f",
+        "bytes": 28345,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:27 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1983.png",
+        "sha256": "cedce65939e10cb39a0b062855c8de1ede9e13bbeec36a9707eef76bf32b96da",
+        "bytes": 28904,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:31 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1984.png",
+        "sha256": "6db292cba65d5e0a625dd112083cee322a279befc1556d6314946c8193c60c56",
+        "bytes": 22448,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:35 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:39 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2046/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:40 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1978.png",
+        "sha256": "4d80aa63f99024b42b831dd6083520b37d2d4c46a926753fe779200e69ba072c",
+        "bytes": 40934,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:03 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1979.png",
+        "sha256": "9e64be427317854251dc12a201aff3e5f2dba3cdd7ba0c491fc49af0d2cdc887",
+        "bytes": 42614,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:04 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1980.png",
+        "sha256": "ebedbb6610f8cbf8078615b606b81e1c2a1c8511fea34fa1ce7e90faa4fdb0a6",
+        "bytes": 35585,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:22 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1981.png",
+        "sha256": "b10cbd5d99ce523529b96d3352f671040a1dca92e449f6ea845db696a4540d20",
+        "bytes": 27847,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:24 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1982.png",
+        "sha256": "d4b2cb458f1f7ec1448f7ba46069e12179eed8fbc7c180ac18239fc7fcd21891",
+        "bytes": 30169,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:28 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1983.png",
+        "sha256": "68613b3da9a9cee369dec870bfcec99940adbf7e19c5da21d0fb648966caab69",
+        "bytes": 31148,
+        "providerLastModified": "Wed, 15 Nov 2017 14:02:30 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1984.png",
+        "sha256": "34ada4bc46c4bba16b0f53688734489a1af87d644509c8ca3b61524b85ad1a51",
+        "bytes": 7363,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:36 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1985.png",
+        "sha256": "7fb6e8e25cbcd7afafc0358df59c7a6fc3188e0ba95ca1d60f18949fa0ccfe9a",
+        "bytes": 770,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:38 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2047/1986.png",
+        "sha256": "7fb6e8e25cbcd7afafc0358df59c7a6fc3188e0ba95ca1d60f18949fa0ccfe9a",
+        "bytes": 770,
+        "providerLastModified": "Wed, 15 Nov 2017 13:53:41 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1978.png",
+        "sha256": "c374e9b5c860e7f7dcf2071dfb0b2b7e76f20294dbeda7b40fb29377f48d26bf",
+        "bytes": 31600,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:51 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1979.png",
+        "sha256": "fa573842640ca6fbf459f44ac2dde062d34a7f3d4735a0e818d2523e5cf1d1f0",
+        "bytes": 30869,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:55 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1980.png",
+        "sha256": "697a6afe3f0537475bfd377cd6dcdbc139dc0afc960c3aab593408a522dc992d",
+        "bytes": 33275,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:44 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1981.png",
+        "sha256": "ccfeedcb0e9fbd48c042d12632727240480a81eb39c0e2175882cc22bf30bbd1",
+        "bytes": 30761,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:49 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1982.png",
+        "sha256": "4b345c16d71aff6af8c31bc7141ca39cbc556a4df9e663a075388ad144f9ce7c",
+        "bytes": 31881,
+        "providerLastModified": "Wed, 15 Nov 2017 16:44:02 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1983.png",
+        "sha256": "afdf485dc1de91435d73e551907c36a0d6d0c315e243945e4d2ae8694a865051",
+        "bytes": 20796,
+        "providerLastModified": "Wed, 15 Nov 2017 16:44:06 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1984.png",
+        "sha256": "340d7745a7c79e46716d13a7569ac7737cd560b26a85e57e0ed9556fae7d526b",
+        "bytes": 774,
+        "providerLastModified": "Wed, 15 Nov 2017 16:18:55 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1985.png",
+        "sha256": "340d7745a7c79e46716d13a7569ac7737cd560b26a85e57e0ed9556fae7d526b",
+        "bytes": 774,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:00 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2048/1986.png",
+        "sha256": "340d7745a7c79e46716d13a7569ac7737cd560b26a85e57e0ed9556fae7d526b",
+        "bytes": 774,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:11 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1978.png",
+        "sha256": "d2526cd85eab5e3a5420794a3daef2786a3d8412673c0e002fda7db15ad1be3c",
+        "bytes": 32198,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:52 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1979.png",
+        "sha256": "0d34a14d7677418e16a98c13b432128cbc395febad15a8397a031cafee635a62",
+        "bytes": 31539,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:53 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1980.png",
+        "sha256": "c65cf143e8110ae3d5dd24abbd12dd546c2d7ced4bc1d5c0d3ceef416a0387ba",
+        "bytes": 30162,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:45 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1981.png",
+        "sha256": "995768101ce3aa772a0c6794eb45b39755dd5e380287418afbb83e6b51d681f2",
+        "bytes": 28915,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:47 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1982.png",
+        "sha256": "1fd2c5d549e266d8ff59f428da089248d523c6a18a2a47f990abcd56d0e73513",
+        "bytes": 27999,
+        "providerLastModified": "Wed, 15 Nov 2017 16:44:03 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1983.png",
+        "sha256": "85ad9dda8f58b1c3887b36c640f7f39b830987323d24b0bda9d72e79d06241d1",
+        "bytes": 2047,
+        "providerLastModified": "Wed, 15 Nov 2017 16:44:05 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:18:57 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:18:59 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2049/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:12 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1978.png",
+        "sha256": "d1ebad1f365978e58b0e31ec58b6171837f540f3ecb081979ae88d5ac159d9c7",
+        "bytes": 36354,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:45 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1979.png",
+        "sha256": "a1d1f3a02ca926313eaafb18ae5796300d687cc36fac57013989ba167932eb54",
+        "bytes": 31138,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:49 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1980.png",
+        "sha256": "482a069dd91007ceb21147d2f325fd1fd3787cbe602292a6d681ef31293ba9c1",
+        "bytes": 30150,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:50 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1981.png",
+        "sha256": "d1799aebe52b60d893806b148cfc2dfd8c3af3db7476fd6c93e9dba7de1d3244",
+        "bytes": 30128,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:55 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1982.png",
+        "sha256": "e1a734815aa98cb4db3fee2b4c86950b4f238dee18d4660fc5925b9cb5dc57b7",
+        "bytes": 20522,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:57 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:44:01 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:01 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:05 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2050/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:06 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1978.png",
+        "sha256": "fc15ccc07a6a8b1e54087f43d819b1025984fe08bee6d05539096e636e656fae",
+        "bytes": 36518,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:46 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1979.png",
+        "sha256": "79371a45608ed0c3c44a753904fff8c41785ef87a84b3540b68b5c2a96e7c67c",
+        "bytes": 33036,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:48 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1980.png",
+        "sha256": "b495df945a9637fa8de42b596508043966fac13fabbc15b4ff529727dbad9bb2",
+        "bytes": 32245,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:52 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1981.png",
+        "sha256": "f18302548349935abf95a2f7b3a97f527fbe7bea23f9a824d3d18556ebd07e81",
+        "bytes": 36655,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:54 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1982.png",
+        "sha256": "3b48b949b051a0bb1d17a45c99ac2ce4899d5276fd4ee193c9303c97bcb5f080",
+        "bytes": 10771,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:58 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:59 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:02 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:04 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2051/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:07 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1978.png",
+        "sha256": "da581cc10e5e0e753d229199cffef69c0932792ed0d8d46f06f8631e0ace0ca7",
+        "bytes": 32867,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:15 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1979.png",
+        "sha256": "b69a2677fbffe8fdf34245921615158c09d93351124cd1fd3db352c484bf2ec5",
+        "bytes": 37627,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:20 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1980.png",
+        "sha256": "e1afe0bde9ba32e07868ff91eb01d28ffa3f41756af8cf8da8b4e315c555ee71",
+        "bytes": 33767,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:21 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1981.png",
+        "sha256": "53cc6728301cbd9ba46fcc3c9dcc6ce765f59e0fb79d5853a7230694d417fea9",
+        "bytes": 41528,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:26 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1982.png",
+        "sha256": "7b506eab60463cdbd8c92d3529fcd111d9fed787bb57fdad62bcd0a40fb6a7f3",
+        "bytes": 5891,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:39 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:42 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:15 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:19 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2052/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:29 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1978.png",
+        "sha256": "5d2de020a55fa20974e997c1c0dee5850681d8baf7a7a2b20d05d499abdf8b6a",
+        "bytes": 39371,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:17 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1979.png",
+        "sha256": "175ca29fe7f229d01f719cb2cb0c632775778b5b8027616f849bfbe451b69415",
+        "bytes": 37476,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:18 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1980.png",
+        "sha256": "2891ac431022dbc0b8148bb9f78b011a3d8419879a801e0bdd3d581714382638",
+        "bytes": 30814,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:23 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1981.png",
+        "sha256": "bfd6f3ebfc066e77624255fbc4b63d979b6d6af6b29bb1da5abb34a442839871",
+        "bytes": 44548,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:24 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1982.png",
+        "sha256": "9f3b355f9ab93956ede49d84786399923d764ef780e01592b990a7f2d607b83e",
+        "bytes": 5201,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:40 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:41 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:16 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:18 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2053/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:31 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1978.png",
+        "sha256": "bd976ea2947f9d09f6bc6875a4146b7d99b4feea3f98285ee761f4ff0b6a7aad",
+        "bytes": 32903,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:09 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1979.png",
+        "sha256": "5910362811b6e20f9b7070ac71747d7a37d370c069d337410f3e295fe40017b6",
+        "bytes": 41910,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:14 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1980.png",
+        "sha256": "1373bcc36219b4bf2df44852458930690120d089b778794ed2b217a37b0728ab",
+        "bytes": 36684,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:27 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1981.png",
+        "sha256": "721355c82db5459780146699e53f8f031f8e1bf200ea80040506d91d6297ef19",
+        "bytes": 43513,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:32 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1982.png",
+        "sha256": "cee88038bb37586e7897e04c7b5b4ef0f7727f73245655fe54f052fa6219a770",
+        "bytes": 11557,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:33 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:37 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:20 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:24 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2054/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:25 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1978.png",
+        "sha256": "bc5590540f108f88ada582b2b7481b180643649cfdb1e068d093a62cc8711048",
+        "bytes": 31816,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:11 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1979.png",
+        "sha256": "23bb44b6db1c4f7b4422904affebd8719f6c70cde9d846f48b0d2b0f39c6be55",
+        "bytes": 33713,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:12 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1980.png",
+        "sha256": "d3a4da8386c1514e2de84dafb21a2076840690c89e2f08f6e98b5861b93ba147",
+        "bytes": 46841,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:29 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1981.png",
+        "sha256": "28801dd328bedf6bb4bf89b2ebdf65ddb40ad3ca0cb5464bdfda132d4cd419f9",
+        "bytes": 50681,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:30 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1982.png",
+        "sha256": "6a3e6f28249ee7c20342084be0ae190d550805067716e3770da8e7068a32f24c",
+        "bytes": 16308,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:35 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:43:36 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:22 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:23 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2055/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:19:26 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1978.png",
+        "sha256": "cdcddf21b4af8ab5a4fb387fddc37d1f8bda197b85e85c5796ac322af619009a",
+        "bytes": 32767,
+        "providerLastModified": "Wed, 15 Nov 2017 16:41:22 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1979.png",
+        "sha256": "e503c4d99bc765719b14dfd2f30663bdf217328e074cdb4bf7f923126511c5e3",
+        "bytes": 36285,
+        "providerLastModified": "Wed, 15 Nov 2017 16:41:27 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1980.png",
+        "sha256": "be5bbb9ad695366ddfe64ba146e6d9a67240976cfcaa59eced531b3d11dd6b1a",
+        "bytes": 40274,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:10 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1981.png",
+        "sha256": "4b71e4ccded05c08e43e124d7700ef3cdfb93d7aed603a14545774c316fce65e",
+        "bytes": 41548,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:15 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1982.png",
+        "sha256": "807a225bde324cb06dbf57a51c412286436cb9a6384d2738b80a804c46c04a77",
+        "bytes": 14762,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:27 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1983.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:42:31 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1984.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:20:09 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1985.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:20:13 GMT",
+        "acquisitionDate": null
+      },
+      {
+        "url": "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2056/1986.png",
+        "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+        "bytes": 757,
+        "providerLastModified": "Wed, 15 Nov 2017 16:20:22 GMT",
+        "acquisitionDate": null
+      }
+    ]
+  },
+  "limitations": [
+    "Historical merged DEM, not a current 2026 ground survey.",
+    "Approximately 38 m sample spacing cannot resolve kerbs, gutters, stairs or every small mound.",
+    "Merged DEM may include canopy/building artifacts and shoreline uncertainty; validate before grounding authored places.",
+    "Negative bathymetric heights are retained; water surfaces need separate consistent geometry.",
+    "Gameplay integration requires shared camera, object, road, bridge, collision and server height rules."
+  ]
+}

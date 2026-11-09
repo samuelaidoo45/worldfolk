@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "finance-dated-aerial-roofs-2025",
+  "reviewedOn": "2026-10-29",
+  "projection": {
+    "kind": "web-mercator-cached-display-tiles",
+    "level": 19,
+    "tileSize": 256,
+    "originTile": [
+      261856,
+      254049
+    ],
+    "viewport": [
+      512,
+      512
+    ],
+    "independentGroundControlVerified": false
+  },
+  "source": {
+    "serviceUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "metadataDocumentation": "https://support.esri.com/en-us/knowledge-base/how-to-view-the-world-imagery-basemap-metadata-in-arcgi-000018129",
+    "metadataUrls": [
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19700445%2C5.54874875&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1970847%2C5.54901935&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson"
+    ],
+    "citations": [
+      {
+        "OBJECTID": 5759920,
+        "SRC_DATE": 20250411,
+        "SRC_RES": 0.31,
+        "SRC_ACC": 8.47,
+        "SAMP_RES": 0.3,
+        "SRC_DESC": "WV03",
+        "MinMapLevel": 19,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1744329600000,
+        "NICE_DESC": "Vantor",
+        "Shape_Length": 115891.86027783684,
+        "Shape_Area": 130154989,
+        "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      {
+        "OBJECTID": 5759920,
+        "SRC_DATE": 20250411,
+        "SRC_RES": 0.31,
+        "SRC_ACC": 8.47,
+        "SAMP_RES": 0.3,
+        "SRC_DESC": "WV03",
+        "MinMapLevel": 19,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1744329600000,
+        "NICE_DESC": "Vantor",
+        "Shape_Length": 115891.86027783684,
+        "Shape_Area": 130154989,
+        "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      }
+    ],
+    "copyright": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+    "rights": "Provider imagery research reference only; no source pixels, image mosaics or textures redistributed as game assets. Original native-contour geometry and estimated colour fields only.",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "releaseLabelIsNotPublicationDate": true
+  },
+  "displayTiles": [
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254050/261857",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254050-261857.jpg",
+      "bytes": 17507,
+      "sha256": "1b4ad397e2f1ddd683b380f885fbfb18e701c2e1735faa18e4d510b301fecc1b",
+      "z": 19,
+      "x": 261857,
+      "y": 254050
+    },
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254049/261856",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254049-261856.jpg",
+      "bytes": 18599,
+      "sha256": "4db2ce6f3fe17876a4724223bc85b7d09a88ab2f51c7b77753bb4867119226a0",
+      "z": 19,
+      "x": 261856,
+      "y": 254049
+    },
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254049/261857",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254049-261857.jpg",
+      "sha256": "7cfad4dc347bcd0c6c220270113498500399768917ba912d31176b26118886cf",
+      "z": 19,
+      "x": 261857,
+      "y": 254049
+    },
+    {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254050/261856",
+      "path": ".cache/city-finance-aerial-roofs/display-tile-19-254050-261856.jpg",
+      "sha256": "a5c76db03fc0a9b9dd6d25e96741caefbc070a217f89315746d19b67f84e05fb",
+      "z": 19,
+      "x": 261856,
+      "y": 254050
+    }
+  ],
+  "roofs": [
+    {
+      "sourceId": 1017661994,
+      "colour": "#bdb08d",
+      "sourceWallHeight": 4.5,
+      "scope": "Cream/buff visible roof-area colour context. Existing native rectangle and neutral body; exact pitch, ridge, rooftop fixtures and 2016 street gable correspondence remain unresolved.",
+      "nativeGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4"
+    },
+    {
+      "sourceId": 1275502160,
+      "colour": "#b5a17b",
+      "sourceWallHeight": 4.5,
+      "scope": "Selected tan/brown rear roof-area context, independently located with adjoining blue/white compound roof groups. Blue patch immediately south is outside this native context and remains unassigned; no extension or tenant is invented.",
+      "nativeGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1"
+    }
+  ],
+  "limits": [
+    "Capture11April2025is older than365days on29October2026; historical/context estimate, not current-condition certification.",
+    "Provider0.31m resolution is not8.47m absolute positional accuracy. Tile coordinates are exact display geometry, not independently surveyed roof/ground control. Off-nadir roof displacement, canopy, shade and map/source age remain unresolved.",
+    "Native contours/holes, owners, source/default4.5m body heights and empty names are retained. Flat context surfaces are deliberately unresolved pitch placeholders, not observed flat-roof proof. No new facade windows, interior, admission or private activity is inferred.",
+    "Neither aerial context binds the small gable from January2016 Street View to a particular native building. No imagery pixels become runtime materials."
+  ]
+}

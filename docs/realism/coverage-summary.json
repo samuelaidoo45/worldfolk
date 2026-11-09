@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-10-21",
-  "items": 292,
+  "as_of": "2026-11-02",
+  "items": 293,
   "areas": 443,
   "zones": 41,
   "components": 72,
   "places": 12038,
   "streets": 6209,
   "status_counts": {
-    "In progress": 65,
-    "Queued": 220,
+    "In progress": 69,
+    "Queued": 217,
     "Expansion": 6,
     "Research": 1
   },

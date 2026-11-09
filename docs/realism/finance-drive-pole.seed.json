@@ -1,0 +1,20 @@
+{
+  "id": "finance-drive-concrete-pole",
+  "zone": "west-south",
+  "referenceId": "finance-drive-pole-2016",
+  "frameId": "finance-low-perforated-wall",
+  "alongMetres": 4.2,
+  "publicOutsetMetres": 0.4,
+  "base": 0.1,
+  "height": 6.2,
+  "radius": 0.13,
+  "topRadius": 0.075,
+  "attachmentHeight": 5.65,
+  "loopRadius": 0.16,
+  "sourceLimits": [
+    "Saved Jan2016 panorama F3UNXXgySSQ0qn5S7pDGWQ, heading170/pitch8/FOV50. Capture day/publication/upload unknown; reviewed29Oct2026.",
+    "Single-camera source binding, nominal GPS/heading uncertainty. Local wall-frame placement, dimensions, attachment and loop shape estimated; no independent surveyed triangulation.",
+    "Grey tapered concrete shaft and small attachment/slack loop only. Long outgoing cables/endpoints/provider/voltage/current operation unverified; do not invent a live electrical network.",
+    "Original geometry and colours; no photographed notices, numbers or other pixels redistributed."
+  ]
+}

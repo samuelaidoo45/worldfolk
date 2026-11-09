@@ -1,0 +1,211 @@
+{
+  "sourceFile": "docs/realism/valco-clogsag-source.json",
+  "inputs": {
+    "docs/realism/valco-clogsag-source.json": "61a0bee208ee70910f85c12f2ce6f3f4079dfbe6c586cc18bc9dd9525c9cf87d",
+    ".cache/city-valco-clogsag/head-on.jpg": "d703d349c9f72772b42f2488710c2b2397cc5d55ddbbaa4f2787125af47fca29",
+    ".cache/city-valco-clogsag/valco-mouth.jpg": "2f32abd497471cb2ae8f1e2bf9fc9a645f3c1e7da08b0cb88c2bf5d335b091b5",
+    ".cache/city-valco-clogsag/valco-side.jpg": "0cfe0d06e6774f6a8d7be5da2ac59e75ac3e4b5ec5a13be0e223a013677fef3e",
+    ".cache/city-valco-clogsag/plan.jpg": "e8c1f547f5ae5dac68d0477c7170e8a776b170cbb8c82ce725f964ff32b66846",
+    ".cache/city-valco-clogsag/west-2024.jpg": "d19b8653673d0a03ba8c5b09d9cc2a0b233a78a2c6afc10614a565e629340d27",
+    ".cache/city-starlets-junction/approach.jpg": "2a0b36f6793241083c36203532fdd8b9a0c2ec7d389c764b73c4d58700f9ea1e",
+    "docs/realism/map-source-candidate.json": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "public/game/civic-roadside-map.js": "5076a4be8c3ce57d8f1ddd69b5a6ac3289f79f4786052b0b6c501662473f839e",
+    "public/game/starlets-junction-data.js": "4df4b7a1943aa46ba779e6b1f407b4dba6eed415a938361e0b768a4f72013b90",
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  },
+  "forecourt": {
+    "controls": {
+      "kiosk": {
+        "position": [
+          -0.19631631869960556,
+          5.551065161773546
+        ],
+        "residuals": [
+          1.7763568394002505e-15,
+          3.552713678800501e-15
+        ],
+        "maxResidualMetres": 3.552713678800501e-15,
+        "independentThirdRay": false,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false,
+        "elevationEstimates": [
+          1.4972477546774208,
+          1.4855128446782402
+        ],
+        "nearestNominalRoad": {
+          "id": 352410323,
+          "margin": 9.670303101413971
+        }
+      },
+      "grate": {
+        "position": [
+          -0.19624163614254594,
+          5.551177141703323
+        ],
+        "residuals": [
+          4.440892098500626e-16,
+          8.881784197001252e-16
+        ],
+        "maxResidualMetres": 8.881784197001252e-16,
+        "independentThirdRay": false,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false,
+        "elevationEstimates": [
+          0.1913771073797852,
+          0.2891856381718849
+        ],
+        "nearestNominalRoad": {
+          "id": 352410323,
+          "margin": -2.0279851980439054
+        }
+      },
+      "pole": {
+        "position": [
+          -0.19622060644804418,
+          5.551169048753314
+        ],
+        "residuals": [
+          3.3306690738754696e-16,
+          8.881784197001252e-16
+        ],
+        "maxResidualMetres": 8.881784197001252e-16,
+        "independentThirdRay": false,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false,
+        "elevationEstimates": [
+          0.5119217794984214,
+          0.49695530132426935
+        ],
+        "nearestNominalRoad": {
+          "id": 352410323,
+          "margin": -0.9277425695298622
+        }
+      }
+    },
+    "surfaces": [
+      {
+        "kind": "worn-earth",
+        "areaMetres2": 28.395237105103007
+      },
+      {
+        "kind": "forecourt-paving",
+        "areaMetres2": 355.26453706189125
+      }
+    ],
+    "built": [
+      "forecourt-paving",
+      "worn-earth",
+      "valco-forecourt-kiosk",
+      "valco-forecourt-screen",
+      "valco-forecourt-shrub"
+    ],
+    "held": [
+      "grate and striped pole intersect nominal road",
+      "auditorium entrance and plate identity",
+      "ATM operation and compound access"
+    ]
+  },
+  "alignment": [
+    {
+      "origin": -134.0260618184382,
+      "step": 0.14858955850240996,
+      "maxResidualMetres": 0.04725431663678137
+    },
+    {
+      "origin": 21.528034215144757,
+      "step": -0.14872914778234184,
+      "maxResidualMetres": 0.04157173785304735
+    }
+  ],
+  "roofPins": [
+    {
+      "sourceId": 1215781784,
+      "pixel": [
+        428,
+        385
+      ],
+      "kind": "visible-roof",
+      "position": [
+        -0.1961826666488851,
+        5.550757428672932
+      ]
+    },
+    {
+      "sourceId": 1762890742,
+      "pixel": [
+        221,
+        316
+      ],
+      "kind": "visible-roof",
+      "position": [
+        -0.1964602714712472,
+        5.550849616161226
+      ]
+    },
+    {
+      "sourceId": 1767274380,
+      "pixel": [
+        443,
+        492
+      ],
+      "kind": "visible-roof",
+      "position": [
+        -0.1961625503574096,
+        5.550614471263547
+      ]
+    }
+  ],
+  "corner": {
+    "position": [
+      -0.19638528832155047,
+      5.550883089610309
+    ],
+    "residuals": [
+      0,
+      3.552713678800501e-15
+    ],
+    "maxResidualMetres": 3.552713678800501e-15,
+    "independentThirdRay": false,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false
+  },
+  "cornerOffsetMetres": 1.2922557748794856,
+  "roofHeightSamples": [
+    {
+      "id": "head-on",
+      "eavesAboveEstimatedGround": 13.542674313009414
+    },
+    {
+      "id": "valco-mouth",
+      "eavesAboveEstimatedGround": 13.297065625042432
+    }
+  ],
+  "walkAreaMetres2": 150.36697603569368,
+  "routeMetres": 54.59295969431899,
+  "releasedNativePolygonsAudited": 10,
+  "nominalRoadBufferMetres": 0.32,
+  "mappedServiceMouth": 630245165,
+  "currentAppearanceAccepted": false,
+  "auditoriumIdentityConfirmed": false,
+  "privateAccessAdded": false
+}

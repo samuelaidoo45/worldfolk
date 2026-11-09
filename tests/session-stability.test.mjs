@@ -2,23 +2,34 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import ts from 'typescript';
+import {DatabaseSync} from 'node:sqlite';
+import {mapIdentity} from '../public/game/map-release.js';
 import {movementFailure,correctedPosition,newestPlayer} from '../public/game/movement-sync.js';
 import {facadeLayout} from '../public/game/facade-layout.js';
 import {buildingDesign} from '../public/game/building-design.js';
-const compiled=ts.transpileModule(fs.readFileSync('server/world-room.ts','utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText.replaceAll("'../public/game/precinct-navigation.js'",JSON.stringify(new URL('../public/game/precinct-navigation.js',import.meta.url).href)).replaceAll("'../public/game/map-region.js'",JSON.stringify(new URL('../public/game/map-region.js',import.meta.url).href)).replace("import { DurableObject } from 'cloudflare:workers';",'class DurableObject {constructor(ctx,env){this.ctx=ctx;this.env=env}}');
+const compiled=ts.transpileModule(fs.readFileSync('server/world-room.ts','utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText.replaceAll("'../public/game/persistent-precinct-activity.js'",JSON.stringify(new URL('../public/game/persistent-precinct-activity.js',import.meta.url).href)).replaceAll("'../public/game/precinct-navigation.js'",JSON.stringify(new URL('../public/game/precinct-navigation.js',import.meta.url).href)).replaceAll("'../public/game/map-region.js'",JSON.stringify(new URL('../public/game/map-region.js',import.meta.url).href)).replaceAll("'../public/game/map-release.js'",JSON.stringify(new URL('../public/game/map-release.js',import.meta.url).href)).replaceAll("'../public/game/map-save.js'",JSON.stringify(new URL('../public/game/map-save.js',import.meta.url).href)).replace("import { DurableObject } from 'cloudflare:workers';",'class DurableObject {constructor(ctx,env){this.ctx=ctx;this.env=env}}');
 globalThis.WebSocketRequestResponsePair=class {};
 const {WorldRoom,validMove}=await import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
 function fixture(){
  const row={id:'p',session_token:'token',name:'Test',handle:'test_player',life_json:'{"health":100}',revision:2,pos_lng:-.18,pos_lat:5.56,heading:0,driving:0,last_move_at:1000,place_id:'home'};
  const live={...row,revision:1,pos_lng:-.17995,last_move_at:2000},m={player:live,at:2000,savedAt:1000,dirty:true};
  let attachment=structuredClone(m);
- const sent=[],ws={deserializeAttachment:()=>structuredClone(attachment),serializeAttachment:v=>attachment=structuredClone(v),send:v=>sent.push(JSON.parse(v)),close(){}};
+ const sent=[],closes=[],ws={deserializeAttachment:()=>structuredClone(attachment),serializeAttachment:v=>attachment=structuredClone(v),send:v=>sent.push(JSON.parse(v)),close(code,reason){closes.push({code,reason})}};
  const ctx={setWebSocketAutoResponse(){},getWebSockets:()=>[],blockConcurrencyWhile:fn=>fn()};
- const db={prepare(){return {bind(...args){return {
+ const db={prepare(sql){return {bind(...args){return {
   first:async()=>structuredClone(row),
-  run:async()=>{const ok=args[8]===row.revision&&row.last_move_at<=args[9];if(ok)Object.assign(row,{pos_lng:args[0],pos_lat:args[1],heading:args[2],last_move_at:args[3]});return {meta:{changes:ok?1:0}}}
+  run:async()=>{
+   const sqlite=new DatabaseSync(':memory:');
+   try{
+    sqlite.exec('CREATE TABLE players(pos_lng REAL,pos_lat REAL,heading REAL,last_move_at INTEGER,last_seen_at INTEGER,life_json TEXT,id TEXT,session_token TEXT,revision INTEGER)');
+    sqlite.prepare('INSERT INTO players VALUES(?,?,?,?,?,?,?,?,?)').run(row.pos_lng,row.pos_lat,row.heading,row.last_move_at,0,row.life_json,row.id,row.session_token,row.revision);
+    const result=sqlite.prepare(sql).run(...args);
+    Object.assign(row,sqlite.prepare('SELECT * FROM players').get());
+    return {meta:{changes:Number(result.changes)}};
+   }finally{sqlite.close()}
+  }
  }}}}};
- return {row,m,ws,sent,room:new WorldRoom(ctx,{DB:db})};
+ return {row,m,ws,sent,closes,room:new WorldRoom(ctx,{DB:db})};
 }
 test('routine life revisions preserve and save newer live movement without a correction',async()=>{const f=fixture();await f.room.save(f.ws,f.m);assert.equal(f.row.pos_lng,-.17995);assert.equal(f.row.last_move_at,2000);assert.equal(f.ws.deserializeAttachment().dirty,false);assert.equal(f.sent.filter(v=>v.type==='correct').length,0)});
 test('explicit travel and arrests remain authoritative',async()=>{for(const arrested of [false,true]){const f=fixture();if(arrested)f.row.life_json='{"health":100,"arrested":true}';else {f.row.last_move_at=2100;f.row.pos_lng=-.21}await f.room.reload(f.ws,f.m,true);assert.equal(f.ws.deserializeAttachment().player.pos_lng,f.row.pos_lng);assert.equal(f.sent[0].type,'correct')}});
@@ -85,4 +96,34 @@ test('queued sync uses the latest attachment, not the pre-checkpoint snapshot',a
 test('correction from before an accepted arrival cannot move the player back',()=>{
  const s={self:{id:'p',revision:3,positionAt:8000},position:[-.2,5.6]};
  assert.equal(correctedPosition(s,{id:'p',revision:3,positionAt:7000,lng:-.18,lat:5.56}),false);assert.deepEqual(s.position,[-.2,5.6]);
+});
+
+
+test('incompatible saved socket attachment cannot move or checkpoint a player',async()=>{
+ const f=fixture(),m=f.ws.deserializeAttachment();m.mapRelease={id:'other-map',sourceSha256:'f'.repeat(64)};f.ws.serializeAttachment(m);
+ assert.equal(validMove(m,{lng:-.17993,lat:5.56,heading:0},2300),false);
+ await f.room.webSocketMessage(f.ws,JSON.stringify({type:'move',seq:1,lng:-.17993,lat:5.56,heading:0}));
+ assert.equal(f.closes.at(-1).code,4004);assert.deepEqual(f.sent,[]);
+ await f.room.save(f.ws,m);assert.equal(f.row.pos_lng,-.18);assert.equal(f.row.last_move_at,1000);
+ await f.room.webSocketClose(f.ws,4004,'Map release changed');assert.equal(f.row.pos_lng,-.18,'close cannot flush incompatible pending movement');
+});
+
+
+test('D1 provenance changes cannot be overwritten by a queued compatible socket',async()=>{
+ const f=fixture();
+ f.m.player.revision=f.row.revision;f.ws.serializeAttachment(f.m);
+ const future={id:'accra-next',sourceSha256:'b'.repeat(64)};
+ f.row.life_json=JSON.stringify({mapRelease:future,health:100,inventory:{rice:3},home:'osu',rest:{kind:'sleep'}});
+ const saved=f.row.life_json,position=f.row.pos_lng;
+ await f.room.save(f.ws,f.m);
+ assert.equal(f.row.life_json,saved);assert.equal(f.row.pos_lng,position);
+ assert.equal(f.ws.deserializeAttachment().dirty,false);
+ assert.equal(f.closes.at(-1).code,4005);assert.equal(f.sent.length,0);
+});
+test('current saved provenance survives compact reload and movement checkpoint',async()=>{
+ const f=fixture();f.row.life_json=JSON.stringify({mapRelease:mapIdentity(),health:100,inventory:{rice:3}});
+ await f.room.save(f.ws,f.m);
+ assert.deepEqual(JSON.parse(f.row.life_json).mapRelease,mapIdentity());
+ assert.deepEqual(JSON.parse(f.ws.deserializeAttachment().player.life_json).mapRelease,mapIdentity());
+ assert.deepEqual(JSON.parse(f.row.life_json).inventory,{rice:3});
 });

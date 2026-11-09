@@ -1,0 +1,3975 @@
+{
+  "schemaVersion": 1,
+  "status": "public-save-reference-catalogue-not-accepted",
+  "mapActivationAccepted": false,
+  "playerDataRead": false,
+  "catalog": {
+    "schema": 1,
+    "status": "catalogued-not-access-accepted",
+    "mapActivationAccepted": false,
+    "mapRelease": {
+      "id": "accra-v1",
+      "sourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c"
+    },
+    "activities": [
+      {
+        "id": "seat-0",
+        "kind": "sit",
+        "position": [
+          -0.1936476478620242,
+          5.547174852225098
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-1",
+        "kind": "sit",
+        "position": [
+          -0.19145855807958678,
+          5.547400728501476
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-2",
+        "kind": "sit",
+        "position": [
+          -0.19354537908618774,
+          5.546669641615407
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-3",
+        "kind": "sit",
+        "position": [
+          -0.19374664945901923,
+          5.547703022482202
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-4",
+        "kind": "sit",
+        "position": [
+          -0.19165191726047207,
+          5.548455657984
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-5",
+        "kind": "sit",
+        "position": [
+          -0.19155790497922545,
+          5.5479268770893775
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-6",
+        "kind": "sit",
+        "position": [
+          -0.19289448231909687,
+          5.546557857533721
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "seat-7",
+        "kind": "sit",
+        "position": [
+          -0.19159195040648605,
+          5.546784341293397
+        ],
+        "elevation": 0.42
+      },
+      {
+        "id": "photo-arch",
+        "kind": "photo",
+        "position": [
+          -0.19264438407800574,
+          5.546987914732402
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "photo-memorial",
+        "kind": "photo",
+        "position": [
+          -0.19256470940339435,
+          5.547960834636794
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "square-gathering",
+        "kind": "watch",
+        "position": [
+          -0.1923741981767797,
+          5.547429809162861
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "state-house-history",
+        "kind": "watch",
+        "position": [
+          -0.19246175016453915,
+          5.555104666899014
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "state-house-photo",
+        "kind": "photo",
+        "position": [
+          -0.1925906627569712,
+          5.555218343188552
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "parliament-house-photo",
+        "kind": "photo",
+        "position": [
+          -0.19225779268911963,
+          5.554927333272943
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "aicc-history",
+        "kind": "watch",
+        "position": [
+          -0.19268175096021722,
+          5.5551186570116355
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "aicc-photo",
+        "kind": "photo",
+        "position": [
+          -0.19285785481982617,
+          5.554925930402931
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "geese-frontage-history",
+        "kind": "watch",
+        "position": [
+          -0.18946820528450012,
+          5.549035790420119
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "geese-frontage-photo",
+        "kind": "photo",
+        "position": [
+          -0.18942610181589334,
+          5.54901962624276
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "castle-east-guide",
+        "kind": "watch",
+        "position": [
+          -0.18631,
+          5.54772
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "castle-east-photo",
+        "kind": "photo",
+        "position": [
+          -0.1853,
+          5.54741
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu-castle-history",
+        "kind": "watch",
+        "position": [
+          -0.18319,
+          5.547205
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu-castle-photo",
+        "kind": "photo",
+        "position": [
+          -0.18278,
+          5.547205
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ministries-courtyard-public-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.1986476977626082,
+          5.551536342640192
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-volta-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.19467,
+          5.5492
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-water-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.1938,
+          5.5493379662
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-club-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.19712,
+          5.54698
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-finance-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.19632182643930646,
+          5.549272142693582
+        ],
+        "elevation": 0.018
+      },
+      {
+        "id": "independence-commission-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.19546,
+          5.549088
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-park-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.1918,
+          5.54958
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-coastal-road-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.19658,
+          5.54512
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "asomdwe-park-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.18751830501435088,
+          5.547823161245873
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "castle-drive-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.187505,
+          5.548235
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "independence-coast-visit-guide",
+        "kind": "watch",
+        "position": [
+          -0.19265,
+          5.54575
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ministries-courtyard-photo",
+        "kind": "photo",
+        "position": [
+          -0.19864175669751147,
+          5.551517485170412
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "finance-west-roadside-watch",
+        "kind": "watch",
+        "position": [
+          -0.19767648064496066,
+          5.5487245271781696
+        ],
+        "elevation": 0.12
+      },
+      {
+        "id": "civic-south-office-photo",
+        "kind": "photo",
+        "position": [
+          -0.19596414459665126,
+          5.5511597110041375
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "civic-roadside-frontage-photo",
+        "kind": "photo",
+        "position": [
+          -0.196251,
+          5.5515475
+        ],
+        "elevation": 0.14
+      },
+      {
+        "id": "civic-access-read:starlets-west-notice",
+        "kind": "watch",
+        "position": [
+          -0.196319,
+          5.551415
+        ],
+        "elevation": 0.14
+      },
+      {
+        "id": "interior-ministry-facade-photo",
+        "kind": "photo",
+        "position": [
+          -0.195535165482204,
+          5.551901670985514
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "civic-west-street-watch",
+        "kind": "watch",
+        "position": [
+          -0.19685,
+          5.551337
+        ],
+        "elevation": 0.14
+      },
+      {
+        "id": "starlets-west-office-photo",
+        "kind": "photo",
+        "position": [
+          -0.19722,
+          5.550995
+        ],
+        "elevation": 0.035
+      },
+      {
+        "id": "valco-service-frontage-photo",
+        "kind": "photo",
+        "position": [
+          -0.19675,
+          5.55052
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "valco-roadside-watch",
+        "kind": "watch",
+        "position": [
+          -0.196909,
+          5.55049
+        ],
+        "elevation": 0.1
+      },
+      {
+        "id": "valco-southwest-watch",
+        "kind": "watch",
+        "position": [
+          -0.1970915954457801,
+          5.549898136147932
+        ],
+        "elevation": 0.1
+      },
+      {
+        "id": "finance-drive-frontage-watch",
+        "kind": "watch",
+        "position": [
+          -0.19703693741622488,
+          5.5493335269981765
+        ],
+        "elevation": 0.12
+      },
+      {
+        "id": "finance-low-frontage-watch",
+        "kind": "watch",
+        "position": [
+          -0.1969735346589116,
+          5.549233175861398
+        ],
+        "elevation": 0.1
+      },
+      {
+        "id": "asomdwe-memorial-photo",
+        "kind": "photo",
+        "position": [
+          -0.1872672592605099,
+          5.547722207259146
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "asomdwe-reflection-seat-0",
+        "kind": "sit",
+        "position": [
+          -0.18752259567350868,
+          5.547553605917659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "asomdwe-reflection-seat-1",
+        "kind": "sit",
+        "position": [
+          -0.18739707279658818,
+          5.547503128924296
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghana-club-facade-photo",
+        "kind": "photo",
+        "position": [
+          -0.19715,
+          5.546945
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "finance-frontage-photo",
+        "kind": "photo",
+        "position": [
+          -0.19635114509858795,
+          5.549276591198495
+        ],
+        "elevation": 0.018
+      },
+      {
+        "id": "nationalism-egg-photo",
+        "kind": "photo",
+        "position": [
+          -0.19182,
+          5.54964
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "nationalism-play-watch",
+        "kind": "watch",
+        "position": [
+          -0.1924,
+          5.5496
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "stadium-may-nine-remembrance",
+        "kind": "watch",
+        "position": [
+          -0.193819,
+          5.550923
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "stadium-courts-watch",
+        "kind": "watch",
+        "position": [
+          -0.19345,
+          5.55117
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "nationalism-bench-0",
+        "kind": "sit",
+        "position": [
+          -0.19242,
+          5.5498292202659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "nationalism-bench-1",
+        "kind": "sit",
+        "position": [
+          -0.19179,
+          5.5496292202659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu:frankies:photo",
+        "kind": "photo",
+        "position": [
+          -0.182001,
+          5.561155
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu:frankies:guide",
+        "kind": "watch",
+        "position": [
+          -0.18203009850032423,
+          5.561199191907984
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu:mall:photo",
+        "kind": "photo",
+        "position": [
+          -0.182123,
+          5.56049
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu:mall:guide",
+        "kind": "watch",
+        "position": [
+          -0.18219175361825318,
+          5.560387336933818
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu:papaye:photo",
+        "kind": "photo",
+        "position": [
+          -0.182107,
+          5.559615
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "osu:papaye:guide",
+        "kind": "watch",
+        "position": [
+          -0.18208722533392793,
+          5.5595936549698
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mirage-skyline-view",
+        "kind": "watch",
+        "position": [
+          -0.1764,
+          5.61199
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kass-skyline-view",
+        "kind": "watch",
+        "position": [
+          -0.1773,
+          5.61061
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "sunshine-frontage-view",
+        "kind": "watch",
+        "position": [
+          -0.17745,
+          5.61106
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "senchi-western-frontages",
+        "kind": "watch",
+        "position": [
+          -0.17731,
+          5.61288
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "bypass-cream-frontages",
+        "kind": "watch",
+        "position": [
+          -0.17452,
+          5.61397
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "bypass-polo-views",
+        "kind": "watch",
+        "position": [
+          -0.17255,
+          5.61407
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "bypass-four-points",
+        "kind": "watch",
+        "position": [
+          -0.1772,
+          5.61322
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "bypass-gcaa",
+        "kind": "watch",
+        "position": [
+          -0.17195,
+          5.60925
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "bypass-gata",
+        "kind": "watch",
+        "position": [
+          -0.17192,
+          5.60997
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "bypass-quarters",
+        "kind": "watch",
+        "position": [
+          -0.17547,
+          5.60742
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mahama-courtyard-view",
+        "kind": "watch",
+        "position": [
+          -0.176486,
+          5.61973
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "polo-court-view",
+        "kind": "watch",
+        "position": [
+          -0.174405,
+          5.61659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mahama-west-compounds-view",
+        "kind": "watch",
+        "position": [
+          -0.17718,
+          5.617172
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mahama-bridge-guide",
+        "kind": "watch",
+        "position": [
+          -0.17193714532173118,
+          5.61838
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "shangri-rail-guide",
+        "kind": "watch",
+        "position": [
+          -0.17624952230221214,
+          5.61828
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "polo-north-guide",
+        "kind": "watch",
+        "position": [
+          -0.17377389,
+          5.6176461
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "elizabeth-street-guide",
+        "kind": "watch",
+        "position": [
+          -0.1761573546131137,
+          5.61522
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "polo-heights-guide",
+        "kind": "watch",
+        "position": [
+          -0.17479,
+          5.61497
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "polo-field-guide",
+        "kind": "watch",
+        "position": [
+          -0.17417,
+          5.61572
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "regent-raised-compound-view",
+        "kind": "watch",
+        "position": [
+          -0.17628151794769684,
+          5.61855
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "regent-liberation-guide",
+        "kind": "watch",
+        "position": [
+          -0.17632452193720574,
+          5.61896
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "shangri-christman-view",
+        "kind": "watch",
+        "position": [
+          -0.17661,
+          5.61727
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "shangri-bank-view",
+        "kind": "watch",
+        "position": [
+          -0.17653,
+          5.61713
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "shangri-boundary-view",
+        "kind": "watch",
+        "position": [
+          -0.17591,
+          5.61742
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "regus-photo",
+        "kind": "photo",
+        "position": [
+          -0.18021,
+          5.61712
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mary-dei-guide",
+        "kind": "watch",
+        "position": [
+          -0.17891,
+          5.61718
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mary-frontage-view",
+        "kind": "watch",
+        "position": [
+          -0.17886,
+          5.61668
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi-frontage-view",
+        "kind": "watch",
+        "position": [
+          -0.17921,
+          5.6174
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi-arched-view",
+        "kind": "watch",
+        "position": [
+          -0.17949,
+          5.617425
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi-west-buildings-view",
+        "kind": "watch",
+        "position": [
+          -0.17994,
+          5.617445
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi-south-office-view",
+        "kind": "watch",
+        "position": [
+          -0.17983,
+          5.617285
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi-south-home-view",
+        "kind": "watch",
+        "position": [
+          -0.17953,
+          5.61726
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "oak-plaza-photo",
+        "kind": "photo",
+        "position": [
+          -0.15520203735758262,
+          5.62646288178225
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "oak-plaza-guide",
+        "kind": "watch",
+        "position": [
+          -0.15520203735758262,
+          5.626525763564499
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "villa-monticello-photo",
+        "kind": "photo",
+        "position": [
+          -0.18237288454128003,
+          5.6089324337765
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "villa-monticello-seat",
+        "kind": "sit",
+        "position": [
+          -0.18234580555574773,
+          5.609027654761049
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "villa-monticello-guide",
+        "kind": "watch",
+        "position": [
+          -0.1822916475846831,
+          5.609044722673374
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "lancaster-photo",
+        "kind": "photo",
+        "position": [
+          -0.180756159150166,
+          5.593236558248918
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "lancaster-seat",
+        "kind": "sit",
+        "position": [
+          -0.1807574457742978,
+          5.593194290172773
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "lancaster-directory",
+        "kind": "watch",
+        "position": [
+          -0.1807722943163672,
+          5.593135019503184
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-view-photo",
+        "kind": "photo",
+        "position": [
+          -0.17828702185628845,
+          5.605385399142925
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-view-seat",
+        "kind": "sit",
+        "position": [
+          -0.17830694947675643,
+          5.60534267889615
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-view-guide",
+        "kind": "watch",
+        "position": [
+          -0.17824286632411568,
+          5.605187909686717
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-annex-guide",
+        "kind": "watch",
+        "position": [
+          -0.17222814544836076,
+          5.604587948257277
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-annex-seat",
+        "kind": "sit",
+        "position": [
+          -0.17226876363224053,
+          5.604589744879626
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t3-parking-update",
+        "kind": "watch",
+        "position": [
+          -0.17369929994051825,
+          5.60227977894993
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-island:airport-big-six-roundabout:guide",
+        "kind": "watch",
+        "position": [
+          -0.17579,
+          5.60581
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-island:airport-terminal-road-split:guide",
+        "kind": "watch",
+        "position": [
+          -0.1734182,
+          5.6058156
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-stop:airport-first-stop:wait",
+        "kind": "watch",
+        "position": [
+          -0.1773458740773415,
+          5.606355913151178
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-stop:airport-second-stop:wait",
+        "kind": "watch",
+        "position": [
+          -0.178037795810953,
+          5.604595237918885
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-stop:junction-guide",
+        "kind": "watch",
+        "position": [
+          -0.17724,
+          5.6053
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:accra-marriott:photo",
+        "kind": "photo",
+        "position": [
+          -0.17675,
+          5.60456
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:accra-marriott:seat",
+        "kind": "sit",
+        "position": [
+          -0.1769256566621405,
+          5.604681286381602
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:accra-marriott:guide",
+        "kind": "watch",
+        "position": [
+          -0.17677221013188496,
+          5.604612116421128
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:stanbic-heights:photo",
+        "kind": "photo",
+        "position": [
+          -0.17757434551666954,
+          5.599497628458498
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:stanbic-heights:seat",
+        "kind": "sit",
+        "position": [
+          -0.17752018844067022,
+          5.5994634926338485
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:stanbic-heights:guide",
+        "kind": "watch",
+        "position": [
+          -0.1776104502340024,
+          5.599497628458498
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:atlantic-tower:photo",
+        "kind": "photo",
+        "position": [
+          -0.17813565586607566,
+          5.602844067553
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:atlantic-tower:seat",
+        "kind": "sit",
+        "position": [
+          -0.17814468210071868,
+          5.602836881063601
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "business:atlantic-tower:guide",
+        "kind": "watch",
+        "position": [
+          -0.17812662963143264,
+          5.602933898670499
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-city:marina-mall:photo",
+        "kind": "photo",
+        "position": [
+          -0.175765,
+          5.602855
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-city:marina-mall:seat-0",
+        "kind": "sit",
+        "position": [
+          -0.1759769096822812,
+          5.603036712181099
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-city:one-airport-square:photo",
+        "kind": "photo",
+        "position": [
+          -0.176902,
+          5.600973
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-city:one-airport-square:seat-0",
+        "kind": "sit",
+        "position": [
+          -0.17701044979609293,
+          5.6009572224218465
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-city:one-airport-square:seat-1",
+        "kind": "sit",
+        "position": [
+          -0.1768840829934882,
+          5.600822475745598
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-city:square-guide",
+        "kind": "watch",
+        "position": [
+          -0.17692921399441847,
+          5.600937459575997
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t2-photo",
+        "kind": "photo",
+        "position": [
+          -0.17199636653563835,
+          5.606482597531571
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t2-arrivals-photo",
+        "kind": "photo",
+        "position": [
+          -0.1720167050553624,
+          5.607065110795328
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t2-guide",
+        "kind": "watch",
+        "position": [
+          -0.17186869976035568,
+          5.6067410788134815
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t2-seat-west",
+        "kind": "sit",
+        "position": [
+          -0.17201673194641326,
+          5.606345079785588
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t2-seat-east",
+        "kind": "sit",
+        "position": [
+          -0.17173711705037717,
+          5.606920095453252
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t3-photo",
+        "kind": "photo",
+        "position": [
+          -0.17338602958185267,
+          5.601906742380441
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t3-guide",
+        "kind": "watch",
+        "position": [
+          -0.1735737073622229,
+          5.602509928162365
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t3-seat-arrivals-west",
+        "kind": "sit",
+        "position": [
+          -0.17328773970780684,
+          5.601982787245795
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t3-seat-arrivals-east",
+        "kind": "sit",
+        "position": [
+          -0.17317327148796233,
+          5.6022564661639125
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "airport-t3-seat-parking",
+        "kind": "sit",
+        "position": [
+          -0.17370234184877484,
+          5.602242117929557
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi:octavia-154:photo",
+        "kind": "photo",
+        "position": [
+          -0.18003,
+          5.61908
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi:octavia-154:seat",
+        "kind": "sit",
+        "position": [
+          -0.1801,
+          5.6190292202659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi:airport-womens-hospital:photo",
+        "kind": "photo",
+        "position": [
+          -0.17904,
+          5.61756
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi:airport-womens-hospital:seat",
+        "kind": "sit",
+        "position": [
+          -0.17904,
+          5.6176292202659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi:kwarleyz-residence:photo",
+        "kind": "photo",
+        "position": [
+          -0.17817,
+          5.61737
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "kofi:kwarleyz-residence:seat",
+        "kind": "sit",
+        "position": [
+          -0.17831,
+          5.6173692202659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "neighbours:villaggio-primavera:photo",
+        "kind": "photo",
+        "position": [
+          -0.17898,
+          5.620285
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "neighbours:villaggio-primavera:seat",
+        "kind": "sit",
+        "position": [
+          -0.1788801781988276,
+          5.620297862019404
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "neighbours:santoku:photo",
+        "kind": "photo",
+        "position": [
+          -0.17846,
+          5.62019
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "neighbours:santoku:seat",
+        "kind": "sit",
+        "position": [
+          -0.17847134456966168,
+          5.620286355371901
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "neighbours:african-regent-hotel:photo",
+        "kind": "photo",
+        "position": [
+          -0.17713,
+          5.61938
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "neighbours:african-regent-hotel:seat",
+        "kind": "sit",
+        "position": [
+          -0.17708690047118608,
+          5.6193595616241465
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "interchange-guide",
+        "kind": "watch",
+        "position": [
+          -0.17598,
+          5.6224
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "interchange-photo",
+        "kind": "photo",
+        "position": [
+          -0.17598,
+          5.6224449155587495
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-welcome",
+        "kind": "watch",
+        "position": [
+          -0.17199145304274632,
+          5.6228389869343385
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-lawn-photo",
+        "kind": "photo",
+        "position": [
+          -0.17174899775180857,
+          5.623151274799659
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-rink-view",
+        "kind": "watch",
+        "position": [
+          -0.1719692910441253,
+          5.623007996485851
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-dance",
+        "kind": "dance",
+        "position": [
+          -0.1715658900960535,
+          5.622967066135656
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-playground",
+        "kind": "watch",
+        "position": [
+          -0.17158606031712778,
+          5.623164491719797
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-bench-0",
+        "kind": "sit",
+        "position": [
+          -0.17216940253511148,
+          5.623646478140657
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-bench-1",
+        "kind": "sit",
+        "position": [
+          -0.17211600977433736,
+          5.623373118073401
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-bench-2",
+        "kind": "sit",
+        "position": [
+          -0.17154560870584562,
+          5.623767147861053
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-bench-3",
+        "kind": "sit",
+        "position": [
+          -0.1714922159450715,
+          5.623493787793797
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "ghud-picnic-seat",
+        "kind": "sit",
+        "position": [
+          -0.1719152509556485,
+          5.622853727837682
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "frontage-chat",
+        "kind": "watch",
+        "position": [
+          -0.17385141673509924,
+          5.62082694933525
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "spanner-bus-stop-seat-0-0",
+        "kind": "sit",
+        "position": [
+          -0.17651735276852976,
+          5.619691445358581
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "spanner-bus-stop-seat-0-1",
+        "kind": "sit",
+        "position": [
+          -0.17652229235750458,
+          5.619704951540697
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-front-bus-stop-seat-0-0",
+        "kind": "sit",
+        "position": [
+          -0.1739884335395259,
+          5.622835943624821
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-front-bus-stop-seat-0-1",
+        "kind": "sit",
+        "position": [
+          -0.17399608688161936,
+          5.622823754647514
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-front-bus-stop-seat-1-0",
+        "kind": "sit",
+        "position": [
+          -0.17402191691118482,
+          5.6227826168491015
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-front-bus-stop-seat-1-1",
+        "kind": "sit",
+        "position": [
+          -0.17402957025327828,
+          5.622770427871794
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-front-bus-stop-seat-2-0",
+        "kind": "sit",
+        "position": [
+          -0.17405540028284375,
+          5.622729290073382
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-front-bus-stop-seat-2-1",
+        "kind": "sit",
+        "position": [
+          -0.17406305362493724,
+          5.622717101096074
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-opposite-bus-stop-seat-0-0",
+        "kind": "sit",
+        "position": [
+          -0.17485687346704512,
+          5.622190399654097
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-opposite-bus-stop-seat-0-1",
+        "kind": "sit",
+        "position": [
+          -0.17484879734828782,
+          5.622202315393552
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-opposite-bus-stop-seat-1-0",
+        "kind": "sit",
+        "position": [
+          -0.1748114452990352,
+          5.622257425688529
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-opposite-bus-stop-seat-1-1",
+        "kind": "sit",
+        "position": [
+          -0.17480336918027786,
+          5.622269341427984
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-opposite-bus-stop-seat-2-0",
+        "kind": "sit",
+        "position": [
+          -0.17476601713102524,
+          5.622324451722961
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-opposite-bus-stop-seat-2-1",
+        "kind": "sit",
+        "position": [
+          -0.1747579410122679,
+          5.622336367462416
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "terminal-seat-0",
+        "kind": "sit",
+        "position": [
+          -0.17297849426258655,
+          5.620366721272009
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "terminal-seat-1",
+        "kind": "sit",
+        "position": [
+          -0.17297849426258655,
+          5.620330788825009
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "terminal-seat-2",
+        "kind": "sit",
+        "position": [
+          -0.17297849426258655,
+          5.62029485637801
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "terminal-mate",
+        "kind": "watch",
+        "position": [
+          -0.1730146002598422,
+          5.620122829787999
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "mall-roundabout-view",
+        "kind": "watch",
+        "position": [
+          -0.1752786,
+          5.6209119
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "spanner-view",
+        "kind": "watch",
+        "position": [
+          -0.1762807,
+          5.62060825
+        ],
+        "elevation": 6.2
+      },
+      {
+        "id": "park-photo",
+        "kind": "photo",
+        "position": [
+          -0.2031075512777675,
+          5.544891787938143
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "park-fountains",
+        "kind": "watch",
+        "position": [
+          -0.2029797506042326,
+          5.544728975798968
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "park-bench",
+        "kind": "sit",
+        "position": [
+          -0.20300196870023318,
+          5.54439250582067
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "park-history",
+        "kind": "watch",
+        "position": [
+          -0.2024203189931533,
+          5.544103831788607
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "park-legacy",
+        "kind": "watch",
+        "position": [
+          -0.20250566372498613,
+          5.544037465118611
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "park-mausoleum-story",
+        "kind": "watch",
+        "position": [
+          -0.20242965205293018,
+          5.54402817572165
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "signature-photo",
+        "kind": "photo",
+        "position": [
+          -0.1749258243627697,
+          5.625635641753504
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "signature-seat",
+        "kind": "sit",
+        "position": [
+          -0.174747097834291,
+          5.625860219547251
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "villaggio-photo",
+        "kind": "photo",
+        "position": [
+          -0.1780148478623062,
+          5.620499203336548
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "villaggio-seat",
+        "kind": "sit",
+        "position": [
+          -0.17830076196889785,
+          5.620721276685934
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "gallery-photo",
+        "kind": "photo",
+        "position": [
+          -0.17142609581084925,
+          5.6256938670041245
+        ],
+        "elevation": 0
+      },
+      {
+        "id": "gallery-seat",
+        "kind": "sit",
+        "position": [
+          -0.17150389263484048,
+          5.625669965734366
+        ],
+        "elevation": 0
+      }
+    ],
+    "places": [
+      {
+        "id": "accra-mall-roundabout",
+        "name": "Accra Mall roundabout",
+        "position": [
+          -0.1752786,
+          5.6209119
+        ]
+      },
+      {
+        "id": "spanner-footbridge",
+        "name": "Spanner pedestrian footbridge",
+        "position": [
+          -0.17596522046601681,
+          5.620780949335249
+        ]
+      },
+      {
+        "id": "signature",
+        "name": "The Signature Apartments",
+        "position": [
+          -0.1749258243627697,
+          5.625635641753504
+        ]
+      },
+      {
+        "id": "villaggio",
+        "name": "Villaggio Vista",
+        "position": [
+          -0.1780148478623062,
+          5.620499203336548
+        ]
+      },
+      {
+        "id": "gallery",
+        "name": "The Gallery Apartments",
+        "position": [
+          -0.17142609581084925,
+          5.6256938670041245
+        ]
+      },
+      {
+        "id": "state-house-visit",
+        "name": "State House",
+        "position": [
+          -0.1925906627569712,
+          5.555218343188552
+        ]
+      },
+      {
+        "id": "parliament-house-visit",
+        "name": "Parliament House",
+        "position": [
+          -0.19225779268911963,
+          5.554927333272943
+        ]
+      },
+      {
+        "id": "accra-conference-centre-visit",
+        "name": "Accra International Conference Centre",
+        "position": [
+          -0.1925906627569712,
+          5.555218343188552
+        ]
+      },
+      {
+        "id": "geese-park-frontage-visit",
+        "name": "Geese Park",
+        "position": [
+          -0.18946820528450012,
+          5.549035790420119
+        ]
+      },
+      {
+        "id": "castle-drive-east-visit",
+        "name": "Castle Drive eastern frontage",
+        "position": [
+          -0.18631,
+          5.54772
+        ]
+      },
+      {
+        "id": "g_-1828_55468",
+        "name": "Osu Castle",
+        "position": [
+          -0.18281936645507812,
+          5.54679390529855
+        ]
+      },
+      {
+        "id": "ministries-courtyard-public-visit",
+        "name": "Raised Ministries courtyard exterior",
+        "position": [
+          -0.1986476977626082,
+          5.551536342640192
+        ]
+      },
+      {
+        "id": "g_-1918_55516",
+        "name": "Accra Sports Stadium",
+        "position": [
+          -0.1923961017,
+          5.5505040676
+        ]
+      },
+      {
+        "id": "independence-volta-visit",
+        "name": "Electro Volta House",
+        "position": [
+          -0.19467,
+          5.5492
+        ]
+      },
+      {
+        "id": "independence-water-visit",
+        "name": "Ghana Water Company Head Office",
+        "position": [
+          -0.1938,
+          5.5493379662
+        ]
+      },
+      {
+        "id": "independence-club-visit",
+        "name": "Ghana Club",
+        "position": [
+          -0.19712,
+          5.54698
+        ]
+      },
+      {
+        "id": "independence-finance-visit",
+        "name": "Finance Drive · former Finance Ministry / GSS",
+        "position": [
+          -0.19632182643930646,
+          5.549272142693582
+        ]
+      },
+      {
+        "id": "independence-commission-visit",
+        "name": "Public Services Commission",
+        "position": [
+          -0.19546,
+          5.549088
+        ]
+      },
+      {
+        "id": "independence-park-visit",
+        "name": "Nationalism Park",
+        "position": [
+          -0.1918,
+          5.54958
+        ]
+      },
+      {
+        "id": "independence-coastal-road-visit",
+        "name": "Ghana Club to Independence coastal road",
+        "position": [
+          -0.19658,
+          5.54512
+        ]
+      },
+      {
+        "id": "asomdwe-park-visit",
+        "name": "Asomdwe Park",
+        "position": [
+          -0.18751830501435088,
+          5.547823161245873
+        ]
+      },
+      {
+        "id": "castle-drive-visit",
+        "name": "Castle Drive · Asomdwe approach",
+        "position": [
+          -0.187505,
+          5.548235
+        ]
+      },
+      {
+        "id": "independence-coast-visit",
+        "name": "Independence Square coastal approach",
+        "position": [
+          -0.19265,
+          5.54575
+        ]
+      },
+      {
+        "id": "g_-1821_55612",
+        "name": "Frankie's",
+        "position": [
+          -0.182001,
+          5.561155
+        ]
+      },
+      {
+        "id": "osu-oxford-mall",
+        "name": "Oxford Street Mall",
+        "position": [
+          -0.182123,
+          5.56049
+        ]
+      },
+      {
+        "id": "osu-papaye",
+        "name": "Papaye Osu",
+        "position": [
+          -0.182107,
+          5.559615
+        ]
+      },
+      {
+        "id": "mirage-skyline-view",
+        "name": "Mirage Residence",
+        "position": [
+          -0.1764,
+          5.61199
+        ]
+      },
+      {
+        "id": "kass-skyline-view",
+        "name": "KASS Towers",
+        "position": [
+          -0.1773,
+          5.61061
+        ]
+      },
+      {
+        "id": "sunshine-frontage-view",
+        "name": "Sunshine Healthcare frontage",
+        "position": [
+          -0.17745,
+          5.61106
+        ]
+      },
+      {
+        "id": "senchi-western-frontages",
+        "name": "Senchi western compounds",
+        "position": [
+          -0.17731,
+          5.61288
+        ]
+      },
+      {
+        "id": "bypass-cream-frontages",
+        "name": "Airport Bypass cream compounds",
+        "position": [
+          -0.17452,
+          5.61397
+        ]
+      },
+      {
+        "id": "bypass-polo-views",
+        "name": "Polo Views apartments",
+        "position": [
+          -0.17255,
+          5.61407
+        ]
+      },
+      {
+        "id": "bypass-four-points",
+        "name": "Four Points by Sheraton Accra",
+        "position": [
+          -0.1772,
+          5.61322
+        ]
+      },
+      {
+        "id": "bypass-gcaa",
+        "name": "Ghana Civil Aviation Authority",
+        "position": [
+          -0.17195,
+          5.60925
+        ]
+      },
+      {
+        "id": "bypass-gata",
+        "name": "Ghana Civil Aviation Training Academy",
+        "position": [
+          -0.17192,
+          5.60997
+        ]
+      },
+      {
+        "id": "bypass-quarters",
+        "name": "Airport Bypass southern quarters",
+        "position": [
+          -0.17547,
+          5.60742
+        ]
+      },
+      {
+        "id": "mahama-north-courtyard",
+        "name": "Shangri-La northern courtyard",
+        "position": [
+          -0.176486,
+          5.61973
+        ]
+      },
+      {
+        "id": "polo-court-exterior",
+        "name": "Polo Court exterior",
+        "position": [
+          -0.174405,
+          5.61659
+        ]
+      },
+      {
+        "id": "mahama-west-compounds",
+        "name": "Liberation Road west compounds",
+        "position": [
+          -0.17718,
+          5.617172
+        ]
+      },
+      {
+        "id": "mahama-bypass-rail-bridge",
+        "name": "Mahama / Airport Bypass · railway bridge",
+        "position": [
+          -0.17193714532173118,
+          5.61838
+        ]
+      },
+      {
+        "id": "shangri-rail-connection",
+        "name": "Shangri-La · railway connection",
+        "position": [
+          -0.17624952230221214,
+          5.61828
+        ]
+      },
+      {
+        "id": "polo-north-stables",
+        "name": "Polo Club · northern stable buildings",
+        "position": [
+          -0.17377389,
+          5.6176461
+        ]
+      },
+      {
+        "id": "elizabeth-senchi",
+        "name": "The Elizabeth · Senchi frontage",
+        "position": [
+          -0.1761573546131137,
+          5.61522
+        ]
+      },
+      {
+        "id": "polo-heights-frontage",
+        "name": "Polo Heights · Chukka, Saddle and Mallet",
+        "position": [
+          -0.17479,
+          5.61497
+        ]
+      },
+      {
+        "id": "g_-1735_56163",
+        "name": "Accra Polo Club",
+        "position": [
+          -0.17417,
+          5.61572
+        ]
+      },
+      {
+        "id": "regent-liberation-frontage",
+        "name": "African Regent · Liberation Road frontage",
+        "position": [
+          -0.17632452193720574,
+          5.61896
+        ]
+      },
+      {
+        "id": "shangri-la-frontages",
+        "name": "Shangri-La roadside",
+        "position": [
+          -0.17591,
+          5.61742
+        ]
+      },
+      {
+        "id": "christman-house-frontage",
+        "name": "Christman House",
+        "position": [
+          -0.17661,
+          5.61727
+        ]
+      },
+      {
+        "id": "fnb-airport-frontage",
+        "name": "First National Bank · Airport frontage",
+        "position": [
+          -0.17653,
+          5.61713
+        ]
+      },
+      {
+        "id": "regus-kofi-annan",
+        "name": "Regus · 19 Kofi Annan Street",
+        "position": [
+          -0.18021,
+          5.61712
+        ]
+      },
+      {
+        "id": "oak-plaza-east-airport",
+        "name": "Oak Plaza Hotel East Airport",
+        "position": [
+          -0.15520203735758262,
+          5.62646288178225
+        ]
+      },
+      {
+        "id": "villa-monticello",
+        "name": "Villa Monticello",
+        "position": [
+          -0.18237288454128003,
+          5.6089324337765
+        ]
+      },
+      {
+        "id": "lancaster-accra-hotel",
+        "name": "Lancaster Accra Hotel",
+        "position": [
+          -0.180756159150166,
+          5.593236558248918
+        ]
+      },
+      {
+        "id": "airport-view-hotel",
+        "name": "Airport View Hotel",
+        "position": [
+          -0.17828702185628845,
+          5.605385399142925
+        ]
+      },
+      {
+        "id": "airport-t3-parking-annex",
+        "name": "Terminal 3 parking annex · CIP approach",
+        "position": [
+          -0.17226876363224053,
+          5.604589744879626
+        ]
+      },
+      {
+        "id": "airport-t3-public-access",
+        "name": "Terminal 3 · public access and parking update",
+        "position": [
+          -0.17369929994051825,
+          5.60227977894993
+        ]
+      },
+      {
+        "id": "airport-big-six-roundabout",
+        "name": "Big Six roundabout",
+        "position": [
+          -0.17579,
+          5.60581
+        ]
+      },
+      {
+        "id": "airport-terminal-road-split",
+        "name": "Airport Road · terminal approach roundabout",
+        "position": [
+          -0.1734182,
+          5.6058156
+        ]
+      },
+      {
+        "id": "airport-first-stop",
+        "name": "Airport First · northbound",
+        "position": [
+          -0.1773458740773415,
+          5.606355913151178
+        ]
+      },
+      {
+        "id": "airport-second-stop",
+        "name": "Airport Second · southbound",
+        "position": [
+          -0.178037795810953,
+          5.604595237918885
+        ]
+      },
+      {
+        "id": "airport-road-junction",
+        "name": "Airport Road / Liberation Road junction",
+        "position": [
+          -0.17724,
+          5.6053
+        ]
+      },
+      {
+        "id": "accra-marriott",
+        "name": "Accra Marriott Hotel",
+        "position": [
+          -0.17675,
+          5.60456
+        ]
+      },
+      {
+        "id": "stanbic-heights",
+        "name": "Stanbic Heights",
+        "position": [
+          -0.17757434551666954,
+          5.599497628458498
+        ]
+      },
+      {
+        "id": "atlantic-tower",
+        "name": "Atlantic Tower",
+        "position": [
+          -0.17813565586607566,
+          5.602844067553
+        ]
+      },
+      {
+        "id": "marina-mall",
+        "name": "Marina Mall",
+        "position": [
+          -0.175765,
+          5.602855
+        ]
+      },
+      {
+        "id": "one-airport-square",
+        "name": "One Airport Square",
+        "position": [
+          -0.176902,
+          5.600973
+        ]
+      },
+      {
+        "id": "accra-airport-terminal-2",
+        "name": "Accra International Airport · Terminal 2",
+        "position": [
+          -0.17199636653563835,
+          5.606482597531571
+        ]
+      },
+      {
+        "id": "accra-airport-terminal-3",
+        "name": "Accra International Airport · Terminal 3",
+        "position": [
+          -0.17338602958185267,
+          5.601906742380441
+        ]
+      },
+      {
+        "id": "octavia-154",
+        "name": "Octavia 154",
+        "position": [
+          -0.18003,
+          5.61908
+        ]
+      },
+      {
+        "id": "airport-womens-hospital",
+        "name": "Airport Women’s Hospital",
+        "position": [
+          -0.17904,
+          5.61756
+        ]
+      },
+      {
+        "id": "kwarleyz-residence",
+        "name": "Kwarleyz Residence",
+        "position": [
+          -0.17817,
+          5.61737
+        ]
+      },
+      {
+        "id": "villaggio-primavera",
+        "name": "Villaggio Primavera",
+        "position": [
+          -0.17898,
+          5.620285
+        ]
+      },
+      {
+        "id": "santoku",
+        "name": "Santoku",
+        "position": [
+          -0.17846,
+          5.62019
+        ]
+      },
+      {
+        "id": "african-regent-hotel",
+        "name": "African Regent Hotel",
+        "position": [
+          -0.17713,
+          5.61938
+        ]
+      },
+      {
+        "id": "tetteh-quarshie-interchange",
+        "name": "Tetteh Quarshie Interchange",
+        "position": [
+          -0.17643,
+          5.62319
+        ]
+      },
+      {
+        "id": "city-galleria",
+        "name": "City Galleria",
+        "position": [
+          -0.1724068238202247,
+          5.62131645
+        ]
+      },
+      {
+        "id": "ghud-park",
+        "name": "Ghud Park",
+        "position": [
+          -0.1720003137505484,
+          5.62283727287581
+        ]
+      },
+      {
+        "id": "mall-roadside-shops",
+        "name": "Accra Mall roadside shops",
+        "position": [
+          -0.17419442419265513,
+          5.620840424002875
+        ]
+      },
+      {
+        "id": "spanner-bus-stop",
+        "name": "Spanner bus stop",
+        "position": [
+          -0.17645,
+          5.6197
+        ]
+      },
+      {
+        "id": "mall-front-bus-stop",
+        "name": "Accra Mall bus stop",
+        "position": [
+          -0.17405,
+          5.62277
+        ]
+      },
+      {
+        "id": "mall-opposite-bus-stop",
+        "name": "Accra Mall opposite-side bus stop",
+        "position": [
+          -0.17481,
+          5.62227
+        ]
+      },
+      {
+        "id": "g_-1732_56200",
+        "name": "Accra Mall Bus Terminal",
+        "position": [
+          -0.17318610374680649,
+          5.6199791
+        ]
+      },
+      {
+        "id": "g_-1679_55876",
+        "name": "Home Touch",
+        "position": [
+          -0.1679,
+          5.5876
+        ]
+      },
+      {
+        "id": "g_-1965_56132",
+        "name": "Palace Chinese Restaurant",
+        "position": [
+          -0.1965,
+          5.6132
+        ]
+      },
+      {
+        "id": "g_-1819_55637",
+        "name": "Monsoon - Food Court",
+        "position": [
+          -0.1819,
+          5.5637
+        ]
+      },
+      {
+        "id": "g_-1578_55930",
+        "name": "Garrison Methodist Presbyterian Church",
+        "position": [
+          -0.1578,
+          5.593
+        ]
+      },
+      {
+        "id": "g_-2074_56082",
+        "name": "Charity Baptist Church",
+        "position": [
+          -0.2074,
+          5.6082
+        ]
+      },
+      {
+        "id": "g_-1886_55680",
+        "name": "Assemblies of God Church",
+        "position": [
+          -0.1886,
+          5.568
+        ]
+      },
+      {
+        "id": "g_-1842_55603",
+        "name": "Presbiterian Church of Ghana",
+        "position": [
+          -0.1842,
+          5.5603
+        ]
+      },
+      {
+        "id": "g_-1806_55717",
+        "name": "Cantonment Mosque",
+        "position": [
+          -0.1806,
+          5.5717
+        ]
+      },
+      {
+        "id": "g_-2210_56085",
+        "name": "Abelenkpe Central Mosque",
+        "position": [
+          -0.221,
+          5.6085
+        ]
+      },
+      {
+        "id": "g_-1643_56420",
+        "name": "East Legon Central Mosque",
+        "position": [
+          -0.1643,
+          5.642
+        ]
+      },
+      {
+        "id": "g_-1568_56404",
+        "name": "Umar al Mukhtar Mosque",
+        "position": [
+          -0.1568,
+          5.6404
+        ]
+      },
+      {
+        "id": "g_-1596_55885",
+        "name": "Garrison Basic School",
+        "position": [
+          -0.1596,
+          5.5885
+        ]
+      },
+      {
+        "id": "g_-2187_56226",
+        "name": "Achimota Preparatory/Junior High School",
+        "position": [
+          -0.2187,
+          5.6226
+        ]
+      },
+      {
+        "id": "g_-1899_56170",
+        "name": "Fanida International School",
+        "position": [
+          -0.1899,
+          5.617
+        ]
+      },
+      {
+        "id": "g_-1926_55998",
+        "name": "Little Treasures Montessori School",
+        "position": [
+          -0.1926,
+          5.5998
+        ]
+      },
+      {
+        "id": "g_-2277_56207",
+        "name": "Shalom Shopping Mall",
+        "position": [
+          -0.2277,
+          5.6207
+        ]
+      },
+      {
+        "id": "g_-1804_55913",
+        "name": "Max Mart Shopping Center",
+        "position": [
+          -0.1804,
+          5.5913
+        ]
+      },
+      {
+        "id": "g_-1532_56322",
+        "name": "A&C Corner",
+        "position": [
+          -0.1532,
+          5.6322
+        ]
+      },
+      {
+        "id": "g_-2210_55366",
+        "name": "Bukom Boxing Arena",
+        "position": [
+          -0.221,
+          5.5366
+        ]
+      },
+      {
+        "id": "g_-1732_55864",
+        "name": "El-Wak Stadium",
+        "position": [
+          -0.1732,
+          5.5864
+        ]
+      },
+      {
+        "id": "g_-2564_56081",
+        "name": "Chantan New Market",
+        "position": [
+          -0.2564,
+          5.6081
+        ]
+      },
+      {
+        "id": "g_-2138_56393",
+        "name": "Kisseman Market",
+        "position": [
+          -0.2138,
+          5.6393
+        ]
+      },
+      {
+        "id": "g_-2377_55523",
+        "name": "Sabon Zongo Market",
+        "position": [
+          -0.2377,
+          5.5523
+        ]
+      },
+      {
+        "id": "g_-1569_55608",
+        "name": "La Main Market",
+        "position": [
+          -0.1569,
+          5.5608
+        ]
+      },
+      {
+        "id": "g_-1812_55643",
+        "name": "Absa",
+        "position": [
+          -0.1812,
+          5.5643
+        ]
+      },
+      {
+        "id": "g_-1816_55610",
+        "name": "Standard Chartered",
+        "position": [
+          -0.1816,
+          5.561
+        ]
+      },
+      {
+        "id": "g_-1875_55996",
+        "name": "Zenith Bank",
+        "position": [
+          -0.1875,
+          5.5996
+        ]
+      },
+      {
+        "id": "g_-2086_55960",
+        "name": "Ecobank",
+        "position": [
+          -0.2086,
+          5.596
+        ]
+      },
+      {
+        "id": "unknown-soldier",
+        "name": "Unknown Soldier Memorial",
+        "position": [
+          -0.1927328,
+          5.54826075
+        ]
+      },
+      {
+        "id": "home",
+        "name": "Your home",
+        "position": [
+          -0.1949,
+          5.5682
+        ]
+      },
+      {
+        "id": "square",
+        "name": "Independence Square",
+        "position": [
+          -0.19256,
+          5.54742
+        ]
+      },
+      {
+        "id": "nkrumah",
+        "name": "Nkrumah Memorial Park",
+        "position": [
+          -0.2024,
+          5.5446
+        ]
+      },
+      {
+        "id": "jamestown",
+        "name": "Jamestown",
+        "position": [
+          -0.21213,
+          5.53309
+        ]
+      },
+      {
+        "id": "makola",
+        "name": "Makola Market",
+        "position": [
+          -0.2069324,
+          5.548074
+        ]
+      },
+      {
+        "id": "osu",
+        "name": "Oxford Street",
+        "position": [
+          -0.182123,
+          5.56049
+        ]
+      },
+      {
+        "id": "labadi",
+        "name": "Labadi Beach",
+        "position": [
+          -0.140846,
+          5.561955
+        ]
+      },
+      {
+        "id": "arts",
+        "name": "Arts Centre",
+        "position": [
+          -0.2033,
+          5.5464
+        ]
+      },
+      {
+        "id": "theatre",
+        "name": "National Theatre",
+        "position": [
+          -0.2005931,
+          5.5536671
+        ]
+      },
+      {
+        "id": "dubois",
+        "name": "W. E. B. Du Bois Centre",
+        "position": [
+          -0.1698,
+          5.5815
+        ]
+      },
+      {
+        "id": "mall",
+        "name": "Accra Mall",
+        "position": [
+          -0.173222,
+          5.623115
+        ]
+      },
+      {
+        "id": "airport",
+        "name": "Airport City",
+        "position": [
+          -0.1787,
+          5.6093
+        ]
+      },
+      {
+        "id": "eastlegon",
+        "name": "East Legon",
+        "position": [
+          -0.1572,
+          5.6357
+        ]
+      },
+      {
+        "id": "legon",
+        "name": "University of Ghana",
+        "position": [
+          -0.1874,
+          5.651
+        ]
+      },
+      {
+        "id": "kaneshie",
+        "name": "Kaneshie Market",
+        "position": [
+          -0.236208,
+          5.56594
+        ]
+      },
+      {
+        "id": "g_-2060_55414",
+        "name": "Holy Trinity Cathedral",
+        "position": [
+          -0.206,
+          5.5414
+        ]
+      },
+      {
+        "id": "g_-1896_55907",
+        "name": "Ghana National Mosque",
+        "position": [
+          -0.1896,
+          5.5907
+        ]
+      },
+      {
+        "id": "g_-2027_55444",
+        "name": "Kwame Nkrumah Mausoleum",
+        "position": [
+          -0.20268514752388,
+          5.544352505576654
+        ]
+      },
+      {
+        "id": "g_-2121_55331",
+        "name": "Jamestown Lighthouse",
+        "position": [
+          -0.21213188767433167,
+          5.533090433907276
+        ]
+      },
+      {
+        "id": "g_-1870_56520",
+        "name": "The Balme Library",
+        "position": [
+          -0.18704786896705627,
+          5.652012714317195
+        ]
+      },
+      {
+        "id": "g_-2365_55662",
+        "name": "Kaneshie Market Complex",
+        "position": [
+          -0.23650646209716797,
+          5.56622062650456
+        ]
+      },
+      {
+        "id": "g_-2060_55413",
+        "name": "Cathedral Church of the Most Holy Trinity",
+        "position": [
+          -0.20599901676177979,
+          5.5413437901129825
+        ]
+      },
+      {
+        "id": "g_-2069_55625",
+        "name": "Holy Spirit Cathedral",
+        "position": [
+          -0.20685866475105286,
+          5.5624658762057635
+        ]
+      },
+      {
+        "id": "g_-2066_55607",
+        "name": "National Museum",
+        "position": [
+          -0.20657971501350403,
+          5.560673251261065
+        ]
+      },
+      {
+        "id": "g_-1885_55798",
+        "name": "Jubilee House",
+        "position": [
+          -0.18845468759536743,
+          5.579751144200962
+        ]
+      },
+      {
+        "id": "g_-2026_55549",
+        "name": "Movenpick Ambassador Hotel",
+        "position": [
+          -0.20264357328414917,
+          5.554868205805363
+        ]
+      },
+      {
+        "id": "g_-1962_55537",
+        "name": "Kempinski Hotel Gold Coast City",
+        "position": [
+          -0.19618481397628784,
+          5.553672217966557
+        ]
+      }
+    ],
+    "homes": [
+      {
+        "id": "starter",
+        "name": "Ridge starter apartment",
+        "position": [
+          -0.1968372,
+          5.5696553
+        ],
+        "buildingId": 1760778408,
+        "nativeReference": {
+          "type": "way",
+          "id": 880389204
+        },
+        "footprint": [
+          [
+            -0.1969326,
+            5.5697662
+          ],
+          [
+            -0.1968279,
+            5.5697147
+          ],
+          [
+            -0.1968789,
+            5.5696119
+          ],
+          [
+            -0.1969014,
+            5.569623
+          ],
+          [
+            -0.1969757,
+            5.5696595
+          ],
+          [
+            -0.1969836,
+            5.5696634
+          ],
+          [
+            -0.1969326,
+            5.5697662
+          ]
+        ]
+      },
+      {
+        "id": "osu-flat",
+        "name": "Osu courtyard apartment",
+        "position": [
+          -0.1832439,
+          5.5579365
+        ],
+        "buildingId": 585967844,
+        "nativeReference": {
+          "type": "way",
+          "id": 292983922
+        },
+        "footprint": [
+          [
+            -0.1833825,
+            5.5581122
+          ],
+          [
+            -0.1832296,
+            5.5579814
+          ],
+          [
+            -0.1832859,
+            5.5579147
+          ],
+          [
+            -0.1834388,
+            5.5580508
+          ],
+          [
+            -0.1833825,
+            5.5581122
+          ]
+        ]
+      },
+      {
+        "id": "legon-house",
+        "name": "East Legon family house",
+        "position": [
+          -0.1600396,
+          5.6409081
+        ],
+        "buildingId": 2298638794,
+        "nativeReference": {
+          "type": "way",
+          "id": 1149319397
+        },
+        "footprint": [
+          [
+            -0.1600395,
+            5.6410148
+          ],
+          [
+            -0.160057,
+            5.641117
+          ],
+          [
+            -0.1599811,
+            5.6411299
+          ],
+          [
+            -0.1599663,
+            5.6410432
+          ],
+          [
+            -0.1599557,
+            5.6409813
+          ],
+          [
+            -0.1600283,
+            5.640969
+          ],
+          [
+            -0.1600215,
+            5.6409294
+          ],
+          [
+            -0.1600638,
+            5.6409222
+          ],
+          [
+            -0.1600785,
+            5.6410082
+          ],
+          [
+            -0.1600395,
+            5.6410148
+          ]
+        ]
+      },
+      {
+        "id": "coastal-villa",
+        "name": "La coastal villa",
+        "position": [
+          -0.137201,
+          5.5693329
+        ],
+        "buildingId": 588469660,
+        "nativeReference": {
+          "type": "way",
+          "id": 294234830
+        },
+        "footprint": [
+          [
+            -0.1373588,
+            5.5693761
+          ],
+          [
+            -0.137216,
+            5.5693551
+          ],
+          [
+            -0.1372218,
+            5.569316
+          ],
+          [
+            -0.1372522,
+            5.5693205
+          ],
+          [
+            -0.1372568,
+            5.5692895
+          ],
+          [
+            -0.1373692,
+            5.5693061
+          ],
+          [
+            -0.1373588,
+            5.5693761
+          ]
+        ]
+      }
+    ],
+    "jobs": [
+      {
+        "id": "restaurant-crew",
+        "name": "Restaurant crew",
+        "placeId": "g_-1679_55876",
+        "steps": [
+          {
+            "placeId": "g_-1679_55876"
+          },
+          {
+            "placeId": "g_-1679_55876"
+          },
+          {
+            "placeId": "g_-1679_55876"
+          }
+        ]
+      },
+      {
+        "id": "school-assistant",
+        "name": "School assistant",
+        "placeId": "g_-1596_55885",
+        "steps": [
+          {
+            "placeId": "g_-1596_55885"
+          },
+          {
+            "placeId": "g_-1596_55885"
+          },
+          {
+            "placeId": "g_-1596_55885"
+          }
+        ]
+      },
+      {
+        "id": "mall-stock",
+        "name": "Mall stock assistant",
+        "placeId": "marina-mall",
+        "steps": [
+          {
+            "placeId": "marina-mall"
+          },
+          {
+            "placeId": "marina-mall"
+          },
+          {
+            "placeId": "marina-mall"
+          }
+        ]
+      },
+      {
+        "id": "bank-clerk",
+        "name": "Bank service assistant",
+        "placeId": "g_-1812_55643",
+        "steps": [
+          {
+            "placeId": "g_-1812_55643"
+          },
+          {
+            "placeId": "g_-1812_55643"
+          },
+          {
+            "placeId": "g_-1812_55643"
+          }
+        ]
+      },
+      {
+        "id": "stadium-steward",
+        "name": "Stadium steward",
+        "placeId": "g_-1735_56163",
+        "steps": [
+          {
+            "placeId": "g_-1735_56163"
+          },
+          {
+            "placeId": "g_-1735_56163"
+          },
+          {
+            "placeId": "g_-1735_56163"
+          }
+        ]
+      },
+      {
+        "id": "market-vendor",
+        "name": "Market vendor",
+        "placeId": "g_-2564_56081",
+        "steps": [
+          {
+            "placeId": "g_-2564_56081"
+          },
+          {
+            "placeId": "g_-2564_56081"
+          },
+          {
+            "placeId": "g_-2564_56081"
+          }
+        ]
+      },
+      {
+        "id": "trader",
+        "name": "Market assistant",
+        "placeId": "makola",
+        "steps": [
+          {
+            "placeId": "makola"
+          },
+          {
+            "placeId": "makola"
+          },
+          {
+            "placeId": "makola"
+          }
+        ]
+      },
+      {
+        "id": "cafe",
+        "name": "Café crew",
+        "placeId": "osu",
+        "steps": [
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          }
+        ]
+      },
+      {
+        "id": "retail",
+        "name": "Retail assistant",
+        "placeId": "mall",
+        "steps": [
+          {
+            "placeId": "mall"
+          },
+          {
+            "placeId": "mall"
+          },
+          {
+            "placeId": "mall"
+          }
+        ]
+      },
+      {
+        "id": "driver",
+        "name": "Taxi driver",
+        "placeId": "airport",
+        "steps": [
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          }
+        ]
+      },
+      {
+        "id": "teacher",
+        "name": "Teacher",
+        "placeId": "legon",
+        "steps": [
+          {
+            "placeId": "legon"
+          },
+          {
+            "placeId": "legon"
+          },
+          {
+            "placeId": "legon"
+          }
+        ]
+      },
+      {
+        "id": "coder",
+        "name": "Software developer",
+        "placeId": "airport",
+        "steps": [
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          }
+        ]
+      },
+      {
+        "id": "office",
+        "name": "Office assistant",
+        "placeId": "airport",
+        "steps": [
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          }
+        ]
+      },
+      {
+        "id": "regus-coder",
+        "name": "Kofi Annan workspace coder (game role)",
+        "placeId": "regus-kofi-annan",
+        "steps": [
+          {
+            "placeId": "regus-kofi-annan"
+          },
+          {
+            "placeId": "regus-kofi-annan"
+          },
+          {
+            "placeId": "regus-kofi-annan"
+          }
+        ]
+      },
+      {
+        "id": "galleria-office",
+        "name": "City Galleria office assistant (game role)",
+        "placeId": "city-galleria",
+        "steps": [
+          {
+            "placeId": "city-galleria"
+          },
+          {
+            "placeId": "city-galleria"
+          },
+          {
+            "placeId": "city-galleria"
+          }
+        ]
+      },
+      {
+        "id": "mall-roadside-vendor",
+        "name": "Spintex roadside vendor (game role)",
+        "placeId": "mall-roadside-shops",
+        "steps": [
+          {
+            "placeId": "mall-roadside-shops"
+          },
+          {
+            "placeId": "mall-roadside-shops"
+          },
+          {
+            "placeId": "mall-roadside-shops"
+          }
+        ]
+      },
+      {
+        "id": "mall-trotro",
+        "name": "Mall terminal tro-tro driver",
+        "placeId": "g_-1732_56200",
+        "steps": [
+          {
+            "placeId": "g_-1732_56200"
+          },
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          }
+        ]
+      },
+      {
+        "id": "trotro",
+        "name": "Tro-tro driver",
+        "placeId": "kaneshie",
+        "steps": [
+          {
+            "placeId": "kaneshie"
+          },
+          {
+            "placeId": "makola"
+          },
+          {
+            "placeId": "makola"
+          }
+        ]
+      },
+      {
+        "id": "uber",
+        "name": "Uber driver (game role)",
+        "placeId": "airport",
+        "steps": [
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "mall"
+          },
+          {
+            "placeId": "mall"
+          }
+        ]
+      },
+      {
+        "id": "bolt",
+        "name": "Bolt driver (game role)",
+        "placeId": "osu",
+        "steps": [
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          }
+        ]
+      },
+      {
+        "id": "police",
+        "name": "Police officer",
+        "placeId": "airport",
+        "steps": [
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "airport"
+          }
+        ]
+      },
+      {
+        "id": "momo-agent",
+        "name": "MoMo agent",
+        "placeId": "osu",
+        "steps": [
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          }
+        ]
+      },
+      {
+        "id": "footballer",
+        "name": "Footballer",
+        "placeId": "g_-1732_55864",
+        "steps": [
+          {
+            "placeId": "g_-1732_55864"
+          },
+          {
+            "placeId": "g_-1732_55864"
+          },
+          {
+            "placeId": "g_-1732_55864"
+          }
+        ]
+      },
+      {
+        "id": "market-seller",
+        "name": "Market seller",
+        "placeId": "makola",
+        "steps": [
+          {
+            "placeId": "makola"
+          },
+          {
+            "placeId": "makola"
+          },
+          {
+            "placeId": "makola"
+          }
+        ]
+      },
+      {
+        "id": "street-hawker",
+        "name": "Street hawker",
+        "placeId": "kaneshie",
+        "steps": [
+          {
+            "placeId": "kaneshie"
+          },
+          {
+            "placeId": "makola"
+          },
+          {
+            "placeId": "makola"
+          }
+        ]
+      },
+      {
+        "id": "courier",
+        "name": "Delivery rider",
+        "placeId": "mall",
+        "steps": [
+          {
+            "placeId": "mall"
+          },
+          {
+            "placeId": "airport"
+          },
+          {
+            "placeId": "airport"
+          }
+        ]
+      },
+      {
+        "id": "mechanic",
+        "name": "Mechanic",
+        "placeId": "kaneshie",
+        "steps": [
+          {
+            "placeId": "kaneshie"
+          },
+          {
+            "placeId": "kaneshie"
+          },
+          {
+            "placeId": "kaneshie"
+          }
+        ]
+      },
+      {
+        "id": "nurse",
+        "name": "Clinic nurse",
+        "placeId": "legon",
+        "steps": [
+          {
+            "placeId": "legon"
+          },
+          {
+            "placeId": "legon"
+          },
+          {
+            "placeId": "legon"
+          }
+        ]
+      },
+      {
+        "id": "barber",
+        "name": "Barber / hairstylist",
+        "placeId": "osu",
+        "steps": [
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          },
+          {
+            "placeId": "osu"
+          }
+        ]
+      },
+      {
+        "id": "musician",
+        "name": "Musician",
+        "placeId": "theatre",
+        "steps": [
+          {
+            "placeId": "theatre"
+          },
+          {
+            "placeId": "theatre"
+          },
+          {
+            "placeId": "theatre"
+          }
+        ]
+      },
+      {
+        "id": "photographer",
+        "name": "Photographer",
+        "placeId": "arts",
+        "steps": [
+          {
+            "placeId": "arts"
+          },
+          {
+            "placeId": "arts"
+          },
+          {
+            "placeId": "arts"
+          }
+        ]
+      }
+    ],
+    "terminals": [
+      {
+        "id": "airport",
+        "name": "Airport City game terminal",
+        "position": [
+          -0.178656,
+          5.60951
+        ]
+      },
+      {
+        "id": "labadi",
+        "name": "La game air terminal",
+        "position": [
+          -0.140846,
+          5.561955
+        ]
+      },
+      {
+        "id": "legon",
+        "name": "Legon game air terminal",
+        "position": [
+          -0.187211,
+          5.651
+        ]
+      }
+    ],
+    "catalogSha256": "c6dcc335154ce2fd4c51a62c8777271ad62d9c6194de2b28f1cf8666c2d36888"
+  },
+  "counts": {
+    "publicPlaces": 138,
+    "homes": 4,
+    "jobs": 31,
+    "distinctWorkplaces": 19,
+    "assignmentSteps": 93,
+    "gameTerminals": 3,
+    "outdoorActivities": 196
+  },
+  "sourceSha256": {
+    "public/game/account.js": "d93c486305c87266de77d9ab9cea5daae4c3327dc4014ec84b7af953d4e06ac8",
+    "public/game/accra-mall-data.js": "0a2309dca6b869793fc614c187f8ac3f5aadf3e032ec6fb2c2ecce80814e607c",
+    "public/game/accra-mall-interior-model.js": "aa7312ffb51f2b8c09d27587434b849f8327bf1ca47a33e8477f5c1cd56ba604",
+    "public/game/accra-mall-interior.js": "e6d190fd6cc71b195b7a64553814860bb7febfae9bffb2b70b617344e18f476e",
+    "public/game/accra-mall.js": "97333f9c710f141bd771c8dcdc00a28c36161606fb8494135d298edf7aa0a527",
+    "public/game/accra-vehicles.js": "ed85d922cd418797796aeb93623e813752174efb25a77b8d8aab1b2e1e397627",
+    "public/game/actor-fallback.js": "d14290291d25268cd686f829515b32c43072fcca0382b2383abc50a2b9b3c1b1",
+    "public/game/ads-studio.js": "3855a836bd785847399b174c147c72403ec85de890d37763752f3d280cffa92b",
+    "public/game/aicc-data.js": "6b6c177afb53810e07960b37ec17c85bd3a972c12d4800ef0dc9ee4c643585b3",
+    "public/game/aicc-map.js": "41101870b70072d6d3817f40e519b85038f7781e53c8e8a07b647db6c91f7b32",
+    "public/game/aicc.js": "c5ebd2f15a19be9ddace8160dd9fdc937a868de34a222ea159395b83856182c1",
+    "public/game/airport-access-data.js": "c4067b790ab2eb469a5d15be777645ba7703f953562a86620cfd5dd3757bb11f",
+    "public/game/airport-annex-data.js": "cd2146de9b35fbb09f6137ec202659a33965ef5aca3aefec73c35bf46393348d",
+    "public/game/airport-annex.js": "bb02391860f0caeb789cf5596178a1d50336ee7340fa5b853e46742e4eea97b9",
+    "public/game/airport-bound-data.js": "62d23c8eb8410467555fb41845f95d386b85214b887ce451a42c15c83c0915a5",
+    "public/game/airport-bound-map.js": "170ace738a622e1b557dd20a046a44d5e77701483065bf42eab24a4964e6b0c8",
+    "public/game/airport-bound.js": "32a0e746105dbec994f351e7595aa74b07d6a2d6549c3f1d315aead416af310f",
+    "public/game/airport-business-data.js": "4079185b92b731f1e7b305e9718b93c4a7ce6dae8fdac6547cae191c2eff8bfe",
+    "public/game/airport-business-map.js": "9120e5925a93f1bc2655b5848789819a680e5d6ece5669ebf038d131ea90b19f",
+    "public/game/airport-business.js": "7731192266a1d70af79d560ead5bf8e715494696fa16eb3c5fc81b8ac277ab4a",
+    "public/game/airport-city-data.js": "9e183c98f6239be4b666940c9a10ff5251f6f2916d9ad6b9c3c7629c6c5b11f0",
+    "public/game/airport-city-map.js": "734a294d9ed9f57256221b7ab8bebdf07b9bf5fd9d269c226f155b2ea115895a",
+    "public/game/airport-city.js": "9fd8a4fb228dee2b546c5426573756d1facee0fd185278e07bc027686f14d9aa",
+    "public/game/airport-corridor-data.js": "2f047fa46aeace8b3e5cbae0618cd27233a51a56b761ac13363fae9cfb9de872",
+    "public/game/airport-corridor-layout.js": "531054ad476f0b30350ecb90c44a9a17f53844d5dc70ad26f8f4bf95c0089871",
+    "public/game/airport-corridor-map.js": "0b58601e89c7d8ee4f8284bbb165040f11ac63d4e6bf890caae6940ea3761ca4",
+    "public/game/airport-corridor.js": "e2b5900e91761105a1500eb178a539e027de088ed9bacd065d7e656b7bd78863",
+    "public/game/airport-junction-data.js": "a77d370f761e42b024b1bdae192ad12b8b87768638519aa4c2c0ffcda2071663",
+    "public/game/airport-junction.js": "d3afd483235cb58038697f84208beec92ceb96b793de6b3daf25e5d167ff277c",
+    "public/game/airport-residential-data.js": "1d2efa1f6c3f2204fa5bfbe0121075b9c2dac1a085c48d76d8ddeb2ca25cee77",
+    "public/game/airport-residential-map.js": "24df72826513f6089b4b5b1f585679114c56db44a02344293050bd4e7c250e77",
+    "public/game/airport-residential.js": "e16150327635f822231be113ac425ecacdd28ee34472064963ebd5e85c57174b",
+    "public/game/airport-stops-data.js": "194b89ebe8320a4518ecdfdb8086e93d9ae8dfd3675bcddf6fb78420005709b8",
+    "public/game/airport-stops.js": "7af71bf019024492645857213ac4642983b9b96e261498f5cad8877ef472c4d9",
+    "public/game/airport-t2-data.js": "f0b1ae670b20d27defda0e0e19ef4efa367d64d0cc4aace8160d7af7e32d2122",
+    "public/game/airport-t2-map.js": "15a8b1bf7795a19c9808649c2f1e133b037b6f3d369b0e8c2d1df7f28fc14fd7",
+    "public/game/airport-t2.js": "c8811aa06cbf01bf8575dc903c2b444ccd9e453b4eff60748607f5e2101d920c",
+    "public/game/airport-t3-data.js": "3f191ece38256482409f96f14983aca1425bae5a21c585f594e88cc464af0302",
+    "public/game/airport-t3-map.js": "c0a75f811596f7a9c7064ec8ae71cb28c0d6b53c0ca8096a94d591a46b01ad9f",
+    "public/game/airport-t3-roads.js": "694887effd5f8dda9910bdf1a0ae169668d98618ebd3f1f6444089c7642d5dd4",
+    "public/game/airport-t3-space.js": "86cb4f934c2e3756c69ef9dc74c7f999c2aa7f5d265fb7e75d7c35537a43f4aa",
+    "public/game/airport-t3.js": "359a613ad869d4ee71f67d0926a672a63bad3bc56b364ad1eda91c8c05312909",
+    "public/game/airport-view-data.js": "fdc02540bbacfefb5d227a81a04d2cbcb724e0c200bf1edd7eb36eb49864c3ad",
+    "public/game/airport-view-interior-model.js": "b9c5a59f25f53ec780dedc9ac60f1c12435706c103125f26999f28be5d142c47",
+    "public/game/airport-view-interior.js": "3e59092831bb1c86f49a0bd2c609969099ade571243710d40279e878c88edc5f",
+    "public/game/airport-view.js": "b1509b02a2a9ff42bd800f3ade3a692151001b1052f182ae31bc57a0c1d10c8d",
+    "public/game/ambient-actor-pose.js": "27fd339dcd54663b63d1d97162648852c2cf73dcc3f1f90e7375b61a41aea820",
+    "public/game/ambient-model-pool.js": "7aca7265c55f1ee29eea46bb64baaea644396f09354d6a9d8ac89bb832e47441",
+    "public/game/animated-crowd.js": "7dfe31d368ebb46f18e01e257d222d415b7a1eb9851904337e2243b08fab1b02",
+    "public/game/apartment-data.js": "4f6c5a0813caba59b9693f1ac9b14acdd76477ef407b524efec119642b8d3b15",
+    "public/game/apartment-interior.js": "c56ed50f30052f368f120d9cc763dda57a05725149aff1c66a004e89657be0a0",
+    "public/game/apartment-model.js": "961e1c9b677740d4109bdbde92d1daf4194ad9b11c31d696e82fd67e6cb9728c",
+    "public/game/app.js": "48578aeec2e0fea1309856f0e71de87116f18adce4b6f2fe72df3e93b797a6cb",
+    "public/game/architecture-models.js": "8593d070e86c0109cc3cf175aefd5a3ad3d6316caafc305148f740481cb4f59e",
+    "public/game/asomdwe-garden.js": "78d8ea899669d34e4eb253068eed5bd80add48db381c7c2183763195c7f87da6",
+    "public/game/atmosphere.js": "811fb719145ee929f53131b9001cbedc75876409fc529311a3c63c9754b2a7e3",
+    "public/game/auto-drive.js": "d7938cdbe9ed95bc53c4f679bec4c3350ec5df5d45c54a9edfacddb97911bbe2",
+    "public/game/billboards.js": "fd7cd95bd85b52f1fc6025e0d434c6a3fc5febf2671db171d342595ba64c20b6",
+    "public/game/building-design.js": "2ff871862224c8e2afcad24ec4bb6bfcac65ff1f5b72dbadccbf1d878863c769",
+    "public/game/building-facades.js": "7722c45cedce37cc7d13e97f8dee5ed683af3e3ad73d8e1c6610db1cc8d99c19",
+    "public/game/building-physics.js": "369ecd59d382d34709b17f0c14b6372ef57af1268a91b73f1a1b616ba7ea4ad8",
+    "public/game/building-visibility.js": "2ec276ffc136076305a28301d93007d636bd9c350b62edce223b365aa1e80036",
+    "public/game/castle-asomdwe-data.js": "d573dbf8e30b51e3c94e2ee83bc0ad49963948d286447f1764f59674d794c7bb",
+    "public/game/castle-asomdwe-layout.js": "770b00d4a8f2a0ba0174108d3200fdc3b45b3077d3b1f6519bf8114d97e2d9f4",
+    "public/game/castle-asomdwe-map.js": "3080dd22d4c93ee7ffa45c470799d3c19ff51e9037f7d1f8a4f8c430f93d162f",
+    "public/game/castle-asomdwe.js": "5e1dc8e230af196c7358a4dafd8569aaccb126c8c593aafd08a8b106f1b65871",
+    "public/game/castle-east-data.js": "b017419b552c9066cba98c2b312cf069be077b0755d693cf5f1797d99a87092a",
+    "public/game/castle-east-map.js": "05cc1d003f5348c0ff7e9346a7abb1738e80263bc0085b8c0e5cc8970f5d72ea",
+    "public/game/castle-east.js": "cc5ce167e131801f5116f6d69498f9721b7b86c50f0a2e986e9cfeb513ec947d",
+    "public/game/chase-camera.js": "b1c2822b2ec4bba419d51fdbcf07c9e3a99627f62c53be331fd7a03265d94b72",
+    "public/game/chase-map-camera.js": "097d219827e73bfea934940e4e46562e3fde4496a9bfdf9f6b88c9196a6b874f",
+    "public/game/city-destinations.js": "800a07afc54a51fef758588694d20de66f988c5f4b0201060987a6019fbeb4e2",
+    "public/game/city-galleria-data.js": "d866c1a4a57b47328344629f3de87c12ef5f13b5098aada1dd208e33a6314cf3",
+    "public/game/city-galleria-interior-model.js": "67ecbebe14bb00588abcf5061c5c97f4dcd1a4db2627dbc09633412c3f0f2654",
+    "public/game/city-galleria-interior.js": "56d430b729e09b7562f9f2084053b17ff93cf8d75e73310f0be6629ce2a7fdb0",
+    "public/game/city-galleria.js": "a490a0bc882d2c858800b49780b5828a387455e4a3afa145fd10b78711bfd0f6",
+    "public/game/city-landmarks.js": "6f568c81210955f6b306535b807df890730d1632b548b5002f7d9f6706c90a89",
+    "public/game/city-life.js": "f783d80455fd91ec839ba9befb33075fa2b2708b34d46a9f4ccf08e01ae68962",
+    "public/game/city-places.js": "303c81678d68ccf5089b8adba12504187953f5f3f9c018c44db02023eaeaad1b",
+    "public/game/city-welcome.js": "6bee5b2acf1df79993b77b1495515a80b94fe47095043b35575d0c43b90de992",
+    "public/game/civic-interior.js": "62df8a9582d25292684d674ff2041529bef883436e5ea50b5df6262463195304",
+    "public/game/civic-roadside-data.js": "9a114b4296efb4d0c4146d287ab88c1eefa5c421c7b5a582c0abd5dbeea6034c",
+    "public/game/civic-roadside-map.js": "7285c3846d77753860db23b86cec5058ea09d0f0ba3478aca9b8147463599376",
+    "public/game/civic-roadside.js": "0b82dd57f9737dfa01d8335c9b70a2d73e59f5975d70964a8ed82505fea7a96e",
+    "public/game/civic-street-elements.js": "aa7f3b8821d66750224479d030a39b0c1d89ad1cbc65e335b11d09419a7e1bb3",
+    "public/game/civic-street-style.js": "95fd8d5713f613cc16e687cb9a3a355e83cc27fbeebbf90f720fe6d349ce09b1",
+    "public/game/civic-valco-compound.js": "749a2482cc1143d3c5abadc6e092a1f9d33ffa08679ffaf7fefbc443c654e826",
+    "public/game/civic-west-office.js": "d4863f5ce07be575f31a780eac479551c1ea93bfe3e0a3b994882bced425b153",
+    "public/game/coastal-precinct-data.js": "7802eae18af8b27eaef720fee3004f6adf20d90de3c7bff53dba016a5bc6cf66",
+    "public/game/coastal-precinct-map.js": "498851ab79d49451b3cec8971ffd9d186c3b8e0f56b656f0e47dc1494cea7584",
+    "public/game/coastal-precinct.js": "38aa0edc2b1742b9bbed5c18ca353b786f5ef9ebfd15beb40e59c87b557c9952",
+    "public/game/collision-index.js": "a333a0d8d4b6586f87e0ca1a4f454db69af875ce1b3e8e48122213bffcbe41c4",
+    "public/game/config.js": "2c2f651c99c1e69223df2db208195b850a124527646f26460969227d3f4173c4",
+    "public/game/contacts.js": "3b0aaeefd360daf71e2be975f6711a3f68d36648f1d0634afd6e380f1239c9d0",
+    "public/game/display-settings.js": "aaa4f883243925863b5fa0c437b4237490e664a0543708a809f78d8ba8b92ef2",
+    "public/game/districts.js": "ec20aa1f701ea61a9d5ac07a019d2fb17ad10097c11bacc2403b5d203f20f200",
+    "public/game/environment-data.js": "24afd91dc034156a88817aab947a9ac92fcc6d5e4312d0d8e6f4f299876af7f9",
+    "public/game/environment-model.js": "342ce9861b5af4cd5665d4483df52445644381971e1a9139dd2f5b514e3a2fb3",
+    "public/game/environment-stream.js": "7f29c3bb13e9ba9ce4068be2a8a1a98a8acea719c94bdb1054e3265867038c84",
+    "public/game/facade-layout.js": "e2c4121939bb9da9145fcc74602398c59a3771e93ea86d6f0048d96a186ec828",
+    "public/game/finance-frontage-data.js": "e451340f43de4bd70969c9a55b8bda7c5245dfb31d9455f4bd669bcd544876f6",
+    "public/game/finance-frontage-map.js": "0a0499064ff462c7cb3721e1ce1f7649749efdaaf0603adfa96cd4473856f982",
+    "public/game/finance-frontages.js": "3c9f828770d48c9e248fb6060bc91f8345cd9c8335b23a069a8320847a5ebec1",
+    "public/game/finance-road-presentation-data.js": "51a038366f04aea0032794c2de03f3e206095589ef36c5adbbb5f287913637b7",
+    "public/game/gallery-data.js": "6700dbcc2d401c51facfe0f1af878ebd01b69ed3c50ca3e4c307eb113c8cac14",
+    "public/game/gallery.js": "13b05c6fd05ad3464c7a10e8a19fc9d79f8ee328e47764b8fcc5a48f2d6d14eb",
+    "public/game/game-audio.js": "6ec9ef6922619ad098d17dd0c58f20270f2f8dc5f3a510b4031d4a8f8e7b89b9",
+    "public/game/game-notifications.js": "66d5aa2ab2d014220f218417437c5ae74dd60520666a98c0832f44840d88d3ff",
+    "public/game/game-startup.js": "1b568ab340b71598e3642fac5f77d5edad219cd5a907e26bf9251f55f419c6c2",
+    "public/game/gameplay-loop.js": "caa6f80f809bff68bf6d583b0ee94a2367a1469c0b88fe68778d088902ca33e4",
+    "public/game/gameplay-profiler.js": "02d2a053a7a3f04a1d133a2c519fb838144df6fed536108f5ee52cea8228bb64",
+    "public/game/geese-entrance-data.js": "ebac592daaaa446d357a829aef05a646a15cb847e5b53e57acdf9831776efe42",
+    "public/game/geese-entrance.js": "3e23a608ada3fabcdce926e380cbecf2ed3ee7baf143e65d2d7356f35caaa3ab",
+    "public/game/geese-frontage-data.js": "8891c46f59d2f8b8f540845f954a57282def4f9c52d41a2756ffdcc244eab326",
+    "public/game/geese-frontage-map.js": "fbc8b3cfed7dd836067d279fc4510f7a41a9db1c981b980762243af880c26935",
+    "public/game/geese-frontage.js": "03fdde1322534e795bc58e7216fbdc8e208afb581200a5ac06e6463b910a6fc1",
+    "public/game/ghud-park-data.js": "d1edbca362e4b22a6fca1f5a099817aa27d5ce8f80e50f2c7fb7cede612f9076",
+    "public/game/ghud-park.js": "2b54b2c59c7032fa5cbef3805192286f99ced11d478747cf4bee5597f94e1063",
+    "public/game/graphics-materials.js": "c3e0c3a9078bed1dcf51c40c9648e1d06b8180b14aa890e9f2cebfd659bca244",
+    "public/game/ground-detail.js": "a67b3196c2c261ddc064e74d94c21f98dc1ae513a1950743fc8daf5f0dc696d7",
+    "public/game/home-locations.js": "546fcee50def1c747f0620de9bb4e6af80cf3939d890b5cb32f1daa02158bc4b",
+    "public/game/human-character.js": "1c77459f2f116ab5e5370e67d85fb0303b51fbca93fac191bd72347ce624b5c9",
+    "public/game/human-gait.js": "ca4088fd2ad06643799706d2ae203e57407a787d24d32f6c8f3fe6ef79669152",
+    "public/game/human-garments.js": "4bd9858bdef5f225fb2aec149be18ca7373cebecdcb5d410b617c90efa3724e7",
+    "public/game/humanoid-loader.js": "e830def27b1855baabade700b803c0eb613577cbddec0f61451ee974a62eddf3",
+    "public/game/independence-neighbourhood-data.js": "a6aea54a52bfddbe622cd1608e8d6ee365e168c6bce2b05639690186b56cf7f6",
+    "public/game/independence-neighbourhood-map.js": "8010c99a5932adc2bfd650131876ab4e6e41110e8f4fae0c7079338f92acc540",
+    "public/game/independence-neighbourhood.js": "973f6eb9735a243a37c20d6e2e5e9111101e91d9382c71fe5411b7facc3f0e15",
+    "public/game/independence-precinct.js": "43cd14ae867ed354586e75dc9e511e617e227789bd186f3b2495acbbf6d190b7",
+    "public/game/independence-public-space-data.js": "66e7ff899b9f2ddfccb074328a83d6871c5b69afdf130c2c8f96d8c07b0c4448",
+    "public/game/independence-public-space-map.js": "f1ad72112de9ced315dd14b804300e3d7f06da98143b372cb5d48f2247de44fe",
+    "public/game/independence-public-spaces.js": "2ef1936c8397d5814c4196b1a66e72a4e3d8008f074752cf864e3d3f36d0b6f5",
+    "public/game/indexed-static-geometry.js": "75aadc239fa0bd3127860089c3b38b34d6d9e11bf2ae882e0b1fb5b826c7e9a3",
+    "public/game/interchange-data.js": "10da9bb085bb60d11b58d47bcbeead053f754ec7731182a9532d607b025cd65e",
+    "public/game/interchange-map.js": "c292faae031554a086ed2d32847a81ff341c65e3ee03ddc729b922974c5274e6",
+    "public/game/interchange.js": "6b42e00771280f8e125012d4285f27435e9354d574ea1ae3c2aa0ced6fda0fc3",
+    "public/game/interior-entry.js": "b9cb0fea7cfee367488eb1e39f9b457b5f1ce13529e9e6fa63373d6f1e9ad452",
+    "public/game/interior-preparation.js": "50a52f4c9aa0bf270f2e246e6cbb9f12346863d7cfcd782be9bd2176b0088b75",
+    "public/game/interior3d.js": "fc4564bb36d5d199214131745ba5348d8d3462f15fdea47435080d0920982211",
+    "public/game/kofi-annan-data.js": "437298ef2d505d65291e91d5e6c374a361aed35c0788d0785525661fb20761ca",
+    "public/game/kofi-annan-map.js": "4687b23ed3a81ebbf86a7dc73613d4774d969b4c7dc42e203654d7c5a7001961",
+    "public/game/kofi-annan.js": "4181312a70283cbf4282358c1756008b8f7c65f352f8cbb06fe3f809dabd894f",
+    "public/game/lancaster-data.js": "21dc386bcc254f6d56f0f40640055483a38015b739243aaf3118f71b1cf176df",
+    "public/game/lancaster-interior-model.js": "87314cbb60ea8f330a61765c3bc1a3a12c8b80050ee2e35183159f609c45d485",
+    "public/game/lancaster-interior.js": "7d883f4301e3d7d6321fa9a8181ae342e96f0bc3b7260126d4feea032ce14664",
+    "public/game/lancaster-map.js": "7ac86a4230ea6150050e6937fb8593d22a58240945ba084cb6aac28028b29d11",
+    "public/game/lancaster.js": "d70577945391f5f37fab45ab690bf303d957c3b645ff401c030d56aeab13315d",
+    "public/game/landmark-arrival.js": "5f1a9b20a36b9d6078c68433c72709b5a1a3e090934172ccd044225daacc6f4e",
+    "public/game/landmark-details.js": "0d289ff20ced3c54fe7f9d1956bdc2916bb43e4ccc9e9ce8a8ef949d6587562d",
+    "public/game/landmark-profiles.js": "d158243873adc1b841bb360356cf1e57eaff4bfb827aa2cfeec1bf48956ee8bb",
+    "public/game/lands-boundary.js": "89a15908250e04c92a7bc0ee5bcb49ce905ac1469e817a0e3fd7611dfb79b2e4",
+    "public/game/lands-frontage-data.js": "785020d31c5428251d91b0fed52a0ecede0a644cf2211297889b39ff03d1690e",
+    "public/game/lands-frontage.js": "2a7ff94a59356cd3cdece4728a6621c3ac666b3831d2ef74c3d8f4cf613f3e62",
+    "public/game/liberia-junction-controls-data.js": "677bc7c0d6b2a4994b6dcc4f7fe1a2cc5e9c37019aabe2973dfaf2767f07de35",
+    "public/game/liberia-junction-controls.js": "9bca3390e05e90b0d616069d0a5a034ef3ccd1fb3f7c9317de2adb04f4ded25d",
+    "public/game/liberia-kerb-cover-data.js": "f05de5f52a531430ba82611927f3436dd7309b19c0afb685f7be386e1461ed7e",
+    "public/game/liberia-kerb-cover.js": "2042c91b6c9bed67c59ba485ad064588611275b1d92fd95d09ea084dd401f278",
+    "public/game/liberia-north-signal-prepared-data.js": "a9f8cf51fa5c4d0d348aac43af698935f18881bf1bfb1b28f93e98288bfc12bd",
+    "public/game/liberia-north-signal.js": "5a4503a3da978d56818fe824c13e60e0434c749d8904a8c44e8a2983be884b4c",
+    "public/game/liberia-road-exclusion-data.js": "2541ac431d1641406d06a9f239e0da17c0ecd0645599796f2c6095307f9650e4",
+    "public/game/liberia-road-exclusion.js": "ddf8180a55ea08b83a829df739cc2b36e12485d11dc0d5ac589ea0c07f5da5a5",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/liberia-turn-npc.js": "53fe08a78251a4f7ae06d3a74089e302e6ed53bd8b29dc6b6812bb0034a58b9a",
+    "public/game/liberia-turn-prepared-data.js": "f71234617f74f1842a4dfa2125f7ae9fabfe95793a9a40727bc43f7aeb6e4b0e",
+    "public/game/liberia-turn-route.js": "d5a49960582c8ee47915910761a38f6d38c2e83df30c125752dacee55fd3f08f",
+    "public/game/liberia-turn-runtime-data.js": "2cdf2b3c5d549c52efd2c186d2f7215d77406c5e00716a119420f04fcb515787",
+    "public/game/liberia-turn-runtime.js": "19b3661024117c189c7f2751aa8a13e3184c1d37f40bf23e35c3ec6e6d08b34c",
+    "public/game/liberia-verge-tree-data.js": "ed4751db16d74e7f9782b12fdd1cb599f747383df5f6a84f0174a6c78b538dc5",
+    "public/game/liberia-verge-tree.js": "8980a412f32ec933b851ebbdd8e4d029e44f1c27602a934d4abd8e7d871af20d",
+    "public/game/liberia-wave-data.js": "43a3e2f8be55cce7a8494f06b6d7020177ea1a78eaa5156f2fc481c437168364",
+    "public/game/liberia-wave.js": "404ca67a3a43988ae54632bb76e8eba6661ffcc412554f15e53c47ce09563207",
+    "public/game/life-catalog.js": "25b2cf68981f71d6a5732223b1fa83182780f850caec588d30134004ccbd42eb",
+    "public/game/life-ui.js": "8f9bf9a0765892dbbf024e6af6eb12cdce480e8ba99be8f22728f934d775b7a4",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/lod-assets.js": "37648d731c8148182491ec7e80b9fd0058e4483374ffdf588392bb71c2073c54",
+    "public/game/lod-catalog.js": "477fb1a146a9522436ec1575649b9e5d1dd09aa6f8321b0ca642bcd53600854a",
+    "public/game/mahama-bypass-data.js": "02c10a7daec822817d1f9b1e65064fa5b0f0a90b84eba9870ca72c562d45b331",
+    "public/game/mahama-bypass-map.js": "c04242f752156962de3c57aff0929f700c44a984bf32537214e0b330dc719a51",
+    "public/game/mahama-bypass.js": "834540dd626c549217224053c83bb760be68e31fb988664b3f52c67ff24458bb",
+    "public/game/mahama-neighbourhood-data.js": "8762f0d1ce3fd99ca72f667f1f9fa92f619b38b04c6b018620e9fdaa25fd9840",
+    "public/game/mahama-neighbourhood-map.js": "82c5def58dc6f0caa7b7bfca0b7cf2513c4c43e0fd9744fab0ade32e75a6a34e",
+    "public/game/mahama-neighbourhood.js": "2a229c26eec0d6597670d208a80029984de09b0527be008dbbeb80754259779a",
+    "public/game/mall-bus-stops-data.js": "84fcd215629aa52d84a8f0309b0e2c244bcbc97ec160bcfaf0a11f17115e89ca",
+    "public/game/mall-bus-stops.js": "9d79a4d0a7385e17e49e9ba469f6fde5171621187427292f6951484308122f80",
+    "public/game/mall-frontage-data.js": "e580e627cf8d9cf60e6c2b827dce46fc863042a49d1b95e574bf26cdac8b3f2a",
+    "public/game/mall-frontage.js": "81fb289494f45cd80e5f21a715fe20cccf8fdd67b70fcba246ba75b64eb7eb69",
+    "public/game/mall-roundabout-data.js": "7c2f947a4e5da0fa293b88db8cef1ec0b907f0eea73a95955d1014c5e734bbf6",
+    "public/game/mall-roundabout-map.js": "1279afd962bd3f0bae48226c351df631cb8c80fbd151c61947c5424c5f6cdce0",
+    "public/game/mall-roundabout.js": "033e3298d08f3e4ff9de34466b627b3b468b501784191238666b407628245e73",
+    "public/game/mall-terminal-data.js": "84f7d9f5e39141c750bb7d12a4c4258c1a4d2d9d3518202af41027cb43d450a3",
+    "public/game/mall-terminal-map.js": "0cd839bb59f5606796c01cbfc25bea438d6ecc60616ee59fcc51119200495223",
+    "public/game/mall-terminal.js": "98dd990fc1fdc6354a8df2af84b784466545ce0322d264b1135fcfde87b65522",
+    "public/game/map-camera.js": "f9d1415c9f3de6482d27e070e66a2fd7b7d3160beec7f314a57b973a77aba7d3",
+    "public/game/map-region.js": "633824cbdcda871b0cf626dceeebf0d83293ba93ab4c4c8c94557e138f46c44a",
+    "public/game/map-release.js": "9e1db26a3b443e988867cfbf292a4c59a23b927f02ffa774cb1d0cf132eb25cb",
+    "public/game/map-save.js": "c3e49f3c8b8b60be945467b0de21e4632e16a26b771fa790e22dc2d76ba0f330",
+    "public/game/map-services.js": "4e16034374c34514a3057ea68ce5989834ba22e46b0859d8997e9931e51e58aa",
+    "public/game/map-style.js": "ddd5cd1c63a4c31310281e4a4774567a54f1b8a2e303304095d163c7c3f2d782",
+    "public/game/map-worker.js": "db71a64bee505dad1ffd69ed02258abfc017cbc72f30ff669b00cd45243ee098",
+    "public/game/marina-interior-model.js": "68d324c0e2c8237d54847f98e99f2a1346f3e652f225520c1539e0a75daf0f16",
+    "public/game/marina-interior.js": "b497d56672912e1688dbea93e1bde595396ecfe8c294bc4583f1cbbed4ec5640",
+    "public/game/marina-visit.js": "21746eb24b98046a9620dfd48720157597fa862725900c9200a8c48ad86a2969",
+    "public/game/material-animation.js": "4208a0a6d9469594b6951f7a53ccea19a768b621ae522ce2a849042ebd02fd5c",
+    "public/game/minimap-geometry.js": "532a0c452c56ca52c4fcd2280fe5406f068134e696e9c0bb8a93e8520794ecfa",
+    "public/game/minimap.js": "7a154fc6d902bf67a9ddcca6c69eb23e842eab0728272aaaf2a9d3c95932914f",
+    "public/game/ministries-courtyard-data.js": "893b62b7e45f2d3896197c999c66f313ddfd7765b7ecf7c96e813f72d6eaf55e",
+    "public/game/ministries-courtyard.js": "9d3d0cb28b72421e292bf07ab91f3eb4fc118aa673959e2d6bbbf4b584ca0887",
+    "public/game/ministries-roadside.js": "502630b88226da0a209f13a3c8c6177da9ce24a4c49303ccce9a4e2304c29174",
+    "public/game/ministries-visit-data.js": "771440eebef9fe1eadab5dd022f692518689b6a99fd89a32897118d0222e1f1b",
+    "public/game/mobile-controls.js": "bc5d4a31c22dd05ce6be1f5205e7e3dc2c4443008579912601c70745852c2bb6",
+    "public/game/mobile-viewport.js": "e3ae17bceb47dbfa3d111c3ab134307d557fbfc92bedcf05a4bfb3a21cf9e26b",
+    "public/game/motion.js": "1da47d552091a166ef666e92c7cd100f0804697c57f98cfc9593237b3bd116e4",
+    "public/game/movement-sync.js": "fe694a08ec511e5a52db6c1e94b551ad918df588d15d61dbd6d964c021c726ba",
+    "public/game/native-tile-bounds.js": "aaec0160ab5e5f3a201b184e446860879ac52342d1714453cdd315e1f38f657a",
+    "public/game/navigation.js": "11fcb6a14d50c4dcb3fa122b15c5c5d2b4ee66ebc3e8679247bf135214292794",
+    "public/game/nkrumah-park-data.js": "a4aa0e9b197f2d2f056eb2e82cc56684405d26e069bb41765dc4c1fa06d713a1",
+    "public/game/nkrumah-park.js": "ca1394969619cf98e501d3eac84d05e545cefa647608a822755a86c62d125adf",
+    "public/game/oak-plaza-data.js": "57ec317ea0560d39e6ce58f87d046b50030c01e0be0367d9f8c027618599efca",
+    "public/game/oak-plaza-interior-model.js": "3df852ffdb42cdd2a9be5e05eb98ffd63bb6e629a073c2e9e9b1f640790093ed",
+    "public/game/oak-plaza-interior.js": "13961adfec0978948ac4bda95a1d7f4cabfd8e4ee3fd3c431def2f61c4ecc3f1",
+    "public/game/oak-plaza-map.js": "b4a0e53a5e7fb273fb402573bf74a893732143c15f2a1f684d5f7ff098fe41cd",
+    "public/game/oak-plaza-model.js": "e0e34c4ff50d0189c4da07abf8866619da076fcbdda45aeb3ec9925401460779",
+    "public/game/oak-plaza.js": "94d2198ca15638dbc7aee31b1038ab47a1de21ff60c84f6f7ecfde2ab5175710",
+    "public/game/obstacle-motion.js": "c3f3a67fd5fcca8a840f5742e1757418cd317756b061554f9441bbfbc589713a",
+    "public/game/osm-routing.js": "fd46144c87fd8e71fbe3afffb66671d12ea499b5cb2bbcf8b31a98e009295298",
+    "public/game/osu-castle-data.js": "c70358d5818fcd687ea576f2ee5264bb8c077f58a474f4300919692f482ed2d8",
+    "public/game/osu-castle-map.js": "6ece38a3e1ee97f7eeacdd80816e95fa501c332749d3bb53ea0fe616e5da0ea3",
+    "public/game/osu-castle.js": "7df38370f2f444b90fd76d3b028266ccec78f926d655a7c3bd6f730640368076",
+    "public/game/osu-oxford-data.js": "3f114265be29b0f1b6c1650f66f11f0069b24746df0815c0d4da935d09673bae",
+    "public/game/osu-oxford-map.js": "6d38f9db94fed1634037d53f6d67ac9b4ce9709a52d9cb6cd3e65f83d298c7ba",
+    "public/game/osu-oxford.js": "a486f690b8e4482f65bbe2bfe524da29058aa0bf33b123ad9de4318fdd175258",
+    "public/game/outfit-catalog.js": "b6e4632d2c6ee9436bddb449924020962ebe6853047d6d4347eb8d8fe08f940c",
+    "public/game/overhead-map.js": "58a2b42a4d4ac45958a31ce505233b27d17696789a03cc7668e7e149f16cc067",
+    "public/game/overhead.js": "d60bc050bb910aba9e8e442724f16a67f5ae78e0dde722f14792ce50ee79e924",
+    "public/game/pbr-materials.js": "1b6b053779ee2f68b246634080eba12aee74b133393163701d876f0490e710a0",
+    "public/game/pedestrian-paths.js": "8dbe60850e1ea64b5708cfcadfd7cddff92876abaa5548e2b5013a704f693771",
+    "public/game/performance-benchmark.js": "0c14d1fddaa17b9ec2dedf18611d49368be1e9e3104bbda0147269b2291d8af6",
+    "public/game/persistent-precinct-activity.js": "1b30361d94c176743585a8a08f410e1e29f9b93d8ba46994a3c1957a2eef21fe",
+    "public/game/place-coordinates.js": "93f50d2a4ece320aab3455a79ca2a43382d85b1a92a826f4f6fd65730347427a",
+    "public/game/place-icons.js": "57182e21d3002c8622ad63288e03dfd8d2f1d4ae9b2a62b82f5fb5cdafabf690",
+    "public/game/place-logo-catalog.js": "2ad5abc514b119f314b7ace18d836fd77c54d5f5009b488d2ac985f92889d0f8",
+    "public/game/place-logos.js": "88717c98a12f406d689e5780b0c8537a66960f7c9e6a57440396a1608aa82263",
+    "public/game/place-search.js": "aea4c93b4efa0b12891be700421aaed82cbd4b8075ffc7498f12fb2a00fe4451",
+    "public/game/player-labels.js": "c69b2ce9e6a791c023c902be641235c147167ddd45b214ada76cf37d5ce4cb9d",
+    "public/game/player-location.js": "87f0afd435c2b23a13ece8a0bfcbd595e262de372725891d975f12a6e71d571a",
+    "public/game/player-profiles.js": "660f98e2a1d029d0bde82ddf6d9934c5bc35b42ae01bd4765a458c23eff47e73",
+    "public/game/polo-senchi-data.js": "f6015348becd83cc0c58dc4efec2fa2fda6dd6cbe8f7474dc830c55bbb928f24",
+    "public/game/polo-senchi-map.js": "e3147339769e8abcb942ca8c062c671b9c55bb3fd485e98535407e2dad05bf8f",
+    "public/game/polo-senchi.js": "af2b2f2dd9faa24cbfa35d96f10a4ebd40f8934577a16f1f18495bb46e53b372",
+    "public/game/popular-landmarks-data.js": "7a8865c82d71e919eb8b8cab9e0f3c3b7045c3f8b7dce1f2dae32332a8d49f2d",
+    "public/game/popular-landmarks.js": "f619af80114c3e5f7bdd482190095bb773f6b09830a1b0d61125e8a4a6fc91a7",
+    "public/game/precinct-life.js": "eae9411f5e6840a7726ba7a49a78597fd14d997146f36447dfb4e0edc6c20d8b",
+    "public/game/precinct-navigation.js": "051dccf60260e65855bd9c243c455055c7fa8ba97d6d39da893a0be16f0392f3",
+    "public/game/precinct-streets-data.js": "a4c17e9083b77e8ce2e6c3881c07c1330fb69315d3e82a68dcd1966625e61d1e",
+    "public/game/precinct-streets.js": "b407f3f0fbab1d2169294b50c02e2efbde8e0183e671810db63d41293227075c",
+    "public/game/profile-editor.js": "6a3a761318a55c80c26d414826af9a1fa79a687088eb369d58e5d080b57cd1a4",
+    "public/game/public-venue-models.js": "cb544ce8c7c5affcefcfe545cb98fc882f7d98f21e578dc14ea80caffc14a663",
+    "public/game/public-venue-scene.js": "a44978aa5398a49fa0d57db25507d8b7369a9d4ece3bfb8b9a4e2df4f10192c2",
+    "public/game/public-venues.js": "322095435af0226001e15812475a15b6851429df1b0fe8412c2c79c5528060ea",
+    "public/game/quarshie-monument.js": "2a3884debd776e0a5b05807924abb387d68233c19fa7ae5b69d74f6d23bac4b8",
+    "public/game/real-buildings.js": "2a0dcdc87e9032f80ead900461e98cd380ef7257b807da26a0debf610561d20c",
+    "public/game/realtime.js": "3fbc41d8d9e9693639ffeb20645f14de2d41d4f94c53b8d0ed1c1a5db70cbfa1",
+    "public/game/reference-road-guide.js": "153684cde0b51788e9e6756b67e221b73fa9c36479b164255ec0a0f6a61020fc",
+    "public/game/regent-roadside-data.js": "320adbe3d035c52218204d7336e78e72ba449e7f292a12e60dc55109ce93f804",
+    "public/game/regent-roadside-map.js": "aecb597014f9f90f68b0485a33889bc4c9bf0a46f2b22b4d8a9dcf23c9086b0b",
+    "public/game/regent-roadside.js": "95ee3045761d86f0b4fd02853b9c22cf71999515759f2f8c30f1cad5c16c4d5b",
+    "public/game/regus-interior-model.js": "c1be7a51556178ba35d908cbf23eb83dccf4235bf535c4fb4d04ffe3584bcfc9",
+    "public/game/regus-interior.js": "1c25261e15de333238b34c4a3b8488f8c9cbf5b5a7886da83b31c55e057ee5c8",
+    "public/game/render-preparation.js": "5c7e8f87e30e5a4e14fbf741c3337fcdf06c96aa969d70cd0d39a4687a2ebca9",
+    "public/game/render-utils.js": "25758eedd59701cadadffda810831a1b064c0166fe5b514c8a90f4224fa20058",
+    "public/game/residential-frontages.js": "0e5e6d49de1695dca7adce28606c6ca5ffe16a36ca395d709f9eee9beaf780ec",
+    "public/game/residential-south-frontages.js": "4a31d42ea413fafc0da18ad376dc2c41baf96e5a9385a3f4f67848ab5c5bcff0",
+    "public/game/resting.js": "3a0c3907a10e845bd95b466fdae537a3958039fdc2d9e9604a6124f131e2dede",
+    "public/game/rgbe-loader.js": "44998e79aaed1049b46ac00e64418a5b3389b48fc8d943a3bbbcf6a252e1a996",
+    "public/game/ride-cabin.js": "b35e24804dda001cf49f530db3f1b74d689d203b843113c7fc1360434e4aa0ad",
+    "public/game/ride-radio.js": "ed7ebb9efb936acfd0f48dacd5408021633b3b300a5713f03b7c9447dd54716b",
+    "public/game/ride-speed.js": "25b577d8d86bd26c42837c3a83e6184cb59eb4f5fb31ed0cfbf579e8b77c4ee1",
+    "public/game/road-cache.js": "8eed82516e4173ea0689f80e1f334cf360c3a1c406d7f4943dc11eaa522f11d2",
+    "public/game/road-elevation.js": "03f7039b6dfef0c464dad6621ff96c94fe147c7f8daf7d2804cb20d732912336",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/road-guide-geometry.js": "32d2ad0fd37d1d545254761cef415766fff4636008effd3b5c1a105442325024",
+    "public/game/road-presentation.js": "d46f85fe442ea6f1b08674e17ea8c5f8e5d994485e2b30b84b4ab19f04121d49",
+    "public/game/road-proximity.js": "49fbb04f484a599c2380c2053fb41875fcc97a6242372aef7227b3fbc5a1a6de",
+    "public/game/road-surface.js": "52eab6ce67360f197bbb31ec2e16f590bf26691e87912da4ecfb88108b3e86be",
+    "public/game/roof-geometry.js": "bd6ac5662dfeecdf752dc67b16c19415426e82fa4b74f8890453ac6a76458d8c",
+    "public/game/room-physics.js": "7c7be12e8a1e80724ce7a01ef110b4c8ce94b4602936da779cbdb679a74210b3",
+    "public/game/satellite.js": "bf5d66e436919781d2b817046370201a48f96943bf1376f702dff1b14e33dd74",
+    "public/game/scene-loading.js": "5fa4fc5674f6e3eff4e3e9a019607cb5f8131e0ae0d1a460622d2907f903b0cf",
+    "public/game/scenery-models.js": "a6808b1cf7d0618c369b97d9ebccd82dbd6caf173078bc793df98d2cf03ef323",
+    "public/game/scenery.js": "9b433b1df1be70661fc4f272965f1620f98852c9d9d0dc965ff03af2982a12d7",
+    "public/game/senchi-skyline-data.js": "b5e60ff57847f19f5ed6f9a7fd9fb7380eabdc0bc6785d9392a875ab6b2cafe8",
+    "public/game/senchi-skyline-map.js": "574971d9444f3122047a51546fba862f8ca8fb8c3475857602d34d19774844bc",
+    "public/game/senchi-skyline.js": "29cf0defaced4c78532519ea380108c05adf15b2abe658dc23f8b784936ad550",
+    "public/game/shader-health.js": "291433e0e32af1c2254f744caabefc6a84ea136894d84227d745c08f7b9703fe",
+    "public/game/shangri-la-data.js": "d4fe62fac2878015bb7794b3bf8f8022bc30bcb27fd2e3953f3bd180a2178b34",
+    "public/game/shangri-la-map.js": "4558224442e1f55fc6d96e7a4fec6128ab9e45910db5cca28b625563547fe1f7",
+    "public/game/shangri-la.js": "7e74188cdd246068273591a213096f3c96e0eb8edf63b547d4832b9b6b36fd2c",
+    "public/game/shared-viewport.js": "ba048f8a9f6872876503061c707d16aa6c5efad77dec3b2aec8acdd12b57d84d",
+    "public/game/signature-data.js": "8757ee08522bf6ac5f0d6bffc245731e7e36013a3a6e0c4db0298759ad842bb5",
+    "public/game/signature.js": "919eee70ce4c4c3cf0da3ade5cc4733f009c7d37886aa0ebac0f40209586fe86",
+    "public/game/spanner-data.js": "bff692e682cb50b7ad7653abeba7a33da8fd5abfc81cc6a63303b622a4f7ef36",
+    "public/game/spanner.js": "76e5ea7b1a72802d36eac6e89ac8b500e56fc2bd557f4cbcd0f8aa6f44211f2e",
+    "public/game/square-stands.js": "acce5817876e23d6c8f59cc1edec9faa510f4e08d708db515e949fb63abf9cdf",
+    "public/game/stadium-may-nine.js": "f611a8c82a3570984f8892683336d2b484a6d55d34cde582064f6a80a998238e",
+    "public/game/starlets-l-annex-data.js": "544cd81bb8e8aeccbb77df0c2166d0460bdb5d08a301ea005dad196170067c66",
+    "public/game/starlets-l-annex.js": "27ffa15d12fe76f1fc17d198b6d1e4600b14e2485fdd5c5e1e5f458dc50c629d",
+    "public/game/starlets-road-presentation-data.js": "fc0bf3b76f775f2264326f5647a5999801557bf9b466d0b8b37269d16db64f75",
+    "public/game/starlets-south-data.js": "f7ceaf4652ebd099af066dd649603a5166286ab045970aa924309297457bae12",
+    "public/game/starlets-south.js": "0ee9cfa3423653d21ff4b91523da10764a2da346015463a098e1ec17fffc7620",
+    "public/game/state-house-data.js": "dba3fd373cfd8e67726e4c68408e4da497579425f0aacb3c15da857560b2a4c7",
+    "public/game/state-house-map.js": "5045c8745fd98db0c56968cb92245ccc788d4abbe5da7c30d4db409311283e1e",
+    "public/game/state-house.js": "036bd1228bcd8f464aeaf45fbd60f219c6c9ae018f67bfb297395d6a7733db80",
+    "public/game/static-landmark-catalog.js": "eadca361b7435b8ba44f1d79af585f1c6eee53ce4e2d84fee305b5ca4116b3e5",
+    "public/game/static-landmark-loader.js": "f60427feabd5121c05398a5add7514620cec6f0dc763479208a1000eced34b71",
+    "public/game/static-landmark-worker.js": "08b77b1286de6890426fba14c913fa5e4b5045e008b2e8ad9eca4a7d97f37af1",
+    "public/game/static-model-transfer.js": "8db1ab8aafd62273e329084eabb41f1d1cccb93401792c197367247cf44a4d01",
+    "public/game/street-lighting.js": "4fbeec1df26d6d7924b122342fb75f94324d35bc39a377de577ebf24632c4e54",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/game/street-services.js": "469d6ab076f71869e274af4af117ec43f9515af09ad6f1e6cf2681e5e95c164e",
+    "public/game/surface-style.js": "66cc80c972fbd865a3a3badac931324ae18b04a21b23335ae21ef6ca49259fb7",
+    "public/game/terrain-data.js": "67ade7dfbf3f3048c4171cac9b7387cc53107dff35f5a5b43359d7789452e4d3",
+    "public/game/terrain-model.js": "245592afe5731b868ce6d8cd54950e8e68ebcd70ccce616a28775dc8f64e83a8",
+    "public/game/three.module.js": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+    "public/game/trade-drive-rows-data.js": "e8bb5ee8d5095c082f22dc8bcbe0fca636785b583c774ebcaa6abcb32d610240",
+    "public/game/trade-drive-rows.js": "3e0b9e18e3839df0cac0516d880a241c7d6c81919cae5db6c6ad9df9e07fb6b4",
+    "public/game/trade-drive-small-annex-data.js": "6472948d56baef9f69297b80794c33dd9ef4368f46b4cb310fe884b84f340a2d",
+    "public/game/trade-drive-small-annex.js": "1d19d93e7b0974fa5800aefb45a9379d7233ff74a3107e8941dac859017f161f",
+    "public/game/trade-grey-guardhouse-prepared-data.js": "ac642c28587b881fe380f1c3b56a23e05a6cbba19198faba4c51ece8cdd22c31",
+    "public/game/trade-grey-guardhouse.js": "6a7ef75298b52d05065f13938be6bec62484b324ffea38fa3ba3479862a68bf4",
+    "public/game/trade-red-gate-data.js": "caeb090726df0cc411b30a51b82ff210459a490d00f818bda0e66abcd3e2ebf0",
+    "public/game/trade-red-gate.js": "dfe7da4fe722df2d43f1adae910f9294fd912ab4fd8792efabe07597d08d085e",
+    "public/game/trade-west-carport-data.js": "fa2f11a79a3212f329e1c861ad691f03c844212fbb8c4043fc01f2f4dbec58f7",
+    "public/game/trade-west-carport-layout.js": "c01c1f6ae058e3427fbe1b20f095edd5432a67d878da8a2db0889e4c9b3f9d09",
+    "public/game/trade-west-carport.js": "ef91adbfa69d9d256d1bf16115e54c8aac340145ca294b32c0c7cdb17809c82e",
+    "public/game/trade-west-north-data.js": "9c3c1c332158a1983b4b5ced4f81ef5b783cc3906c1cbf1d29602981edd536b4",
+    "public/game/trade-west-north.js": "ff551c628315c614ffda12e94f5c184a27c0af9603c113c3c40009b72a114780",
+    "public/game/trade-west-properties-data.js": "e01e52ebdb793a97c3f64455f3a96d6edae1fc7385ee5e88ff757eee95ddbc2e",
+    "public/game/trade-west-properties.js": "5dd66a641b2666806366968b0c6f99cfbcda3a5b36ab5a5d7bf00c63617abe48",
+    "public/game/traffic-routing.js": "a4f143770a044f9bb7fa5c000b8ba35c8beeb6ab591916e1f6f8a1346d6ef6ec",
+    "public/game/traffic-signals.js": "fd19395b04308c2496d9909f667f1ea4b7f63bdc0eae4f6f787b9d5818f3dd25",
+    "public/game/transit-routes.json": "e4674ec33dcc2d5d75531a6bab31c4f8a9ebaea6d5b34e2dbdd7a23ab0a13ad3",
+    "public/game/transit.js": "031bf2eec37c8caaec664c9d1ea47fea0be467d2426ebf4375184092fb5ac516",
+    "public/game/vehicle-catalog.js": "5cf184a01c91a4689188826f4468b86a46aedf4c83ff619719807ab52bac615e",
+    "public/game/vehicle-contacts.js": "55063451a29f5d88fe9c0363fba4eafb7015a4cacf2e06e50be1599d6190f2b2",
+    "public/game/vehicle-models.js": "3d2cff08552c337460efa5174ecbf68ab4492ce7414f80e9abfa11dcc6176590",
+    "public/game/vehicle-motion.js": "1879fcaebea6eac83afd1a22b73dee3263122eb30a01dee97e3b08149a083c8b",
+    "public/game/venue-layouts.js": "c5364910d29e9af98e247ea03be99ffcf5b11dc205c10d1ecdb7002c138767a0",
+    "public/game/venue-programs.js": "600cfbae5af03ccab04a4791cdc00d10cce904b95cdf8efb179988b7521a2dc4",
+    "public/game/venue-scenes.js": "8f68ab1337f54c169105d5a4036d638b4c81a373dfaa675b6573b098568d1325",
+    "public/game/venue-shopping.js": "65d5e2679b074ea4e6b6d68c345bdc01178f1affbb6755823c4053381b96159d",
+    "public/game/villa-monticello-data.js": "23b6f64862520d6a57ac6c0829ca0b23862cad5639443061c79ac5295d980c1c",
+    "public/game/villa-monticello-interior-model.js": "671449ed0ca864601ca000a317fc63fb20fb200e3fe1291198b42eaed0755ca2",
+    "public/game/villa-monticello-interior.js": "4312a3a42a0e0089429d434fcd25640deadac07a345e6f0014a9300d93f692c0",
+    "public/game/villa-monticello-map.js": "3a0c0904cc6addb3b2b72873cbacbc398774a96fef36d6b3939621b0168775d8",
+    "public/game/villa-monticello-model.js": "8ab13589ccdf24ec822808688724224527939d215976dd5c558d26364f6628fe",
+    "public/game/villa-monticello.js": "0d2f89d1b2b47b1533160cd8a558eb62af63206c489dc930d74e587e69d05190",
+    "public/game/villaggio-data.js": "14d614b25ee84aa84c13fe7fb83cda34ee31fd9e059f09cbe0875e55686a702b",
+    "public/game/villaggio-neighbours-data.js": "964e8345c5c159e535557d98cded4c096767ada5b5c98033e2fa614dc69df5ea",
+    "public/game/villaggio-neighbours-map.js": "520416e034503aad85441f6927adf25ca251152db048202855bf97184afa31f5",
+    "public/game/villaggio-neighbours.js": "af8b3358268452b6c048dfc2d7560cca4ff808ed17eacc0153c7c01fa1601c6f",
+    "public/game/villaggio.js": "bcac7ca222d90f003f4cfaabfa20d59b48501baf10491e206dda94ebb6db46cb",
+    "public/game/voice-peer.js": "f8600bfa867a0398d57dff6b190faf4a8a1179761d4e5962ef7388ae9370baef",
+    "public/game/voice.js": "c50fb845b02c0e75d02ba911a5e077094d2251dfb775a628d7c56a7b1ebc14d3",
+    "public/game/work-catalog.js": "c30c72fa454a54725580e298fb6c090217ed8ce4e118c67aea92a1de6e4d4f36",
+    "public/game/world-entry.js": "ab13f6ca339bae1113d86a357e1ee7fe7fb237848e8126a481905e671373effb",
+    "public/game/world-streaming.js": "89cee61fa5af10c952c5fc7cef67c11610edad60992cb22ddf61c8f035ad69ec",
+    "public/game/world3d.js": "28e83ab6f6366ff21fd0e5db2f582178b34989ec68453e92cc973def9881c24c",
+    "scripts/city/saved-reference-catalog.mjs": "ecc42ca25be68d0a045e8464062d0ad2c2b3328aad625de0d64b10c06071d290",
+    "scripts/city/saved-map-transition.mjs": "949920dd1f9614f6b15f797e3d6501bf9430ddc21c05bda5dd14a286c0b35d2b",
+    "scripts/city/build-save-reference-catalog.mjs": "36348b0149e9b895131cfbee5f4d13b446dba18bb5d4603215f4f5ce85149cf4"
+  },
+  "limitations": [
+    "Virtual game properties, professions and terminals are not real offers, employment or airport services.",
+    "Catalogue resolution is not acceptance of native identity, current imagery, public/private access, collision, saved-location migration or terrain."
+  ]
+}

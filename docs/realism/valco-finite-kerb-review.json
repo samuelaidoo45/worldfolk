@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "docs/realism/valco-finite-kerb-source.json",
+  "inputs": {
+    "docs/realism/valco-finite-kerb-source.json": "90c9d7ae49f52e7ab8335c3941593d0adce74629c6e7a49389235321c97258e4",
+    "scripts/realism/audit-valco-finite-kerb.mjs": "b88d2e8c16be7dc7c3fdc8f077e8f711733d70568baf360c6bfa25fb2664b80d",
+    "scripts/city/panorama-finite-ground.mjs": "1d9b8e4b493794cdc0a3c74ee43f7f3e4c919a64bfc0410b9bfd0d73fcb04950",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    ".cache/city-valco-kerb/east-west.jpg": "a7d6a8eafde4bb272f6cfec6b4ed74ea7563adaa785d9ded988474900a6c6921",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416",
+    "docs/realism/valco-roadside-utility-source.json": "bb65189a9811d279696005f9d9a3e3910125b30a039c369828e553a4f8a95804"
+  },
+  "reviewed": "2026-11-08",
+  "controls": [
+    {
+      "id": "east-drain-grate",
+      "pixels": [
+        [
+          450,
+          698
+        ],
+        [
+          227,
+          685
+        ],
+        [
+          933,
+          742
+        ]
+      ],
+      "position": [
+        -0.1969113058311325,
+        5.551111574054103
+      ],
+      "horizontalResidualsMetres": [
+        0.06236085037305017,
+        0.05384822223313357,
+        0.04585820191481105
+      ],
+      "maxHorizontalResidualMetres": 0.06236085037305017,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "east-west",
+          "forwardMetres": 12.410014535781134,
+          "relativeHeightMetres": -2.313252016880943
+        },
+        {
+          "cameraId": "west-southeast",
+          "forwardMetres": 9.110751103143977,
+          "relativeHeightMetres": -2.496164609133634
+        },
+        {
+          "cameraId": "middle-south",
+          "forwardMetres": 5.02342029729185,
+          "relativeHeightMetres": -2.4871182619231456
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.18291259225269085,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    },
+    {
+      "id": "west-drain-grate",
+      "pixels": [
+        [
+          550,
+          647
+        ],
+        [
+          590,
+          746
+        ],
+        [
+          1496,
+          704
+        ]
+      ],
+      "position": [
+        -0.19696142159412985,
+        5.551105693318247
+      ],
+      "horizontalResidualsMetres": [
+        0.00717411920971589,
+        0.002777783624896557,
+        0.0062800799964524145
+      ],
+      "maxHorizontalResidualMetres": 0.00717411920971589,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "east-west",
+          "forwardMetres": 17.962737469760885,
+          "relativeHeightMetres": -2.2675134544082396
+        },
+        {
+          "cameraId": "west-southeast",
+          "forwardMetres": 6.9013275509537495,
+          "relativeHeightMetres": -2.4507314299137364
+        },
+        {
+          "cameraId": "middle-south",
+          "forwardMetres": 5.678063812738613,
+          "relativeHeightMetres": -2.444132362647907
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.1832179755054968,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    }
+  ],
+  "finite": {
+    "span": [
+      [
+        -0.1969113058311325,
+        5.551111574054103
+      ],
+      [
+        -0.19696142159412985,
+        5.551105693318247
+      ]
+    ],
+    "spanLengthMetres": 5.5911796710409165,
+    "normalEastNorth": [
+      -0.11708504357987994,
+      0.9931218921008125
+    ],
+    "perCamera": [
+      {
+        "cameraId": "east-west",
+        "offsetsMetres": [
+          -0.17675004751904824,
+          -0.23417280893256648
+        ],
+        "positions": [
+          [
+            -0.19691111905159142,
+            5.551109997209496
+          ],
+          [
+            -0.19696117413343378,
+            5.551103604186527
+          ]
+        ]
+      },
+      {
+        "cameraId": "west-southeast",
+        "offsetsMetres": [
+          -0.053695527465301034,
+          -0.16765826678083726
+        ],
+        "positions": [
+          [
+            -0.1969112490887094,
+            5.551111095018855
+          ],
+          [
+            -0.19696124442227295,
+            5.551104197584371
+          ]
+        ]
+      },
+      {
+        "cameraId": "middle-south",
+        "offsetsMetres": [
+          -0.3651204672647087,
+          -0.3389580912607643
+        ],
+        "positions": [
+          [
+            -0.19691091999229243,
+            5.551108316695773
+          ],
+          [
+            -0.196961063402222,
+            5.551102669362974
+          ]
+        ]
+      }
+    ],
+    "crossViewSpreadsMetres": [
+      0.31142493979940766,
+      0.17129982447992706
+    ],
+    "maxCrossViewSpreadMetres": 0.31142493979940766,
+    "status": "relative-consistency-only",
+    "averagedPolygonCreated": false,
+    "actualPavingHeightMeasured": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false,
+    "observations": [
+      {
+        "cameraId": "east-west",
+        "projectedEndpoints": [
+          [
+            -0.1969069770263578,
+            5.5511105262279585
+          ],
+          [
+            -0.19698836082534912,
+            5.5511001319087985
+          ]
+        ],
+        "intervalMetres": [
+          -0.46266645524993794,
+          8.627947838526024
+        ]
+      },
+      {
+        "cameraId": "west-southeast",
+        "projectedEndpoints": [
+          [
+            -0.19690333917297081,
+            5.551112186283213
+          ],
+          [
+            -0.1969670086038556,
+            5.551103402348856
+          ]
+        ],
+        "intervalMetres": [
+          -0.8845977599304666,
+          6.235811331397465
+        ]
+      },
+      {
+        "cameraId": "middle-south",
+        "projectedEndpoints": [
+          [
+            -0.19690978199450498,
+            5.551108444861213
+          ],
+          [
+            -0.19696784483474478,
+            5.551101905613434
+          ]
+        ],
+        "intervalMetres": [
+          -0.12689105315630633,
+          6.34733502056928
+        ]
+      }
+    ],
+    "requestedSpan": [
+      [
+        -0.1969113058311325,
+        5.551111574054103
+      ],
+      [
+        -0.19696142159412985,
+        5.551105693318247
+      ]
+    ],
+    "overlapLengthMetres": 5.5911796710409165,
+    "extrapolated": false
+  },
+  "rejectedMatch": {
+    "description": "B foreground grate incorrectly paired with C central grate; these are different grates.",
+    "position": [
+      -0.1969168039507276,
+      5.551068492860813
+    ],
+    "relativeHeightAbovePoleMetres": [
+      -2.2915101499529933,
+      -2.6406502979867423
+    ],
+    "accepted": false
+  },
+  "cameraGroundDatumVerified": false,
+  "currentConditionAccepted": false,
+  "runtimeActivationAllowed": false,
+  "sourcePixelsShipped": false
+}

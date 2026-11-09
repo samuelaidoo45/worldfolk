@@ -1,0 +1,1031 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-finance-drive-close",
+  "name": "Finance Drive\u2013Finance Close ordinary street block pilot",
+  "areaId": "AREA-0fdc669012ca",
+  "parentBatch": "OSU-01",
+  "reviewed": "2026-10-30",
+  "bounds": [
+    -0.19755,
+    5.54865,
+    -0.1961,
+    5.54965
+  ],
+  "scope": "Bounded construction envelope across Finance Drive and Finance Close. Not a legal Osu boundary, cadastral block or complete address denominator. Complete native geometries are retained when they cross the envelope; context records stay explicit and keep existing owners.",
+  "acceptance": {
+    "currentAppearanceAccepted": false,
+    "wholeAreaAccepted": false,
+    "completionPercent": null
+  },
+  "geometryPolicy": "Exact active CIVIC native IDs/contours/holes/roads and one existing owner per building. Bounds select inventory only and never clip, move, rename or transfer ownership of a source feature.",
+  "sourceGaps": [
+    "Bound street captures include January2016 and September2024; aerial capture/publication/upload dates remain unknown.28October2026 review is not a new capture.",
+    "Native1275502160 remains unbound/canopy-obscured. Native1215731844 now has a partial historical Jan2016canopy source binding; old aerial off-frame diagnostic remains true, not current appearance acceptance.",
+    "Current tenants, private interiors/admission, complete roof/elevation and exact material/height dimensions remain unverified unless separately recorded; historic words do not activate businesses.",
+    "Finance Close junction, boundary returns, drain/ground continuity, every assigned street utility/transport/surface segment and complete vegetation census remain open.",
+    "Arrival, connected walking/driving, activity/explicit stop/return and signed-in save/resume across the whole block remain open. Existing offline component tests do not close that gate.",
+    "Construction streaming package partition must preserve existing geometry/draw/transfer bounds. This manifest does not raise limits, enable terrain/candidate maps or add a runtime package.",
+    "11April2025aerial blue roof/cover-like patch south of1275502160and near/crossing the work-envelope edge remains unassigned: identity, extent, relationship to the mapped building, height and current condition need review. Do not absorb it into2160, create a guessed native ID, or count it as an accepted omission."
+  ],
+  "inventory": {
+    "buildings": [
+      {
+        "sourceId": 16546541,
+        "disposition": "context",
+        "reason": "Large existing Finance Ministry package crosses the east/north construction envelope. Retain full native geometry and existing ownership as adjoining context; whole main ministry parcel is a separate construction assignment, not an accepted omission."
+      },
+      {
+        "sourceId": 585974960,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 585974962,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 585974964,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 585974966,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1017661994,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1215731844,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1215731852,
+        "disposition": "context",
+        "reason": "Southern Valco L-wing crosses the north envelope from its adjoining service compound. Retain full contour and existing roof-context ownership; its wider compound remains separate active OSU-01 work."
+      },
+      {
+        "sourceId": 1215731858,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1215731860,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1215731864,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1275496628,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1275502160,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1275502162,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1275502164,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1275502166,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1275502168,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1764985634,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1764985636,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1764985638,
+        "disposition": "assigned"
+      }
+    ],
+    "roads": [
+      {
+        "sourceId": 11691142,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 123266665,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 439346944,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 514454854,
+        "disposition": "context",
+        "reason": "Western Valco connector crosses the survey-envelope edge. Preserve the full native connector; junction and adjoining western approach require a separate connected-envelope review."
+      },
+      {
+        "sourceId": 514454855,
+        "disposition": "context",
+        "reason": "Western Finance Drive approach meets the envelope at the Valco junction. Retain the full native feature as connector context, without extending this pilot to Liberia Avenue."
+      },
+      {
+        "sourceId": 607815920,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 607865935,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 637255941,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 1074756714,
+        "disposition": "context",
+        "reason": "Western service spur enters the envelope only at its east edge. Preserve the full native spur and unknown access as context for the adjoining compound."
+      },
+      {
+        "sourceId": 1084626404,
+        "disposition": "assigned"
+      },
+      {
+        "sourceId": 514454856,
+        "disposition": "context",
+        "reason": "Existing Liberia Avenue outside the selected inventory envelope bounds the historical partial western compound edge of assigned585974964/966. Preserve road/native ownership and full alignment; no road completion, new street assignment or block-boundary expansion."
+      }
+    ]
+  },
+  "properties": [
+    {
+      "sourceId": 585974960,
+      "referenceIds": [
+        "finance-opposite-hip-office-2016",
+        "finance-rear-east-roofs-overhead"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-opposite-hip-office-2016"
+          ],
+          "note": "Existing partial pale multi-level body follows the native plate; 12.8 m eave and body levels are historical estimates. Native source height remains recorded separately."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-opposite-hip-office-2016",
+            "finance-rear-east-roofs-overhead"
+          ],
+          "note": "Existing dark hip uses the native contour; 4.4 m rise and material identity are estimated, not current-certified. Low north/east projecting grey roof and wrap corner are added from Jan2016views; depths/slope/heights estimated, no support-column/door/roof-access or current-condition claim."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-opposite-hip-office-2016"
+          ],
+          "note": "Existing upper north/east blue glazing and bounded cooling units are photo estimates. Lower and hidden faces remain neutral; no tenant or complete-elevation claim."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-opposite-hip-office-2016"
+          ],
+          "note": "Selected approximately18mcream/red perforated north roadside wall only,from Jan2016 Street View. Endpoints,dimensions and bay census estimated; whole compound,opening/access,hidden frontage/ground and current condition remain open. Native roads/buildings and adjacent pharmacy boundary stay distinct."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-opposite-hip-office-2016"
+          ],
+          "note": "Three selected weathered concrete slab estimates outside the selected roadside wall,with exact shared geometry/floors. Jan2016source: placement,dimensions/chips/heights not measured; whole ground,current condition,entrance and drain invert/network remain open. Conflicting whole pieces held; no blanket ground fill or private admission."
+        }
+      ]
+    },
+    {
+      "sourceId": 585974962,
+      "referenceIds": [
+        "finance-rear-east-roofs-overhead"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-rear-east-roofs-overhead"
+          ],
+          "note": "Existing tan neutral flat context plane only. Native 4.5 m body remains; pitch, ridge, hidden facade and current condition are unresolved."
+        }
+      ]
+    },
+    {
+      "sourceId": 585974964,
+      "referenceIds": [
+        "finance-close-west-roofs-overhead",
+        "finance-close-west-frontage-2024",
+        "finance-western-bodies-near-2024"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-west-roofs-overhead",
+            "finance-western-bodies-near-2024"
+          ],
+          "note": "Earlier undated native blue-grey roof colour is retained; closer Sep2024 body binding supersedes the uniform4.5m model envelope with an estimated15.2m body and15.3m cap. Original source height4.5m remains separate. Flat form, all-wing height, hidden/current roof details remain unresolved."
+        },
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-western-bodies-near-2024"
+          ],
+          "note": "Historicalpartialfive-tier body/face0grid andselectedface5bluecorner/face4bands.15.2mmodelheight,bays/colourdepthestimates;source4.5m/nativewholecontour retained. Hidden/current/allwingroof/height/access remainopen."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-western-bodies-near-2024"
+          ],
+          "note": "Historicalpartialfive-tier body/face0grid andselectedface5bluecorner/face4bands.15.2mmodelheight,bays/colourdepthestimates;source4.5m/nativewholecontour retained. Hidden/current/allwingroof/height/access remainopen."
+        }
+      ]
+    },
+    {
+      "sourceId": 585974966,
+      "referenceIds": [
+        "finance-close-west-roofs-overhead",
+        "finance-close-west-frontage-2024",
+        "finance-western-bodies-near-2024",
+        "finance-west-roadside-2024",
+        "finance-west-tree-tank-2024"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-west-roofs-overhead",
+            "finance-western-bodies-near-2024"
+          ],
+          "note": "Earlier undated native tan roof colour is retained. Closer Sep2024 evidence binds the high northern spur separately from low crossbar: estimated15.2/4.5m bodies and15.3/4.6m caps on exact clipped native sections. Original source4.5m retained; roof form/precise heights/current condition remain unresolved."
+        },
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-western-bodies-near-2024"
+          ],
+          "note": "Historicaltallnorthspur nativepartition15.2m/lowcrossbar4.5m, finitebodycaps;smallslitsface2,datedclosedshopfront8. Oldtall8/9lead superseded;9neutral;foregroundtankseparatelyboundwithhistoricalestimate. Source4.5m retained,not currentservice/admission."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-western-bodies-near-2024"
+          ],
+          "note": "Historicaltallnorthspur nativepartition15.2m/lowcrossbar4.5m, finitebodycaps;smallslitsface2,datedclosedshopfront8. Oldtall8/9lead superseded;9neutral;foregroundtankseparatelyboundwithhistoricalestimate. Source4.5m retained,not currentservice/admission."
+        },
+        {
+          "kind": "utilities",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-west-tree-tank-2024"
+          ],
+          "note": "One independent historical foreground ribbed cylinder, estimated radius1.5m/top3.1m. Hidden base at shared ground zero is estimated; second tank, pipes, capacity and current service held. No ribs applied to facade9."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-west-roadside-2024"
+          ],
+          "note": "Selected25.573m historical compound edge only: separate white wall and outer grey-post chain-link,9bays/10posts. Bookkeeping against966does not transfer native ownership or certify whole compound returns/gates/current condition. 28October source-post-base correction places estimated chain3.7m from wall; exact grade/widths remain unmeasured."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-west-roadside-2024"
+          ],
+          "note": "Only selected clipped grass/soil/block-footway/concrete-kerb polygons;5shared floors. Adjacent existing Liberia Avenue stays context. Remaining compound ground/drains/trees/current extents unresolved. Source-post/tree-root correction narrows footway start to4m; low trunk slice clips ground without canopy-shaped hole."
+        },
+        {
+          "kind": "activity",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-west-roadside-2024"
+          ],
+          "note": "One public-pavement watch stop at the selected edge, no admission or tenant service. Offline approach/watch/return and server-valid floor/finite-fence checks pass; signed-in whole-block visit and persistence remain open."
+        },
+        {
+          "kind": "vegetation",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-west-tree-tank-2024"
+          ],
+          "note": "One source-bound broad umbrella tree, ten original forked shafts/three flat crown lobes. Root contact corrected from shadow to visible basal surface; position/height/species estimated. Other trees and whole-property census/current condition remain held. Finite shaft bands leave pavement beneath high branches clear."
+        }
+      ]
+    },
+    {
+      "sourceId": 1017661994,
+      "referenceIds": [
+        "finance-close-west-roofs-overhead",
+        "finance-dated-aerial-roofs-2025"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-west-roofs-overhead",
+            "finance-dated-aerial-roofs-2025"
+          ],
+          "note": "Dated11April2025aerial selected roof colour/contour context on unchanged native plate, source/default4.5m body retained. Buff/cream near roof and tan/brown rear roof are estimates; source0.31m resolution/8.47m accuracy and off-nadir/canopy uncertainty prevent surveyed placement, pitch/height/2016gable/current-condition claims. Neutral facades have no automatic invented windows; no private admission or whole property acceptance."
+        }
+      ]
+    },
+    {
+      "sourceId": 1215731844,
+      "referenceIds": [
+        "finance-north-entry-canopy-2016"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-north-entry-canopy-2016"
+          ],
+          "note": "Partial historical open canopy; exact native contour/4m source retained, estimated3m model/3.1m top and three visible front supports. No generic enclosed room or copied parent office."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-north-entry-canopy-2016"
+          ],
+          "note": "Neutral native-clipped flat top at estimated3.1m; source fascia visible but exact curvature/pitch/rear construction remain unresolved. Current condition not certified."
+        },
+        {
+          "kind": "facade",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-north-entry-canopy-2016"
+          ],
+          "note": "Open canopy has no invented walls/doors/glazing. Parent Ministry glazing and foreground compound wall are separate records; hidden rear support/current condition and wall/gate returns need more evidence."
+        }
+      ]
+    },
+    {
+      "sourceId": 1215731858,
+      "referenceIds": [
+        "valco-south-wing-frontage-2016",
+        "valco-south-wing-overhead"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-south-wing-frontage-2016",
+            "valco-south-wing-overhead"
+          ],
+          "note": "Existing low native southern wing with estimated 3.1 m walls; source 4.5 m is preserved separately. Not a surveyed all-wing height."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-south-wing-frontage-2016",
+            "valco-south-wing-overhead"
+          ],
+          "note": "Existing pale-tan shallow native hip; rise, colour and precise roof edge remain estimated."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-south-wing-frontage-2016"
+          ],
+          "note": "Existing partial north frontage/opening groups and two uncaged coolers. Cars/gate obscure lower forecourt and hidden elevations remain unverified."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-south-wing-frontage-2016",
+            "valco-south-wing-overhead"
+          ],
+          "note": "Selected clipped forecourt strip exists with shared 0.035 m floor; this does not finish the whole compound, drain connection or under-canopy ground."
+        }
+      ]
+    },
+    {
+      "sourceId": 1215731860,
+      "referenceIds": [
+        "valco-finance-stepped-frontage-2016",
+        "valco-finance-interwing-overhead",
+        "finance-drive-lattice-drain-2016"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-finance-stepped-frontage-2016",
+            "valco-finance-interwing-overhead"
+          ],
+          "note": "Existing native stepped body uses two estimated wall/roof levels. Hidden faces and all-wing height remain unverified."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-finance-stepped-frontage-2016",
+            "valco-finance-interwing-overhead"
+          ],
+          "note": "Existing two native-clipped shallow roof sections; step placement and sheet material are historical estimates."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-finance-stepped-frontage-2016"
+          ],
+          "note": "Existing partial south opening groups and uncaged cooler use historical photo estimates; no current tenant or interior assigned."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-drive-lattice-drain-2016"
+          ],
+          "note": "Existing selected lattice boundary on the public edge. Dimensions/bays estimated; road-conflicting endpoints remain held and end returns unresolved."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "valco-finance-interwing-overhead",
+            "finance-drive-lattice-drain-2016"
+          ],
+          "note": "Existing selected inter-wing bare/planted strips and public footway/drain covers share physical floors. Canopy-hidden eastern ground and below-road invert remain held."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-drive-lattice-drain-2016"
+          ],
+          "note": "Existing public viewing approach has offline height/return checks. It does not establish a public compound entrance; private admission and signed-in full visit remain open."
+        },
+        {
+          "kind": "activity",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-drive-lattice-drain-2016"
+          ],
+          "note": "Existing public-edge watch uses persistent watch and explicit stop; it is an outdoor game activity, not surveyed private admission."
+        },
+        {
+          "kind": "persistence",
+          "status": "review-open",
+          "referenceIds": [],
+          "note": "A signed-in approach, watch, explicit stop, leave and saved-life resume for the complete pilot block is still required."
+        }
+      ]
+    },
+    {
+      "sourceId": 1215731864,
+      "referenceIds": [
+        "finance-north-guardhouse-2016",
+        "finance-compound-west-wall-2016",
+        "finance-compound-boundary-aerial",
+        "finance-compound-ground-2016",
+        "finance-guard-base-2016",
+        "finance-guard-gate-furniture-2016",
+        "finance-guard-west-ground-2016"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-north-guardhouse-2016"
+          ],
+          "note": "Historical entrance guardhouse native3m pale body retained on exact contour; no hidden interior or public admission. Main Ministry backdrop remains separate."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-north-guardhouse-2016"
+          ],
+          "note": "Historical thick fascia/parapet; native-clipped neutral flat cap at3.1m, exact roof assembly/current condition unresolved. Original source3m retained."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-north-guardhouse-2016",
+            "finance-guard-base-2016"
+          ],
+          "note": "January2016 front face2 three-pane window and narrow east face1 window, pale fascia and decorative MINISTRY OF FINANCE plaque. Original glyphs; no current service or unseen window/door invented. Selected south lower whitewashed stone/cream trim, two finite unlit facade fixtures and soffit tube added from Jan2016 source; hidden base elevations remain unassigned."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-compound-west-wall-2016",
+            "finance-compound-boundary-aerial",
+            "finance-guard-gate-furniture-2016",
+            "finance-guard-west-ground-2016"
+          ],
+          "note": "Selected adjoining compound wall owned by parent16546541: historical whitewashed base/hexagonal band/caps/piers tied to guardhouse SW corner. Rechecked loaded aerial supersedes unloaded saved frame:11of15bays/23colliders retained;4whole bays now held against native road607815920. No whole compound/gate/current-condition acceptance or ownership transfer. Selected historical capped cream gate pier and resting tyre now built beside guardhouse, outside unchanged service-road safety margin. Gate leaves, operation, present condition and unrestricted public admission remain unassigned."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-compound-west-wall-2016",
+            "finance-compound-boundary-aerial"
+          ],
+          "note": "Existing Finance visit/photo IDs retained; their previous near-boundary points remain explicit while new public-side approaches and bounded saved-walker recovery avoid private-side relocation. Full signed-in activity/explicit-stop/return/persistence remains open. 29Oct persistent outdoor-activity handler verified with real signed-in synthetic accounts, ephemeral D1 and actual compact WorldRoom socket: Finance photo start/reload/login/vitals/explicit stop and resumed movement pass without changing inventory/money. This is API/state evidence, not a full browser walk, current gate admission or whole-block acceptance."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-compound-ground-2016",
+            "finance-guard-base-2016",
+            "finance-guard-west-ground-2016"
+          ],
+          "note": "Selected historical wall-side strip/channel/covers are adjoining parent16546541 context; two source-bound street trees and the tilted cover are separately recorded. Guardhouse south fringe now adds a narrow bare foundation edge and clipped asphalt approach at0.018m, using exact shared mesh/floor polygons with native-road/building/trim exclusions. No broad raised pavement, current repairs, buried invert, full drain connection or private admission inferred. 29Oct two selected western shade-tree covers fill previously exposed lower channel at historical source-backed positions, preserving a0.12m seam and one chipped corner. Whole polygons exclude roads/trees/buildings; current/full-drain condition unresolved. 29Oct separate guardhouse western wall-end bare edge and whole loose flat concrete fragment added from the saved Jan2016 front/ground rotations:3.474391m\u00b2 selected union,shared0.018m/0.085m floors. Hidden drain connection and current condition remain unresolved."
+        }
+      ]
+    },
+    {
+      "sourceId": 1275496628,
+      "referenceIds": [
+        "finance-close-rear-roofs-overhead"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-rear-roofs-overhead"
+          ],
+          "note": "Selected undated #7b7972 native-contour roof context; neutral flat plane, original source/model height and owner retained. Exact pitch/height/current/hidden facades and whole property remain open."
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502160,
+      "referenceIds": [
+        "finance-dated-aerial-roofs-2025"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-dated-aerial-roofs-2025"
+          ],
+          "note": "Dated11April2025aerial selected roof colour/contour context on unchanged native plate, source/default4.5m body retained. Buff/cream near roof and tan/brown rear roof are estimates; source0.31m resolution/8.47m accuracy and off-nadir/canopy uncertainty prevent surveyed placement, pitch/height/2016gable/current-condition claims. Neutral facades have no automatic invented windows; no private admission or whole property acceptance."
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502162,
+      "referenceIds": [
+        "finance-eastern-upper-wing-2016",
+        "finance-rear-east-roofs-overhead"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-eastern-upper-wing-2016",
+            "finance-rear-east-roofs-overhead"
+          ],
+          "note": "Existing concave eastern office mass retains native geometry and source height separately. Estimated 14.4 m body is not a measured all-wing height."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-rear-east-roofs-overhead"
+          ],
+          "note": "Existing neutral flat context at estimated 14.5 m top; rear assembly and current condition remain unverified."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-eastern-upper-wing-2016"
+          ],
+          "note": "Existing partial upper north glazing only. Tree/low structures obscure lower faces; hidden/east/west/south facades remain neutral; no Customs or other current tenant assigned."
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502164,
+      "referenceIds": [
+        "finance-close-rear-roofs-overhead"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-rear-roofs-overhead"
+          ],
+          "note": "Selected undated #858075 native-contour roof context; neutral flat plane, original source/model height and owner retained. Exact pitch/height/current/hidden facades and whole property remain open."
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502166,
+      "referenceIds": [
+        "finance-close-rear-roofs-overhead"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-rear-roofs-overhead"
+          ],
+          "note": "Selected undated #747b7e native-contour roof context; neutral flat plane, original source/model height and owner retained. Exact pitch/height/current/hidden facades and whole property remain open."
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502168,
+      "referenceIds": [
+        "finance-close-screen-office-2016"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-screen-office-2016"
+          ],
+          "note": "Estimated10.8m three-tier body retains exact native contour and source4.5m separately; full southern height is unverified."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-screen-office-2016"
+          ],
+          "note": "Only west edge0 upper screen bays and north edge1 small louvres. Lower/southern/hidden faces neutral. No current occupant or institution assigned."
+        },
+        {
+          "kind": "roof",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-close-screen-office-2016"
+          ],
+          "note": "Neutral flat context top retained; exact photographed roof assembly/pitch remains unresolved and is not certified."
+        }
+      ]
+    },
+    {
+      "sourceId": 1764985634,
+      "referenceIds": [
+        "finance-low-overhead"
+      ],
+      "components": [
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-overhead"
+          ],
+          "note": "Existing tan neutral roof context retains native 4.5 m source height. Pitch, hidden facade, current appearance and occupant remain open."
+        }
+      ]
+    },
+    {
+      "sourceId": 1764985636,
+      "referenceIds": [
+        "finance-low-frontage-2016",
+        "finance-low-overhead"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016",
+            "finance-low-overhead"
+          ],
+          "note": "Existing pale low native body has estimated 2.7 m walls; original source 4.5 m remains separately recorded. Street/aerial fit is unresolved."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016",
+            "finance-low-overhead"
+          ],
+          "note": "Existing estimated 0.65 m gable. Historical brown gable conflicts with pale square overhead appearance; neither age nor current roof condition is established."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Historical PHARMACY lettering and low pale frontage are already built. The inscription does not activate a current pharmacy, clinical service, tenant or shop."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Existing selected 29.73 m perforated boundary with red posts and one estimated opening; end returns/current alignment remain unresolved."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Existing 25.25 m\u00b2 of selected concrete runs/opening patch and two omitted runs. Shared 0.10 m/0.035 m floors; slab census/material and hidden ground remain estimated."
+        },
+        {
+          "kind": "vegetation",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016",
+            "finance-low-overhead"
+          ],
+          "note": "Existing forked broadleaf estimate has five wood segments, height-bounded collision and non-solid crowns. Crown-context anchor is not surveyed trunk GPS; dimensions, species and present existence are unverified."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Offline public-apron loop reaches the viewing stop and returns with authoritative heights. Historical opening is not evidence of private admission or a current shop entrance."
+        },
+        {
+          "kind": "activity",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Existing outdoor watch/explicit stop on the public apron. No vendor, purchase, medical service or private interior is inferred from old lettering."
+        },
+        {
+          "kind": "persistence",
+          "status": "review-open",
+          "referenceIds": [],
+          "note": "No new signed-in watch/explicit-stop/leave/resume acceptance was recorded for this frontage; shared persistent interface is not full visit evidence."
+        }
+      ]
+    },
+    {
+      "sourceId": 1764985638,
+      "referenceIds": [
+        "finance-close-shelter-2016",
+        "finance-low-overhead",
+        "finance-close-junction-ground-2016"
+      ],
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-shelter-2016"
+          ],
+          "note": "Historical low open-sided structure: four native-inset supports meet the estimated mono roof. Original4.5m source height retained separately;2.7m low eave and0.55m rise estimated. No opaque generic body."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-shelter-2016",
+            "finance-low-overhead"
+          ],
+          "note": "Native plate carries grey estimated mono sheet roof; slope/current roof conflict with earlier undated flat context remains explicit."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-shelter-2016"
+          ],
+          "note": "Five pale plinth bays with posts and thin metal pickets/rails; dimensions/count and current conditions estimated. Side/gate returns remain open."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-close-shelter-2016"
+          ],
+          "note": "Height-bounded supports, roof and thin boundary collision replace full-body blocking. This does not establish private admission or a public interior."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-junction-ground-2016"
+          ],
+          "note": "Selected historical bare strips, three loose western covers, partial raised lips and visible shallow channel floor,17.36m\u00b2 in17 separate polygons/shared floors. Two northern proposed covers held at uncertain native road mask. Not a full current ground/drain census or private admission."
+        }
+      ]
+    }
+  ],
+  "streets": [
+    {
+      "sourceId": 11691142,
+      "referenceIds": [
+        "finance-drive-lattice-drain-2016",
+        "finance-low-frontage-2016",
+        "valco-finance-interwing-overhead",
+        "finance-low-overhead",
+        "finance-close-junction-ground-2016",
+        "finance-compound-ground-2016",
+        "finance-wall-trees-2016",
+        "finance-cover-relief-2016",
+        "finance-drive-pole-2016"
+      ],
+      "components": [
+        {
+          "kind": "road",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-drive-lattice-drain-2016",
+            "finance-low-frontage-2016"
+          ],
+          "note": "Native Finance Drive centerline/geometry remains unchanged. Historical visible frontage does not establish current width, full surface extent, markings or the complete road feature. 29Oct runtime presentation correction suppresses unsupported generic pavement/kerb/paint and synthetic wear on this native way only within the Finance block envelope, preserving carriageway width/alignment and separately authored source-backed ground. Unknown roadside features are not declared physically absent; current/full-road acceptance remains open."
+        },
+        {
+          "kind": "pavement",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-drive-lattice-drain-2016",
+            "finance-low-frontage-2016"
+          ],
+          "note": "Only the existing north-wing selected footway and low-frontage broken apron are built; no continuous pavement along the full native road is asserted. 29Oct runtime presentation correction suppresses unsupported generic pavement/kerb/paint and synthetic wear on this native way only within the Finance block envelope, preserving carriageway width/alignment and separately authored source-backed ground. Unknown roadside features are not declared physically absent; current/full-road acceptance remains open."
+        },
+        {
+          "kind": "drain",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-drive-lattice-drain-2016",
+            "finance-compound-ground-2016"
+          ],
+          "note": "Existing partial damaged covers, open gaps and displaced slabs beside the selected low-wing interval. Conflicting endpoints/outer kerb and hidden underground invert remain held. Also selected main-compound22m wall-side bare strip/parallel lips/exposed channel/whole cover and fragments from Jan2016; shared positive heights only. Not continuous underground/current-condition acceptance."
+        },
+        {
+          "kind": "ground",
+          "status": "review-open",
+          "referenceIds": [
+            "valco-finance-interwing-overhead",
+            "finance-low-overhead",
+            "finance-close-junction-ground-2016",
+            "finance-compound-ground-2016",
+            "finance-cover-relief-2016"
+          ],
+          "note": "Selected narrow bare strip now meets the shelter frontage; two proposed northern covers remain held by estimated-width road masks. Full junction/paving/bare/grass census and current conditions remain open. Also selected main-compound22m wall-side bare strip/parallel lips/exposed channel/whole cover and fragments from Jan2016; shared positive heights only. Not continuous underground/current-condition acceptance. Close Jan2016 view corrects one flat cover estimate to a whole sloping broken cover with shared ramp navigation/underside; three selected fallen fronds remain flexible non-solid scenery. Exact pose/current repairs and full drain network remain unverified."
+        },
+        {
+          "kind": "vegetation",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-wall-trees-2016"
+          ],
+          "note": "Only two historical wall-side trees: estimated tall pale shaft/pinnate palm crown and distinct branching shade tree, finite wood collision, exact ground root cutouts and public detour. No row, species/survey/current-condition or full-native-road tree-census acceptance. 30Oct existing three fallen fronds now clear the retained tilted cover and ground using offline support fitting. Their source XY/count/topology remains unchanged; no duplicate litter, extra floor, solid barrier or current maintenance inference."
+        },
+        {
+          "kind": "utilities",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-drive-pole-2016"
+          ],
+          "note": "One selected historical tapered roadside pole, collar and flexible short loop; whole long-wire network/provider/endpoints/current condition held. Estimated low-wall-frame placement clears native/source geometry and shares existing0.1m floor; finite shaft collision and public recovery. Not full-street utility census."
+        }
+      ]
+    },
+    {
+      "sourceId": 123266665,
+      "referenceIds": [
+        "valco-south-wing-frontage-2016"
+      ],
+      "components": [
+        {
+          "kind": "road",
+          "status": "review-open",
+          "referenceIds": [
+            "valco-south-wing-frontage-2016"
+          ],
+          "note": "Native Valco Drive alignment at the west junction remains unchanged. This limited historical source does not certify current road works, full-feature surface, private access or markings."
+        }
+      ]
+    },
+    {
+      "sourceId": 439346944,
+      "referenceIds": [
+        "finance-low-frontage-2016",
+        "finance-low-overhead",
+        "finance-close-junction-ground-2016"
+      ],
+      "components": [
+        {
+          "kind": "road",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Finance Close native alignment/mouth is retained. Historical low-frontage context does not establish the complete junction profile, southern road surface, drainage, current works or admission. 29Oct runtime presentation correction suppresses unsupported generic pavement/kerb/paint and synthetic wear on this native way only within the Finance block envelope, preserving carriageway width/alignment and separately authored source-backed ground. Unknown roadside features are not declared physically absent; current/full-road acceptance remains open."
+        },
+        {
+          "kind": "pavement",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-low-frontage-2016"
+          ],
+          "note": "Native Finance Close junction still needs reference-bound connection review. Existing neighbouring low-frontage apron is not a verified continuous footway down Finance Close. 29Oct runtime presentation correction suppresses unsupported generic pavement/kerb/paint and synthetic wear on this native way only within the Finance block envelope, preserving carriageway width/alignment and separately authored source-backed ground. Unknown roadside features are not declared physically absent; current/full-road acceptance remains open."
+        },
+        {
+          "kind": "vegetation",
+          "status": "review-open",
+          "referenceIds": [
+            "finance-low-frontage-2016",
+            "finance-low-overhead"
+          ],
+          "note": "One estimated forked tree near the road mouth is built; its crown control is not surveyed trunk GPS and does not establish a full current tree or verge census."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-junction-ground-2016"
+          ],
+          "note": "Selected western bare apron and disconnected concrete/lip/open-strip fragments near the road mouth. No blanket pavement along Finance Close."
+        },
+        {
+          "kind": "drain",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-junction-ground-2016"
+          ],
+          "note": "Only selected historical visible cover/lip/open-strip relief above shared base; negative invert, hidden network, capacity and current condition unverified."
+        },
+        {
+          "kind": "utilities",
+          "status": "built-estimate",
+          "referenceIds": [
+            "finance-close-junction-ground-2016"
+          ],
+          "note": "One original blue FINANCE CL street-name sign on an estimated west-bank position. Other utilities/lighting/furniture remain open; no new road rule."
+        }
+      ]
+    },
+    {
+      "sourceId": 607815920,
+      "referenceIds": [],
+      "components": []
+    },
+    {
+      "sourceId": 607865935,
+      "referenceIds": [],
+      "components": []
+    },
+    {
+      "sourceId": 637255941,
+      "referenceIds": [],
+      "components": []
+    },
+    {
+      "sourceId": 1084626404,
+      "referenceIds": [],
+      "components": []
+    }
+  ]
+}

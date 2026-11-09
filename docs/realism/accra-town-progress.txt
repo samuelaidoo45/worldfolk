@@ -1,0 +1,3256 @@
+WORLDFOLK — ACCRA TOWN / NEIGHBOURHOOD / SETTLEMENT COVERAGE
+Reviewed: 2026-10-23
+
+SCOPE: Broad Greater Accra planning, plus explicitly flagged regional fringe.
+630 planning records = 443 existing map-area labels + 187 supplementary source/production records.
+This is NOT a certified exhaustive locality census or a count of distinct towns.
+Aliases, same-name settlements, city parents and overlapping production areas are retained for reconciliation.
+
+PERCENTAGES
+- Whole-area completion: NOT MEASURED. A complete boundary/address/block/road denominator is missing.
+- Verified area sign-off: applicable whole-area checklist gates marked Verified / applicable gates.
+- 0% sign-off does NOT mean there are no buildings, map data, shared systems or scoped models.
+- Partial work is described separately; no invented Partial=50% or area-wide estimates.
+- 69 / 293 work packages are In progress (23.5% started). This is NOT the percentage of Accra built.
+
+ALL 29 ADMINISTRATIVE COVERAGE CHECKPOINTS
+MMDA-01 | Accra | capital/context: Accra | whole-area %: not measured | verified sign-off: 0%
+MMDA-02 | Tema | capital/context: Tema | whole-area %: not measured | verified sign-off: 0%
+MMDA-03 | Ablekuma Central | capital/context: Lartebiokorshie | whole-area %: not measured | verified sign-off: 0%
+MMDA-04 | Ablekuma North | capital/context: Darkuman / assembly locality review | whole-area %: not measured | verified sign-off: 0%
+MMDA-05 | Ablekuma West | capital/context: Dansoman | whole-area %: not measured | verified sign-off: 0%
+MMDA-06 | Adentan | capital/context: Adenta | whole-area %: not measured | verified sign-off: 0%
+MMDA-07 | Ashaiman | capital/context: Ashaiman | whole-area %: not measured | verified sign-off: 0%
+MMDA-08 | Ayawaso Central | capital/context: Kokomlemle | whole-area %: not measured | verified sign-off: 0%
+MMDA-09 | Ayawaso East | capital/context: Nima | whole-area %: not measured | verified sign-off: 0%
+MMDA-10 | Ayawaso North | capital/context: Accra New Town | whole-area %: not measured | verified sign-off: 0%
+MMDA-11 | Ayawaso West | capital/context: Dzorwulu | whole-area %: not measured | verified sign-off: 0%
+MMDA-12 | Ga South | capital/context: Ngleshie Amanfro | whole-area %: not measured | verified sign-off: 0%
+MMDA-13 | Ga Central | capital/context: Sowutuom | whole-area %: not measured | verified sign-off: 0%
+MMDA-14 | Ga East | capital/context: Abokobi | whole-area %: not measured | verified sign-off: 0%
+MMDA-15 | Ga North | capital/context: Ofankor | whole-area %: not measured | verified sign-off: 0%
+MMDA-16 | Ga West | capital/context: Amasaman | whole-area %: not measured | verified sign-off: 0%
+MMDA-17 | Korle Klottey | capital/context: Osu | whole-area %: not measured | verified sign-off: 0%
+MMDA-18 | Kpone Katamanso | capital/context: Kpone | whole-area %: not measured | verified sign-off: 0%
+MMDA-19 | Krowor | capital/context: Nungua | whole-area %: not measured | verified sign-off: 0%
+MMDA-20 | La Dade-Kotopon | capital/context: La | whole-area %: not measured | verified sign-off: 0%
+MMDA-21 | La Nkwantanang-Madina | capital/context: Madina | whole-area %: not measured | verified sign-off: 0%
+MMDA-22 | Ledzokuku | capital/context: Teshie | whole-area %: not measured | verified sign-off: 0%
+MMDA-23 | Okaikwei North | capital/context: Abeka | whole-area %: not measured | verified sign-off: 0%
+MMDA-24 | Tema West | capital/context: Tema Community 2 | whole-area %: not measured | verified sign-off: 0%
+MMDA-25 | Weija-Gbawe | capital/context: Weija | whole-area %: not measured | verified sign-off: 0%
+MMDA-26 | Ada East | capital/context: Ada Foah | whole-area %: not measured | verified sign-off: 0%
+MMDA-27 | Ada West | capital/context: Sege | whole-area %: not measured | verified sign-off: 0%
+MMDA-28 | Ningo-Prampram | capital/context: Prampram | whole-area %: not measured | verified sign-off: 0%
+MMDA-29 | Shai-Osudoku | capital/context: Dodowa | whole-area %: not measured | verified sign-off: 0%
+
+ALL RETAINED PLANNING RECORDS — ALPHABETICAL
+Full coordinates, source URLs, aliases, remaining scope and work IDs are in accra-town-progress.csv.
+
+001. Abansu [AREA-557c6e531d96; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+002. Abeka [AREA-9514b61465ca; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+003. Abekope [AREA-7c37b411e733; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-ba5085d3a168
+     Geography: Map point only; municipal and survey boundary unverified
+
+004. Abekope [TOWN-ba5085d3a168; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-7c37b411e733
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+005. Abelenkpe [AREA-d03ac4085b72; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+006. Abesey [AREA-ca4c1a8b1db5; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+007. Abetinso [TOWN-89155d8e5de5; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+008. Abladjei [AREA-9a4787966d7e; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+009. Ablekuma [AREA-40c7c077c174; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-75f82e65a420
+     Geography: Map point only; municipal and survey boundary unverified
+
+010. Ablekuma [TOWN-75f82e65a420; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-40c7c077c174
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+011. Ablekuma Newtown [AREA-f2d9bf0762e6; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+012. Abofu [AREA-e0c72de065a2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+013. Abokobi [AREA-f48afc7d9d72; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+014. Aboman [AREA-c7d36a4cfc93; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+015. Abominya [TOWN-6d29d27c2f65; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+016. Aborgwe [AREA-649d57c8e4d0; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+017. Abossey Okai [AREA-9a081c3d0126; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+018. Abuanokope [TOWN-55992143a1f6; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+019. Accra [TOWN-e95e5ad25f3a; city parent]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Parent city label; not an additional completed neighbourhood or surveyed municipal boundary
+
+020. Accra Central [AREA-20daa4f3eb43; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-004; ACC-019; ACC-022
+     Geography: Map point only; municipal and survey boundary unverified
+
+021. Accra Mall / Spanner district [TOWN-9c7005a8387a; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-046; ACC-175; ACC-256; ACC-257; ACC-258; ACC-259; ACC-260; ACC-261; ACC-262; ACC-263; ACC-264; ACC-265
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+022. Accra New Town [AREA-b6f548b1d619; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+023. Achimota [AREA-f3eef9896d6d; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+024. Ada Foah [TOWN-0d3d7f421260; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+025. Ada Panya [TOWN-872c0f2f72a4; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+026. Adabraka [AREA-077b4b32e3a7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+027. Adamorobe [AREA-6818410cecd2; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+028. Adamukurom [AREA-648a2ee33cbb; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+029. Addogonno [AREA-2c963899f16c; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+030. Addokope [TOWN-615bf9ce791c; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+031. Addoman [AREA-f94ab1dda7a0; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+032. Adedeinkpo [AREA-30f429b758e7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+033. Adenkrebi [AREA-df74fd2ced81; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+034. Adenta [AREA-f635b96c79ce; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+035. Adenta West [AREA-c28b124759a8; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+036. Adesawe [AREA-894b81d1c761; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+037. Adiembra [AREA-3eba23d063bb; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+038. Adipa [AREA-aecb146c29ea; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+039. Adjei Kojo [AREA-6a8932e3ca9f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+040. Adjen Kotoku [AREA-ae54c2d2b652; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+041. Adjiringanor [AREA-a2be871ddb87; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+042. Adoagyiri [AREA-8f5e721f1080; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+043. Adobetor [AREA-a21d9b1712ba; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+044. Adoteiman [AREA-11658fc8970a; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+045. Adusa [AREA-93cbb0045a00; hamlet]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+046. Adzomanukope [TOWN-0c80379bf220; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+047. Afaga [AREA-36ed76fd4591; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+048. Afiaman [AREA-c20b5cbe2ff7; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+049. Afienya [AREA-6751426bbd69; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-c53d1b4ef049
+     Geography: Map point only; municipal and survey boundary unverified
+
+050. Afienya [TOWN-c53d1b4ef049; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-6751426bbd69
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+051. Afuaman [AREA-43cac5504ce6; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+052. Agbadzena [AREA-066f30b96550; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+053. Agbenyega [TOWN-e5ec849b0dd1; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+054. Agbenyegakope [TOWN-6b7dffb1fd36; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+055. Agbogba [AREA-8f0aed23f201; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+056. Agbogbloshie [AREA-b18104cc2b82; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+057. Agomeda [TOWN-97c703624dd7; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+058. Agric [AREA-56dc58c273b0; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+059. Agyemanti [AREA-78a6b89d3125; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+060. Ahanya [TOWN-be2157194409; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+061. Ahodwo [AREA-ded2a994bf05; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+062. Airport Bypass / north Polo [TOWN-ce1f147afe4d; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-168; ACC-281; ACC-283; ACC-284; ACC-285
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+063. Airport City [AREA-c850fd29b7d7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-027; ACC-028; ACC-029; ACC-047; ACC-140
+     Geography: Map point only; municipal and survey boundary unverified
+
+064. Airport Hills [AREA-b7cf240805b0; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+065. Airport Residential Area [AREA-0ed399a048f9; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-141; ACC-142; ACC-206; ACC-269; ACC-270; ACC-271; ACC-272; ACC-273; ACC-274; ACC-275; ACC-278; ACC-279; ACC-280; ACC-286
+     Geography: Map point only; municipal and survey boundary unverified
+
+066. Airport terminals [TOWN-1d8abecb1e24; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-143; ACC-146; ACC-172; ACC-173
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+067. Airport West [AREA-617d942a30de; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-266; ACC-267; ACC-268
+     Geography: Map point only; municipal and survey boundary unverified
+
+068. Ajako [AREA-d57a8291d362; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+069. Akoa Ndor [AREA-dba1d428e9ff; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+070. Akotoshie [AREA-0fb7053a31e9; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+071. Akplabanya [TOWN-0c99c23a058d; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+072. Akramaman [AREA-0da6fefb705b; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+073. Akwadum [AREA-48836336e704; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+074. Akwakupom [AREA-aca8daf033b8; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+075. Akwani Doboro [AREA-09fe45c140d0; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+076. Akwasa [TOWN-0ad9fc1bc890; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+077. Akweiman [TOWN-e364ca5fe97a; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+078. Akweteyman [AREA-29ab62d8eeed; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+079. Alajo [AREA-0ff79b4a7565; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+080. Alajo Central [AREA-f37cde3edd1a; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+081. Alajo North [AREA-345986223dc8; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+082. Alhaji [AREA-bb626d6ebf02; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+083. Alidu [AREA-7945496f70a7; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+084. Alogboshie [AREA-1062e5c4684a; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+085. Alorkpem [TOWN-70a88d3c6eff; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+086. Amamoley [AREA-2a155bc151f4; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+087. Amanfro [AREA-56f3d8e631da; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+088. Amanfrokoo [AREA-9c873c79fbdd; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+089. Amanfrom [AREA-1053d7eb3f59; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-cbdd504dce53
+     Geography: Map point only; municipal and survey boundary unverified
+
+090. Amanfrom [AREA-cbdd504dce53; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-1053d7eb3f59
+     Geography: Map point only; municipal and survey boundary unverified
+
+091. Amasaman [AREA-78f29e77c2ad; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+092. Amlakpo [TOWN-69fc677195aa; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+093. Ampomah Village [AREA-142d73f12915; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+094. Amrahia [AREA-ae2d7a3d7cf9; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+095. Ankansa Zenu [TOWN-660a3c638bd1; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+096. Anumle [TOWN-57e42a98884a; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+097. Anwhiam [TOWN-1eb4ccb3aba1; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+098. Anyaa [AREA-592cd313f45e; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+099. Anyakpor [TOWN-a8ca428d80fc; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+100. Anyamam [TOWN-2ccc8afb02ff; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+101. Apenkwa [TOWN-27c18c15cdb8; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+102. Apkormang [AREA-35b9247a8ed0; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+103. Aplaku [TOWN-8d21a65051e6; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+104. Appolonia [AREA-7ff86206c3d1; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+105. Arabella Residency [AREA-12c55dcb8466; locality]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+106. Ardeyman [AREA-de1765c3b54f; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+107. Aryee Diki [AREA-de7b0ba5aa05; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+108. Asaprochona [TOWN-bb1001008510; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+109. Asensu [AREA-068e52788fd9; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+110. Asente Kwaku [AREA-48acdfb6fea5; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+111. Ashaiman [AREA-8f178155e54f; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+112. Ashaiman East [AREA-fca00f2ec1c5; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+113. Ashaiman West [AREA-c7961d8b0639; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+114. Ashalaja [TOWN-82bbb4e6ea0f; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+115. Ashaley Botwe [AREA-9de0ffb3eebd; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+116. Ashiyie [AREA-b4ab67514948; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+117. Ashongman [AREA-736261b56131; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+118. Ashongman Estate [AREA-985a4c43a345; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+119. Asigbekope [TOWN-8786bbc610f4; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+120. Asofan [AREA-5329c048f46a; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+121. Asoprotwona [AREA-041b3175ac4e; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+122. Asoredanho [AREA-3e0d4a5f5abf; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+123. Asutsuare [TOWN-88e7e6396447; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+124. Asylum Down [AREA-8af44dda388c; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+125. Ataboadidi [AREA-387c88066123; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+126. Atakurom [AREA-cfb90e14b5a2; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+127. Atomic [AREA-7627f494cfe4; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+128. Atsiama [AREA-1e9d0da1f231; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+129. Atwerebuanda [AREA-983b1b2c2d54; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+130. Avenor [AREA-86941624d84f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+131. Avukorpe [AREA-85329f683ccf; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+132. Awoshie [AREA-ac4a57a5a92b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+133. Awudome [AREA-b597a26e2356; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+134. Ayawaso [AREA-0581c489ff10; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+135. Ayeetepa [TOWN-f8868b2c3ba3; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+136. Ayi Mensah [AREA-5d4eaaf48f19; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+137. Ayigbe Town [AREA-2882e095f960; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-6a739281513a
+     Geography: Map point only; municipal and survey boundary unverified
+
+138. Ayigbe Town [AREA-6a739281513a; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-2882e095f960
+     Geography: Map point only; municipal and survey boundary unverified
+
+139. Ayikai-Doblo [AREA-147e8ffb0ee3; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+140. Ayikuma [TOWN-ecdbb9073138; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+141. Ayim [AREA-c6cb1a5ba0a9; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+142. Ayisah [TOWN-47c5e211594e; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+143. Azizanya [TOWN-1ed239694d7f; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+144. Baatsona [AREA-b487c8cb4fe5; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+145. Banana Inn [AREA-507c4af6f73b; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+146. Bankuman [AREA-5876a1573324; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+147. Bawaleshie [TOWN-fd9944d602a2; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+148. Bedeku [TOWN-bf40bb3f27bd; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+149. Berekuso [AREA-e96b8baa3c74; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+150. Bethlehem [AREA-fd32bab2e272; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+151. Big Ada [TOWN-67f813ea1382; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+152. Boi [AREA-33cf54fd27fb; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+153. Bornkope [TOWN-800f99018455; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+154. Borteyman [AREA-fe2a9af8b186; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+155. Bortianor [AREA-e87cc4f903af; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-bfbbfff854d2
+     Geography: Map point only; municipal and survey boundary unverified
+
+156. Bortianor [TOWN-bfbbfff854d2; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-e87cc4f903af
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+157. Bossah [TOWN-d5db2bd6203e; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+158. Brofrease [AREA-16af215e94a1; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+159. Buaku [TOWN-cb2e5fc8e8f3; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+160. Bubuashie [AREA-9ae9d031c5a6; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+161. Bubuashie Ayigbe Town [AREA-9ec350206cf2; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+162. Buerko [TOWN-59834bf741c6; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+163. Bukom [AREA-3bc96025b327; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+164. Bundase [TOWN-4cbb1ae417f5; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+165. Burma Camp [TOWN-419c213ba0ce; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+166. Camara [AREA-3621aba68808; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+167. Cantonments [AREA-4bdcfe57878f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+168. Castle Drive / coastal frontage [TOWN-0bdd5d1eba33; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-009; ACC-013; ACC-291; ACC-292; ACC-293
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+169. Chantan [AREA-0a0c99f480cb; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+170. Chorkor [AREA-ef993f3865c3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+171. Christian Village [AREA-d64c8bb7d162; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+172. Christiansborg [AREA-97acee40b910; hamlet]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-009; ACC-292
+     Geography: Map point only; municipal and survey boundary unverified
+
+173. Chuim [TOWN-768b6d3993b6; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+174. Circle corridor [TOWN-58b98dae1a19; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+175. Community 1 [AREA-5a0f541ce747; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+176. Community 10 [AREA-379797922996; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+177. Community 11 [AREA-bd03b116847b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+178. Community 12 [AREA-8c5d1e2e2968; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+179. Community 13 [AREA-77b199abce2b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+180. Community 14 [AREA-20f336eeec61; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+181. Community 15 [AREA-9385d42d0dc2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+182. Community 16 [AREA-7359ad402ae8; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+183. Community 17 [AREA-dedebeda71a5; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+184. Community 18 [AREA-4e9dfb9acbeb; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+185. Community 19 [AREA-b5eb87df1443; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+186. Community 2 [AREA-79ffb2ad0f28; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+187. Community 20 [AREA-707356d53649; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+188. Community 22 [AREA-83729e3b8895; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+189. Community 24 [AREA-a3aac14a5c50; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+190. Community 25 [AREA-5ee9fdd2c9e9; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+191. Community 3 [AREA-8433c823a07f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+192. Community 4 [AREA-5474abbd9b41; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+193. Community 4 Kaiser Flat [AREA-334375164637; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+194. Community 4 Segico Flats [AREA-7c262cc4e12a; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+195. Community 5 [AREA-180a386ea43e; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+196. Community 6 [AREA-e5a7900739fd; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+197. Community 7 [AREA-a157ee55874c; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+198. Community 8 [AREA-d2b064d447c7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+199. Community 9 [AREA-94807f34fffe; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+200. Danchira [TOWN-63b22248245f; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+201. Danfa [AREA-e45829ac3e45; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+202. Dansoman [AREA-0e07602f6dc4; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+203. Darkuman [AREA-2fb58f6977c2; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-d6896a243710
+     Geography: Map point only; municipal and survey boundary unverified
+
+204. Darkuman [AREA-d6896a243710; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-2fb58f6977c2
+     Geography: Map point only; municipal and survey boundary unverified
+
+205. Dawa [TOWN-81fcf56916cf; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+206. Dawhenya [AREA-17c4f4724e96; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-b70ce36d6120
+     Geography: Map point only; municipal and survey boundary unverified
+
+207. Dawhenya [TOWN-b70ce36d6120; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-17c4f4724e96
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+208. Dedeiman [AREA-296b268f7a1f; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+209. Doblogonno [AREA-97fe547cde56; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+210. Doboro [AREA-cfe9f8e0da78; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+211. Dodowa [TOWN-8fb522317a08; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+212. Dogo [TOWN-5446bef6a813; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+213. Dome [AREA-25bf2ac9da11; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+214. Dome Faase [AREA-e8cc30344289; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+215. Dome Sampaman [AREA-f564ddf3ab2b; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+216. Domeabra [TOWN-0d803455d22f; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+217. Donkorman [AREA-f1e6fd870666; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+218. Doryumu [TOWN-738a11f51eb3; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+219. Dwaben [AREA-c2ba34083b2d; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+220. Dzen Ayor [AREA-f2cbe5443b80; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+221. Dzornaman [AREA-974cc6e7f4ed; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+222. Dzorwulu [AREA-75374930d62f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Aggregate parent scope only; detailed Dzorwulu implementation not established
+     Scoped inventory links: ACC-206
+     Geography: Map point only; municipal and survey boundary unverified
+
+223. East Airport [AREA-387357e5c966; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-147
+     Geography: Map point only; municipal and survey boundary unverified
+
+224. East Legon [AREA-5fbdfa087682; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+225. East Legon Extension [AREA-1c58e467cba2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+226. East Legon Hills [AREA-1b1994c0a42e; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+227. Ecomog [AREA-d52f8c42be7b; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+228. Elavanyo [TOWN-161f0bd7c9d7; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+229. Estate [AREA-fa8b69a0c759; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+230. Faajiemohe [TOWN-68849b11d714; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+231. Fantevikope [TOWN-c6deaf8f318f; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+232. Fiakonya [TOWN-12e993d8fad4; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+233. Finance Drive / Starlets 91 [TOWN-2521148b2881; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-287; ACC-288; ACC-289; ACC-290
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+234. Fise [AREA-84bec4eb569e; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+235. Fotobi [AREA-316a208a0b32; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+236. Frafraha [AREA-cd012b215207; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+237. Freetown [AREA-ad9d7a74dfd0; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+238. Ga Odumase [AREA-e56d2eced390; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+239. Gakorpe [AREA-575ed1bfd29d; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+240. Galilea [TOWN-0e62e62df12c; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+241. Galiliea [AREA-0f1740621878; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+242. Gbawe [AREA-c206802f29a6; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+243. Gbegbeyise [AREA-bbd98828f7ed; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+244. Gbemomo [TOWN-9862cae8e61c; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+245. Gbetsile [AREA-80c7b6a30faf; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+246. Gedan Tuba [TOWN-969b9c31907d; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+247. Gigedokum [TOWN-a74458252f8b; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+248. Goi [TOWN-4efefe750cb5; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+249. Gonse [TOWN-8a00a06130b1; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+250. Greda Estate [AREA-a3e5ebef9522; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+251. Green Hill [AREA-76241b52edb4; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+252. Gyankama [AREA-a64283071313; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+253. Gyankamadoboro [AREA-20fca41534d7; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+254. Haatso [AREA-18ae6ab7485f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+255. Hansonic [AREA-13498a692c0f; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+256. Hebron [AREA-4b426a6a415d; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+257. Hobor [TOWN-ea8ac9a4dac3; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+258. Hong Kong [AREA-7de797c0139b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+259. Honi-Afajator [TOWN-47f61d5eb62a; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+260. Huapa [TOWN-16ba8a082a5f; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+261. IMS [AREA-ace27305a713; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+262. Independence precinct [TOWN-646f4d34e911; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-001; ACC-002; ACC-003; ACC-255; ACC-287; ACC-288; ACC-289; ACC-290
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+263. Israel [AREA-0996de1a460a; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+264. James Town [AREA-2f21b27bb3d3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+265. Jei-Krodua [TOWN-5d05f2f30475; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+266. Jericho [AREA-4bd67b41010d; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+267. Joma [AREA-54a738429c6f; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+268. Juba Villas [AREA-7bbfd85c6401; hamlet]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+269. Kaajaanor [AREA-5c6fa3f6b7e5; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+270. Kajanya [TOWN-a3942dcb53c5; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+271. Kakasunaka No.1 [AREA-cf07f7982899; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+272. Kanda [AREA-4c2b571e889d; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+273. Kanda Estates [AREA-f730e962c0e6; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+274. Kaneshie [AREA-4e6e56e4fb6f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+275. Kanewu [AREA-5c8930321464; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+276. Kantamanto [TOWN-f4aac182a3ab; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+277. Kasseh [TOWN-7097e3bfacfb; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+278. Kasunya [TOWN-ec89e478a4ba; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+279. Kata [AREA-956cb4326745; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+280. Katamanso [AREA-5e9fc7a595cf; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+281. Katamansu No.1 [AREA-93d8e86df0da; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+282. Katapor [AREA-6da1152d3a72; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+283. Kisseman [AREA-496d40486fe0; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+284. Kitase [AREA-a0cdd603122d; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+285. Klagon [AREA-7efdee5f80bb; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+286. Kobekro No.1 [AREA-9857c62d4be7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+287. Kobekro No.2 [AREA-727d34e2fab4; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+288. Kodiabe [TOWN-6315fecec12e; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+289. Kofi Kwei [TOWN-807f2560ccc5; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+290. Kojo Ashong [AREA-027b9c9413f4; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+291. Kokoben [AREA-4a1cc49e93c6; hamlet]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+292. Kokomlemle [AREA-a5ad2593f53b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+293. Kokomlemle East [AREA-e6e27ba212ef; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+294. Kokomlemle West [AREA-9ab81dfff620; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+295. Kokompe [AREA-a780b13e2f59; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+296. Kokrobite [AREA-8eb85d8d20e2; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+297. Kokrobitey [TOWN-ad467c09fe45; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+298. Koleman [AREA-6118e9738ec5; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+299. Koluedor [TOWN-e15208941d86; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+300. Koluedor Manheim [TOWN-9077f1ba1a38; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+301. Koni Amatey [TOWN-291fa752d193; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+302. Kopodor [TOWN-3fc2e0dea644; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+303. Korle Dudor [AREA-30d3bd7b02b2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+304. Korle Gonno [AREA-2eefa2017177; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+305. Korle Wokon [TOWN-a03b4ce793f1; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+306. Korle-Bu [AREA-54a52ff3e962; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+307. Korlekope [TOWN-2e0b46ff4c35; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+308. Koteman [AREA-664e8e5203b1; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+309. Kotobabi [AREA-dac97dd58369; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+310. Kotoku Newtown [AREA-83b1d643b919; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+311. Kpatsedor [TOWN-fb6cf93b596a; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+312. Kpehe [AREA-9b4653686877; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+313. Kpetsupanya [TOWN-7a9aca879971; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+314. Kplenkoo [AREA-e392725f4a2b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+315. Kpodokope [TOWN-33d0175cb23f; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+316. Kpone [AREA-68a124e722e9; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+317. Kpone Bawuleshie [TOWN-d92beea59c21; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+318. Kpongunor [TOWN-b7158dc1c23d; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+319. Kposi [TOWN-3e4cc45151e9; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+320. Kpotsum [TOWN-8ae2bfa2870a; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+321. Krokrokwa [AREA-31907b793393; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+322. Kubekro [TOWN-8eb1dc333873; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+323. Kunkunu [AREA-e33f09c4dcd2; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+324. Kunyenya [TOWN-59be172b77f9; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+325. Kutunse [AREA-783ccfdb1564; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+326. Kwabenya [AREA-8cd3c3722fa2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+327. Kwadwokurom [AREA-8935b9dce185; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+328. Kwaotsuru [AREA-dde843694e60; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+329. Kwashiebu [AREA-2a46d6b104ab; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+330. Kwashiekuma [AREA-1b375f60a923; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+331. Kwashieman [AREA-d4c6f8b3a54a; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+332. Kwasi Doi [AREA-897ec20f458e; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+333. Kwasi Lame [AREA-ad67ff5e9ad6; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+334. Kwasiman [AREA-ea30269ae2c1; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+335. Kweiman [AREA-8ffb68b00065; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+336. La [AREA-106867635695; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+337. La / Labadi [TOWN-7f801be48b4e; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+338. La Bawaleshie [AREA-7679969905ab; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+339. Labadi Villas [AREA-b8702dcd4a6d; quarter]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+340. Labone [AREA-221ff2f99748; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+341. Ladidi [AREA-3dab0d001b03; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+342. Langma [TOWN-e046accc449e; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+343. Lantemame [AREA-926fb46cac90; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+344. Lapaz [AREA-57bd7e7d18d7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+345. Lartebiokorshie [AREA-edc964f57473; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+346. Lashibi [AREA-d371466d3c52; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+347. Lebanon [AREA-0794831a7340; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+348. Legon [AREA-c821700772ee; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+349. Lekpongunor [TOWN-3c277fdfe035; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+350. Little Legon [AREA-39b2047e2b93; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+351. Lolonya [TOWN-faa1c9209af3; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+352. Lomnava [AREA-5e5d4c0012ef; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+353. Lorlorvor [TOWN-317b999c3849; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+354. Lotsobuer [TOWN-d3a1e97ae094; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+355. Luhuor [TOWN-3f3706ff8db2; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+356. Lupunya [TOWN-d25ac3d6aa71; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+357. Maajor [TOWN-23f770223505; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+358. Maamobi [AREA-07747212e974; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+359. Madina [AREA-fe9c345ababb; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+360. Madina Zongo [AREA-8a3125ca8168; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+361. Magbomada [TOWN-4cb9a77fe57b; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+362. Makola [TOWN-e7a38a89f69e; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+363. Malejor [AREA-f278f50ccfd6; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+364. Mallam [AREA-94c5f7212332; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+365. Mallam Atta [AREA-917081776054; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+366. Mallam Borla [AREA-54cd36ada745; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+367. Mampehia [TOWN-8902c232c9a1; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+368. Mamprobi [AREA-16e62020597f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+369. Mandela [AREA-8ed1580cc897; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+370. Mangotsonya [TOWN-296c2f1b906d; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+371. Manhean [AREA-92aaf7845f5a; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+372. Manponse [AREA-f17d97517c77; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+373. Mantseman [TOWN-22677d68eabd; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+374. Mantsi [AREA-fdfeea4a3254; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+375. Manya Jorpanya [TOWN-a8759e2c9689; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+376. Martey Tsuru [AREA-e0d081ef50ad; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+377. Masalatsi [AREA-0f76da00ded3; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+378. Mataheko [AREA-73cf5a9337a1; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-fc2c4c0b4175; TOWN-9ce7ee6ac9d0
+     Geography: Map point only; municipal and survey boundary unverified
+
+379. Mataheko [AREA-fc2c4c0b4175; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-73cf5a9337a1; TOWN-9ce7ee6ac9d0
+     Geography: Map point only; municipal and survey boundary unverified
+
+380. Mataheko [TOWN-9ce7ee6ac9d0; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-73cf5a9337a1; AREA-fc2c4c0b4175
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+381. Matsekope [TOWN-0f135f9b437a; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+382. Mayera [AREA-c95cfb806819; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+383. McCarthy Hill [AREA-1c9445abf3ac; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+384. Medie [AREA-11e417d0bb87; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+385. Mempeasem [AREA-cdfd5e76edbe; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+386. Mendskrom [AREA-02f652a95956; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+387. Michel Camp [TOWN-ee2c8f6d2d13; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+388. Mile 7 [AREA-90248585a885; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+389. Ministerial Area [AREA-56b3241df737; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-022; ACC-287; ACC-289; ACC-290; ACC-291
+     Geography: Map point only; municipal and survey boundary unverified
+
+390. Minya [TOWN-c94efdd4410a; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+391. Miotso [TOWN-9a236ee819cb; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+392. Mnlitsakpo [TOWN-d913b4b7da09; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+393. Mobole [AREA-4085fbe80e0e; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-ad5fd818f469
+     Geography: Map point only; municipal and survey boundary unverified
+
+394. Mobole [TOWN-ad5fd818f469; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-4085fbe80e0e
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+395. Mongochonya [TOWN-a18b1ee19b3b; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+396. Mpehuasem [TOWN-aa038de18dfd; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+397. Mpoase [AREA-d6354377a4a6; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+398. NanaKrom [AREA-709ae48c5343; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+399. NanaKrom Estates [AREA-a6d7919f0e39; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+400. Nanoman [TOWN-1d1e02392946; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+401. Nasalat [AREA-cb7fe17596a4; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+402. New Abelekuma [AREA-71bc1586ec79; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+403. New Abossey Okai [AREA-b64df9e9bcde; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+404. New Achimota [AREA-3ce04c7b04d9; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+405. New Aplaku [AREA-f898e0c8adb8; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+406. New Barrier / Tuba Junction [AREA-3a7145e86719; locality]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+407. New Dawhenya [AREA-e2f0d26bf50b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-42cdb023e09c
+     Geography: Map point only; municipal and survey boundary unverified
+
+408. New Dawhenya [TOWN-42cdb023e09c; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-e2f0d26bf50b
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+409. New Fadama [AREA-129f63694737; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+410. New Gbawe [AREA-c5c064c014f6; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+411. New Jerusalem [AREA-bc38ade716cc; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-6461bd13d14b
+     Geography: Map point only; municipal and survey boundary unverified
+
+412. New Jerusalem [TOWN-6461bd13d14b; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-bc38ade716cc
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+413. New Kweiman [AREA-85e9ba390046; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+414. New Legon [AREA-d34502451b8a; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+415. New Mamprobi [AREA-38fe6e968ab0; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+416. New Ningo [TOWN-f8f85414ed26; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+417. New Russia [AREA-928a9a20e7f5; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+418. New Town [AREA-6aeb89cdd304; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+419. New Weija [AREA-4b7c4709738e; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+420. Ngleshie Amanfro [TOWN-25c47a727c2b; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+421. Nii Aboman [AREA-3900cfb47929; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+422. Nii Ankraman [AREA-a923ff6bc314; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+423. Nii Boi Town [AREA-1e7b81f2433f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+424. Nii Nortey Agbo [AREA-ec514330479b; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+425. Nim Tree Circle [AREA-dba39741cdd7; locality]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+426. Nima [AREA-747efce6c0b5; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+427. Nkansah Djan [AREA-1dca2f1a2979; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+428. Nkwantanang [TOWN-d74276e91ba4; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+429. Nmai Dzorm [AREA-1dd0da3d195d; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+430. North Dzorwolu [AREA-0d5d3c774289; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+431. North Industrial Area [AREA-464c839dcd4d; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+432. North Kaneshie [AREA-8ee5bad5fccc; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+433. North Legon [AREA-e3ca1ecca8b3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+434. North Odorkor [AREA-b063c01e4301; quarter]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+435. North Ridge [AREA-ec0bc296bc5b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+436. Nsabaa [AREA-404c06192745; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+437. Nsakina [TOWN-fec600f6daa8; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+438. Nsakye [AREA-a2814f8c0727; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+439. Nsawam [AREA-870e109ed8ee; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+440. Nsumia [AREA-dd1a31258890; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+441. Nsuobri [TOWN-107b9aa237b8; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+442. Nungua [AREA-210cf17ec30b; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+443. Nyamekrom [AREA-63d89dc5fd4e; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+444. Nyamekye [AREA-f9855f1f021f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+445. Nyanawase [AREA-3323a119dd2c; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+446. Nyaniba Estates [AREA-b3bf0f3dbdcb; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+447. Nyapienya [TOWN-4023615d78b6; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+448. Nyigbenya [TOWN-8c108d2e5f5a; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+449. Obakrowa [TOWN-31dd26dbdda1; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+450. Obenyade [AREA-6f0846787d48; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+451. Obeyeyie [AREA-07f795eb8b5b; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+452. Oblogo [AREA-cd133ee719cc; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+453. Obodan [AREA-b6d172fb7a5e; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+454. Obom [TOWN-cbdbcb1af2e4; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+455. Obuom [AREA-554bc864c36f; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+456. Ocanseykope [TOWN-e348cc655520; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+457. Odaw [TOWN-5c22174fe1f3; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+458. Odorkor [AREA-2826af053ed7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+459. Oduman [AREA-8678994f6b9e; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+460. Oduman-Asuaba [TOWN-d71389ab5082; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+461. Odumse [TOWN-d47a74b34732; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+462. Ofankor [AREA-a16b8959ba3f; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+463. Official Town [AREA-ce0e6a834cbd; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+464. Ogbojo [AREA-df8f37b00723; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+465. Okaishie [TOWN-e4d942e31c1e; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+466. Oko [AREA-6299fca4df38; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+467. Okobeyeye [AREA-deb717be25be; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+468. Okorhuem [TOWN-45327b838940; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+469. Okpoi Gonno [AREA-ab5b48473232; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+470. Okponglo [AREA-442f38fa1917; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+471. Okushibiade [AREA-dd8dbf83599d; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+472. Okyibleku [AREA-0fa7182102c8; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+473. Old Barrier/Kokrobite Junction [AREA-214e54067b59; locality]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+474. Old Dansoman [AREA-437e89e8a2de; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+475. Old Fadama [AREA-1bdf5be97f5c; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+476. Old Ningo [TOWN-0a862bdea5f4; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+477. Old Tesano [AREA-2b4dc6d52ba8; quarter]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+478. Omajor [AREA-65f2b25e88a7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+479. Onyaase [AREA-552835c4139d; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+480. Onyansana [AREA-d40a91d1cc4d; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+481. Oparekurom [AREA-0f91c136470a; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+482. Opeibea [TOWN-874e4a37fa95; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-282; ACC-285
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+483. Opetekwe [AREA-e2d3960f3516; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+484. Oshiyie [AREA-105530c56164; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+485. Osofoman [AREA-783bfe38052b; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+486. Osu [AREA-0fdc669012ca; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-003; ACC-009; ACC-013; ACC-056; ACC-121; ACC-126; ACC-163; ACC-194; ACC-292; ACC-293
+     Geography: Map point only; municipal and survey boundary unverified
+
+487. Osu Oxford Street [TOWN-603f4ed7b875; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-056; ACC-121; ACC-126; ACC-194
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+488. Osudoku [TOWN-17c1b21814ed; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+489. Osuwem [TOWN-dcf2a28ee8a0; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+490. Otanor [AREA-a9f174c4acaf; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+491. Otaomina [AREA-8223a6b690ac; hamlet]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+492. Otaten [AREA-4fc174a2664f; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+493. Otinibi [AREA-1a5d4a8736ed; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+494. Otojor [AREA-e7a340ea7c20; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+495. Owinso [AREA-fb7efca54dbb; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+496. Owusu Ansah [AREA-b3a123de0795; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+497. Oyarifa [AREA-4e83d8e98a54; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+498. Oyibi [AREA-b002fa5c1885; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+499. Paanor [TOWN-7d50d0191c91; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+500. Pambros Village [AREA-c5be8151c29f; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+501. Panfo [TOWN-39d7333a6092; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+502. Pantang [AREA-c6cd2a9817c5; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+503. Papao [AREA-d888a0ee7581; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+504. Papase [TOWN-b31074d9d4de; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+505. Paraku Estate [AREA-9a8a3f7e76dd; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+506. Parakuo Estate [AREA-f53c569b4e14; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+507. Peduase [AREA-fc9e38c99760; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+508. Pena [TOWN-9dc6f4b65c7f; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+509. Pig Farm [AREA-590a946c8b1e; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+510. Pillar 2 [AREA-1d9904d7ca75; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+511. Pobiman [AREA-3dd21d2ab509; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+512. Pokuase [AREA-0519fd5c2f91; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+513. Police Residential Quaters [AREA-896ab71f2c56; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+514. Ports & Harbour [AREA-09955d83b1e3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+515. Prampram [AREA-f44f65263088; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: TOWN-d62f50bee314
+     Geography: Map point only; municipal and survey boundary unverified
+
+516. Prampram [TOWN-d62f50bee314; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Same-name record(s), do not merge without location: AREA-f44f65263088
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+517. Pute [TOWN-7a3073ad839b; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+518. Quarters [AREA-0293737c594e; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+519. Quaye Mensah [AREA-bcdbb8423b77; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+520. Race Course [AREA-77cb7c36855c; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+521. Redco [AREA-4e4b1590887d; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+522. Regimanuel Gray Estate [AREA-8de18fc87c6d; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+523. Ridge [AREA-52269578c151; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-018; ACC-019
+     Geography: Map point only; municipal and survey boundary unverified
+
+524. Ringway Estates [AREA-bc8ae9175aa3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+525. Ritz [AREA-898f3117b241; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+526. Roman Down [AREA-2ebafa889739; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+527. Roman Ridge [AREA-d5261ccf9625; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+528. Russia [AREA-e5063d2c87f2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+529. Saasabi [TOWN-480c2cb373f2; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+530. Sabon Zongo [AREA-b3cf9f2178bb; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+531. Saduase [TOWN-9d2b8e46286e; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+532. Sakaman [AREA-ccd571237afc; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+533. Saki [AREA-a3ae66e72265; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+534. Sakumono [AREA-ae57e5c04b89; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+535. Sakyikrom [AREA-575d4c8fb4fd; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Regional-fringe boundary check; do not assume Accra proper
+
+536. Salaga [TOWN-31a63d92ab18; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+537. Salom [TOWN-c4bc4cbe39c1; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+538. Sampa Valley [AREA-1286172e964a; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+539. Samsam [AREA-daf15bbeef64; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+540. Samsam Odumase [AREA-4603379b0786; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+541. Santa Maria [AREA-4baeeeb692c2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+542. Santeo [AREA-904ed368e440; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+543. Sarpeiman [AREA-8ecfe8a41b21; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+544. Sawaba [AREA-3e1c530350a1; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+545. Sebrepor [AREA-c94beab5e538; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+546. Sege [TOWN-2dd9bd9d28d5; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+547. Sege Donya [TOWN-d82102f1c76b; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+548. Sege Junction [TOWN-ae926dbb4882; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+549. Sege Nakonkope [TOWN-6c81acf993e2; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+550. Sempe [AREA-528423893967; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+551. Senchi / Liberation Road [TOWN-790759b062b9; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-197; ACC-278; ACC-279; ACC-280; ACC-286
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+552. Senya [AREA-7468251043a5; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+553. Sessemi [AREA-559ee109a090; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+554. Shai Hills Junction [TOWN-697991bc04c7; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+555. Shai Hills Station [TOWN-bd366d22fb1e; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+556. Shangri-La [TOWN-62b0e397a2b3; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-275; ACC-276; ACC-283; ACC-284
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+557. Shiashie [AREA-647f28761029; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-046; ACC-256; ACC-257; ACC-258; ACC-259; ACC-260; ACC-261; ACC-262; ACC-263; ACC-264; ACC-265
+     Geography: Map point only; municipal and survey boundary unverified
+
+558. Some [TOWN-5b0d1ef7fd0c; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+559. Songonya [TOWN-e8df5967e7a9; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+560. Sota [TOWN-8a2cadd788ed; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+561. South Industrial Area [AREA-8d793420f280; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+562. South La Estates [AREA-059d903c2e35; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+563. South Legon [AREA-e5da9b033d41; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+564. South Odorkor [AREA-31ca16a2952a; quarter]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+565. South Ofankor [AREA-54b246a26373; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+566. South Tesano [AREA-bb8ea5e1b134; quarter]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+567. Sowutuom [AREA-bfd2df1acbc9; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+568. Spintex [AREA-45e1efaa269b; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: Scoped Partial implementation linked; area-wide survey pending
+     Scoped inventory links: ACC-261; ACC-265
+     Geography: Map point only; municipal and survey boundary unverified
+
+569. Sraha Zenu [TOWN-0d479cc66342; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+570. SSNIT Flats [AREA-6a607220f6a2; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+571. Suapa [TOWN-39d1c10f867a; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+572. Sugbanyate [TOWN-5221501a64f3; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+573. Sukura [AREA-b37d6ba25f90; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+574. Sumkurom [AREA-5628fb04922c; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+575. Tabora [AREA-d7ce4e308449; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+576. Taifa [AREA-a5fc28581dd2; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+577. Tamatoku [TOWN-12a6abf8cbd8; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+578. Tantra Hill [AREA-860f7a5fb063; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+579. Teiman [AREA-64970c71cc26; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+580. Tekpanya [TOWN-5ce2e82c92e3; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+581. Tekpekope [TOWN-c3b7710a0ae8; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+582. Tema [TOWN-f5465d2ff679; city parent]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Parent city label; not an additional completed neighbourhood or surveyed municipal boundary
+
+583. Tema Newtown [AREA-410ca9b461cb; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+584. Tema Station [TOWN-514bf3596346; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+585. Tesa [AREA-832e35cc20a3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+586. Tesano [AREA-16a49a38b418; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+587. Tesano Estates [AREA-2e9cd836ab8b; quarter]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+588. Teshie [AREA-1a9910ca67cb; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+589. Teshie Nungua Estates [AREA-fbb7254e5fc7; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+590. Teshie Zongo [AREA-b67e78e10f79; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+591. Tetegu [AREA-54e0956b7561; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+592. Timber Market [AREA-38f1b6a83007; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+593. Toflokpo [TOWN-82a80c072db5; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+594. Togbloku [TOWN-1cfc0e011c01; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+595. Togbloku Okor [TOWN-f5d0cdef1f4f; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+596. Tojeh [TOWN-22c9497181cf; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+597. Tomefa [AREA-7f59ede4a8e3; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+598. Torman [AREA-4e4e26298270; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+599. Totimekope [TOWN-9627c21008d1; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+600. Totope [TOWN-5d26e818c0b0; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+601. Trasacco Valley [AREA-18bb2ae3068b; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+602. Treba [AREA-aae96af69c84; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+603. Tse-Addo [AREA-7932f0e9017d; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+604. Tsokomey [AREA-40847ea2e0be; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+605. Tsui Bleo [AREA-89b05c3d16e3; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+606. Tuba [AREA-2d7fd8620ff0; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+607. Tudu [AREA-bd1f47484d0c; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+608. Tugakope [TOWN-c89c9e4858b4; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+609. Tulaku [AREA-2ef2502f6d38; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+610. Tweneboa [AREA-d2835c9538f1; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+611. Twento [AREA-0a55579d94ed; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+612. Ussher Town [AREA-07a0f2d8c6c1; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+613. Vakpo [TOWN-d22fd3c5a5ce; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+614. Valco Estates [AREA-3237f211d0ca; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+615. Victoriaborg [TOWN-94f00de169d0; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+616. Wangara [AREA-4c40418585bd; village]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+617. Wasakuse Wayo [TOWN-61bbcdda9357; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+618. Weija [AREA-b059cd1c8f68; town]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+619. West Ridge [AREA-5bd9b53132cf; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+620. Westland [AREA-eff99e422669; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+621. Wiaboman [TOWN-164a5335a2d0; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+622. Wokumegbe [TOWN-6a5b06879bce; community]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Source names this community in this district; current boundary and exact point pending
+
+623. Wuonyi [TOWN-257df8066c0e; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+624. Yaw Gyan [AREA-d87bfaa065d0; hamlet]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+625. Zamrama Line [AREA-fa42e7dd74d4; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+626. Zanidaw [TOWN-fa51dfe8684d; locality candidate]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Research candidate only: gazetteer warns of historical boundaries and name changes; verify current point/MMDA before merging or modelling.
+
+627. Zenu [AREA-6da205143ed1; suburb]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+628. Zongo Junction [TOWN-5cb35eac15cd; production area]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Production scope / alias; not a separate town or legal boundary
+
+629. Zongo Laka [AREA-5bf82c391437; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+630. Zoti [AREA-bb87f77b1d72; neighbourhood]
+     Whole-area completion: NOT MEASURED | verified area sign-off: 0.0% (0/10 gates)
+     Work: No active scoped work linked; area-wide survey pending
+     Geography: Map point only; municipal and survey boundary unverified
+
+KNOWN COMPLETENESS GAPS
+- Obtain current MMDA boundaries and complete community registers for all 29 checkpoints
+- Separate Greater Accra from Central/Eastern fringe and retain connector coverage explicitly
+- Resolve spelling aliases and same-name settlements by stable source ID/coordinates
+- Survey all named and unnamed blocks, roads, plots, water/coast/infrastructure and public approaches
+- Attach atomic implementation units, acceptance evidence and deployed/local versions before calculating coverage
+
+Game code/assets were not changed by this tracker. Existing local and deployed work remain distinct.

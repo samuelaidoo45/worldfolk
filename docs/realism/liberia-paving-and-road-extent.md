@@ -1,0 +1,25 @@
+# Liberia Road straight-section extent and adjoining paving controls
+
+3 November2026 · Osu / OSU-01 · locally constructed road estimate; paving perimeter remains open.
+
+The sampled Liberia Road straight-section estimate now spans first-native-segment fractions0.17–0.70: about38.0m instead of28.7m, adding9.31m within the overlap of both already recorded kerb polylines. Their common selected domain is0.1661–0.7214; no endpoint extrapolation. Every earlier0.2/0.4/0.6 width sample is retained exactly. Complete13-point native way, two-lane/one-way tags, graph and saved route geometry remain unchanged. Only the presentation and shared width/lane envelope extend; ground remains the existing shared0 datum.
+
+Fresh full-frame A/B/D September2024 panoramas independently match three irregular paving/soil turns at the tree opening. Two turns fell inside the previous adjacent11m generic road surface; all three now clear the sampled corrected carriageway by1.45–2.75m nominally. Maximum horizontal residual0.192m and relative-level spread0.183m are conditional consistency, not surveyed accuracy. The ambiguous fourth selection remains rejected. No closed paving/soil polygon, rectangular pit, assigned paving height, grass or drainage connection is created. The diagnostic fixture’s amber points are source markers only.
+
+## Evidence and reproducibility
+
+[Extent seed](liberia-road-section-extent.seed.json) pins the original [plan source](liberia-road-plan-source.json), full raw selections and old source review. [Extent report](liberia-road-section-extent-review.json) records both edge domains, all five stations and preserved baseline samples. The plan’s capture/publication/upload dates remain unknown; copyright2026 is not capture evidence. Selected widths5.82–5.96m carry up to1.42m conditional pixel-selection allowance; georeferencing/optics errors are additional and unquantified.
+
+[New paving source](liberia-paving-notch-source.json) keeps exact panorama URLs, three physical origins, raw native1728×958 controls, complete before/screenshot/after metadata hashes and research-only rights. A/B use observed45y UI zoom; D90. Zoom is not a new camera. Capture month is September2024; exact capture-day, publication and upload dates are unknown. [Turn report](liberia-paving-notch-review.json) retains every independent fit, rejected correspondence and clearances. Source pixels and review proof remain ignored, never runtime textures. The remaining edge should be traced as its actual irregular boundary, not forced into a four-corner rectangle.
+
+Run the existing city:block build/verify pipeline and city:area verify osu; the new source stage requires its pinned ignored captures, while ordinary contributor smoke uses public report/source pins and geometry/behavior checks. The old northern inlet/back-edge disagreements remain separate holds.
+
+## Local verification and limits
+
+Build,25 focused/501 connected/746 smoke checks pass, including rotated bus bodies and taxi/tro-tro/auto-driving across the extended band.31 stage receipts/2890 input-output pins, four area/three frontage outputs and751 public save-report pins match. All144 complete public entry rows, including nearby-collider counts, are identical; catalog/lineage/aliases retain their meanings.89 served files match; all14744 public runtime files/230648796bytes match the reviewed build. Connected static cost stays496682/500000; packed gzip6497443/6500000. All207 prior packed assets, native maps/graph/owners and629 environment payloads/URLs remain byte-exact; environment6113120dada3c968 is unchanged. Map source adds10 geographic vertices (815total/58features), no new gameplay model, texture, light, shadow pass, actor or callback. No FPS/phone certification.
+
+The built street, overhead and tree-opening diagnostic views pass scoped visual/console review (0errors/0warnings). Wider neighbouring11m defaults still meet the sampled band with visible work-limit seams: these are unfinished construction boundaries, not claimed physical road tapers or an accepted northern junction. Surrounding fixture ground is neutral, not constructed pavement. Normal saved-state Worker3002 runs; no deployment or signed-in full-visit acceptance.
+
+The frontage ledger retains14 partial buildings/2 partial roads/31 Finance links and adds a non-native prepared source study, not a completed paving property. No whole-way, junction, property, town or current-condition acceptance; completion percentages remain unknown.
+
+Next: Continue Osu OSU-01: register both physical kerbs and the northern rounded median/road junction so the remaining generic-width work-limit seams can be replaced from evidence. Then complete the irregular paving/bare-soil perimeter and shared levels, using the new three-origin turns without forcing the rejected fourth correspondence or a rectangular tree pit. Keep all roof/booth/whole-wall holds and current-source/datum/Osu-denominator gaps. No new locality, publication/login, D1 reset/write, prepared map or DEM activation.

@@ -1,0 +1,135 @@
+{
+  "version": 2,
+  "status": "prepared-not-activated",
+  "mapActivationAccepted": false,
+  "bundleId": "accra-20261022-v3",
+  "source": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+  "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "sourceDataThrough": "2026-10-22T20:21:33Z",
+  "bounds": [
+    -0.5467906973251515,
+    5.37305066475027,
+    0.6993450973251516,
+    6.134563835249731
+  ],
+  "regionBounds": [
+    -0.5197049,
+    5.4706519,
+    0.6722593,
+    6.1076145
+  ],
+  "coverageBounds": [
+    -0.5197049,
+    5.4,
+    0.6722593,
+    6.1076145
+  ],
+  "legacySupport": {
+    "bounds": [
+      -0.4,
+      5.4,
+      0.12,
+      5.83
+    ],
+    "manifestSha256": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+    "sourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c",
+    "note": "Support envelope only. Every retained feature is read from the fresh pinned source, not copied from the legacy snapshot."
+  },
+  "accountingCounts": {
+    "place": {
+      "region": 532,
+      "legacy-support": 48
+    },
+    "poi": {
+      "region": 11830,
+      "legacy-support": 58
+    },
+    "vegetation": {
+      "region": 7215,
+      "legacy-support": 3
+    },
+    "road": {
+      "region": 105912,
+      "legacy-support": 2915,
+      "crosses-region": 249,
+      "connector-context": 1102
+    },
+    "waterway": {
+      "region": 2832,
+      "crosses-region": 11,
+      "legacy-support": 6
+    },
+    "water": {
+      "region": 811,
+      "crosses-region": 4,
+      "context-water": 1
+    },
+    "surface": {
+      "region": 283,
+      "legacy-support": 7
+    },
+    "landuse": {
+      "region": 4039,
+      "legacy-support": 125,
+      "crosses-region": 48
+    },
+    "building": {
+      "region": 689935,
+      "legacy-support": 2226,
+      "crosses-region": 17
+    }
+  },
+  "graphBounds": [
+    -0.5232319,
+    5.4660622,
+    0.6656509,
+    6.1162969
+  ],
+  "minzoom": 10,
+  "maxzoom": 15,
+  "tiles": 10855,
+  "bytes": 171227713,
+  "layers": {
+    "building": 692178,
+    "road": 110178,
+    "landuse": 4212,
+    "water": 816,
+    "waterway": 2849,
+    "vegetation": 7218,
+    "surface": 290,
+    "poi": 11888,
+    "place": 580
+  },
+  "batchFeatureLimit": 10000,
+  "maxFragmentBytes": 9592128,
+  "sourceDecoderPeakBufferCharacters": 120748,
+  "graph": {
+    "nodes": 256623,
+    "edges": 308003,
+    "restrictions": 57,
+    "compactedSha256": "bab6e1f07b134b85c89adb995ef813ff6d1f47570d6c4c3b07f25c7d7cc4e06e"
+  },
+  "inputSha256": {
+    "layers.json": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5",
+    "graph.json": "c5f959753d3c4362dd2bfbf6e7ba5482b7b2bbd0d4c909e967eda2f2454ce771",
+    "places.json": "83f65b3c23eb4546b509f21c6d25b3798d66f8ea70bc209aaf53a7382b5401ff",
+    "source.json": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55"
+  },
+  "recipeSha256": {
+    "scripts/maps/build-tiles.mjs": "1947c19e942d2d5e99e22dd00ecbdeb8932024c623d7709f0bf31e5b6b70aa05",
+    "scripts/maps/archive-layers.py": "ef49e43a3407c3521fb2fb1d0a52ef341fd620d22371cbdd6813a650c1064fec",
+    "scripts/city/json_layers.py": "2b4cd8251e73583cf57abd242bf9258ea6337ed6b5304a6415f39862843162ca",
+    "scripts/maps/compact-graph.py": "daf88c092771b2ca27c7d05656efe3b7fa35b3c965efec2bb28a59780bc18115",
+    "scripts/maps/pack-graph.mjs": "668afe50bd37802e823961ae7359dc51d50cf63c8ebbc612c706664d66855895",
+    "scripts/maps/build-street-search.mjs": "f98cffcb6c6c1226aa3c641b7348b77e0b20f74ac6b7aacdc57067f88f43eed8"
+  },
+  "integrity": {
+    "file": "integrity.json",
+    "sha256": "a40efade3621d76f2d588cb8f735ddf04409c43cfb9c93bb4ae221e9ba4d11a7",
+    "files": 10884
+  },
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+  "generatedAt": "2026-10-24T04:10:50.864Z",
+  "maxRssBytes": 604913664,
+  "note": "Generated source bundle; geographic/reference, ownership migration, saved-life, full gameplay and device acceptance remain separate gates. Active URLs and map configuration are unchanged."
+}

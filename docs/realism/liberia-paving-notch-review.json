@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "three-ground-turns-registered-full-perimeter-and-grade-open",
+  "frames": [
+    {
+      "cameraId": "a",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "b",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "uniqueOrigins": 3,
+  "controls": [
+    {
+      "id": "south-front",
+      "pixels": [
+        [
+          581,
+          719
+        ],
+        [
+          935,
+          664
+        ],
+        [
+          757,
+          698
+        ]
+      ],
+      "position": [
+        -0.1986079915206199,
+        5.55079368641135
+      ],
+      "horizontalResidualsMetres": [
+        0.037115911339888896,
+        0.16489430898409374,
+        0.14260208420970244
+      ],
+      "maxHorizontalResidualMetres": 0.16489430898409374,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "a",
+          "forwardMetres": 10.624588528895558,
+          "relativeHeightMetres": -2.2050181193998246
+        },
+        {
+          "cameraId": "b",
+          "forwardMetres": 14.35015437441031,
+          "relativeHeightMetres": -2.2957104057311994
+        },
+        {
+          "cameraId": "d",
+          "forwardMetres": 5.222613510764746,
+          "relativeHeightMetres": -2.3877919809133177
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.18277386151349306,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false,
+      "nativeFraction": 0.20608801643273703,
+      "nominalRoadClearanceMetres": 1.5656028684710148,
+      "priorGenericEnvelopeWouldCoverPoint": false
+    },
+    {
+      "id": "north-front",
+      "pixels": [
+        [
+          710,
+          710
+        ],
+        [
+          1000,
+          661
+        ],
+        [
+          829,
+          719
+        ]
+      ],
+      "position": [
+        -0.19861063815217983,
+        5.550803778524185
+      ],
+      "horizontalResidualsMetres": [
+        0.01538337854043248,
+        0.12521300126157087,
+        0.11608304566101779
+      ],
+      "maxHorizontalResidualMetres": 0.12521300126157087,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "a",
+          "forwardMetres": 10.917830007705719,
+          "relativeHeightMetres": -2.1809068126561124
+        },
+        {
+          "cameraId": "b",
+          "forwardMetres": 13.455888469139431,
+          "relativeHeightMetres": -2.1177396504820623
+        },
+        {
+          "cameraId": "d",
+          "forwardMetres": 4.396294545480974,
+          "relativeHeightMetres": -2.2027363067128056
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.08499665623074337,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false,
+      "nativeFraction": 0.1899940191112439,
+      "nominalRoadClearanceMetres": 1.4461976410097668,
+      "priorGenericEnvelopeWouldCoverPoint": true
+    },
+    {
+      "id": "north-back",
+      "pixels": [
+        [
+          667,
+          675
+        ],
+        [
+          1030,
+          649
+        ],
+        [
+          925,
+          654
+        ]
+      ],
+      "position": [
+        -0.19862118996124592,
+        5.550798373504807
+      ],
+      "horizontalResidualsMetres": [
+        0.018698107026871913,
+        0.17910396975965703,
+        0.19230644096409044
+      ],
+      "maxHorizontalResidualMetres": 0.19230644096409044,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "a",
+          "forwardMetres": 12.086949329601321,
+          "relativeHeightMetres": -2.048620782144681
+        },
+        {
+          "cameraId": "b",
+          "forwardMetres": 14.495293038080927,
+          "relativeHeightMetres": -2.130908109354326
+        },
+        {
+          "cameraId": "d",
+          "forwardMetres": 5.501930223234319,
+          "relativeHeightMetres": -2.010099768405022
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.1208083409493037,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false,
+      "nativeFraction": 0.1918537032167983,
+      "nominalRoadClearanceMetres": 2.7517666596896007,
+      "priorGenericEnvelopeWouldCoverPoint": true
+    }
+  ],
+  "rejectedCorrespondences": [
+    {
+      "id": "south-back-provisional",
+      "pixels": [
+        [
+          556,
+          693
+        ],
+        [
+          910,
+          644
+        ],
+        [
+          820,
+          638
+        ]
+      ],
+      "reason": "No reliably identified sharp fourth corner; inconsistent three-origin fit. Preserve rejection rather than forcing a polygon.",
+      "status": "rejected-inconsistent-control"
+    }
+  ],
+  "fullPerimeterRegistered": false,
+  "geometryCreated": false,
+  "physicalLevelMeasured": false,
+  "groundHeightAssigned": null,
+  "drainNetworkConnectionKnown": false,
+  "currentAppearanceAccepted": false,
+  "wholeVergeAccepted": false,
+  "nativeOwnersAdded": false,
+  "inputSha256": {
+    "docs/realism/liberia-paving-notch-source.json": "277a12662460a188dffbb538b84390387a209410ebb8e0eb4ad019e0d248bf30",
+    "docs/realism/liberia-kerb-cover-perimeter-source.json": "2fd0090d45932d4da4f2597a90c310baa737040963b64da7353ee35ea60d07fa",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/realism/build-liberia-paving-notch.mjs": "932919bbf2e8ba7138413c42d062fc5b41142cb62f19d4af74f32745254d861b",
+    ".cache/city-liberia-paving-extent/camera-a.jpg": "d1219f0dbdf4b28c8de1de5e20a78ca08abe88b21b59b9e121269a9c15c31e01",
+    ".cache/city-liberia-paving-extent/camera-a-frame.json": "166dc574ee3e280b838155ba6fe7ebf44db059617dce41b6d28d4cdf3571dacb",
+    ".cache/city-liberia-paving-extent/camera-b.jpg": "d080214ad01f140fb6863746e30ecd613548214f4c1967d97564a9b607301508",
+    ".cache/city-liberia-paving-extent/camera-b-frame.json": "db7313d3ba399191086b05534e48500673e4226b09dfb526fbf4e5be3b9d7eee",
+    ".cache/city-liberia-paving-extent/camera-d.jpg": "b6eb66d017bf4a43cee630ac22d039c0649d6c37e15587a046116f69614b4fba",
+    ".cache/city-liberia-paving-extent/camera-d-frame.json": "fab00c3a968193fa96299f6e14d69a1288d5df9f6e1d08917b394c8f1a58b0d7"
+  }
+}

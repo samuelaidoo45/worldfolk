@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "status": "explicit-save-alias-bindings-witnessed-not-accepted",
+  "mapActivationAccepted": false,
+  "playerDataRead": false,
+  "catalogSha256": "c6dcc335154ce2fd4c51a62c8777271ad62d9c6194de2b28f1cf8666c2d36888",
+  "inputSha256": {
+    "claims": "c0abc88cd288f542b3a80638650fd0ecc12404fbc88806bf24773d316f88097a",
+    "activeManifest": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+    "candidateSource": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55",
+    "candidateLayers": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5",
+    "bundleManifest": "14e039b567d112a8e5b851e7fd0ea977de69a1a06b3d032d9e666e970afb8e3c",
+    "recipe": "6ed4ae592c9d9309a4ffa0383f9c6f2971977f4ab3791164c94e242982651735",
+    "geometryRecipe": "2eeaa41877e53e05fb06b227f7150fecb0bec5eb4c52e7aff9f7607110af6b6d",
+    "decoderRecipe": "2b4cd8251e73583cf57abd242bf9258ea6337ed6b5304a6415f39862843162ca"
+  },
+  "activeArchiveSha256": {
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "public/maps/accra-v1/source-landuse-0.geojson.gz": "7495f4bce47555cc01e1950b37215adbc36205e90e7e43e1a95d93b6620c0135"
+  },
+  "targetSourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "aliases": [
+    {
+      "id": "g_-1828_55468",
+      "name": "Osu Castle",
+      "packageId": "osu-castle",
+      "marker": [
+        -0.18281936645507812,
+        5.54679390529855
+      ],
+      "layer": "building",
+      "sourceIds": [
+        1114610650,
+        1114610652,
+        17553027
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 1114610650,
+          "layer": "building",
+          "activeContourSha256": [
+            "7a63ac3632333b35a6a49895f9e9ea45f069d8c486c678b745450308ea745bd2"
+          ],
+          "targetContourSha256": [
+            "7a63ac3632333b35a6a49895f9e9ea45f069d8c486c678b745450308ea745bd2"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 557305325
+          },
+          "sourceGeometryRetained": true
+        },
+        {
+          "publishedId": 1114610652,
+          "layer": "building",
+          "activeContourSha256": [
+            "a5718295f75c5d4d103180ab9e125b301de030643944f9327a90e03f88160baf"
+          ],
+          "targetContourSha256": [
+            "a5718295f75c5d4d103180ab9e125b301de030643944f9327a90e03f88160baf"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 557305326
+          },
+          "sourceGeometryRetained": true
+        },
+        {
+          "publishedId": 17553027,
+          "layer": "building",
+          "activeContourSha256": [
+            "455d94f6521e306725fed9879c6265630fe7a1a7c479a43097bbefbdd6c9d51d"
+          ],
+          "targetContourSha256": [
+            "455d94f6521e306725fed9879c6265630fe7a1a7c479a43097bbefbdd6c9d51d"
+          ],
+          "nativeReference": {
+            "type": "relation",
+            "id": 8776513
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-1918_55516",
+      "name": "Accra Sports Stadium",
+      "packageId": "accra-stadium",
+      "marker": [
+        -0.1923961017,
+        5.5505040676
+      ],
+      "layer": "building",
+      "sourceIds": [
+        339732240,
+        339732262
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 339732240,
+          "layer": "building",
+          "activeContourSha256": [
+            "bac88dbd07890604f07f93faf2250ca61de567bcc51855682a0afcf1ec198243"
+          ],
+          "targetContourSha256": [
+            "bac88dbd07890604f07f93faf2250ca61de567bcc51855682a0afcf1ec198243"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 169866120
+          },
+          "sourceGeometryRetained": true
+        },
+        {
+          "publishedId": 339732262,
+          "layer": "building",
+          "activeContourSha256": [
+            "4ea9d61debc0db9faaeb816dcaeb4f784c8b9a57d85ea6c6e50a7034af994398"
+          ],
+          "targetContourSha256": [
+            "4ea9d61debc0db9faaeb816dcaeb4f784c8b9a57d85ea6c6e50a7034af994398"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 169866131
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-1735_56163",
+      "name": "Accra Polo Club",
+      "packageId": "polo-club-grounds",
+      "marker": [
+        -0.17417,
+        5.61572
+      ],
+      "layer": "landuse",
+      "sourceIds": [
+        890787154
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 890787154,
+          "layer": "landuse",
+          "activeContourSha256": [
+            "db7f77b01532484c23ca060467c379b113471e2f5afb6783cacf132603956d76"
+          ],
+          "targetContourSha256": [
+            "db7f77b01532484c23ca060467c379b113471e2f5afb6783cacf132603956d76"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 445393577
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-2060_55414",
+      "name": "Holy Trinity Cathedral",
+      "packageId": "holy-trinity",
+      "marker": [
+        -0.206,
+        5.5414
+      ],
+      "layer": "building",
+      "sourceIds": [
+        1093328092
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 1093328092,
+          "layer": "building",
+          "activeContourSha256": [
+            "f3de75b4dba4f91dbaa865a50a93304a8d58ba0664ffb4d2871af33ada8e9258"
+          ],
+          "targetContourSha256": [
+            "f3de75b4dba4f91dbaa865a50a93304a8d58ba0664ffb4d2871af33ada8e9258"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 546664046
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-1896_55907",
+      "name": "Ghana National Mosque",
+      "packageId": "national-mosque",
+      "marker": [
+        -0.1896,
+        5.5907
+      ],
+      "layer": "building",
+      "sourceIds": [
+        26323211
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 26323211,
+          "layer": "building",
+          "activeContourSha256": [
+            "1f80cba80f5f62d35117c2d9d2299f5c20dfba2602866ddb40616abe1bc2d76f"
+          ],
+          "targetContourSha256": [
+            "1f80cba80f5f62d35117c2d9d2299f5c20dfba2602866ddb40616abe1bc2d76f"
+          ],
+          "nativeReference": {
+            "type": "relation",
+            "id": 13161605
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-2121_55331",
+      "name": "Jamestown Lighthouse",
+      "packageId": "jamestown-lighthouse",
+      "marker": [
+        -0.21213188767433167,
+        5.533090433907276
+      ],
+      "layer": "building",
+      "sourceIds": [
+        632287718
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 632287718,
+          "layer": "building",
+          "activeContourSha256": [
+            "77ae36de2225c31dc6caea9583d55982ab50ac402da23252e5d8ec3f596fdde2"
+          ],
+          "targetContourSha256": [
+            "77ae36de2225c31dc6caea9583d55982ab50ac402da23252e5d8ec3f596fdde2"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 316143859
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-2365_55662",
+      "name": "Kaneshie Market Complex",
+      "packageId": "kaneshie-market",
+      "marker": [
+        -0.23650646209716797,
+        5.56622062650456
+      ],
+      "layer": "building",
+      "sourceIds": [
+        553963016
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 553963016,
+          "layer": "building",
+          "activeContourSha256": [
+            "414b5b6d68fb1a55522643e91554334c5386978c893575289ff7beb7021ebccb"
+          ],
+          "targetContourSha256": [
+            "414b5b6d68fb1a55522643e91554334c5386978c893575289ff7beb7021ebccb"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 276981508
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-2060_55413",
+      "name": "Cathedral Church of the Most Holy Trinity",
+      "packageId": "holy-trinity",
+      "marker": [
+        -0.20599901676177979,
+        5.5413437901129825
+      ],
+      "layer": "building",
+      "sourceIds": [
+        1093328092
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 1093328092,
+          "layer": "building",
+          "activeContourSha256": [
+            "f3de75b4dba4f91dbaa865a50a93304a8d58ba0664ffb4d2871af33ada8e9258"
+          ],
+          "targetContourSha256": [
+            "f3de75b4dba4f91dbaa865a50a93304a8d58ba0664ffb4d2871af33ada8e9258"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 546664046
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-2066_55607",
+      "name": "National Museum",
+      "packageId": "national-museum",
+      "marker": [
+        -0.20657971501350403,
+        5.560673251261065
+      ],
+      "layer": "building",
+      "sourceIds": [
+        374248488
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 374248488,
+          "layer": "building",
+          "activeContourSha256": [
+            "94ac34756ea945dd4c4cab9c6f2e2712e36a3420b3d8774236605a799e6b4957"
+          ],
+          "targetContourSha256": [
+            "94ac34756ea945dd4c4cab9c6f2e2712e36a3420b3d8774236605a799e6b4957"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 187124244
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-1885_55798",
+      "name": "Jubilee House",
+      "packageId": "jubilee-house",
+      "marker": [
+        -0.18845468759536743,
+        5.579751144200962
+      ],
+      "layer": "building",
+      "sourceIds": [
+        15785177
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 15785177,
+          "layer": "building",
+          "activeContourSha256": [
+            "8ff89d378c0d81317b556779e9d8d6a0255404c9fe67ead3c2e0c9721ede1920"
+          ],
+          "targetContourSha256": [
+            "8ff89d378c0d81317b556779e9d8d6a0255404c9fe67ead3c2e0c9721ede1920"
+          ],
+          "nativeReference": {
+            "type": "relation",
+            "id": 7892588
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    },
+    {
+      "id": "g_-1962_55537",
+      "name": "Kempinski Hotel Gold Coast City",
+      "packageId": "kempinski",
+      "marker": [
+        -0.19618481397628784,
+        5.553672217966557
+      ],
+      "layer": "building",
+      "sourceIds": [
+        1347917962
+      ],
+      "status": "declared-source-binding-witnessed",
+      "accepted": false,
+      "legacySearchNamespaceProven": false,
+      "sources": [
+        {
+          "publishedId": 1347917962,
+          "layer": "building",
+          "activeContourSha256": [
+            "14f2cc433c3fdd498bd69e242a08c33a89c856807ec23078b58bf6a0e2c9da97"
+          ],
+          "targetContourSha256": [
+            "14f2cc433c3fdd498bd69e242a08c33a89c856807ec23078b58bf6a0e2c9da97"
+          ],
+          "nativeReference": {
+            "type": "way",
+            "id": 673958981
+          },
+          "sourceGeometryRetained": true
+        }
+      ],
+      "physicalAccessAccepted": false
+    }
+  ],
+  "counts": {
+    "aliases": 11,
+    "sourceBindingsWitnessed": 11,
+    "sourceReviewsRequired": 0
+  },
+  "decoderPeakBufferCharacters": 120748,
+  "limitations": [
+    "Bindings are explicit authored aliases; historical search namespaces are not recovered.",
+    "Marker IDs/coordinates and ownership remain unchanged. Source contour agreement is not current imagery, physical/public access or saved-player migration acceptance."
+  ]
+}

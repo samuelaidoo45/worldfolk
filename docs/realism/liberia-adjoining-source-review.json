@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "historical-reference-registration-not-constructed-tree-or-junction",
+  "frames": [
+    {
+      "cameraId": "a",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "imageSha256": "71cef2b0fee8762e3049479950497a89f052b7bf8b9833896cea0f4fbdfb1d2e"
+    },
+    {
+      "cameraId": "b",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "imageSha256": "03a9591e5fa063a247388ef18fc14a6b8e42c15381907d9c9bb9e34205fed2c6"
+    },
+    {
+      "cameraId": "c",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "imageSha256": "36dd017855b883dae1f85f4ebeefb8f46474a74d7a27ded34df7c0c81c3f7805"
+    },
+    {
+      "cameraId": "d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "imageSha256": "b5fc85028dbd2bcd32728c71e5cda5db63b27c99f1452eafaeb60f494646097c"
+    }
+  ],
+  "treeControl": {
+    "position": [
+      -0.19862059681719305,
+      5.550784242227313
+    ],
+    "horizontalResidualsMetres": [
+      0.09097392097251822,
+      0.07296608943224392,
+      0.07321671361710536,
+      0.13259431128385124
+    ],
+    "maxHorizontalResidualMetres": 0.13259431128385124,
+    "independentThirdRay": true,
+    "perCamera": [
+      {
+        "cameraId": "a",
+        "forwardMetres": 12.02123015589954,
+        "relativeHeightMetres": -2.1856782101635526
+      },
+      {
+        "cameraId": "b",
+        "forwardMetres": 12.325263695978647,
+        "relativeHeightMetres": -2.213628291295499
+      },
+      {
+        "cameraId": "c",
+        "forwardMetres": 18.543225356634085,
+        "relativeHeightMetres": -2.0146741518294236
+      },
+      {
+        "cameraId": "d",
+        "forwardMetres": 6.831409838921579,
+        "relativeHeightMetres": -2.1357622778003162
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.19895413946607565,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "junctionFrame": {
+    "format": "jpeg",
+    "imageDimensions": [
+      1106,
+      958
+    ],
+    "viewport": [
+      1106,
+      958
+    ],
+    "frameMatches": true,
+    "opticsCalibrated": false
+  },
+  "junctionRegistration": {
+    "imageSize": [
+      1106,
+      958
+    ],
+    "origin": [
+      -0.198696,
+      5.550959
+    ],
+    "originPixel": [
+      300,
+      300
+    ],
+    "xAxisMetres": [
+      0.07444846152163109,
+      0.00005858947376178357
+    ],
+    "yAxisMetres": [
+      -0.000038876481210236465,
+      -0.07429145263172914
+    ],
+    "longitudeScale": 110797.9714551674,
+    "metresPerPixel": [
+      0.07444848457600882,
+      0.074291462803698
+    ],
+    "maximumMetresPerPixel": 0.074462358222107,
+    "anisotropy": 0.0021135910693497184,
+    "orthogonality": 0.0013102765546501327,
+    "withheld": [
+      {
+        "pixel": [
+          250,
+          700
+        ],
+        "position": [
+          -0.198729,
+          5.550693
+        ],
+        "residualMetres": 0.13569707256393984
+      }
+    ],
+    "maxWithheldResidualMetres": 0.13569707256393984,
+    "absoluteAccuracyMetres": null,
+    "independentSurvey": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "constructedTree": false,
+  "constructedJunction": false,
+  "currentConditionAccepted": false,
+  "groundHeightAssigned": null,
+  "demActivated": false,
+  "inputSha256": {
+    "docs/realism/liberia-verge-tree-source.json": "ab242d6b783be6c279eee20b5cf0957920c764634a8d28a8aa34d7e7cf8bc9db",
+    "docs/realism/liberia-junction-context.json": "3d47737577f2043b9167c491cf294c33921b31aa0bda7e7054b80f16a5edc34e",
+    ".cache/city-liberia-road-section/tree-a.jpg": "71cef2b0fee8762e3049479950497a89f052b7bf8b9833896cea0f4fbdfb1d2e",
+    ".cache/city-liberia-road-section/tree-b.jpg": "03a9591e5fa063a247388ef18fc14a6b8e42c15381907d9c9bb9e34205fed2c6",
+    ".cache/city-liberia-road-section/tree-c.jpg": "36dd017855b883dae1f85f4ebeefb8f46474a74d7a27ded34df7c0c81c3f7805",
+    ".cache/city-liberia-road-section/tree-d.jpg": "b5fc85028dbd2bcd32728c71e5cda5db63b27c99f1452eafaeb60f494646097c",
+    ".cache/city-liberia-road-section/junction-plan.jpg": "923e3cda128ae7ebeb707231122323b971d6d49d42337555c46bec0d0a4b489f",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "scripts/realism/build-liberia-road-section.mjs": "cb215630de6c5402173152d4f94c86503699d8e96f999bd11187b0aee8c791ef"
+  }
+}

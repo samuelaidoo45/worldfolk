@@ -1,3 +1,4 @@
+import { configureLocalPreviewWatch } from '../scripts/local-preview-watch.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
@@ -38,5 +39,27 @@ test('offline selection excludes every API fixture and the legacy live capacity 
   const result = run('scripts/contributors/test.mjs', ['unit', '--list']);
   assert.equal(result.status, 0);
   assert.match(result.stdout, /tests\/registration-home\.test\.mjs/);
-  assert.doesNotMatch(result.stdout, /tests\/multiplayer-capacity\.test\.mjs|tests\/[^\n]+-api\.test\.mjs/);
+  assert.doesNotMatch(result.stdout, /tests\/multiplayer-capacity\.test\.mjs|tests\/[^\n]+-api\.test\.mjs|tests\/d1-map-transition\.test\.mjs/);
+});
+
+
+test('macOS local preview avoids native watcher exhaustion while preserving explicit settings', () => {
+  const env = {}; configureLocalPreviewWatch(env, 'darwin', ['dev', '--local']);
+  assert.deepEqual(env, {CHOKIDAR_USEPOLLING: '1', CHOKIDAR_INTERVAL: '2000'});
+  for (const disabled of ['0', 'false', 'FALSE']) {
+    const explicit = {CHOKIDAR_USEPOLLING: disabled};
+    configureLocalPreviewWatch(explicit, 'darwin', ['dev']);
+    assert.deepEqual(explicit, {CHOKIDAR_USEPOLLING: disabled});
+  }
+  const explicit = {CHOKIDAR_USEPOLLING: 'true', CHOKIDAR_INTERVAL: '3500'};
+  configureLocalPreviewWatch(explicit, 'darwin', ['dev']);
+  assert.deepEqual(explicit, {CHOKIDAR_USEPOLLING: 'true', CHOKIDAR_INTERVAL: '3500'});
+});
+
+test('preview watcher defaults do not affect builds, deployment, auth, database tools or other platforms', () => {
+  for (const [platform,args] of [['linux',['dev']],['win32',['dev']],['darwin',['build']],['darwin',['deploy']],['darwin',['login']],['darwin',['d1','execute']],['darwin',[]]]) {
+    const env = {EXISTING: 'kept'};
+    configureLocalPreviewWatch(env, platform, args);
+    assert.deepEqual(env, {EXISTING: 'kept'});
+  }
 });

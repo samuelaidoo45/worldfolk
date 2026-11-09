@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-cap-road-exclusion",
+  "reviewed": "2026-11-03",
+  "source": "docs/realism/liberia-median-outline-source.json",
+  "sourceSha256": "24650759d5e44d720a6fe4f19d726de5c80aded0e73bd31ccaa815c2bbe8b4fa",
+  "outlineReview": "docs/realism/liberia-median-outline-review.json",
+  "sourceRoadIds": [
+    514875713,
+    521717607,
+    522486267
+  ],
+  "activeMapRelease": "accra-v1",
+  "maximumPresentationVertices": 1024,
+  "groundHeight": 0,
+  "groundBasis": "Existing shared gameplay grade only; no median elevation, ramp, kerb, DEM or physical barrier is assigned.",
+  "physicalMedianConstructed": false,
+  "pavingMaterialAssigned": false,
+  "currentAppearanceAccepted": false,
+  "wholeJunctionAccepted": false,
+  "fullMedianTraced": false,
+  "artificialReviewCutIsKerb": false,
+  "nativeGeometryChanged": false,
+  "roadGraphChanged": false,
+  "scope": "Remove estimated asphalt/pavement spill from the selected horizontal cap section only. Unmeasured outer road edges remain class-default estimates. No pole placement or artificial transverse kerb."
+}

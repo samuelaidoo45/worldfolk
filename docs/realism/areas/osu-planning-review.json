@@ -1,0 +1,31 @@
+{
+  "reviewed": "2026-10-30",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "rights": "Research/catalog review only; no imagery or official planning geometry redistributed. Exact publication, upload and capture dates remain unknown unless separately specified.",
+  "observations": [
+    {
+      "url": "https://luspa.gov.gh/spatial-plans/",
+      "review": "Live national/regional planning catalog; does not establish a matched Osu local-plan polygon."
+    },
+    {
+      "url": "https://luspa.gov.gh/gama-structure-plan/",
+      "review": "Live structure-plan catalog. A regional investment plan is not a cadastral Osu boundary."
+    },
+    {
+      "url": "https://kokma.gov.gh/documents/index.html",
+      "review": "Direct HTTPS fails expired-certificate verification; web retrieval timed out/502. Do not disable TLS. Search-index leads to 2023 drainage map/report and 2025 VLR are uninspected, not verified map geometry."
+    },
+    {
+      "url": "https://www.kokma.gov.gh/pages/about-us/assembly_members.html",
+      "review": "Direct HTTPS expired-certificate verification. Existing zonal place names remain survey leads; no current native boundary established."
+    }
+  ],
+  "proofSha256": {
+    ".cache/city-osu-inventory/luspa-spatial-plans.html": "74be3670e32a6f47b425da9aae945a7cea8a833936d127825c86e12a48c973df",
+    ".cache/city-osu-inventory/luspa-gama-plan.html": "651f339cec64ef54275509932db3b26bbfe40cf8ceb12a88e1245ff8d35bc2fe"
+  },
+  "boundaryAccepted": false,
+  "currentAppearanceAccepted": false
+}

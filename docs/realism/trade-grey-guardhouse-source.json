@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1981808,
+        5.5500995
+      ],
+      "headingDegrees": 260,
+      "verticalFovDegreesEstimated": 43,
+      "pano": "2xiP0FDatJWKdfNAaMKZsg",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "imageSha256": "5eb38a3eff9534ad5c6f27323923c102add27125813fc5373ddbd917322e51b1",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=260&pitch=0",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures."
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1982133,
+        5.5501825
+      ],
+      "headingDegrees": 221.4793779355475,
+      "verticalFovDegreesEstimated": 27.9,
+      "pano": "83E0_ynPjp-KPWAfCsvUsw",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "imageSha256": "4a3de8757c418abc91a5a5054b9eb16aa35e34b43eb6475c0e086707482de8ec",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=83E0_ynPjp-KPWAfCsvUsw&heading=221.4793779355475&pitch=0",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures."
+    },
+    {
+      "id": "d",
+      "position": [
+        -0.1981485,
+        5.550016
+      ],
+      "headingDegrees": 260,
+      "verticalFovDegreesEstimated": 30.4,
+      "pano": "KDN6LX_GI4j91BZbRh5NOg",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "imageSha256": "f79496cd3c6884189739eac2762fbdefc3cb16dcbb64aa86f9bb3423e052dce3",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KDN6LX_GI4j91BZbRh5NOg&heading=260&pitch=0",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures."
+    }
+  ],
+  "maximumResidualMetres": 0.2,
+  "controls": [
+    {
+      "id": "near",
+      "meaning": "Common vertical corner between the two visible booth faces",
+      "pixelsX": [
+        790,
+        1230,
+        1405
+      ]
+    },
+    {
+      "id": "front-end",
+      "meaning": "End of street-facing window wall; southern view obscured by separate gate pier",
+      "pixelsX": [
+        935,
+        1510,
+        null
+      ]
+    },
+    {
+      "id": "side-end",
+      "meaning": "End of side window wall; southern view obscured by tree",
+      "pixelsX": [
+        718,
+        1205,
+        null
+      ]
+    }
+  ],
+  "optics": "Explicit estimated vertical pinhole FOV from observed frame settings; not vendor calibration. Relative fit consistency is not absolute accuracy. Camera GPS/stitching/pixel choice, dimensions and hidden extent remain unverified.",
+  "selectedVisibleFeatures": [
+    "Two grey window walls",
+    "Two dark framed glazing openings",
+    "Low projecting flat canopy/dark fascia",
+    "Raised pale-grey upper fascia/roof mass"
+  ],
+  "excluded": [
+    "Gate leaves/vehicle gate closure",
+    "Foreground rail grille wrongly borrowed as window bars",
+    "Trees, planted beds and ground extents",
+    "Transient rubble/bricks/rubbish from2024",
+    "Hidden openings, rooms, current tenant/admission"
+  ],
+  "rejectedControls": [
+    {
+      "meaning": "Unzoomed ambiguous body corners confused with separate pier/foreground grille",
+      "pixelsX": [
+        845,
+        573,
+        994
+      ],
+      "status": "rejected-before-model"
+    },
+    {
+      "meaning": "Southern right-corner selection actually belonged to foreground gate pier",
+      "pixelsX": [
+        935,
+        1510,
+        1467
+      ],
+      "status": "third-view-occluded-not-used"
+    }
+  ],
+  "sameOriginExposureNotIndependent": {
+    "pano": "2xiP0FDatJWKdfNAaMKZsg",
+    "position": [
+      -0.1981808,
+      5.5500995
+    ],
+    "reason": "The75-degree return view repeats the first camera origin; not a third independent panorama."
+  },
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false,
+  "nativeBuildingId": null,
+  "hiddenFourthCornerEstimated": true
+}

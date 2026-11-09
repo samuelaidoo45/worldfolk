@@ -1,0 +1,36 @@
+{
+  "reviewed": "2026-11-08",
+  "inputs": {
+    "docs/realism/valco-supermarket-main-preparation.json": "60f21fb7ffdb438cce1ecfc760c7d7fe19c2eafa7f2090201bb0ce9b2e4ad8f9",
+    ".cache/city-valco-main/prepared.json": "09053a8fc9ede5b77a26f75cdb0ed3625c257339ff2601c91c2e5fd99b655aa7",
+    "docs/realism/valco-supermarket-main-source.json": "7a30844491908533630bed8236ab07ef4465f37ae89e4061cd8638893b45ed0e",
+    "docs/realism/valco-supermarket-porch-preparation.json": "edeb75ab2d6f76c2901f76a697188895878fcb016233e65681220cea5a8d8aec",
+    ".cache/city-valco-main-porch/prepared.json": "8088681016b05fdc0ac8d0916e4209f16c5d8d2a2f7ae2b4b34f0488f39474c2",
+    "docs/realism/valco-supermarket-porch-source.json": "5fbf912b86fd445e590dd081c0963a1756da94d3f41780b26686ff325ef0c23f",
+    "scripts/realism/build-valco-supermarket-main-runtime.mjs": "b1b7f776df0e8d7ed9f81c01304199ff1aec1bc6c2c9c816e9786ddffc8e69ac"
+  },
+  "output": "public/game/valco-supermarket-main-data.js",
+  "outputSha256": "6e1143e608ad45d65f2e256f2f85eceb4d8031237fc69c2a7ccad27cbaff8efc",
+  "nativeIds": [
+    1762890730,
+    1762890722
+  ],
+  "supplementIds": [
+    "valco-main-authored-wing-0"
+  ],
+  "roofTriangles": 152,
+  "selectedPorchHypothesis": "visible-edge-as-wall-attachment",
+  "porchSharedFloors": [
+    "valco-main-porch-landing",
+    "valco-main-porch-tread-1",
+    "valco-main-porch-tread-2",
+    "valco-main-porch-tread-3",
+    "valco-main-porch-tread-4",
+    "valco-main-porch-tread-5"
+  ],
+  "rawNativeGeometryPreserved": true,
+  "porchRuntimeActivated": true,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "accessCollisionSaveReviewRequired": true
+}

@@ -1,6 +1,7 @@
 import * as T from './three.module.js';
 import {batchStaticMeshes} from './render-utils.js';
 import {tagSurface} from './graphics-materials.js';
+import {createMaterialAnimations} from './material-animation.js';
 import {GALLERY_ROTATION,GALLERY_RINGS,GALLERY_BLOCKS,GALLERY_PLANTERS,GALLERY_BENCH,galleryLocal} from './gallery-data.js';
 
 // Original meshes based on Clifton Homes' courtyard and roof-pool photographs.
@@ -9,6 +10,7 @@ export function createGallery(){
  const mat=(color,surface,roughness=.7,metalness=0)=>tagSurface(new T.MeshStandardMaterial({color,roughness,metalness}),surface);
  const white=mat('#efeee8','plaster'),wood=mat('#584034','wood'),glass=mat('#a0b3b2','glass',.19,.35),steel=mat('#798c8e','metal',.3,.6),paving=mat('#ab9990','paving'),tile=mat('#b8b7ae','paving'),leaf=mat('#4a7544','foliage'),soil=mat('#5c5943','soil'),water=mat('#267d9a','glass',.13,.4),linen=mat('#b7b8ac','fabric');
  water.emissive.set('#123c49');water.emissiveIntensity=.15;
+ water.userData.worldfolkPoolPulse={base:.14,frequency:.6,amplitude:.025};
  const mesh=(geometry,material,x,y,z,parent=root)=>{const o=new T.Mesh(geometry,material);o.position.set(x,y,z);o.castShadow=material!==water;o.receiveShadow=true;parent.add(o);return o};
  const box=(m,w,h,d,x,y,z,parent=root)=>mesh(new T.BoxGeometry(w,h,d),m,x,y,z,parent);
  // The shells retain every outline vertex; balconies follow each long wall edge.
@@ -60,5 +62,5 @@ export function createGallery(){
  }
  group.userData.gallery={footprints:GALLERY_BLOCKS.map(b=>b.id),rooftopPool:true,roofAccess:false,reference:'Clifton Homes official photographs',dimensions:'estimated'};
  batchStaticMeshes(group);
- return {group,update(t){water.emissiveIntensity=.14+Math.sin(t*.6)*.025}};
+ return {group,update:createMaterialAnimations(group)};
 }

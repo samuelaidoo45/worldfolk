@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceFile": "public/maps/accra-v1/source-building-0.geojson.gz",
+  "sourceSha256": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+  "sites": [
+    {
+      "id": "osu-trade-northern-office",
+      "sourceId": 1202583894,
+      "osmType": "way",
+      "osmId": 601291947,
+      "name": "Trade Drive northern office row",
+      "position": [
+        -0.19784135,
+        5.55022725
+      ],
+      "width": 62,
+      "depth": 16,
+      "height": 17.2,
+      "eaves": 16,
+      "kind": "selected-five-storey-office",
+      "geometrySha256": "18e4d91c30fafb53082cea9ecbaf2d048ff980a8c5d9551b046ddd2dc2aed178",
+      "roofs": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "axisEdge": 1,
+          "eaves": 16,
+          "peak": 17.2,
+          "ridgeStart": 0.08,
+          "ridgeEnd": 0.92
+        }
+      ],
+      "wallColor": "#d9dcd6",
+      "roofColor": "#8d675c",
+      "referenceIds": [
+        "trade-drive-rows-overhead-unknown",
+        "trade-drive-long-frontage-2024"
+      ],
+      "dimensionsEstimated": true,
+      "heightEstimated": true,
+      "roofTopologyEstimated": true,
+      "hiddenFacadesNeutral": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false
+    },
+    {
+      "id": "osu-trade-projecting-office",
+      "sourceId": 1202583888,
+      "osmType": "way",
+      "osmId": 601291944,
+      "name": "Trade Drive projecting office block",
+      "position": [
+        -0.19763765,
+        5.5500698
+      ],
+      "width": 38,
+      "depth": 22,
+      "height": 4.5,
+      "eaves": 3,
+      "kind": "projecting-native-block",
+      "geometrySha256": "7857686a34ea7c3fa717540a84117b8d9716ce132314959583a80eede3046705",
+      "roofs": [
+        {
+          "indices": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "axisEdge": 1,
+          "eaves": 3,
+          "peak": 4.5,
+          "ridgeStart": 0.14,
+          "ridgeEnd": 0.86
+        },
+        {
+          "indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "axisEdge": 0,
+          "eaves": 3,
+          "peak": 3.8,
+          "ridgeStart": 0.3,
+          "ridgeEnd": 0.7
+        }
+      ],
+      "wallColor": "#babdb5",
+      "roofColor": "#8d675c",
+      "referenceIds": [
+        "trade-drive-rows-overhead-unknown"
+      ],
+      "dimensionsEstimated": true,
+      "heightEstimated": true,
+      "roofTopologyEstimated": true,
+      "hiddenFacadesNeutral": true,
+      "currentAppearanceAccepted": false,
+      "publicAdmissionGranted": false,
+      "wholePropertyAccepted": false
+    }
+  ],
+  "facade": {
+    "sourceId": 1202583894,
+    "southFace": [
+      1,
+      2
+    ],
+    "westFace": [
+      2,
+      3
+    ],
+    "floors": 5,
+    "floorHeight": 3.2,
+    "selectedSouthBays": [
+      0.1,
+      0.23,
+      0.36,
+      0.49
+    ],
+    "selectedAirUnits": [
+      0.18,
+      0.44
+    ],
+    "westVisibleFloors": 3,
+    "openingCountsEstimated": true,
+    "reliefOnly": true
+  }
+}

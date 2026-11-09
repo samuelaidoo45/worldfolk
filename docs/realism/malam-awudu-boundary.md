@@ -1,0 +1,9 @@
+# Malam Awudu roadside boundary
+
+5 November 2026. Osu OSU-01, ACC-287.
+
+August 2024 Street View shows a low cream boundary with blue rail sections, two braced leaves at the wider opening and a smaller gate farther north. The enclosure stands along the west side of G.S. Laryea Crescent, which the current map source also calls Malam Awudu Road. The two most legible camera origins anchor the three front controls. The selected continuation uses one visible camera and the established hinge axis. The February 2016 frame shows a different roadside enclosure and helps separate the higher wall behind it. [Source frames and limits](malam-awudu-boundary-source.json)
+
+The selected front run is about 19.0 m long. Its short return, post heights and 6.1 m main opening are estimates. Original steel and plaster meshes represent the closed leaves and barriers. The packed model preserves the broad blue frames and diagonal braces with simplified thin bars. The 0.96 m concrete footing rises 5 cm and uses the same outline and height for rendering, client walking and server validation. The walls and footing clear the nominal side-road envelope by at least 4.17 m in the released map. The native building and road shards were checked for overlap. [Registration and clearance](malam-awudu-boundary-review.json)
+
+The rear wall, equipment, separate gate across the road and full road-edge surface require further review. No occupant or admission is assigned. The scene is a historical estimate. Chrome rendered the street-level, packed and overhead views of the boundary. 601 connected and 837 smoke tests passed. All 144 public arrival rows match the previous build. Connected totals are 494,915 / 500,000 near vertices and 6,492,556 / 6,500,000 gzip bytes. Signed-in gameplay and device verification remain open.

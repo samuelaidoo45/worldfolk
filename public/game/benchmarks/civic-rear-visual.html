@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Osu civic rear roofs and environment</title>
+<style>body{margin:0;background:#c2d4de;color:white;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;left:16px;top:16px;padding:14px;background:#173b36ed;max-width:420px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{line-height:1.5;margin:6px 0}button{padding:8px;margin:6px 4px 0 0}output{display:block;margin-top:8px;font-size:12px;white-space:pre-wrap}</style>
+<canvas aria-label="Prepared native rear roofs, clipped ground and estimated canopy placements"></canvas><header><h1>Osu · rear roofs and environment</h1><p>Three native roof treatments: beige rear hip, pale green service roof and shallow weathered grey northern bar. Exact native notches/holes retained. Four canopy picks, mixed court, road-facing lawn, worn patch and curved walk are estimated from overhead context.</p><p>Imagery capture date, ground materials, heights, tenants, hidden facades and admission remain unverified. Original geometry/materials; no source pixels. Fixture lighting and camera differ from gameplay.</p><button data-view="roofs">Rear roofs</button><button data-view="detail">Roof detail</button><button data-view="lawn">Lawn / path</button><button data-view="tree">Approach canopy</button><button data-view="garden">Northern garden</button><button data-view="garden-medium">Distant garden</button><button data-view="medium">Distant rear block</button><output>Preparing model…</output></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {CIVIC_INTERIOR_FRONTAGE as F,civicInteriorPoint} from '../civic-roadside-data.js';
+import {CIVIC_SITES} from '../independence-neighbourhood-data.js';
+import {CIVIC_ROADS} from '../independence-neighbourhood-map.js';
+import {createStaticLandmarkLoader} from '../static-landmark-loader.js';
+import {createCityLandmark} from '../city-landmarks.js';
+import {areaLocal} from '../mahama-neighbourhood-data.js';
+import {castleLineRing} from '../castle-asomdwe-data.js';
+import {modelCost} from '../world-streaming.js';
+import {loadStaticLod} from '../lod-assets.js';
+import {roadWidth} from '../street-safety.js';
+const scene=new T.Scene();scene.background=new T.Color('#c2d4de');
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+scene.add(new T.HemisphereLight(0xe3efff,0x8d806b,2));const sun=new T.DirectionalLight(0xfff1d8,2);sun.position.set(-70,100,30);scene.add(sun);
+const site=CIVIC_SITES.find(s=>s.zone==='east-north'),west=CIVIC_SITES.find(s=>s.zone==='west-north'),loader=createStaticLandmarkLoader(),worker=loader.canLoad(site.id),model=worker?await loader.load(site.id):createCityLandmark(site),service=worker?await loader.load(west.id):createCityLandmark(west),construction=loader.snapshot();loader.close();scene.add(model.group);const [dx,dz]=areaLocal(site,west.position);service.group.position.set(dx,0,dz);service.group.updateMatrix();scene.add(service.group);
+const far=await loadStaticLod(site.id);far.group.visible=false;scene.add(far.group);
+const ground=new T.Mesh(new T.PlaneGeometry(1500,1500),new T.MeshStandardMaterial({color:'#aaa795',roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-.04;scene.add(ground);
+const roadMaterial=new T.MeshStandardMaterial({color:'#6c706c',roughness:1});
+for(const road of CIVIC_ROADS.filter(r=>[11155713,448570479,265869193,265869195,1259197754,1535102736,959643518].includes(r.id)))for(let i=1;i<road.coordinates.length;i++){
+ const ring=castleLineRing(road.coordinates[i-1],road.coordinates[i],roadWidth(road.class)),shape=new T.Shape(ring.slice(0,-1).map(p=>{const[x,z]=areaLocal(site,p);return new T.Vector2(x,-z);})),mesh=new T.Mesh(new T.ShapeGeometry(shape),roadMaterial);mesh.rotation.x=-Math.PI/2;mesh.position.y=.008;scene.add(mesh);
+}
+const camera=new T.PerspectiveCamera(58,innerWidth/innerHeight,.05,1400),geo=(p,y)=>{const [x,z]=areaLocal(site,p);return[x,y,z];};
+const views={garden:{from:geo([-.19385,5.55296],48),to:geo([-.19447,5.55255],.05)},'garden-medium':{from:geo([-.19385,5.55296],48),to:geo([-.19447,5.55255],.05)},roofs:{from:geo([-.19495,5.55203],43),to:geo([-.19525,5.55228],2)},detail:{from:geo([-.19504,5.55232],12),to:geo([-.19526,5.55225],4.8)},lawn:{from:geo([-.19448,5.55273],22),to:geo([-.19473,5.55254],.05)},tree:{from:geo([-.19500,5.55172],2.2),to:geo([-.195179,5.551805],5.2)},medium:{from:geo([-.19495,5.55203],65),to:geo([-.19525,5.55228],2)}};
+let current='roofs';function draw(view=current){current=view;const distant=view==='medium'||view==='garden-medium';model.group.visible=!distant;service.group.visible=!distant;far.group.visible=distant;camera.position.set(...views[view].from);camera.lookAt(...views[view].to);renderer.render(scene,camera);const output=document.querySelector('output');output.dataset.metrics=JSON.stringify({view,near:modelCost(model.group),far:modelCost(far.group),worker,construction,draws:renderer.info.render.calls});output.textContent=`${modelCost(model.group).vertices.toLocaleString()} eastern-package vertices · ${modelCost(model.group).draws} model draws
+${modelCost(far.group).vertices.toLocaleString()} distant vertices · ${worker?'Worker':'Main-thread'} construction
+Offline native roof faces and shared tree collision. Not a gameplay FPS test.`;}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(b.dataset.view));let frames=0;function warm(){draw();if(++frames<3)requestAnimationFrame(warm)}requestAnimationFrame(warm);addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw()});
+</script></html>

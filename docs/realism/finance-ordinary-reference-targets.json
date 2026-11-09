@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-source-targeting-only",
+  "identityEncoding": "legacy-osmium-area",
+  "sourceSha256": {
+    "docs/realism/osu-civic-roadside-survey.json": "051ff11afb447286d3369ea8d16c743ca1d03769bbb8f75d64b87a4dba8a1b84",
+    "docs/realism/reference-images.json": "fecaa92f6f2f6122ba22be5c671232fa60ed1e6e2f25bb4297c138e3f54f62ac",
+    "tests/fixtures/independence-neighbourhood-context.json": "715f6d41b180459086459300c87205282b4f09d8a4cb89630619c2d2397a356c",
+    "scripts/city/reference-frame.mjs": "4f7529a28202c21f15b19b978918795b35b6da7867019ac67c04b24ef0b7d552",
+    "scripts/city/audit-reference-frames.mjs": "81c0bf42300c0cba8af3ecd11c5fe4d02da3bba2ac7c704e373146f5b554adcf",
+    "docs/realism/finance-ordinary-source-review.json": "ce96d164f7e1e4b00c73d5879cd9f5aae9155e9746178563e8a0f3aae2581ce2"
+  },
+  "reports": [
+    {
+      "schemaVersion": 1,
+      "status": "source-targeting-diagnostic-not-appearance-binding-or-construction-acceptance",
+      "reviewedOn": "2026-10-28",
+      "reference": {
+        "id": "finance-close-west-roofs-overhead",
+        "url": "https://www.google.com/maps/@5.54872,-0.19720,20z/data=!3m1!1e3",
+        "capturedOn": null,
+        "capturedMonth": null,
+        "publishedOn": null,
+        "uploadedOn": null,
+        "checkedOn": "2026-10-27",
+        "rights": "Research only; original authored geometry/materials, no source pixels redistributed",
+        "recentConfirmedCapture": null
+      },
+      "viewport": [
+        1280,
+        720
+      ],
+      "projection": "north-up-local-linear",
+      "reviewExclusions": [
+        {
+          "reason": "Saved Maps filter controls; conservative research-view exclusion, not physical geography",
+          "ring": [
+            [
+              475,
+              12
+            ],
+            [
+              1140,
+              12
+            ],
+            [
+              1140,
+              60
+            ],
+            [
+              475,
+              60
+            ],
+            [
+              475,
+              12
+            ]
+          ]
+        },
+        {
+          "reason": "Conservative tree-canopy review mask in saved western aerial; exact roof/physical canopy extent and image capture unknown",
+          "ring": [
+            [
+              749,
+              278
+            ],
+            [
+              850,
+              280
+            ],
+            [
+              866,
+              384
+            ],
+            [
+              755,
+              397
+            ],
+            [
+              749,
+              278
+            ]
+          ]
+        }
+      ],
+      "calibration": {
+        "axes": [
+          {
+            "scale": 745257.4525745092,
+            "offset": 0,
+            "origin": -0.197388,
+            "pixel": 500
+          },
+          {
+            "scale": -747330.9608559287,
+            "offset": 0,
+            "origin": 5.548747,
+            "pixel": 340
+          }
+        ],
+        "residuals": [
+          0,
+          0
+        ],
+        "maxResidualPixels": 0,
+        "uncertaintyPixelsEstimated": 8,
+        "independentCheckAvailable": false,
+        "caveat": "Two controls fit by assumption; zero residual is not independent accuracy. Uncertainty excludes unmeasured camera/height/parallax/source errors."
+      },
+      "targets": [
+        {
+          "publishedSourceId": 1215731844,
+          "nativeIdentity": {
+            "osmType": "way",
+            "osmId": 607865922
+          },
+          "nativeGeometrySha256": "a879486c3dd0a04cae8a8cd3da54f6a07f3f77ca1d6cc16ee26e891dbbebf7ff",
+          "pixelRings": [
+            [
+              [
+                1204.7899728997295,
+                -163.17793594486847
+              ],
+              [
+                1207.5474254742517,
+                -125.73665480586396
+              ],
+              [
+                1153.6653116531165,
+                -122.14946619365236
+              ],
+              [
+                1150.9078590785737,
+                -160.562277581839
+              ],
+              [
+                1204.7899728997295,
+                -163.17793594486847
+              ]
+            ]
+          ],
+          "pixelBounds": [
+            1150.9078590785737,
+            -163.17793594486847,
+            1207.5474254742517,
+            -122.14946619365236
+          ],
+          "clippedPixelRings": [],
+          "nativeHoles": 0,
+          "projectedAreaPixels": 2052.141451855554,
+          "inFrameAreaPixels": 0,
+          "inFrameFraction": 0,
+          "reviewableAreaPixels": 0,
+          "reviewableFraction": 0,
+          "outsideControlSpan": true,
+          "intersectingReviewExclusions": [],
+          "status": "outside-frame",
+          "currentAppearanceAccepted": false,
+          "wholeFeatureAccepted": false,
+          "nextAction": "Obtain and calibrate a frame covering the native target."
+        },
+        {
+          "publishedSourceId": 1215731864,
+          "nativeIdentity": {
+            "osmType": "way",
+            "osmId": 607865932
+          },
+          "nativeGeometrySha256": "e4d006f7badf1a5fe67386bd5958454f494c3091b12c6c295a30fba4ea199888",
+          "pixelRings": [
+            [
+              [
+                1380.6707317073033,
+                -83.51245551724395
+              ],
+              [
+                1419.3495934959155,
+                -82.01779359532316
+              ],
+              [
+                1418.0081300812842,
+                -46.89323843549499
+              ],
+              [
+                1379.329268292672,
+                -48.38790035741579
+              ],
+              [
+                1380.6707317073033,
+                -83.51245551724395
+              ]
+            ]
+          ],
+          "pixelBounds": [
+            1379.329268292672,
+            -83.51245551724395,
+            1419.3495934959155,
+            -46.89323843549499
+          ],
+          "clippedPixelRings": [],
+          "nativeHoles": 0,
+          "projectedAreaPixels": 1360.582848698974,
+          "inFrameAreaPixels": 0,
+          "inFrameFraction": 0,
+          "reviewableAreaPixels": 0,
+          "reviewableFraction": 0,
+          "outsideControlSpan": true,
+          "intersectingReviewExclusions": [],
+          "status": "outside-frame",
+          "currentAppearanceAccepted": false,
+          "wholeFeatureAccepted": false,
+          "nextAction": "Obtain and calibrate a frame covering the native target."
+        },
+        {
+          "publishedSourceId": 1275502160,
+          "nativeIdentity": {
+            "osmType": "way",
+            "osmId": 637751080
+          },
+          "nativeGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+          "pixelRings": [
+            [
+              [
+                820.9823848238457,
+                299.7935943053757
+              ],
+              [
+                831.1178861788608,
+                365.1103202848175
+              ],
+              [
+                750.7046070460757,
+                377.5907473309311
+              ],
+              [
+                740.5691056910605,
+                312.274021352153
+              ],
+              [
+                820.9823848238457,
+                299.7935943053757
+              ]
+            ]
+          ],
+          "pixelBounds": [
+            740.5691056910605,
+            299.7935943053757,
+            831.1178861788608,
+            377.5907473309311
+          ],
+          "clippedPixelRings": [
+            [
+              [
+                [
+                  740.5691056910605,
+                  312.274021352153
+                ],
+                [
+                  820.9823848238457,
+                  299.7935943053757
+                ],
+                [
+                  831.1178861788608,
+                  365.1103202848175
+                ],
+                [
+                  750.7046070460757,
+                  377.5907473309311
+                ],
+                [
+                  740.5691056910605,
+                  312.274021352153
+                ]
+              ]
+            ]
+          ],
+          "nativeHoles": 0,
+          "projectedAreaPixels": 5378.8275034382095,
+          "inFrameAreaPixels": 5378.827503438224,
+          "inFrameFraction": 1,
+          "reviewableAreaPixels": 447.196286818682,
+          "reviewableFraction": 0.0831401056332126,
+          "outsideControlSpan": true,
+          "intersectingReviewExclusions": [
+            "Conservative tree-canopy review mask in saved western aerial; exact roof/physical canopy extent and image capture unknown"
+          ],
+          "status": "review-excluded",
+          "currentAppearanceAccepted": false,
+          "wholeFeatureAccepted": false,
+          "nextAction": "Obtain a source view clear of the explicitly recorded UI/canopy exclusions."
+        }
+      ],
+      "limitations": [
+        "Pixel overlap does not prove visual identity, roof form, building height, tenant, access or current condition.",
+        "Map-plane projection excludes roof parallax, image stitching, perspective and DEM offsets.",
+        "Out-of-frame contours and native courtyard holes remain explicit; native geometry is never clipped in gameplay.",
+        "No map, runtime assets, saved lives, terrain, completion counters or admission rules are changed."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "status": "source-targeting-diagnostic-not-appearance-binding-or-construction-acceptance",
+      "reviewedOn": "2026-10-28",
+      "reference": {
+        "id": "finance-close-rear-roofs-overhead",
+        "url": "https://www.google.com/maps/@5.54885,-0.19675,20z/data=!3m1!1e3",
+        "capturedOn": null,
+        "capturedMonth": null,
+        "publishedOn": null,
+        "uploadedOn": null,
+        "checkedOn": "2026-10-27",
+        "rights": "Research only; original authored geometry/materials, no source pixels redistributed",
+        "recentConfirmedCapture": null
+      },
+      "viewport": [
+        1280,
+        720
+      ],
+      "projection": "north-up-local-linear",
+      "reviewExclusions": [
+        {
+          "reason": "Saved Maps filter controls; conservative research-view exclusion, not physical geography",
+          "ring": [
+            [
+              475,
+              12
+            ],
+            [
+              1140,
+              12
+            ],
+            [
+              1140,
+              60
+            ],
+            [
+              475,
+              60
+            ],
+            [
+              475,
+              12
+            ]
+          ]
+        },
+        {
+          "reason": "Conservative tree-canopy review mask in saved rear aerial; image capture and hidden roof remain unknown",
+          "ring": [
+            [
+              396,
+              385
+            ],
+            [
+              509,
+              391
+            ],
+            [
+              514,
+              481
+            ],
+            [
+              395,
+              488
+            ],
+            [
+              396,
+              385
+            ]
+          ]
+        }
+      ],
+      "calibration": {
+        "axes": [
+          {
+            "scale": 745257.4525745373,
+            "offset": 0,
+            "origin": -0.196938,
+            "pixel": 500
+          },
+          {
+            "scale": -747330.9608535666,
+            "offset": -1.4210854715202004e-14,
+            "origin": 5.548877,
+            "pixel": 340
+          }
+        ],
+        "residuals": [
+          0,
+          0
+        ],
+        "maxResidualPixels": 0,
+        "uncertaintyPixelsEstimated": 8,
+        "independentCheckAvailable": false,
+        "caveat": "Two controls fit by assumption; zero residual is not independent accuracy. Uncertainty excludes unmeasured camera/height/parallax/source errors."
+      },
+      "targets": [
+        {
+          "publishedSourceId": 1215731844,
+          "nativeIdentity": {
+            "osmType": "way",
+            "osmId": 607865922
+          },
+          "nativeGeometrySha256": "a879486c3dd0a04cae8a8cd3da54f6a07f3f77ca1d6cc16ee26e891dbbebf7ff",
+          "pixelRings": [
+            [
+              [
+                869.4241192412097,
+                -66.02491103200987
+              ],
+              [
+                872.181571815732,
+                -28.583629893123657
+              ],
+              [
+                818.2994579945951,
+                -24.99644128092342
+              ],
+              [
+                815.542005420052,
+                -63.40925266898864
+              ],
+              [
+                869.4241192412097,
+                -66.02491103200987
+              ]
+            ]
+          ],
+          "pixelBounds": [
+            815.542005420052,
+            -66.02491103200987,
+            872.181571815732,
+            -24.99644128092342
+          ],
+          "clippedPixelRings": [],
+          "nativeHoles": 0,
+          "projectedAreaPixels": 2052.141451849151,
+          "inFrameAreaPixels": 0,
+          "inFrameFraction": 0,
+          "reviewableAreaPixels": 0,
+          "reviewableFraction": 0,
+          "outsideControlSpan": true,
+          "intersectingReviewExclusions": [],
+          "status": "outside-frame",
+          "currentAppearanceAccepted": false,
+          "wholeFeatureAccepted": false,
+          "nextAction": "Obtain and calibrate a frame covering the native target."
+        },
+        {
+          "publishedSourceId": 1215731864,
+          "nativeIdentity": {
+            "osmType": "way",
+            "osmId": 607865932
+          },
+          "nativeGeometrySha256": "e4d006f7badf1a5fe67386bd5958454f494c3091b12c6c295a30fba4ea199888",
+          "pixelRings": [
+            [
+              [
+                1045.3048780487902,
+                13.640569395362888
+              ],
+              [
+                1083.9837398374038,
+                15.135231317278908
+              ],
+              [
+                1082.6422764227727,
+                50.25978647699611
+              ],
+              [
+                1043.9634146341589,
+                48.765124555080035
+              ],
+              [
+                1045.3048780487902,
+                13.640569395362888
+              ]
+            ]
+          ],
+          "pixelBounds": [
+            1043.9634146341589,
+            13.640569395362888,
+            1083.9837398374038,
+            50.25978647699611
+          ],
+          "clippedPixelRings": [
+            [
+              [
+                [
+                  1043.9634146341589,
+                  48.765124555080035
+                ],
+                [
+                  1045.3048780487902,
+                  13.640569395362888
+                ],
+                [
+                  1083.9837398374038,
+                  15.135231317278908
+                ],
+                [
+                  1082.6422764227727,
+                  50.25978647699611
+                ],
+                [
+                  1043.9634146341589,
+                  48.765124555080035
+                ]
+              ]
+            ]
+          ],
+          "nativeHoles": 0,
+          "projectedAreaPixels": 1360.582848694732,
+          "inFrameAreaPixels": 1360.582848694732,
+          "inFrameFraction": 1,
+          "reviewableAreaPixels": 0,
+          "reviewableFraction": 0,
+          "outsideControlSpan": true,
+          "intersectingReviewExclusions": [
+            "Saved Maps filter controls; conservative research-view exclusion, not physical geography"
+          ],
+          "status": "review-excluded",
+          "currentAppearanceAccepted": false,
+          "wholeFeatureAccepted": false,
+          "nextAction": "Obtain a source view clear of the explicitly recorded UI/canopy exclusions."
+        },
+        {
+          "publishedSourceId": 1275502160,
+          "nativeIdentity": {
+            "osmType": "way",
+            "osmId": 637751080
+          },
+          "nativeGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+          "pixelRings": [
+            [
+              [
+                485.6165311653115,
+                396.946619216771
+              ],
+              [
+                495.7520325203271,
+                462.2633451960064
+              ],
+              [
+                415.33875338753893,
+                474.7437722420805
+              ],
+              [
+                405.2032520325233,
+                409.4270462635089
+              ],
+              [
+                485.6165311653115,
+                396.946619216771
+              ]
+            ]
+          ],
+          "pixelBounds": [
+            405.2032520325233,
+            396.946619216771,
+            495.7520325203271,
+            474.7437722420805
+          ],
+          "clippedPixelRings": [
+            [
+              [
+                [
+                  405.2032520325233,
+                  409.4270462635089
+                ],
+                [
+                  485.6165311653115,
+                  396.946619216771
+                ],
+                [
+                  495.7520325203271,
+                  462.2633451960064
+                ],
+                [
+                  415.33875338753893,
+                  474.7437722420805
+                ],
+                [
+                  405.2032520325233,
+                  409.4270462635089
+                ]
+              ]
+            ]
+          ],
+          "nativeHoles": 0,
+          "projectedAreaPixels": 5378.827503421402,
+          "inFrameAreaPixels": 5378.827503421417,
+          "inFrameFraction": 1,
+          "reviewableAreaPixels": 0,
+          "reviewableFraction": 0,
+          "outsideControlSpan": true,
+          "intersectingReviewExclusions": [
+            "Conservative tree-canopy review mask in saved rear aerial; image capture and hidden roof remain unknown"
+          ],
+          "status": "review-excluded",
+          "currentAppearanceAccepted": false,
+          "wholeFeatureAccepted": false,
+          "nextAction": "Obtain a source view clear of the explicitly recorded UI/canopy exclusions."
+        }
+      ],
+      "limitations": [
+        "Pixel overlap does not prove visual identity, roof form, building height, tenant, access or current condition.",
+        "Map-plane projection excludes roof parallax, image stitching, perspective and DEM offsets.",
+        "Out-of-frame contours and native courtyard holes remain explicit; native geometry is never clipped in gameplay.",
+        "No map, runtime assets, saved lives, terrain, completion counters or admission rules are changed."
+      ]
+    }
+  ],
+  "wholeBlockAccepted": false
+}

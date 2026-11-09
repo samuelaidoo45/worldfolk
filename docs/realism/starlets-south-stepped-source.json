@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceId": 314034328,
+  "osmType": "way",
+  "osmId": 157017164,
+  "ownerId": "osu-starlets-south-office",
+  "sources": [
+    {
+      "referenceId": "starlets-south-stepped-2024",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fnvq55i0NZxi8xDHDR2KcA&heading=155&pitch=0",
+      "cameraPosition": [
+        -0.1983185,
+        5.5511651
+      ],
+      "heading": 155,
+      "captureDate": null,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "credit": "Google Street View; camera5.5511651,-0.1983185, heading155; wide and zoomed, date carousel inspected",
+      "rights": "Google research imagery only; no source pixels redistributed or used as runtime textures."
+    },
+    {
+      "referenceId": "starlets-south-stepped-overhead-unknown",
+      "url": "https://www.google.com/maps/@5.55078,-0.19817,214m/data=!3m1!1e3",
+      "cameraPosition": null,
+      "heading": null,
+      "captureDate": null,
+      "captureMonth": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "credit": "Google Maps satellite; Airbus/CNES/Airbus/Maxar as displayed",
+      "rights": "Google research imagery only; no source pixels redistributed or used as runtime textures."
+    }
+  ],
+  "nativeBinding": "Yellow lower frontage and blue-grey upper section belong to this SAME long native building. The obscured northern1202583874/way601291937 remains unbound/unowned. Native full contour retained; selected upper section and low roof strip are internal derived estimates, not a new native polygon.",
+  "sourceGeometry": {
+    "releasedAndPreparedHashes": [
+      "6bbda3c4264a9c84406a6fb026bd35906a1e9f9ed4858ecde11dcb1ea8e45cef"
+    ],
+    "bounds": [
+      -0.1982414,
+      5.5505988,
+      -0.1980161,
+      5.5508932
+    ],
+    "preparedDataThrough": "2026-10-22T20:21:33Z",
+    "preparedActivated": false,
+    "appearanceNotEstablishedByMapDate": true
+  },
+  "estimatedDimensions": {
+    "lowBodyHeight": 3.3,
+    "upperHeight": 10.5,
+    "upperBase": 3.3,
+    "upperSetback": 3,
+    "upperDepth": 10,
+    "selectedRoofRise": 0.5,
+    "sourceDefaultHeight": 4.5
+  },
+  "sourceHeightIsSurveyed": false,
+  "publicAdmissionGranted": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "groundBoundaryAndHiddenRoofAccepted": false,
+  "sourcePixelsShipped": false,
+  "rawReferenceSha256": {
+    ".cache/city-starlets-south/source-frontage.jpg": "a3f6b06a8e2035e6501bf5fee7997ae6cc9b47fe4bbcc77583d0267369c52fb5",
+    ".cache/city-starlets-south/source-overhead.jpg": "584784fd35ae8cd91323416e7d4af928411586eb6741968257168f558ac1ed8e",
+    ".cache/city-starlets-south/source-dates.jpg": "6d03f4bcd17a5020233980eda4cf54b737262b20e2fcae751e72a1753e41a43e"
+  }
+}

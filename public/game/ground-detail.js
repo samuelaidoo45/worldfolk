@@ -24,6 +24,7 @@ export function installGroundDetail(map){
   if(kind==='paving'||kind==='asphalt')upgradePattern(map,kind,kind==='paving'?'concrete':'asphalt');
  }
  map.addLayer({id:'worldfolk-ground-texture',type:'fill',source:'accralife-streets','source-layer':'landuse',minzoom:17,paint:{'fill-pattern':['match',surfaceClass,'paving','worldfolk-paving','grass','worldfolk-grass','worldfolk-earth'],'fill-opacity':['case',['==',surfaceClass,'unknown'],0,.45]}},'worldfolk-water');
+ if(map.getSource('worldfolk-local-road-profiles'))map.addLayer({id:'worldfolk-local-road-profile-detail',type:'fill',source:'worldfolk-local-road-profiles',minzoom:17,filter:['==',['geometry-type'],'Polygon'],paint:{'fill-pattern':['case',['get','pavement'],'worldfolk-paving','worldfolk-asphalt'],'fill-opacity':.45}},'worldfolk-road-labels');
  const road=map.getStyle().layers.find(layer=>layer.id==='worldfolk-roads');
  if(road)map.addLayer({id:'worldfolk-asphalt-texture',type:'line',source:road.source,'source-layer':road['source-layer'],minzoom:17,layout:road.layout,filter:['all',road.filter,['!',unpavedRoad]],paint:{'line-pattern':'worldfolk-asphalt','line-width':road.paint['line-width'],'line-opacity':.4}},'worldfolk-road-labels');
 }

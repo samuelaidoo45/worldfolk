@@ -1,6 +1,9 @@
+import { configureLocalPreviewWatch } from './local-preview-watch.mjs';
 import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+
+configureLocalPreviewWatch(process.env, process.platform, process.argv.slice(2));
 
 export const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 const runtimeRoot = process.env.SITES_RUNTIME_ROOT || path.join(projectRoot, ".sites-runtime");

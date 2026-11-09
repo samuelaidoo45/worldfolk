@@ -1,0 +1,30 @@
+planningId,planningName,osmRelationId,osmName,gss2021Name,identityStatus,gssGeometryValid,osmGeometryValid,gssTopoJsonValid,intersectionOverUnion,gssFractionCoveredByOsm,osmFractionInsideGss,centroidSeparationMetres,currentLegalBoundaryAccepted
+MMDA-03,Ablekuma Central,12759090,Ablekuma Central Municipal District,Ablekuma Central Municipal,three-way-name-match,True,True,True,0.889021,0.98665,0.899845,175.9,False
+MMDA-04,Ablekuma North,12759091,Ablekuma North Municipal District,Ablekuma North Municipal,three-way-name-match,True,True,True,0.852127,0.981899,0.865726,318.3,False
+MMDA-05,Ablekuma West,12759092,Ablekuma West Municipal District,Ablekuma West Municipal,three-way-name-match,True,True,True,0.723387,0.736061,0.976749,694.6,False
+MMDA-01,Accra,1991850,Accra Metropolitan District,Accra Metropolitan Area (AMA),three-way-name-match,True,True,True,0.963073,0.989847,0.972682,74.8,False
+MMDA-26,Ada East,1991853,Ada East District,Ada East,three-way-name-match,False,True,False,,,,,False
+MMDA-27,Ada West,12757781,Ada West District,Ada West,three-way-name-match,True,True,True,0.965974,0.993188,0.972417,211.6,False
+MMDA-06,Adentan,1991851,Adenta Municipal District,Adentan Municipal,three-way-name-match,True,True,True,0.940062,0.945729,0.993666,158.3,False
+MMDA-07,Ashaiman,1991852,Ashaiman Municipal District,Ashaiman Municipal,three-way-name-match,True,True,True,0.903055,0.921496,0.97832,125.3,False
+MMDA-08,Ayawaso Central,12759089,Ayawaso Central Municipal District,Ayawaso Central Municipal,three-way-name-match,True,True,True,0.910821,0.926318,0.981963,165.7,False
+MMDA-09,Ayawaso East,12759083,Ayawaso East Municipal District,Ayawaso East Municipal,three-way-name-match,True,True,True,0.976549,0.990455,0.985826,9.6,False
+MMDA-10,Ayawaso North,12759087,Ayawaso North Municipal District,Ayawaso North Municipal,three-way-name-match,True,True,True,0.976552,0.980229,0.996174,12.3,False
+MMDA-11,Ayawaso West,12759086,Ayawaso West Municipal District,Ayawaso West Municipal,three-way-name-match,True,True,True,0.973819,0.988376,0.985102,88.6,False
+MMDA-13,Ga Central,12758448,Ga Central Municipal District,Ga Central Municipal,three-way-name-match,True,True,True,0.828029,0.914835,0.897187,660.9,False
+MMDA-14,Ga East,1991855,Ga East Municipal District,Ga East Municipal,three-way-name-match,True,True,True,0.955766,0.99235,0.96286,171.2,False
+MMDA-15,Ga North,12758444,Ga North Municipal District,Ga North Municipal,three-way-name-match,True,True,True,0.903863,0.976565,0.923903,237.1,False
+MMDA-12,Ga South,12758445,Ga South Municipal District,Ga South Municipal,three-way-name-match,True,True,True,0.949102,0.957731,0.990597,224.1,False
+MMDA-16,Ga West,1991856,Ga West Municipal District,Ga West Municipal,three-way-name-match,True,True,True,0.95488,0.980789,0.97308,99.8,False
+MMDA-17,Korle Klottey,12759085,Korle-Klottey Municipal District,Korle Klottey Municipal,three-way-name-match,True,True,True,0.97484,0.99694,0.977765,32.3,False
+MMDA-18,Kpone Katamanso,12758450,Kpone-Katamanso Municipal District,Kpone Katamanso Municipal,three-way-name-match,True,True,True,0.935267,0.97477,0.958469,103.3,False
+MMDA-19,Krowor,12758447,Krowor Municipal District,Krowor Municipal,three-way-name-match,True,True,False,0.939453,0.995233,0.9437,127.3,False
+MMDA-20,La Dade-Kotopon,12759084,La-Dade-Kotopon Municipal District,La Dade-Kotopon Municipal,three-way-name-match,True,True,True,0.986226,0.9907,0.995442,8.6,False
+MMDA-21,La Nkwantanang-Madina,12758449,La-Nkwantanang-Madina Municipal District,La Nkwantanang Madina Municipal,three-way-name-match,True,True,True,0.92689,0.986885,0.938449,459.1,False
+MMDA-22,Ledzokuku,1991857,Ledzokuku Municipal District,Ledzokuku Municipal,three-way-name-match,True,True,False,0.981146,0.994013,0.986979,39.9,False
+MMDA-28,Ningo-Prampram,12757780,Ningo-Prampram District,Ningo-Prampram,three-way-name-match,True,True,True,0.985761,0.991089,0.994576,60.0,False
+MMDA-23,Okaikwei North,12759088,Okaikwei North Municipal District,Okaikoi North Municipal,three-way-name-match,True,True,True,0.979204,0.996368,0.982712,12.3,False
+MMDA-29,Shai-Osudoku,1991854,Shai-Osudoku District,Shai-Osudoku,three-way-name-match,True,True,True,0.968156,0.977033,0.990703,147.0,False
+MMDA-02,Tema,1991858,Tema Metropolitan District,Tema Metropolitan Area (TMA),three-way-name-match,True,True,True,0.65264,0.908566,0.698518,1074.7,False
+MMDA-24,Tema West,12758446,Tema West Municipal District,Tema West Municipal,three-way-name-match,True,True,True,0.771784,0.848081,0.895603,678.0,False
+MMDA-25,Weija-Gbawe,1991809,Weija-Gbawe Municipal District,Weija Gbawe Municipal,three-way-name-match,True,True,True,0.910848,0.983912,0.924619,294.5,False

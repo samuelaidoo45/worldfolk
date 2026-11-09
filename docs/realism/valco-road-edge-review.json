@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "docs/realism/valco-road-edge-source.json",
+  "inputs": {
+    "docs/realism/valco-road-edge-source.json": "d314dce546be2e76b0522be303506897e0cefea7d0e82bdd3d0995379bb2b07d",
+    "scripts/realism/build-valco-road-edge.mjs": "f6ce1fcabf8467624fa607ed044970fc273e750d4a3355655abd28083665a962",
+    "scripts/city/panorama-carriageway.mjs": "baec90d586ecfb7d001efff64dc43b4bb4cb5ba3e5104b5bf3cfed115e493e18",
+    "scripts/city/panorama-finite-ground.mjs": "1d9b8e4b493794cdc0a3c74ee43f7f3e4c919a64bfc0410b9bfd0d73fcb04950",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "docs/realism/city-source-policy.json": "b7d4f3096648bc3e9aa929e2753b735b88b4516e913a5fa4ea5f3ad4faeff418",
+    "docs/realism/valco-parking-blocks-source.json": "77239b4b9aa06ddeb15a33ae5c005ec5357d92e2e976b893fdf69d941b52e3be",
+    "docs/realism/valco-parking-blocks-review.json": "df9020d1a0696cf007db8259f1e6b22f08b610e34e5bb335e38d608b0b34ab39",
+    "package-lock.json": "59238d077396c0cab932135844abb5613e97f299107b07ae0a80b02a3bc1c78c",
+    ".cache/city-valco-road-edge/east-west-stable.jpg": "1eb98d11f696a56d87cec24012a15fbedb304d4d5bdd3bc77e1feae7ef09c306",
+    ".cache/city-valco-road-edge/east-west-stable-capture.json": "fa45f9985158d5a0e0bf372e50b6f93991433b0eea4575e63be57396ff949428",
+    ".cache/city-valco-road-edge/west-east.jpg": "478a088e05336c6766a2335880856cc0792a84d12b5d792325877d4d742d2fb0",
+    ".cache/city-valco-road-edge/west-east-capture.json": "467957d64751e5c88ce764fc0763630c601b175d30370dc90dc76da46ebaaf8c",
+    ".cache/city-valco-road-edge/middle-east.jpg": "9faef552783dd45f9eea2fadef0cf28e98ab4193dfed700293b1ca071b4a0ba2",
+    ".cache/city-valco-road-edge/middle-east-capture.json": "39624bd1c23618607c4996e2f8c97cff666ccc7e9db156242ecb4569c55cd471",
+    ".cache/city-valco-road-edge/east-west-stable-grid.html": "0986a28627d1beacc4358a1aa97b43e1f0e48b5ece6fac113f5f14297e08c080",
+    ".cache/city-valco-road-edge/west-east-grid.html": "49f6d4b05a559b4a1a28b45d41595ed723ff5f13721ac11209835a0700b7b8c1",
+    ".cache/city-valco-road-edge/middle-east-grid.html": "6762faaff460cf65181c042ce12fe000c130ab6b5508a2de8bbe680ed0d3af3d",
+    ".cache/city-valco-road-edge/east-west-stable-median.html": "07703e6a107921e896ca17ac1eae6fa3cb47c452f3619a3d8d1622f8266f9997",
+    ".cache/city-valco-road-edge/west-east-median.html": "989668f06cf231e47bcd63c0c122e1a8167331de74a134eddb88866fcb3376a3",
+    ".cache/city-valco-road-edge/rejected-unsettled-east-west.jpg": "b1addd2b229260ce97777a8b6c305d0191e3308f8ab2d2556e3b3f6a46a8846d",
+    "docs/realism/valco-roadside-utility-source.json": "bb65189a9811d279696005f9d9a3e3910125b30a039c369828e553a4f8a95804",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416"
+  },
+  "reviewed": "2026-11-09",
+  "roadId": 514454853,
+  "nativeSegmentPreserved": [
+    [
+      -0.1969104,
+      5.5511321
+    ],
+    [
+      -0.1966127,
+      5.5511636
+    ]
+  ],
+  "requestedSpan": [
+    [
+      -0.19688,
+      5.551135316661068
+    ],
+    [
+      -0.19683,
+      5.5511406072220355
+    ]
+  ],
+  "controlRelativeOnly": {
+    "position": [
+      -0.19689352799213858,
+      5.551084761357514
+    ],
+    "horizontalResidualsMetres": [
+      0.014918536539402893,
+      0.016438433829268462,
+      0.017780790502726518
+    ],
+    "maxHorizontalResidualMetres": 0.017780790502726518,
+    "independentThirdRay": true,
+    "perCamera": [
+      {
+        "cameraId": "east-west-road",
+        "forwardMetres": 10.653250825685038,
+        "relativeHeightMetres": -2.125324409801715
+      },
+      {
+        "cameraId": "west-east-road",
+        "forwardMetres": 12.680528438697703,
+        "relativeHeightMetres": -2.310520032709109
+      },
+      {
+        "cameraId": "middle-east-road",
+        "forwardMetres": 8.008209681504717,
+        "relativeHeightMetres": -2.220889606394929
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.1851956229073939,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "paired": {
+    "scenarios": [
+      {
+        "planeOffsetMetres": -0.25,
+        "status": "no-shared-paired-finite-span",
+        "span": null,
+        "overlapLengthMetres": 0,
+        "edges": {
+          "positive": {
+            "observations": [
+              {
+                "cameraId": "east-west-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19685112974436741,
+                    5.551112981727568
+                  ],
+                  [
+                    -0.19693034919104282,
+                    5.5511109278809005
+                  ]
+                ],
+                "intervalMetres": [
+                  -5.834336461725975,
+                  2.918001010792488
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19682333265523747,
+                    5.551126598656164
+                  ],
+                  [
+                    -0.19694992116230053,
+                    5.55110184979753
+                  ]
+                ],
+                "intervalMetres": [
+                  -8.097550903925836,
+                  6.140848504515453
+                ]
+              },
+              {
+                "cameraId": "middle-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19681296911616097,
+                    5.5511215434800025
+                  ],
+                  [
+                    -0.19685839585623444,
+                    5.551113761683956
+                  ]
+                ],
+                "intervalMetres": [
+                  2.1266205936289966,
+                  7.223183237147931
+                ]
+              }
+            ],
+            "requestedSpan": [
+              [
+                -0.19688,
+                5.551135316661068
+              ],
+              [
+                -0.19683,
+                5.5511406072220355
+              ]
+            ],
+            "overlapLengthMetres": 0.7913804171634915,
+            "extrapolated": false,
+            "actualPavingHeightMeasured": false,
+            "currentConditionAccepted": false,
+            "runtimeActivationAllowed": false,
+            "averagedPolygonCreated": false,
+            "status": "no-shared-finite-span",
+            "span": null,
+            "perCamera": []
+          },
+          "negative": {
+            "span": [
+              [
+                -0.19688,
+                5.551135316661068
+              ],
+              [
+                -0.1968341070297094,
+                5.5511401726522145
+              ]
+            ],
+            "spanLengthMetres": 5.113499386518983,
+            "normalEastNorth": [
+              0.10571409000395135,
+              -0.994396566353
+            ],
+            "perCamera": [
+              {
+                "cameraId": "east-west-road",
+                "offsetsMetres": [
+                  -4.252103090026299,
+                  -4.032808690345276
+                ],
+                "positions": [
+                  [
+                    -0.19688405699996342,
+                    5.5511732997432865
+                  ],
+                  [
+                    -0.19683795479735822,
+                    5.5511761968267965
+                  ]
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "offsetsMetres": [
+                  -4.563294850998671,
+                  -4.554162836951171
+                ],
+                "positions": [
+                  [
+                    -0.19688435391302883,
+                    5.5511760795494185
+                  ],
+                  [
+                    -0.19683845222973673,
+                    5.551180853966333
+                  ]
+                ]
+              }
+            ],
+            "crossViewSpreadsMetres": [
+              0.31119176097237133,
+              0.5213541466058951
+            ],
+            "maxCrossViewSpreadMetres": 0.5213541466058951,
+            "status": "unregistered-cross-view-disagreement",
+            "averagedPolygonCreated": false,
+            "actualPavingHeightMeasured": false,
+            "currentConditionAccepted": false,
+            "runtimeActivationAllowed": false,
+            "observations": [
+              {
+                "cameraId": "east-west-road",
+                "projectedEndpoints": [
+                  [
+                    -0.1968914088599901,
+                    5.5511728377490375
+                  ],
+                  [
+                    -0.19683795479735797,
+                    5.5511761968267965
+                  ]
+                ],
+                "intervalMetres": [
+                  -0.8154432893332493,
+                  5.113499386512939
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19691176187446155,
+                    5.551173228738178
+                  ],
+                  [
+                    -0.19679225321875757,
+                    5.551185659309485
+                  ]
+                ],
+                "intervalMetres": [
+                  -3.0532778739699826,
+                  10.260121413310358
+                ]
+              }
+            ],
+            "requestedSpan": [
+              [
+                -0.19688,
+                5.551135316661068
+              ],
+              [
+                -0.19683,
+                5.5511406072220355
+              ]
+            ],
+            "overlapLengthMetres": 5.113499386512939,
+            "extrapolated": false
+          }
+        },
+        "widthIntervalsMetres": null
+      },
+      {
+        "planeOffsetMetres": -0.15,
+        "status": "registration-or-datum-review-required",
+        "span": [
+          [
+            -0.1968626514041996,
+            5.5511371523371436
+          ],
+          [
+            -0.1968514206367799,
+            5.551138340678339
+          ]
+        ],
+        "overlapLengthMetres": 1.2513577122396722,
+        "edges": {
+          "positive": {
+            "span": [
+              [
+                -0.1968626514041996,
+                5.5511371523371436
+              ],
+              [
+                -0.1968514206367807,
+                5.551138340678339
+              ]
+            ],
+            "spanLengthMetres": 1.2513577121540471,
+            "normalEastNorth": [
+              0.10571409003795333,
+              -0.9943965663493854
+            ],
+            "perCamera": [
+              {
+                "cameraId": "east-west-road",
+                "offsetsMetres": [
+                  2.491663740538144,
+                  2.591822340264133
+                ],
+                "positions": [
+                  [
+                    -0.19686027406773962,
+                    5.551114894864379
+                  ],
+                  [
+                    -0.19684894773738942,
+                    5.551115188511291
+                  ]
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "offsetsMetres": [
+                  1.750015949967351,
+                  1.6395530793406228
+                ],
+                "positions": [
+                  [
+                    -0.196860981685828,
+                    5.551121519837578
+                  ],
+                  [
+                    -0.19684985631281107,
+                    5.551123694918795
+                  ]
+                ]
+              },
+              {
+                "cameraId": "middle-east-road",
+                "offsetsMetres": [
+                  2.423981858488425,
+                  2.343119960196887
+                ],
+                "positions": [
+                  [
+                    -0.19686033864411212,
+                    5.551115499451436
+                  ],
+                  [
+                    -0.1968491850283313,
+                    5.551117410113814
+                  ]
+                ]
+              }
+            ],
+            "crossViewSpreadsMetres": [
+              0.741647790570793,
+              0.9522692609235102
+            ],
+            "maxCrossViewSpreadMetres": 0.9522692609235102,
+            "status": "unregistered-cross-view-disagreement",
+            "averagedPolygonCreated": false,
+            "actualPavingHeightMeasured": false,
+            "currentConditionAccepted": false,
+            "runtimeActivationAllowed": false,
+            "observations": [
+              {
+                "cameraId": "east-west-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19684894773738962,
+                    5.551115188511291
+                  ],
+                  [
+                    -0.19692483208396885,
+                    5.551113221130567
+                  ]
+                ],
+                "intervalMetres": [
+                  -7.13251061834261,
+                  1.2513577121517967
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19683070878752115,
+                    5.551127438381828
+                  ],
+                  [
+                    -0.19695235343531162,
+                    5.551103656079141
+                  ]
+                ],
+                "intervalMetres": [
+                  -10.27729526149032,
+                  3.4050296298428675
+                ]
+              },
+              {
+                "cameraId": "middle-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.1968167503811595,
+                    5.551122966308441
+                  ],
+                  [
+                    -0.196860338644113,
+                    5.551115499451436
+                  ]
+                ],
+                "intervalMetres": [
+                  -7.944600532994173e-11,
+                  4.890298363964951
+                ]
+              }
+            ],
+            "requestedSpan": [
+              [
+                -0.1968626514041996,
+                5.5511371523371436
+              ],
+              [
+                -0.1968514206367799,
+                5.551138340678339
+              ]
+            ],
+            "overlapLengthMetres": 1.2513577121517967,
+            "extrapolated": false
+          },
+          "negative": {
+            "span": [
+              [
+                -0.1968626514041996,
+                5.5511371523371436
+              ],
+              [
+                -0.1968514206367799,
+                5.551138340678339
+              ]
+            ],
+            "spanLengthMetres": 1.2513577122427306,
+            "normalEastNorth": [
+              0.1057140900304614,
+              -0.9943965663501816
+            ],
+            "perCamera": [
+              {
+                "cameraId": "east-west-road",
+                "offsetsMetres": [
+                  -4.107287616791192,
+                  -4.053622657099039
+                ],
+                "positions": [
+                  [
+                    -0.19686657023339127,
+                    5.551173841815253
+                  ],
+                  [
+                    -0.1968552882633702,
+                    5.551174550779412
+                  ]
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "offsetsMetres": [
+                  -4.4963585684646565,
+                  -4.494123813844882
+                ],
+                "positions": [
+                  [
+                    -0.1968669414522455,
+                    5.55117731729871
+                  ],
+                  [
+                    -0.19685570855261048,
+                    5.551178485677344
+                  ]
+                ]
+              }
+            ],
+            "crossViewSpreadsMetres": [
+              0.3890709516734647,
+              0.4405011567458432
+            ],
+            "maxCrossViewSpreadMetres": 0.4405011567458432,
+            "status": "unregistered-cross-view-disagreement",
+            "averagedPolygonCreated": false,
+            "actualPavingHeightMeasured": false,
+            "currentConditionAccepted": false,
+            "runtimeActivationAllowed": false,
+            "observations": [
+              {
+                "cameraId": "east-west-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19688753112187524,
+                    5.5511725246234285
+                  ],
+                  [
+                    -0.19683632744922822,
+                    5.5511757422856505
+                  ]
+                ],
+                "intervalMetres": [
+                  -2.3249104022515574,
+                  3.3544266764986745
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19691568444191876,
+                    5.551172247346201
+                  ],
+                  [
+                    -0.19680084314496132,
+                    5.551184192446933
+                  ]
+                ],
+                "intervalMetres": [
+                  -5.430024127985448,
+                  7.3634261209264995
+                ]
+              }
+            ],
+            "requestedSpan": [
+              [
+                -0.1968626514041996,
+                5.5511371523371436
+              ],
+              [
+                -0.1968514206367799,
+                5.551138340678339
+              ]
+            ],
+            "overlapLengthMetres": 1.2513577122427306,
+            "extrapolated": false
+          }
+        },
+        "widthIntervalsMetres": [
+          [
+            5.857303566758543,
+            6.988022309002801
+          ],
+          [
+            5.693175736439661,
+            7.085946154109015
+          ]
+        ]
+      },
+      {
+        "planeOffsetMetres": 0,
+        "status": "registration-or-datum-review-required",
+        "span": [
+          [
+            -0.19686525771185764,
+            5.551136876560553
+          ],
+          [
+            -0.1968478345927601,
+            5.5511387201220295
+          ]
+        ],
+        "overlapLengthMetres": 1.9413236548523525,
+        "edges": {
+          "positive": {
+            "span": [
+              [
+                -0.19686525771185764,
+                5.551136876560553
+              ],
+              [
+                -0.19684783459276056,
+                5.5511387201220295
+              ]
+            ],
+            "spanLengthMetres": 1.941323654803424,
+            "normalEastNorth": [
+              0.10571409001832104,
+              -0.9943965663514726
+            ],
+            "perCamera": [
+              {
+                "cameraId": "east-west-road",
+                "offsetsMetres": [
+                  2.1083514151566503,
+                  2.263734849440265
+                ],
+                "positions": [
+                  [
+                    -0.1968632460998543,
+                    5.55111804313073
+                  ],
+                  [
+                    -0.19684567472692283,
+                    5.551118498686875
+                  ]
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "offsetsMetres": [
+                  1.4003254454647756,
+                  1.228956234494431
+                ],
+                "positions": [
+                  [
+                    -0.19686392163882235,
+                    5.55112436776775
+                  ],
+                  [
+                    -0.1968466620258464,
+                    5.5511277421319125
+                  ]
+                ]
+              },
+              {
+                "cameraId": "middle-east-road",
+                "offsetsMetres": [
+                  2.1013018787438607,
+                  1.975854842737175
+                ],
+                "positions": [
+                  [
+                    -0.1968632528259304,
+                    5.551118106102655
+                  ],
+                  [
+                    -0.1968459493978685,
+                    5.551121070254339
+                  ]
+                ]
+              }
+            ],
+            "crossViewSpreadsMetres": [
+              0.7080259696918747,
+              1.0347786149458342
+            ],
+            "maxCrossViewSpreadMetres": 1.0347786149458342,
+            "status": "unregistered-cross-view-disagreement",
+            "averagedPolygonCreated": false,
+            "actualPavingHeightMeasured": false,
+            "currentConditionAccepted": false,
+            "runtimeActivationAllowed": false,
+            "observations": [
+              {
+                "cameraId": "east-west-road",
+                "projectedEndpoints": [
+                  [
+                    -0.1968456747269229,
+                    5.551118498686875
+                  ],
+                  [
+                    -0.1969165564233579,
+                    5.551116661005066
+                  ]
+                ],
+                "intervalMetres": [
+                  -5.889840962702766,
+                  1.9413236548023014
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19684177298594666,
+                    5.551128697970323
+                  ],
+                  [
+                    -0.19695600184482828,
+                    5.551106365501555
+                  ]
+                ],
+                "intervalMetres": [
+                  -10.35698090722074,
+                  2.491232208366294
+                ]
+              },
+              {
+                "cameraId": "middle-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.19682242227865732,
+                    5.551125100551098
+                  ],
+                  [
+                    -0.19686325282593084,
+                    5.551118106102655
+                  ]
+                ],
+                "intervalMetres": [
+                  -4.214231741350716e-11,
+                  4.580901944768454
+                ]
+              }
+            ],
+            "requestedSpan": [
+              [
+                -0.19686525771185764,
+                5.551136876560553
+              ],
+              [
+                -0.1968478345927601,
+                5.5511387201220295
+              ]
+            ],
+            "overlapLengthMetres": 1.9413236548023014,
+            "extrapolated": false
+          },
+          "negative": {
+            "span": [
+              [
+                -0.19686525771185764,
+                5.551136876560553
+              ],
+              [
+                -0.1968478345927601,
+                5.5511387201220295
+              ]
+            ],
+            "spanLengthMetres": 1.9413236548554105,
+            "normalEastNorth": [
+              0.10571409001549013,
+              -0.9943965663517734
+            ],
+            "perCamera": [
+              {
+                "cameraId": "east-west-road",
+                "offsetsMetres": [
+                  -4.02686582726592,
+                  -3.9436114111774296
+                ],
+                "positions": [
+                  [
+                    -0.1968690998093256,
+                    5.551172847648873
+                  ],
+                  [
+                    -0.1968515972558503,
+                    5.551173947517343
+                  ]
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "offsetsMetres": [
+                  -4.401650927009002,
+                  -4.398183987118717
+                ],
+                "positions": [
+                  [
+                    -0.19686945739781864,
+                    5.551176195520021
+                  ],
+                  [
+                    -0.19685203097085796,
+                    5.551178008112103
+                  ]
+                ]
+              }
+            ],
+            "crossViewSpreadsMetres": [
+              0.3747850997430824,
+              0.4545725759412873
+            ],
+            "maxCrossViewSpreadMetres": 0.4545725759412873,
+            "status": "unregistered-cross-view-disagreement",
+            "averagedPolygonCreated": false,
+            "actualPavingHeightMeasured": false,
+            "currentConditionAccepted": false,
+            "runtimeActivationAllowed": false,
+            "observations": [
+              {
+                "cameraId": "east-west-road",
+                "projectedEndpoints": [
+                  [
+                    -0.196881714514703,
+                    5.551172054935014
+                  ],
+                  [
+                    -0.19683388642703364,
+                    5.551175060473931
+                  ]
+                ],
+                "intervalMetres": [
+                  -1.3991801814910576,
+                  3.905748501632206
+                ]
+              },
+              {
+                "cameraId": "west-east-road",
+                "projectedEndpoints": [
+                  [
+                    -0.1969215682931046,
+                    5.551170775258234
+                  ],
+                  [
+                    -0.19681372803426697,
+                    5.551181992153106
+                  ]
+                ],
+                "intervalMetres": [
+                  -5.805212618890576,
+                  6.208314072470368
+                ]
+              }
+            ],
+            "requestedSpan": [
+              [
+                -0.19686525771185764,
+                5.551136876560553
+              ],
+              [
+                -0.1968478345927601,
+                5.5511387201220295
+              ]
+            ],
+            "overlapLengthMetres": 1.9413236548554105,
+            "extrapolated": false
+          }
+        },
+        "widthIntervalsMetres": [
+          [
+            5.4271912727306955,
+            6.510002342165652
+          ],
+          [
+            5.172567645671861,
+            6.661918836558982
+          ]
+        ]
+      }
+    ],
+    "status": "registration-or-datum-review-required",
+    "acceptedWidthMetres": null,
+    "absoluteAccuracyMetres": null,
+    "averagedPolygonCreated": false,
+    "roadHeightAssigned": null,
+    "sourceIdentityCertified": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "sourceCaptureMonth": "2024-08",
+  "publicationDate": null,
+  "uploadDate": null,
+  "acceptedWidthMetres": null,
+  "roadNetworkChanged": false,
+  "roadSurfaceChanged": false,
+  "collidersAdded": 0,
+  "sourcePixelsShipped": false,
+  "currentConditionAccepted": false,
+  "wholeForecourtAccepted": false,
+  "runtimeChanged": false,
+  "nextAction": "Compare independently identified drain-grate/kerb-joint controls and same-origin rotated pole observations before fitting camera yaw, geolocation or road level. Keep each raw camera, finite extent and height scenario; do not choose the most convenient view, extrapolate the car-occluded median, average away disagreement, narrow the road to clear a block, or activate raised kerb/terrain from these estimates."
+}

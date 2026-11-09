@@ -1,0 +1,186 @@
+{
+  "captures": [
+    {
+      "id": "south-east",
+      "url": "https://www.google.com/maps/@5.5504951,-0.1968091,26a,90y,77h,90t/data=!3m7!1e1!3m5!1slgj7gyDFTdmker7rLqxOKg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dlgj7gyDFTdmker7rLqxOKg%26yaw%3D77!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd-gate/south-east.jpg",
+      "sha256": "ca33f9bc54e791be9774f8780435e903e457d6d16dae9dc5e351cf380e7c09b7",
+      "position": [
+        -0.1968091,
+        5.5504951
+      ],
+      "headingDegrees": 77,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        1080
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original game geometry and lettering.",
+      "observation": "The IN opening with the near southern pier, the large tree beyond the leaf, the shared green board, and the separate northern opening behind the booth."
+    },
+    {
+      "id": "centre-east",
+      "url": "https://www.google.com/maps/@5.5505717,-0.1967592,26a,75y,77h,90t/data=!3m7!1e1!3m5!1sfn3EniadjRUjhopmCmQQCQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dfn3EniadjRUjhopmCmQQCQ%26yaw%3D77!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd-gate/centre-east.jpg",
+      "sha256": "5ca1c671af70ea7634c523254ae333abf1e5efad2fe4a5bb213ac6700724fe12",
+      "position": [
+        -0.1967592,
+        5.5505717
+      ],
+      "headingDegrees": 77,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        1080
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original game geometry and lettering.",
+      "observation": "The green board, booth and inter-gate lawn. Two separate OUT piers are visible north of the booth."
+    },
+    {
+      "id": "centre-southeast",
+      "url": "https://www.google.com/maps/@5.5505717,-0.1967592,26a,90y,115h,90t/data=!3m7!1e1!3m5!1sfn3EniadjRUjhopmCmQQCQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dfn3EniadjRUjhopmCmQQCQ%26yaw%3D115!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd-gate/centre-southeast.jpg",
+      "sha256": "901c7e1357f499eb410130c606946693ed59d7746a46b3f6688f6f4d08a5bd81",
+      "position": [
+        -0.1967592,
+        5.5505717
+      ],
+      "headingDegrees": 115,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        1080
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original game geometry and lettering.",
+      "observation": "Both IN piers and the two open leaves viewed across the road. The separate narrow opening and sign sit north of the vehicle lane."
+    },
+    {
+      "id": "north-southeast",
+      "url": "https://www.google.com/maps/@5.5506481,-0.1967161,26a,90y,158h,90t/data=!3m7!1e1!3m5!1stqqgKcsvrdWjZ-H8rf4zUA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DtqqgKcsvrdWjZ-H8rf4zUA%26yaw%3D158!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-pwd-gate/north-southeast.jpg",
+      "sha256": "e22dbb6dabd6d218c4602c971d09996094463115642599d226f3b6cb7525012f",
+      "position": [
+        -0.1967161,
+        5.5506481
+      ],
+      "headingDegrees": 158,
+      "verticalFovDegreesEstimated": 90,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        1080
+      ],
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-06",
+      "credit": "Google Street View",
+      "rights": "Reference only. Original game geometry and lettering.",
+      "observation": "The OUT south pier in the foreground and the IN opening beyond the board. Visible lawn kerb and a double drain cover."
+    }
+  ],
+  "linkedFrames": [
+    "mid-east"
+  ],
+  "controls": {
+    "inSouth": [
+      [
+        "south-east",
+        1038
+      ],
+      [
+        "centre-southeast",
+        1620
+      ],
+      [
+        "north-southeast",
+        1224
+      ]
+    ],
+    "inNorth": [
+      [
+        "south-east",
+        719
+      ],
+      [
+        "centre-southeast",
+        916
+      ],
+      [
+        "north-southeast",
+        1086
+      ]
+    ],
+    "outSouth": [
+      [
+        "centre-east",
+        612
+      ],
+      [
+        "north-southeast",
+        231
+      ]
+    ],
+    "outNorth": [
+      [
+        "south-east",
+        484
+      ],
+      [
+        "centre-east",
+        470
+      ],
+      [
+        "mid-east",
+        351
+      ]
+    ],
+    "board": [
+      [
+        "south-east",
+        596
+      ],
+      [
+        "centre-east",
+        1028
+      ],
+      [
+        "north-southeast",
+        1072
+      ]
+    ],
+    "entranceTree": [
+      [
+        "south-east",
+        1111
+      ],
+      [
+        "centre-southeast",
+        1215
+      ],
+      [
+        "north-southeast",
+        1004
+      ]
+    ]
+  },
+  "notes": "Four headings from three independent camera positions. The archive includes the separate northern OUT and southern IN openings. Horizontal ray residuals measure agreement between estimates, while height and absolute datum remain unverified. Main vehicle access is depicted historically. Current access, staff routines and interior remain unverified."
+}

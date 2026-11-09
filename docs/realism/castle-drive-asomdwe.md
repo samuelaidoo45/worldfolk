@@ -36,6 +36,24 @@ The new packages total **44,202 near vertices**: park **29,319 / 12 batched draw
 
 Live local browser verified map search and arrival, walking to the new photo point, starting/stopping the photo pose, walking around the beds, sitting and standing. No captured browser warnings/errors in those checks. Source/model screenshots and logs are in `review-artifacts/`: `asomdwe-presidency-july-2026.png`, `asomdwe-commons-feb-2023.png`, `asomdwe-overhead-context.png`, Castle Drive dated Street View images, `asomdwe-memorial-front-model.png`, `asomdwe-overview-model.png`, `castle-drive-west-model.png`, `asomdwe-gameplay-photo.png`, `asomdwe-gameplay-seated.png`, `asomdwe-all-tests.log`, `asomdwe-api.log`, `asomdwe-build.log`, `asomdwe-costs.json` and `asomdwe-verification.json`.
 
+## Eastern continuation — 23 October 2026
+
+The [eastern frontage batch](castle-drive-east.md) now adds eight separately owned
+native plates, including two open parking roofs, two native-derived junction
+islands, a bounded patterned wall and compacted verges / palms. ACC-292 therefore
+tracks seventeen plates in total. A tested approximately 602 m player walk
+connects the existing approach to Osu Castle without passing through the park
+fence; it includes native road crossings. The earlier nine-plate ownership and
+memorial geometry are retained. Historical street context does not close the
+current-facade/access gap. This continuation is local and undeployed.
+
 ## Remaining / next
 
-Current roadside compound/facade photography, measured memorial proportions and finer portrait/motif work; precise park access, garden and parking survey; fuller Castle Drive eastern/coastal frontage; physical-phone and multiplayer performance acceptance. **Next: Osu Castle exterior and its verified approach**, then the separate Geese leisure park with current references. ACC-013 and ACC-292 remain In progress / Partial. Deployment is postponed at the user’s request. Changes remain local; no staging, commit, push or deployment. Implementation does not itself mark this inventory complete.
+The [24 October garden-approach pass](asomdwe-garden-approach.md) replaces the
+simple urns/leaf triangles and dedication caps, and adds the current-reference
+white approach edging with shared walkable heights. It retains this park's
+native ownership and estimated layout. The active sequence is now OSU-01
+construction first; earlier performance-first and next-new-town directions below
+are historical. Whole-park/current-layout acceptance remains open.
+
+Current roadside compound/facade photography, measured memorial proportions and finer portrait/motif work; precise park access, garden and parking survey; physical-phone and multiplayer performance acceptance. Osu Castle's first exterior pass and the eastern connection are now implemented locally, both Partial. **Next new place: the separate Geese leisure park, ACC-293**, beginning with current parcel/access evidence. ACC-013 and ACC-292 remain In progress / Partial. Deployment is postponed at the user's request. Changes remain local; no staging, commit, push or deployment. Implementation does not itself mark this inventory complete.

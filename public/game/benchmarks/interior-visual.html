@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Worldfolk interior rendering diagnostic</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#172b30;color:#fff;font:14px system-ui}.interior-canvas{position:fixed;inset:0;width:100%;height:100%}aside{position:fixed;z-index:5;left:12px;top:12px;max-width:min(440px,85vw);background:#10282feb;padding:14px;border-radius:12px}button{padding:8px;margin:3px}pre{white-space:pre-wrap;max-height:45vh;overflow:auto;font-size:11px}</style>
+<aside><h1>Interior rendering diagnostic</h1><p>Synthetic scenes. No accounts, saved lives or API writes. GPU probes alter timing; this is not a performance benchmark.</p>
+<button id="create">Create home</button><button id="sky">Load reflection sky</button><button id="suite">Run venue checks</button><button id="fault">Force shader failure</button><button id="lose">Lose context</button><button id="restore">Restore context</button><button id="destroy">Destroy room</button><button id="move">Walk toward kitchen</button><pre id="report">Waiting</pre></aside>
+<script>
+window.addEventListener('error',event=>{document.querySelector('#report').textContent='Fixture error: '+(event.message||'An asset could not load.')});
+window.addEventListener('unhandledrejection',event=>{document.querySelector('#report').textContent='Fixture error: '+String(event.reason?.message||event.reason).slice(0,500)});
+</script>
+<script type="module">
+import {createInterior3D} from '../interior3d.js';
+import {loadReflectionSky} from '../pbr-materials.js';
+import {installGlCallProfiler} from './gl-call-profiler.js';
+import * as ProfileThree from '../three.module.js';
+const glProfiler=new URLSearchParams(location.search).has('glCalls')?installGlCallProfiler([window.WebGLRenderingContext?.prototype,window.WebGL2RenderingContext?.prototype]):null;
+glProfiler?.instrumentCpu(ProfileThree.SkinnedMesh.prototype,'computeBoundingSphere','skinned-sphere');
+glProfiler?.instrumentCpu(ProfileThree.BufferGeometry.prototype,'computeBoundingSphere','geometry-sphere');
+glProfiler?.instrumentCpu(ProfileThree.InstancedMesh.prototype,'computeBoundingSphere','instance-sphere');
+const variants=[['home','Synthetic home'],['home','The Signature Apartments'],['home','Villaggio Vista'],['home','The Gallery Apartments'],['mall','Accra Mall'],['hotel','Airport View Hotel'],['mall','City Galleria'],['hotel','Lancaster Accra'],['mall','Marina Mall'],['hotel','Oak Plaza East Airport'],['office','Regus Airport Residential'],['hotel','Villa Monticello'],['theatre','Synthetic theatre'],['classroom','Synthetic classroom']];
+let room=null,frame=0,cycle=0,errors=[],contexts=[],last=0,faultsPending=0,run=null,results=[],active=null,recoveryExtension=null;
+const report=document.querySelector('#report'),getContext=HTMLCanvasElement.prototype.getContext;
+HTMLCanvasElement.prototype.getContext=function(...args){const context=getContext.apply(this,args);if(context&&typeof context.getProgramParameter==='function'&&!contexts.includes(context)){contexts.push(context);if(contexts.length>8)contexts.shift()}return context};
+for(const type of [window.WebGLRenderingContext,window.WebGL2RenderingContext]){
+ if(!type)continue;const getParameter=type.prototype.getProgramParameter,shaderSource=type.prototype.shaderSource;
+ type.prototype.shaderSource=function(shader,source){if(faultsPending){faultsPending--;source+='\n#error Worldfolk_fixture_expected_failure\n'}return shaderSource.call(this,shader,source)};
+ type.prototype.getProgramParameter=function(program,key){
+  const value=getParameter.call(this,program,key);
+  if(key===this.LINK_STATUS&&value===false&&errors.length<24){
+   const shaders=this.getAttachedShaders(program)||[];
+   errors.push({cycle,frame,lost:this.isContextLost(),link:value,programLog:this.getProgramInfoLog(program),shaders:shaders.map(shader=>({type:this.getShaderParameter(shader,this.SHADER_TYPE),compiled:this.getShaderParameter(shader,this.COMPILE_STATUS),log:String(this.getShaderInfoLog(shader)||'').slice(0,600)}))});
+  }
+  return value;
+ };
+}
+function show(){report.textContent=JSON.stringify({device:{userAgent:navigator.userAgent,viewport:[innerWidth,innerHeight],devicePixelRatio},cycle,frame,entry:room?.entryStatus,position:room?.position,glCalls:glProfiler?.snapshot(cycle)||null,run,results,contexts:contexts.map(gl=>({lost:gl.isContextLost(),width:gl.drawingBufferWidth,height:gl.drawingBufferHeight})),shaderErrors:errors},null,2)}
+function create(kind='home',name='Synthetic home'){
+ room?.destroy();cycle++;frame=0;
+ const build=()=>createInterior3D({avatar:'🧑🏾',identity:'synthetic-interior-fixture',kind,name,activities:['sleep','relax','cook'],design:{}});room=glProfiler?glProfiler.frame(cycle,'construction',build):build();show();
+}
+function next(){
+ if(!run||run.index>=variants.length){if(run){run.complete=true;run.passed=!run.interrupted&&results.length===variants.length&&results.every(r=>r.ready&&r.contract==='interior-entry-v1'&&!r.error&&r.shaderErrors===0)}active=null;show();return}
+ const [kind,name]=variants[run.index++];active={name,started:performance.now(),errorCount:errors.length};
+ try{create(kind,name)}catch(error){results.push({name,ready:false,error:String(error.message).slice(0,200)});next()}
+}
+document.querySelector('#create').onclick=()=>{run=null;create()};
+document.querySelector('#sky').onclick=async()=>{run=null;await loadReflectionSky();create()};
+document.querySelector('#suite').onclick=async()=>{run=null;room?.destroy();room=null;results=[];errors=[];report.textContent='Loading reflection sky…';await loadReflectionSky();run={index:0,complete:false,interrupted:false};next()};
+document.querySelector('#fault').onclick=()=>{run=null;faultsPending=1;create()};
+document.querySelector('#lose').onclick=()=>{run=null;recoveryExtension=contexts.at(-1)?.getExtension('WEBGL_lose_context');recoveryExtension?.loseContext()};
+document.querySelector('#restore').onclick=()=>recoveryExtension?.restoreContext();
+document.querySelector('#destroy').onclick=()=>{run=null;room?.destroy();room=null;show()};
+document.querySelector('#move').onclick=()=>{room?.move(0,-1);show()};
+document.addEventListener('visibilitychange',()=>{if(run&&!run.complete&&document.hidden)run.interrupted=true});
+function animate(now){
+ requestAnimationFrame(animate);if(!room||document.hidden)return;
+ const before=room.entryStatus,phase=before?.error?'held-error':before?.ready?'steady':before?.frame===1?'second-draw':before?.preparation?.ready&&before?.frame===0?'first-draw':before?.preparation?.planned?'preparation':'assets';
+ const draw=()=>room.render(now/1000,false);if(glProfiler)glProfiler.frame(cycle,phase,draw);else draw();frame++;
+ if(active&&run&&!run.complete){const entry=room.entryStatus;if(entry?.error||entry?.ready&&now-active.started>350||now-active.started>15000){results.push({name:active.name,ready:!!entry?.ready,contract:entry?.contract||null,error:!!entry?.error,frames:frame,entryFrames:entry?.frame||0,preparation:entry?.preparation||null,glCalls:glProfiler?.snapshot(cycle)||null,elapsedMs:+(now-active.started).toFixed(2),shaderErrors:errors.length-active.errorCount});next()}}
+ if(now-last>500){last=now;show()}
+}
+report.textContent='Ready · select a diagnostic.';
+requestAnimationFrame(animate);
+</script></html>

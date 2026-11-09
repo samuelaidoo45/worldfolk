@@ -24,7 +24,7 @@ npm run security:history
 
 The first command checks tracked/proposed filenames without reading ignored local secrets. The other commands require the [official Gitleaks CLI](https://github.com/gitleaks/gitleaks); install it for your OS or set `GITLEAKS_BIN` to its absolute path. File scanning copies only tracked/proposed files into a temporary snapshot; history scanning checks every reachable local ref. Reports/logs redact detected values. CI downloads a fixed official release, verifies its SHA-256 and runs both scans without deployment credentials.
 
-The two allowlist entries in `.gitleaks.toml` match exact reviewed research prose at specific paths. They do not exempt whole documentation/test directories or provider keys. Never add a broad allowlist or baseline to hide a real credential.
+The allowlist entries in `.gitleaks.toml` match exact reviewed research prose and verified source-file SHA-256 records at specific paths. They do not exempt whole documentation/test directories or provider keys. Never add a broad allowlist or baseline to hide a real credential.
 
 Keep environment files, Wrangler state, local databases, browser HAR captures, private keys and review captures out of Git. Only placeholder `.example` configurations belong in source. Public project/database identifiers, domains, place coordinates and provider binding names are not authentication credentials. Commit author names/emails are visible in Git history; configure your preferred Git identity before contributing.
 

@@ -1,0 +1,42 @@
+{
+  "sourceFile": "docs/realism/valco-supermarket-entrance-source.json",
+  "reviewed": "2026-11-07",
+  "inputs": {
+    "docs/realism/valco-supermarket-entrance-source.json": "d67a205ea9f84153b33f2e45d3fe38c508637500a29b77949a246c86cdf039a1",
+    "docs/realism/valco-low-shops-source.json": "6da286b7f26a1f94552129a0b778735289f19dd1065705c5b6ffb401f09d2f08",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz": "aba42ebe69d78e298cecd3230c4d4fd2243249a4fccd81c4be8303c238c9ea60"
+  },
+  "nativeRingsIdentical": true,
+  "cornerFit": {
+    "position": [
+      -0.1969198266276004,
+      5.55099222448848
+    ],
+    "residuals": [
+      1.7763568394002505e-15,
+      3.552713678800501e-15
+    ],
+    "maxResidualMetres": 3.552713678800501e-15,
+    "independentThirdRay": false,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false
+  },
+  "cornerOffsetMetres": 1.129659177742404,
+  "stepsOutsideAllNativeSolids": true,
+  "groundDefinition": "Existing game ground0; three photo-estimated rises share rendered surfaces and client/server navigation. No DEM activation or surveyed height claim.",
+  "sourceHeightMetres": 4.5,
+  "modelHeightEstimated": 2.75,
+  "publicAdmissionGranted": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "gaps": [
+    "2026 appearance, occupant and admission",
+    "Exact awning and step dimensions/elevation datum",
+    "Complete connected supermarket body, roof, canopy and southern stairs",
+    "Hidden elevations and surveyed interior"
+  ]
+}

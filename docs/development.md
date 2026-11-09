@@ -6,7 +6,7 @@
 
 - Node.js **22.13.0 or newer** and npm. `.nvmrc` selects the Node 22 line; `nvm use` is optional.
 - A modern browser with WebGL for gameplay. A terminal alone can run most unit checks.
-- Python 3 for the API fixtures and city-data generation. Map extraction additionally needs the packages in the [map build guide](../scripts/maps/README.md).
+- Python **3.11+** for the API fixtures, city-data generation and map compatibility smoke checks. Map extraction additionally needs the packages in the [map build guide](../scripts/maps/README.md).
 - Git. Cloudflare credentials are **not required** for local gameplay or offline tests.
 
 Clean checkouts use the portable execution profile on macOS, Windows and Linux. No Codex or ChatGPT account is required. Commands below run from the repository root. Existing generated map/game assets are included; do not download a new OSM extract just to start development.
@@ -28,6 +28,17 @@ Open **http://127.0.0.1:3001/game/**. Choose a place, register a local test acco
 `db:setup` applies **all** SQL files through Wrangler's local migration system to a fresh `.wrangler/state` database. It refuses to touch a directory containing an existing game SQLite database. It never applies remote migrations. The build emits `dist/server/wrangler.json`; no source `wrangler.jsonc` is required. The setup helper writes only an ignored `.sites-runtime/local-db.json` migration configuration and local state.
 
 `npm run start` previews the built Cloudflare Worker; it does not publish. Rebuild after source changes and restart the preview if assets remain stale.
+
+On macOS, local `dev` previews use Chokidar polling by default. The retained
+versioned asset tree can exceed10,000 native file watchers and cause workerd
+`spawn EBADF` before startup, even when the binary itself works. Polling avoids
+that descriptor exhaustion without deleting assets or resetting local state.
+`CHOKIDAR_INTERVAL` defaults to2000ms for ordinary files; the installed watcher
+retains its own binary-file interval. This is a local preview tradeoff, not a
+browser performance improvement. Explicit `CHOKIDAR_USEPOLLING` and
+`CHOKIDAR_INTERVAL` values take precedence. Build/deploy/login/database commands
+and other operating systems receive no new defaults.
+
 
 ### Existing local databases
 

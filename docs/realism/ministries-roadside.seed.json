@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceId": 10518689,
+  "referenceId": "ministries-courtyard-west-2024",
+  "fence": {
+    "status": "selected-historical-estimate",
+    "spanMetres": [
+      -6,
+      6
+    ],
+    "outwardOffsetMetres": 22,
+    "heightMetres": 1.7,
+    "thicknessMetres": 0.06,
+    "completePerimeterAccepted": false
+  },
+  "pavement": {
+    "status": "held-native-road-margin-conflict",
+    "spanMetres": [
+      -6,
+      6
+    ],
+    "outwardOffsetMetres": 26.5,
+    "widthMetres": 1.5,
+    "heightMetres": 0.04,
+    "ring": [
+      [
+        -0.19865345538824794,
+        5.55147805924482
+      ],
+      [
+        -0.1986858611968521,
+        5.551580918167677
+      ],
+      [
+        -0.19869877915564144,
+        5.551576886441828
+      ],
+      [
+        -0.19866637334703727,
+        5.551474027518971
+      ],
+      [
+        -0.19865345538824794,
+        5.55147805924482
+      ]
+    ],
+    "conflictingRoadId": 522486265,
+    "roadWidthMetres": 11,
+    "additionalMarginMetres": 0.6,
+    "reason": "Selected historical estimate intersects the released carriageway width/margin. Hold the whole piece, do not translate/thin-clip it or edit the road to pass. Extent/width/road-edge alignment need independent source review.",
+    "constructed": false
+  },
+  "currentAppearanceAccepted": false,
+  "groundPaintAccepted": false,
+  "privateAdmissionGranted": false
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "area": "Osu / OSU-01",
+  "sourceId": 514875713,
+  "osmType": "way",
+  "nativeSource": "docs/realism/liberia-wave-native.json",
+  "nativeSourceSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "title": "Liberia Road western carriageway south-adjoining straight section: two selected physical kerb edges",
+  "url": "https://www.google.com/maps/@5.55084,-0.19855,134m/data=!3m1!1e3",
+  "captureDate": null,
+  "captureMonth": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "reviewDate": "2026-11-03",
+  "credit": "Google Maps satellite display; Airbus / Maxar Technologies imagery attribution",
+  "rights": "Research only. Screenshot retained in ignored local cache; no source pixels redistributed or used in runtime textures.",
+  "dateCaution": "Copyright2026 and the current browser/map review date do not date the imagery. Independent acquisition from earlier Esri imagery is unestablished.",
+  "viewport": [
+    1106,
+    902
+  ],
+  "pixelFrame": {
+    "imageWidth": 1106,
+    "imageHeight": 902,
+    "beforeViewport": [
+      1106,
+      902
+    ],
+    "afterViewport": [
+      1106,
+      902
+    ],
+    "beforeAfterObserved": true
+  },
+  "imageSha256": "6477ec0d4c07e4736a696931e4db8617587aa28c19626c6d1662ffcf1c5e3a7a",
+  "coordinateControls": [
+    {
+      "pixel": [
+        500,
+        429
+      ],
+      "position": [
+        -0.198621,
+        5.550869
+      ]
+    },
+    {
+      "pixel": [
+        800,
+        300
+      ],
+      "position": [
+        -0.198219,
+        5.551042
+      ]
+    },
+    {
+      "pixel": [
+        900,
+        700
+      ],
+      "position": [
+        -0.198085,
+        5.550508
+      ]
+    },
+    {
+      "pixel": [
+        250,
+        650
+      ],
+      "position": [
+        -0.198956,
+        5.550574
+      ]
+    }
+  ],
+  "coordinateMethod": "Native right-click map menu, latitude/longitude rounded to six decimal places. First three fit the local north-up display; fourth is withheld. These are provider display coordinates, not surveyed ground control.",
+  "maximumWithheldResidualMetres": 0.2,
+  "edges": [
+    {
+      "id": "western-roadside-kerb",
+      "pixels": [
+        [
+          500,
+          429
+        ],
+        [
+          533,
+          518
+        ],
+        [
+          570,
+          613
+        ],
+        [
+          610,
+          713
+        ]
+      ]
+    },
+    {
+      "id": "western-face-of-central-median",
+      "pixels": [
+        [
+          550,
+          449
+        ],
+        [
+          582,
+          533
+        ],
+        [
+          617,
+          625
+        ],
+        [
+          655,
+          720
+        ]
+      ]
+    }
+  ],
+  "pixelSelectionUncertainty": 4,
+  "segmentIndex": 0,
+  "stations": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "scope": "Straight western-carriageway section immediately south of the selected wall approach. The northern junction/rounded median bulb and full wall-span kerbs are outside this sampled edge interval. No extrapolation.",
+  "streetContext": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uXgeYwdZPiJdXzRu1HTDKg&heading=90&pitch=0",
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "availableCaptureMonthsObserved": [
+      "2024-09",
+      "2016-01"
+    ],
+    "credit": "Google Street View",
+    "rights": "Research only; no pixels redistributed.",
+    "meaning": "East-facing opposite-kerb/rounded median context; rotation of the already registered D panorama, not a new independent camera or source-date proof."
+  },
+  "currentConditionAccepted": false,
+  "physicalWidthSurveyed": false,
+  "opticalCalibrationVerified": false,
+  "groundDatumVerified": false,
+  "fullWallApproachResolved": false,
+  "runtimeActivationAllowed": false,
+  "pixelSelectionUncertaintyMeaning": "Estimated Euclidean pixel radius per selected edge vertex; propagated with the transform maximum singular value and a conservative segment/station-intersection gain. Conditional on the selected edges and endpoint-radius estimate; unknown georeferencing, identity and optical error are additional."
+}

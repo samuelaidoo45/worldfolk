@@ -1,0 +1,16 @@
+{
+  "provider": "Ghana Statistical Service",
+  "providerPage": "https://statsbank.statsghana.gov.gh/index.html",
+  "url": "https://statsbank.statsghana.gov.gh/assets/geofiles.zip",
+  "reviewed": "2026-10-24",
+  "geographyEdition": "2021 Population and Housing Census; District_261.json selected explicitly",
+  "providerLastModified": "Sat, 07 Oct 2023 16:50:13 GMT",
+  "etag": "75d56a573ef9d91:0",
+  "bytes": 27390495,
+  "sha256": "a37f1f556283f825194b5a4251f17526e98a2797b273d604e0022a35f67518bb",
+  "archiveCrcVerified": true,
+  "projection": "WGS84 geographic degrees, as stated in District_261.prj; TopoJSON scale/translate retained",
+  "sourcePath": ".cache/city-production/sources/gss-geofiles-2021.zip",
+  "rights": "Public official download for comparison; redistribution licence not established, so raw geometry is not bundled.",
+  "note": "Archive also contains a folder named Districts_271 with District_272 files. Do not treat that alternate topology as the 261-district census geography or current legal boundaries without separate review."
+}

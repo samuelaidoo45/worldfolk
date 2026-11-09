@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Worldfolk animated crowd check</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#253637;color:#fff;font:13px system-ui}canvas{position:fixed;inset:0;width:100%;height:100%}aside{position:fixed;top:8px;left:8px;max-width:340px;background:#102327ed;padding:12px;border-radius:8px}button{margin:3px;padding:7px}pre{font-size:10px;max-height:32vh;overflow:auto;white-space:pre-wrap}h1{font-size:18px}</style>
+<canvas id="scene"></canvas><aside><h1>Animated crowd · synthetic check</h1><p>22 real local character rigs. No accounts or API writes. Desktop fixture results are not phone or full-game acceptance.</p><button id="baseline">Original draws</button><button id="batch">Batched draws</button><button id="motion">Toggle motion</button><button id="measure">Compare 180 frames each</button><button id="shadows">Toggle shadow validation</button><button id="lose">Lose context</button><button id="restore">Restore context</button><button id="dispose">Dispose crowd</button><pre id="report">Loading character assets…</pre></aside>
+<script>window.addEventListener('error',e=>document.querySelector('#report').textContent='Error: '+e.message);window.addEventListener('unhandledrejection',e=>document.querySelector('#report').textContent='Error: '+String(e.reason?.message||e.reason))</script>
+<script type="module">
+import * as THREE from '../three.module.js';
+import {createRiggedActor,loadHumanTemplate} from '../human-character.js';
+import {interiorRenderer,instanceAnimatedModels,disposeScene} from '../render-utils.js';
+const canvas=document.querySelector('#scene'),report=document.querySelector('#report'),renderer=interiorRenderer(canvas),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(48,innerWidth/innerHeight,.1,100);
+renderer.setSize(innerWidth,innerHeight,false);renderer.shadowMap.enabled=false;scene.background=new THREE.Color(0xb3c8cc);scene.add(new THREE.HemisphereLight(0xe2f0ff,0x6c5544,2));const sun=new THREE.DirectionalLight(0xfff0da,3);sun.position.set(4,9,7);scene.add(sun);camera.position.set(11,9,17);camera.lookAt(0,1,0);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(30,25),new THREE.MeshStandardMaterial({color:0x908d7a,roughness:.9}));floor.rotation.x=-Math.PI/2;floor.position.y=-.03;scene.add(floor);
+const [male,female]=await Promise.all([loadHumanTemplate('Male'),loadHumanTemplate('Female')]);
+const actors=Array.from({length:22},(_,i)=>createRiggedActor(i%2?female:male,i%2?'👩🏾':'👨🏽','synthetic-crowd-'+i)),container=new THREE.Group();scene.add(container);
+let crowd=null,mode='original',moving=false,run=null,results=[],last=0,frame=0,disposed=false,shadows=false,recoveryExtension=null,lastSwitchMs=0,firstSubmitMs=0,firstFramePending=false;
+actors.forEach((a,i)=>{a.animate(1+i*.19,false,{action:i%5===0?'sit':'dance'});a.group.position.set((i%6-2.5)*2,0,(Math.floor(i/6)-1.5)*2.5);a.group.rotation.y=(i%3-1)*.35;a.group.traverse(o=>{o.castShadow=false})});
+function switchMode(value){const started=performance.now();crowd?.dispose();crowd=null;for(const a of actors)a.group.removeFromParent();container.clear();mode=value;if(value==='batched'){crowd=instanceAnimatedModels(actors.map(a=>a.group),{renderer});container.add(crowd.group)}else actors.forEach(a=>container.add(a.group));renderer.resetEntryPreparation?.();lastSwitchMs=performance.now()-started;firstFramePending=true}
+function stats(){return {mode,frame,moving,shadows,lastSwitchMs,firstSubmitMs,entry:renderer.entryStatus,device:{userAgent:navigator.userAgent,viewport:[innerWidth,innerHeight],dpr:devicePixelRatio},draws:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,textures:renderer.info.memory.textures,crowd:crowd?.stats||null,shader:renderer.graphicsHealth.snapshot(),run,results}}
+function show(){report.textContent=JSON.stringify(stats(),null,2)}
+function summary(values){const sorted=[...values].sort((a,b)=>a-b);return {samples:values.length,p50:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)],max:sorted.at(-1)}}
+function start(value){switchMode(value);run={mode:value,warmup:30,frames:[],submit:[],interrupted:false};last=0}
+document.querySelector('#baseline').onclick=()=>{run=null;switchMode('original')};document.querySelector('#batch').onclick=()=>{run=null;switchMode('batched')};document.querySelector('#motion').onclick=()=>moving=!moving;
+document.querySelector('#measure').onclick=()=>{results=[];moving=true;start('original')};document.querySelector('#dispose').onclick=()=>{disposed=true;crowd?.dispose();for(const a of actors)disposeScene(a.group);container.clear();renderer.render(scene,camera);show()};
+document.querySelector('#shadows').onclick=()=>{run=null;shadows=!shadows;renderer.shadowMap.enabled=shadows;renderer.shadowMap.autoUpdate=true;sun.castShadow=shadows;sun.shadow.mapSize.set(512,512);sun.shadow.camera.left=sun.shadow.camera.bottom=-12;sun.shadow.camera.right=sun.shadow.camera.top=12;floor.receiveShadow=shadows;actors.forEach(a=>a.group.traverse(o=>{if(o.isMesh)o.castShadow=shadows}));switchMode(mode)};
+document.querySelector('#lose').onclick=()=>{run=null;recoveryExtension=renderer.getContext().getExtension('WEBGL_lose_context');recoveryExtension?.loseContext()};
+document.querySelector('#restore').onclick=()=>recoveryExtension?.restoreContext();
+document.addEventListener('visibilitychange',()=>{if(run&&document.hidden)run.interrupted=true});
+switchMode('original');
+function render(now){requestAnimationFrame(render);if(disposed||document.hidden)return;frame++;
+ const begin=performance.now();if(moving)actors.forEach((a,i)=>{a.animate(now/1000+i*.19,true,{speed:1.7});a.group.position.y=0});crowd?.update();renderer.render(scene,camera);const submit=performance.now()-begin;if(firstFramePending&&renderer.entryStatus.frame>0){firstSubmitMs=submit;firstFramePending=false}
+ if(run&&renderer.entryStatus.ready){if(run.warmup>0)run.warmup--;else{if(last)run.frames.push(now-last);run.submit.push(submit)}last=now;
+  if(run.frames.length>=180){results.push({mode:run.mode,interrupted:run.interrupted,frameMs:summary(run.frames),cpuSubmitMs:summary(run.submit),draws:renderer.info.render.calls,triangles:renderer.info.render.triangles,paletteBytes:crowd?.stats.paletteBytes||0,shaderErrors:renderer.graphicsHealth.snapshot().failures});if(run.mode==='original')start('batched');else{run=null;moving=false}}}
+ if(frame%30===0)show();
+}
+show();requestAnimationFrame(render);
+</script></html>

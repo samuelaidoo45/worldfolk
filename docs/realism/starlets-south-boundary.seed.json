@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sourceId": 314034328,
+  "referenceId": "starlets-south-stepped-2024",
+  "reviewed": "2026-11-02",
+  "candidate": {
+    "frontSpanMetres": [
+      -2.3,
+      2.3
+    ],
+    "outwardOffset": 15,
+    "thickness": 0.4,
+    "ring": [
+      [
+        -0.19826294962721666,
+        5.550993149041695
+      ],
+      [
+        -0.19822412720834634,
+        5.551007793339078
+      ],
+      [
+        -0.19822540662504315,
+        5.551011153371251
+      ],
+      [
+        -0.19826422904391347,
+        5.550996509073867
+      ],
+      [
+        -0.19826294962721666,
+        5.550993149041695
+      ]
+    ]
+  },
+  "status": "held-road-margin-conflict",
+  "conflictingRoad": 1096884134,
+  "roadName": "Starlets '91 Road",
+  "roadWidthSurveyed": false,
+  "clearanceMargin": 0.6,
+  "constructed": false,
+  "translatedOrClipped": false,
+  "note": "Historical visible cream/blue curved wall, but this selected placement overlaps the released southern carriageway/class-width margin. Preserve whole candidate. Independent boundary/road-edge alignment is needed; no wall/gate/ground/public-admission claim."
+}

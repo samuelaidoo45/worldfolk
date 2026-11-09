@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-10-29",
+  "block": "osu-finance-drive-close",
+  "purpose": "Review native road alignment and missing entrance/access evidence without activating current map data.",
+  "sourcePolicy": "city-source-policy.json",
+  "sources": [
+    {
+      "nativeId": "way/11691142",
+      "url": "https://api.openstreetmap.org/api/0.6/way/11691142/full.json",
+      "retrievedAt": "2026-10-29T09:59:55.332709+00:00",
+      "responseSha256": "ec1ea50793a179b148cff44399cd2586db5eb8696937a2046306415209ab8df8",
+      "rawReviewPath": ".cache/city-finance-access/way-11691142-full.json",
+      "version": 23,
+      "lastMapEditAt": "2025-10-19T09:27:41Z",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-10-29",
+      "credit": "OpenStreetMap contributors",
+      "rights": "OSM database: ODbL 1.0; https://www.openstreetmap.org/copyright",
+      "tags": {
+        "highway": "unclassified",
+        "name": "Finance Drive",
+        "surface": "asphalt"
+      },
+      "nativeNodeIds": [
+        1375249847,
+        4457015765,
+        4369634551,
+        9901795755,
+        5759577000,
+        1803019774,
+        11414001780,
+        2979002204,
+        6008119924,
+        3579273185,
+        104594254
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1975125,
+            5.549312
+          ],
+          [
+            -0.1971973,
+            5.5493027
+          ],
+          [
+            -0.1967736,
+            5.549262
+          ],
+          [
+            -0.1963657,
+            5.5492276
+          ],
+          [
+            -0.1961252,
+            5.5492073
+          ],
+          [
+            -0.1959602,
+            5.5491913
+          ],
+          [
+            -0.1951474,
+            5.5491252
+          ],
+          [
+            -0.1949932,
+            5.549109
+          ],
+          [
+            -0.1948196,
+            5.5490744
+          ],
+          [
+            -0.1945869,
+            5.5490724
+          ],
+          [
+            -0.1943529,
+            5.5490831
+          ]
+        ]
+      },
+      "activeSourcePath": "public/maps/accra-v1/source-road-0.geojson.gz",
+      "activeSourceSha256": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "activeProperties": {
+        "class": "street",
+        "name": "Finance Drive",
+        "surface": "asphalt",
+        "oneway": 0,
+        "structure": "none",
+        "layer": 0
+      },
+      "exactCoordinatesMatch": true,
+      "accessStatus": "unverified; absent access tags do not prove unrestricted entry",
+      "gateStatus": "no barrier tagged on the returned way nodes; not proof of absence nearby",
+      "physicalWidthStatus": "untagged; retained class default is an estimate",
+      "currentAppearanceAccepted": false,
+      "mappedBarriers": [],
+      "surfaceStatus": "explicit asphalt tag"
+    },
+    {
+      "nativeId": "way/439346944",
+      "url": "https://api.openstreetmap.org/api/0.6/way/439346944/full.json",
+      "retrievedAt": "2026-10-29T09:59:55.335401+00:00",
+      "responseSha256": "51276537397225c49e1ca915fceef1a06c32568b011d3a39e138c82fd3fc2267",
+      "rawReviewPath": ".cache/city-finance-access/way-439346944-full.json",
+      "version": 7,
+      "lastMapEditAt": "2024-10-11T06:19:19Z",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-10-29",
+      "credit": "OpenStreetMap contributors",
+      "rights": "OSM database: ODbL 1.0; https://www.openstreetmap.org/copyright",
+      "tags": {
+        "highway": "service",
+        "maxspeed": "30",
+        "name": "Finance Close"
+      },
+      "nativeNodeIds": [
+        4369634551,
+        4369634548,
+        9939117197,
+        9939117196,
+        9939117195
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1967736,
+            5.549262
+          ],
+          [
+            -0.1967066,
+            5.5485457
+          ],
+          [
+            -0.1966891,
+            5.5484958
+          ],
+          [
+            -0.1966515,
+            5.5484785
+          ],
+          [
+            -0.1964182,
+            5.5485118
+          ]
+        ]
+      },
+      "activeSourcePath": "public/maps/accra-v1/source-road-0.geojson.gz",
+      "activeSourceSha256": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "activeProperties": {
+        "class": "service",
+        "name": "Finance Close",
+        "surface": "paved",
+        "oneway": 0,
+        "structure": "none",
+        "layer": 0
+      },
+      "exactCoordinatesMatch": true,
+      "accessStatus": "unverified; absent access tags do not prove unrestricted entry",
+      "gateStatus": "no barrier tagged on the returned way nodes; not proof of absence nearby",
+      "physicalWidthStatus": "untagged; retained class default is an estimate",
+      "currentAppearanceAccepted": false,
+      "mappedBarriers": [],
+      "surfaceStatus": "untagged; serialized paved value is a derived baseline, not a measured surface extent"
+    },
+    {
+      "nativeId": "way/607815920",
+      "url": "https://api.openstreetmap.org/api/0.6/way/607815920/full.json",
+      "retrievedAt": "2026-10-29T09:59:55.337698+00:00",
+      "responseSha256": "60fe9efa7c074593e835746f95b1ce9b42bf87c649b717e0d3578a1174f543d5",
+      "rawReviewPath": ".cache/city-finance-access/way-607815920-full.json",
+      "version": 4,
+      "lastMapEditAt": "2024-09-18T17:20:12Z",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-10-29",
+      "credit": "OpenStreetMap contributors",
+      "rights": "OSM database: ODbL 1.0; https://www.openstreetmap.org/copyright",
+      "tags": {
+        "highway": "service",
+        "maxspeed": "30"
+      },
+      "nativeNodeIds": [
+        5759577000,
+        5759914279,
+        5759576999,
+        5759576998,
+        6008119905
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1961252,
+            5.5492073
+          ],
+          [
+            -0.1961218,
+            5.5492599
+          ],
+          [
+            -0.1961284,
+            5.5493461
+          ],
+          [
+            -0.1966408,
+            5.5493334
+          ],
+          [
+            -0.1966596,
+            5.5493414
+          ]
+        ]
+      },
+      "activeSourcePath": "public/maps/accra-v1/source-road-0.geojson.gz",
+      "activeSourceSha256": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "activeProperties": {
+        "class": "service",
+        "name": "",
+        "surface": "paved",
+        "oneway": 0,
+        "structure": "none",
+        "layer": 0
+      },
+      "exactCoordinatesMatch": true,
+      "accessStatus": "way has no access tag; returned gate node is tagged permissive, not unrestricted public right of entry",
+      "gateStatus": "mapped gate; current open/closed state, operating hours and appearance remain unverified",
+      "physicalWidthStatus": "untagged; retained class default is an estimate",
+      "currentAppearanceAccepted": false,
+      "mappedBarriers": [
+        {
+          "nativeId": "node/5759914279",
+          "url": "https://www.openstreetmap.org/node/5759914279",
+          "version": 3,
+          "lastMapEditAt": "2026-01-09T06:25:43Z",
+          "position": [
+            -0.1961218,
+            5.5492599
+          ],
+          "tags": {
+            "access": "permissive",
+            "barrier": "gate"
+          }
+        }
+      ],
+      "surfaceStatus": "untagged; serialized paved value is a derived baseline, not a measured surface extent"
+    },
+    {
+      "nativeId": "way/607865935",
+      "url": "https://api.openstreetmap.org/api/0.6/way/607865935/full.json",
+      "retrievedAt": "2026-10-29T09:59:55.339722+00:00",
+      "responseSha256": "9d4b81f7fa34e1c8bfd84bfc95fc5dab6b01a36b53f60e2b149eed9b8ad94c37",
+      "rawReviewPath": ".cache/city-finance-access/way-607865935-full.json",
+      "version": 3,
+      "lastMapEditAt": "2024-09-18T17:36:05Z",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-10-29",
+      "credit": "OpenStreetMap contributors",
+      "rights": "OSM database: ODbL 1.0; https://www.openstreetmap.org/copyright",
+      "tags": {
+        "highway": "service",
+        "maxspeed": "30"
+      },
+      "nativeNodeIds": [
+        5759576999,
+        5759914281,
+        6008119917,
+        6008119916,
+        5759914280
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.1961284,
+            5.5493461
+          ],
+          [
+            -0.195871,
+            5.5493621
+          ],
+          [
+            -0.1958629,
+            5.5493701
+          ],
+          [
+            -0.1958549,
+            5.5493841
+          ],
+          [
+            -0.1958656,
+            5.5496994
+          ]
+        ]
+      },
+      "activeSourcePath": "public/maps/accra-v1/source-road-0.geojson.gz",
+      "activeSourceSha256": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "activeProperties": {
+        "class": "service",
+        "name": "",
+        "surface": "paved",
+        "oneway": 0,
+        "structure": "none",
+        "layer": 0
+      },
+      "exactCoordinatesMatch": true,
+      "accessStatus": "unverified; absent access tags do not prove unrestricted entry",
+      "gateStatus": "no barrier tagged on the returned way nodes; not proof of absence nearby",
+      "physicalWidthStatus": "untagged; retained class default is an estimate",
+      "currentAppearanceAccepted": false,
+      "mappedBarriers": [],
+      "surfaceStatus": "untagged; serialized paved value is a derived baseline, not a measured surface extent"
+    }
+  ],
+  "conclusion": "All four active road lines exactly match the retrieved OSM node coordinates. Service way607815920 includes native gate node5759914279 tagged barrier=gate and access=permissive, last edited9January2026. This supports a mapped permission-dependent gate, not its current operation or visual appearance. Road width, side surfaces, drainage, current gate state and whole-block access remain open. No runtime road, gate, access rule or active map is changed.",
+  "runtimeChanged": false,
+  "activeMapChanged": false,
+  "wholeBlockAccepted": false
+}

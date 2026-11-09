@@ -15,5 +15,5 @@ export function oakKit(group){
  function lounger(x,z){box(m.dark,1.05,.24,2.3,x,.25,z);box(m.white,.96,.14,1.8,x,.44,z-.15);const b=box(m.beige,.96,.13,.9,x,.74,z+.78);b.rotation.x=.65;box(m.mustard,.4,.3,.12,x,.9,z+.74);}
  function coping(r){for(let i=1;i<r.length;i++){const a=r[i-1],b=r[i],o=box(m.stone,Math.hypot(b[0]-a[0],b[1]-a[1]),.12,.28,(a[0]+b[0])/2,.09,(a[1]+b[1])/2);o.rotation.y=-Math.atan2(b[1]-a[1],b[0]-a[0]);}}
  const finish=()=>{enhanceMaterials(group);batchStaticMeshes(group)};
- return {m,mesh,box,poly,sign,beam,chair,plant,palm,parasol,lounger,coping,finish};
+ return {group,m,mesh,box,poly,sign,beam,chair,plant,palm,parasol,lounger,coping,finish};
 }

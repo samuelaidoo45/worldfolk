@@ -1,0 +1,133 @@
+{
+  "sourceFile": "docs/realism/valco-pwd-gate-source.json",
+  "inputs": {
+    "docs/realism/valco-pwd-gate-source.json": "2bf432241bf4c79e670f4ca7cce580e7c64bd77424b0d80af00b237689766476",
+    "docs/realism/valco-pwd-link-source.json": "251bf3e1c90ef57c3aa9154cfd7b2f93d0279595d2e85e3efae44afe7173d5ee",
+    ".cache/city-valco-pwd-gate/south-east.jpg": "ca33f9bc54e791be9774f8780435e903e457d6d16dae9dc5e351cf380e7c09b7",
+    ".cache/city-valco-pwd-gate/centre-east.jpg": "5ca1c671af70ea7634c523254ae333abf1e5efad2fe4a5bb213ac6700724fe12",
+    ".cache/city-valco-pwd-gate/centre-southeast.jpg": "901c7e1357f499eb410130c606946693ed59d7746a46b3f6688f6f4d08a5bd81",
+    ".cache/city-valco-pwd-gate/north-southeast.jpg": "e22dbb6dabd6d218c4602c971d09996094463115642599d226f3b6cb7525012f",
+    ".cache/city-valco-pwd/mid-east.jpg": "1de6db310093a1c2ae88838c8988a712b08ee943f9173a3b3b6a41ac9ac08a9d"
+  },
+  "controls": {
+    "inSouth": {
+      "position": [
+        -0.19674647149513272,
+        5.550490701384175
+      ],
+      "residuals": [
+        0.1000091120632875,
+        0.26249604445144037,
+        0.2548827336262969
+      ],
+      "maxResidualMetres": 0.26249604445144037,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "inNorth": {
+      "position": [
+        -0.19671592999864926,
+        5.550545381390046
+      ],
+      "residuals": [
+        0.08952655438697299,
+        0.09109340185850634,
+        0.08830773806536385
+      ],
+      "maxResidualMetres": 0.09109340185850634,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "outSouth": {
+      "position": [
+        -0.19666580368810654,
+        5.550631382196495
+      ],
+      "residuals": [
+        8.881784197001252e-16,
+        0
+      ],
+      "maxResidualMetres": 8.881784197001252e-16,
+      "independentThirdRay": false,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "outNorth": {
+      "position": [
+        -0.19663509180159247,
+        5.550686327724376
+      ],
+      "residuals": [
+        0.150829807407165,
+        0.20208710695607524,
+        0.05430728995107259
+      ],
+      "maxResidualMetres": 0.20208710695607524,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "board": {
+      "position": [
+        -0.19671498056177297,
+        5.550571769609621
+      ],
+      "residuals": [
+        0.022787688390068617,
+        0.017846496388976618,
+        0.014501223044749878
+      ],
+      "maxResidualMetres": 0.022787688390068617,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "entranceTree": {
+      "position": [
+        -0.19669404041598207,
+        5.550470902325162
+      ],
+      "residuals": [
+        0.07986455444565088,
+        0.18197128722424338,
+        0.13951188811759963
+      ],
+      "maxResidualMetres": 0.18197128722424338,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    }
+  },
+  "inbound": {
+    "position": [
+      -0.196731200746891,
+      5.550518041387111
+    ],
+    "heading": 119.07102961368093,
+    "width": 6.964362449360162
+  },
+  "outbound": {
+    "position": [
+      -0.19665044774484952,
+      5.550658854960435
+    ],
+    "heading": 119.08852914833813,
+    "width": 6.999369654929008
+  },
+  "gap": 11.067961902098988,
+  "boardPosition": [
+    -0.19671498056177297,
+    5.550571769609621
+  ],
+  "currentConditionAccepted": false,
+  "privateAccessVerified": false,
+  "treePlacementStatus": "held-pending-native-building-and-canopy-reconciliation"
+}

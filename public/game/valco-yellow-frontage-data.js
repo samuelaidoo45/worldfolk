@@ -1,0 +1,2 @@
+// Historical finishes on the retained native northeast plate.
+export const VALCO_YELLOW_FRONTAGE = {"sourceId":1762890722,"rings":[[[-0.1967142,5.5508704],[-0.1967128,5.5508459],[-0.1967745,5.5508425],[-0.1967758,5.5508671],[-0.1967142,5.5508704]]],"observedFaces":[0,3],"wallColour":"#ecebe3","plinthColour":"#596573","fasciaColour":"#29425a","plinthHeightEstimated":0.44,"fasciaHeightEstimated":0.16,"retainedHeightMetres":4.5,"finishCaptureMonth":"2024-08","currentAppearanceAccepted":false,"fullBuildingAccepted":false};

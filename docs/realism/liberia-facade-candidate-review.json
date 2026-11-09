@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-notched-facade-candidate",
+  "reviewed": "2026-11-04",
+  "status": "all-candidate-window-bindings-held-or-rejected",
+  "nativeBuildingContextId": 1275502116,
+  "nativeGeometrySha256": "9fb6d9488904809f886b59f3266f18fce87f63c4a526b33fc04b733412ab3208",
+  "controls": [
+    {
+      "id": "provisional-south-window-start",
+      "pixelsX": [
+        726,
+        1280,
+        865
+      ],
+      "observedSharpInEverySelectedView": false,
+      "reason": "D selection is obscured by the foreground trunk. A low relative residual cannot establish this window correspondence or bind it to the native facade. Relative consistency is not absolute position/identity; retain the original native plane and do not project/translate the observation to force a window.",
+      "status": "held-no-native-facade-binding",
+      "relativeFit": {
+        "position": [
+          -0.19874472452502331,
+          5.55078762654241
+        ],
+        "residuals": [
+          0.1595450571892254,
+          0.1061321539797273,
+          0.06016995029535366
+        ],
+        "maxResidualMetres": 0.1595450571892254,
+        "independentThirdRay": true,
+        "estimated": true,
+        "absoluteAccuracyMetres": null,
+        "currentAppearanceAccepted": false
+      },
+      "nativePlaneOffsetMetres": 0.7428707124736187,
+      "nativeFraction": 0.6360217512555174,
+      "accepted": false
+    },
+    {
+      "id": "provisional-south-window-end",
+      "pixelsX": [
+        814,
+        1459,
+        900
+      ],
+      "observedSharpInEverySelectedView": true,
+      "reason": "Provisional edge pairing for independent-ray consistency review; no construction binding granted.",
+      "status": "rejected-inconsistent-rays",
+      "accepted": false,
+      "diagnostic": "Inconsistent control; inspect correspondence rather than force a fit"
+    },
+    {
+      "id": "provisional-north-window-start",
+      "pixelsX": [
+        892,
+        1531,
+        null
+      ],
+      "observedSharpInEverySelectedView": false,
+      "reason": "Third-origin counterpart obscured/off-view; two remaining origins are weakly conditioned.",
+      "status": "rejected-weak-ray-geometry",
+      "accepted": false,
+      "diagnostic": "Parallel or weakly conditioned sightlines"
+    },
+    {
+      "id": "provisional-north-window-end",
+      "pixelsX": [
+        974,
+        1718,
+        null
+      ],
+      "observedSharpInEverySelectedView": false,
+      "reason": "Third-origin counterpart obscured/off-view; two remaining origins are weakly conditioned.",
+      "status": "rejected-weak-ray-geometry",
+      "accepted": false,
+      "diagnostic": "Parallel or weakly conditioned sightlines"
+    }
+  ],
+  "sourceIds": [],
+  "nativeOwnersAdded": false,
+  "runtimeActivated": false,
+  "facadeConstructed": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "geometryCreated": false,
+  "frames": [
+    {
+      "cameraId": "a",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "c",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "headerMatchesRecordedViewport": true,
+      "frameMatches": null,
+      "beforeAfterViewportProvenanceMissing": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "allCaptureFrameProvenanceComplete": false,
+  "inputSha256": {
+    "docs/realism/liberia-facade-candidate-source.json": "fa0a3689d2ace03b2e906eda2ee050314ed2ebf44f3f547cc6b78487c280d376",
+    "docs/realism/liberia-paving-notch-source.json": "277a12662460a188dffbb538b84390387a209410ebb8e0eb4ad019e0d248bf30",
+    "docs/realism/liberia-wave-source.json": "d6817c8d3a9d0b155d646fcf9317e9b44d3096127cddc45a06a0dd34a470af92",
+    ".cache/city-liberia-paving-extent/camera-a.jpg": "d1219f0dbdf4b28c8de1de5e20a78ca08abe88b21b59b9e121269a9c15c31e01",
+    ".cache/city-liberia-paving-extent/camera-d.jpg": "b6eb66d017bf4a43cee630ac22d039c0649d6c37e15587a046116f69614b4fba",
+    ".cache/city-liberia-wave/camera-c.jpg": "3abbcb7cf5fd68c428695a66fa8c9913cad8833bb627c952c6df2cbb7e19d026",
+    "public/game/trade-west-north-data.js": "9c3c1c332158a1983b4b5ced4f81ef5b783cc3906c1cbf1d29602981edd536b4",
+    "scripts/city/facade-candidate-review.mjs": "16ab9027260e6dba277249708f683a9f628703eae73de423f06511d841fb40d7",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/realism/review-liberia-facade.mjs": "d56605315674819676059b0885143838701650d540eb756e1ac7a5bd5feef4e2"
+  }
+}

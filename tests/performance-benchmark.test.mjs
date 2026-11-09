@@ -16,13 +16,14 @@ test('cold-entry wait is explicit and shader failures invalidate a run',()=>{con
 test('phase timings retain spikes, split startup and settled work and ignore missing values',()=>{
  const b=createBenchmarkCapture({durationMs:1000,startupMs:500});b.start(0);
  b.sample(0);b.sample(100,{phaseCpuMs:{preparation:80,streaming:NaN}});
- b.sample(500,{phaseCpuMs:{preparation:2,streaming:35,crowd:-1}});
+ b.sample(500,{phaseCpuMs:{preparation:2,streaming:35,vegetation:7,crowd:-1}});
  b.sample(1000,{phaseCpuMs:{preparation:3,streaming:1}});
  const r=b.report();assert.equal(r.schema,4);
  assert.equal(r.phaseCpuMs.preparation.startup.maxMs,80);
  assert.equal(r.phaseCpuMs.preparation.settled.samples,2);
  assert.equal(r.phaseCpuMs.streaming.settled.maxMs,35);
  assert.equal(r.phaseCpuMs.streaming.startup.samples,0);
+ assert.equal(r.phaseCpuMs.vegetation.settled.maxMs,7);
  assert.equal(r.phaseCpuMs.crowd.settled.samples,0);
  b.start(2000);assert.equal(b.report().phaseCpuMs.preparation.settled.samples,0);
 });

@@ -2,22 +2,67 @@
 
 Runtime maps, glyphs, search and route data are static assets on this site's own
 Cloudflare deployment. No public OSM tile, Nominatim or routing servers are used.
-The extract covers [-0.40, 5.40, 0.12, 5.83]; the game remains bounded to Accra.
+The active `accra-v1` extract covers [-0.40, 5.40, 0.12, 5.83]. A larger
+29-district candidate is prepared separately; it is **not activated**. See the
+[regional summary](../../docs/realism/regional-map-candidate-summary.json) and
+[bundle record](../../docs/realism/regional-map-bundle-summary.json).
 
-1. Download `https://download.geofabrik.de/africa/ghana-latest.osm.pbf` once.
-2. Create a Python virtual environment and install `osmium==4.3.1 shapely==2.2.0`.
-3. Run `python scripts/maps/extract.py /path/ghana.osm.pbf /tmp/accra-map`.
-4. Run `python scripts/maps/compact-graph.py /tmp/accra-map/graph.json`, then
-   `node scripts/maps/build-tiles.mjs /tmp/accra-map`.
-5. Run `node scripts/maps/pack-graph.mjs`, then
-   `node scripts/maps/fetch-fonts.mjs /tmp/accra-map`.
-6. Run `node scripts/maps/build-street-search.mjs` to generate the named-street search index.
-7. Run the map tests, build, then deploy the site normally.
+## Prepare an immutable candidate
 
-The PBF, raw intermediate layers and tools are build-time only. The map asset
-folder is versioned: use a new folder name when updating data, and update
-`config.js` and the server graph asset path together. `_headers` caches map data;
-reusing an immutable asset URL with different bytes is unsafe.
+1. Use the exact dated URL and checksum in
+   [`map-source-candidate.json`](../../docs/realism/map-source-candidate.json).
+   Verify the downloaded PBF against that pin; do not substitute a mutable
+   `ghana-latest` snapshot while retaining the old pin.
+2. Create a build-only Python virtual environment with
+   `osmium==4.3.1 shapely==2.2.0`. Inspect `extract.py --help` for explicit regional
+   boundaries and connector/offshore context options. The current extraction
+   recipe and source hashes are recorded with the candidate. Pass `--source-pin`
+   and `--legacy-manifest public/maps/accra-v1/manifest.json` to retain old
+   support geography from the fresh PBF. Legacy support stays outside regional
+   completion accounting. Never overwrite an existing candidate.
+3. Keep the raw candidate's `layers.json`, `graph.json`, `places.json` and
+   `source.json` unchanged. Build into a **new** directory:
+
+   ```sh
+   node --max-old-space-size=768 scripts/maps/build-tiles.mjs \
+     --input .cache/city-production/accra-20261022-retained-candidate \
+     --out .cache/city-production/bundles/accra-20261022-v3 \
+     --source-pin docs/realism/map-source-candidate.json
+   ```
+
+   An existing output is refused. Choose a new version for a changed recipe.
+   The builder streams lossless source archives (50,000 features per chunk),
+   indexes at most 10,000 features per batch and spools tile fragments to disk.
+   It compacts/packs a private graph copy and generates street search. Do not
+   compact the original audit graph or run the old no-argument helper commands.
+4. Verify every asset against `integrity.json` and its hash in `manifest.json`.
+   Run `node --test tests/map-bundle.test.mjs` plus the regional extraction and
+   ownership checks. The build validates source hashes again before atomically
+   renaming a complete staging directory into the final immutable prefix.
+5. Font preparation is separate; review its inputs before using `fetch-fonts.mjs`.
+   This builder does not download glyphs, overwrite vendor libraries, activate
+   map URLs, create a hosting service or deploy anything.
+
+An exclusive `.lock` protects each output. A killed process may leave a lock and
+private staging directory. Verify that the specific owning job has terminated
+before removing its own leftovers; a timeout or old timestamp is not proof.
+
+The 24 October retained-coverage v3 build produced 10,855 tiles / 171,227,713 tile bytes with
+a Node peak RSS of 604,913,664 bytes under a 768 MB heap cap. This is an offline
+build measurement, excludes Python child peak memory, and is not gameplay FPS.
+The prior whole-source indexing attempt exhausted a 4 GB heap. Configured tile
+and asset budgets are project guards, not a statement of provider account limits.
+
+## Activation is a separate migration
+
+The PBF, raw intermediate layers and tools are build-time only. Use a new asset
+prefix and update client `config.js`, server graph paths and region validation
+together. `_headers` caches map data; reusing an immutable URL with changed bytes
+is unsafe. Require the native edge/coast witness (see the [pipeline](../../docs/realism/city-production.md)),
+authored ownership/T3 missing-cover
+reconciliation, saved-life compatibility, official district/locality review and
+playable/device acceptance before activation. Keep the current map and saved
+lives unchanged while these gates remain open.
 
 The source layers use a small documented schema aligned with the game's existing
 road/building consumers. `building.height` comes from OSM height/levels, with a

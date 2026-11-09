@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-10-24",
+  "maintainerRequirement": "Use current image references, Street View and map data. Roads, pavements, bare ground, grass, buildings and environment must follow actual Accra rather than uniform generic layouts.",
+  "mapData": {
+    "source": "Geofabrik / OpenStreetMap",
+    "preferSnapshotAgeDays": 14,
+    "record": [
+      "provider URL",
+      "provider data-through timestamp",
+      "download/check date",
+      "provider checksum",
+      "SHA-256",
+      "legal/native regional polygon",
+      "extract bounds",
+      "native feature IDs",
+      "source tags and missing values"
+    ],
+    "immutableVersions": true,
+    "neverReplaceReleasedAssetsOrSavedGeographySilently": true,
+    "nativeIdentity": {
+      "record": [
+        "published feature ID",
+        "osm_type: node / way / relation",
+        "original osm_id"
+      ],
+      "legacyAreaEncoding": "Published area feature IDs use osmium area.id: twice the native ID plus one for a relation. They are not raw OSM way IDs. Preserve them until a reviewed versioned migration.",
+      "search": "Namespace search records by original entity type and ID; matching numbers in different namespaces must not overwrite each other.",
+      "audit": "Compare the pinned candidate with current authored source ownership before activation, including holes, missing IDs and physical properties. A source-compatible polygon is not a reference-verified building."
+    }
+  },
+  "images": {
+    "record": [
+      "exact page/image/panorama URL",
+      "capture date or explicitly unknown",
+      "publication date",
+      "upload date when available",
+      "review date",
+      "credit and rights",
+      "visible viewpoint",
+      "component matched and gaps"
+    ],
+    "preferCaptureWithinDays": 365,
+    "olderOrUndated": "Historical/context only; never certify current facade, tenant, road works, landscaping or admission",
+    "copyrightOrUploadYearIsNotCaptureYear": true,
+    "laterWorksRequireNewReview": true,
+    "sourcePixelsAreNotAutomaticallyLicensedRuntimeTextures": true
+  },
+  "construction": {
+    "geometry": "Native footprint, contour holes, road alignment and elevation/bridge/tunnel tags take precedence. Preserve source IDs and neighbouring geometry.",
+    "appearance": "Match components visible in current dated photographs/Street View; keep hidden and unmeasured portions estimated.",
+    "roads": "Retain mapped widths/lanes/surface/oneway/access/structures when tagged. Width/class defaults remain explicit estimates, not surveyed roads.",
+    "pavements": "Use separate mapped footways and sidewalk tags plus verified surface/extent. Do not add pavements along every road automatically.",
+    "ground": "Explicit mapped surface or reference-backed polygons take precedence. Do not paint a residential/commercial zone as paving or a park/pitch as uniform grass without surface evidence.",
+    "vegetation": "Mapped individual tree/hedge records where available; inferred wood/scrub/grass sampling is a labelled baseline only. Avoid roads, buildings, drains, water, entrances and existing authored scenery.",
+    "unknown": "Keep missing surface/detail information explicit and neutral; queue targeted reference/data collection rather than claim an exact reconstruction."
+  },
+  "acceptance": {
+    "generatedOrIndexedIsNotAccepted": true,
+    "requires": [
+      "geographic ownership",
+      "current component reference comparison",
+      "material/surface provenance",
+      "usable approach and access",
+      "geometry/elevation/collision agreement",
+      "appropriate activity/simulation behavior",
+      "memory/draw/transfer budgets",
+      "gameplay and device evidence"
+    ],
+    "reportWholeCityCompletionOnlyWithDenominatorAndEvidence": true
+  },
+  "terrain": {
+    "source": "Versioned self-hosted DEM, retaining provider bytes/checksums and actual acquisition gaps",
+    "record": [
+      "provider and exact tile URLs",
+      "source SHA-256",
+      "acquisition date or unknown",
+      "provider modification and review dates",
+      "sample spacing and resampling",
+      "vertical datum and unresolved offsets",
+      "no-data mask and artifacts",
+      "attribution and rights"
+    ],
+    "geometry": "One shared ground-height definition for renderer, footprints, roads, vegetation, cameras, movement, collision and server validation; retain bridge/tunnel offsets. Do not turn on visual terrain independently.",
+    "resolution": "DEM supports broad hills/valleys/plains; separate verified geometry for kerbs, drains, stairs, small banks and road cuts. Quantization precision is not survey accuracy.",
+    "missing": "Return missing, retain opaque preparation cover / previous valid state where appropriate; never silently replace a missing DEM sample with height zero.",
+    "acceptance": [
+      "source and datum review",
+      "artifact/shoreline review",
+      "object-road-ground alignment",
+      "bridge clearance and shared physics",
+      "tile seam and LOD continuity",
+      "prepared-entry readiness",
+      "bounded transfer/CPU/GPU cache",
+      "fixed-route desktop and real-phone evidence"
+    ]
+  }
+}

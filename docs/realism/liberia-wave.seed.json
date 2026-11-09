@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "id": "osu-liberia-wave-panels",
+  "name": "Liberia Road \u00b7 selected circular-opening boundary",
+  "sourceIds": [],
+  "nativeBoundaryId": null,
+  "associatedBuildingSourceIds": [
+    1275502116,
+    1275502132
+  ],
+  "panelCount": 3,
+  "wallThickness": 0.2,
+  "edgeHeight": 1.4,
+  "peakHeight": 2,
+  "openingCentreHeight": 1.22,
+  "openingRadius": 0.28,
+  "openingSegments": 12,
+  "topSegments": 8,
+  "barWidth": 0.022,
+  "barOffset": 0.09,
+  "wallColor": "#c7c4b5",
+  "barColor": "#4a4940",
+  "dimensionsEstimated": true,
+  "apertureNotWalkable": true,
+  "maximumBodyPassageWidth": 0.56,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "wholeBoundaryConstructed": false,
+  "unregisteredSouthernContinuationConstructed": false,
+  "groundVegetationConstructed": false,
+  "referenceIds": [
+    "liberia-wave-panel-sightlines-2024"
+  ]
+}

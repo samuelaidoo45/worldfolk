@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "status": "migration-review-required",
+  "mapActivationAccepted": false,
+  "active": {
+    "id": "accra-v1",
+    "basePath": "/maps/accra-v1",
+    "sourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c",
+    "bounds": [
+      -0.4,
+      5.4,
+      0.12,
+      5.83
+    ]
+  },
+  "candidate": {
+    "id": "accra-20261022-v3",
+    "proposedBasePath": "/maps/accra-20261022-v3",
+    "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+    "displayBounds": [
+      -0.5467906973251515,
+      5.37305066475027,
+      0.6993450973251516,
+      6.134563835249731
+    ],
+    "accountingRegionBounds": [
+      -0.5197049,
+      5.4706519,
+      0.6722593,
+      6.1076145
+    ]
+  },
+  "legacyDisplayStripsExcludedByCandidate": [],
+  "expandedDisplayStripsUnsupportedAfterRollback": [
+    [
+      -0.5467906973251515,
+      5.37305066475027,
+      -0.4,
+      6.134563835249731
+    ],
+    [
+      0.12,
+      5.37305066475027,
+      0.6993450973251516,
+      6.134563835249731
+    ],
+    [
+      -0.4,
+      5.37305066475027,
+      0.12,
+      5.4
+    ],
+    [
+      -0.4,
+      5.83,
+      0.12,
+      6.134563835249731
+    ]
+  ],
+  "envelopeComparisonOnly": true,
+  "authoredSourceDispositions": [
+    {
+      "featureId": "1055196850",
+      "sites": [
+        "unknown-soldier"
+      ],
+      "status": "not-an-active-building",
+      "decision": "Retain existing authored geometry until an explicit reference/identity disposition; do not infer demolition."
+    },
+    {
+      "featureId": "1137453837",
+      "sites": [
+        "city-galleria"
+      ],
+      "status": "not-an-active-building",
+      "decision": "Retain existing authored geometry until an explicit reference/identity disposition; do not infer demolition."
+    },
+    {
+      "featureId": "2420018458",
+      "sites": [
+        "accra-airport-terminal-3"
+      ],
+      "status": "missing-candidate-building",
+      "decision": "Retain existing authored geometry until an explicit reference/identity disposition; do not infer demolition."
+    },
+    {
+      "featureId": "2420018460",
+      "sites": [
+        "accra-airport-terminal-3"
+      ],
+      "status": "missing-candidate-building",
+      "decision": "Retain existing authored geometry until an explicit reference/identity disposition; do not infer demolition."
+    }
+  ],
+  "blockers": [
+    "Compare source-feature coverage against legacy geography; rectangle containment alone cannot prove land, road or building preservation.",
+    "Apply a reviewed transition to versioned positions and independently versioned pending trips; never retag stale route geometry. Incompatible checkpoints must remain blocked.",
+    "Define rollback for saves in expanded coverage. Preserve money, homes, possessions, rest/activity and revision ordering; never randomly respawn.",
+    "Resolve authored missing/non-building source dispositions and current reference gaps.",
+    "Verify packaged asset inventory, client/server paths, cache headers, routes, arrivals and actual regional gameplay before activation."
+  ],
+  "separateOpenAcceptance": [
+    "Current legal district/community/address reconciliation",
+    "Shared ground/roads/bridges/object/server terrain contract",
+    "Physical-phone and whole-city visual/gameplay acceptance"
+  ],
+  "note": "Prepared compatibility checks are not a position migration, source-coverage acceptance, activation or release. No production/player data was read or written.",
+  "inputSha256": {
+    "active": "d74d3258ee74f98e70be5dffed2dfd05af93cc9bc7ad0af0edc3cef88706c6b5",
+    "candidate": "14e039b567d112a8e5b851e7fd0ea977de69a1a06b3d032d9e666e970afb8e3c",
+    "witness": "291b2856afb6dba9dca0f4782c4f3a9b0498ba6dea2e63837652407e0a6302cc",
+    "ownership": "a279be39512e28a10987e4dc17462ccef8c3905be99805ab6425f069429525da"
+  },
+  "recipeSha256": "b254fd0d66b52af6172c41d12845a53d9a428487fcd069ba63aa4a2babae132b"
+}

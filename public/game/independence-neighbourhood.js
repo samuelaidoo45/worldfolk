@@ -1,17 +1,85 @@
+import {decorateValcoRoadsideUtility} from './valco-roadside-utility.js';
+import {renderValcoSupermarketMain,applyPorchHeaderAtlas} from './valco-supermarket-main.js';
+import {VALCO_SUPERMARKET_MAIN} from './valco-supermarket-main-data.js';
+import {renderValcoNorthShop} from './valco-north-shops.js';
+import {renderValcoYellowFrontage} from './valco-yellow-frontage.js';
+import {indexStaticGeometry} from './indexed-static-geometry.js';
+import {renderCivicValcoCompound,decorateCivicValcoCompound} from './civic-valco-compound.js';
+import {renderCivicWestOffice,decorateCivicWestOffice,frontageSignMap} from './civic-west-office.js';
+import {CIVIC_PREPARED_ROOFS} from './civic-roadside-map.js';
+import {indexCivicStreetGeometry} from './civic-street-elements.js';
 import * as T from './three.module.js';
 import {createMahamaNeighbourhood} from './mahama-neighbourhood.js';
 import {CIVIC_BUILDINGS,CIVIC_LAND,CIVIC_MASTS,CIVIC_SEATS,CIVIC_LAMPS,CIVIC_MONUMENTS,CIVIC_TREES,CIVIC_WALK_PIECES,civicLocal} from './independence-neighbourhood-data.js';
 import {decorateCivicSpace} from './independence-public-spaces.js';
 import {renderClubMass,decorateCoast} from './coastal-precinct.js';
+import {renderCivicRoadsideMass,decorateCivicRoadside} from './civic-roadside.js';
 import {renderFinanceMass,decorateFinanceFrontage} from './finance-frontages.js';
+
+const preparedCivicRoofs=new Map(CIVIC_PREPARED_ROOFS.map(r=>[r.sourceId,r]));
 
 // Original geometry from the dated reference brief. No downloaded photo/map
 // pixels. Native contours and courtyard holes stay authoritative.
 export function createCivicNeighbourhood(site,options={}){
+ let preparedRoofMaterial;
  const result=createMahamaNeighbourhood(site,{masses:CIVIC_BUILDINGS,baseGround:false,roofSubdivisions:1,
+  renderRoof(b,rings,ma,h){
+   const roof=b.id===VALCO_SUPERMARKET_MAIN.sourceId?VALCO_SUPERMARKET_MAIN.roof:preparedCivicRoofs.get(b.id);if(!roof)return false;
+   // A single textured batch preserves the observed roof colours instead of
+   // snapping beige/sage roofs to the generic massing palette. Clone once per
+   // package; the original procedural roof map remains shared.
+   if(!preparedRoofMaterial){preparedRoofMaterial=ma.clone();preparedRoofMaterial.color.set('#ffffff');preparedRoofMaterial.vertexColors=true;preparedRoofMaterial.userData.civicFrontagePrepared=true;preparedRoofMaterial.userData.civicPreparedRoof=true;}
+   const local=p=>{const[x,z]=h.local([p[0],p[2]]);return[x,p[1],z];};
+   const colour=new T.Color(roof.roofColor);
+   if(roof.indexed){const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(roof.indexed.positions.flatMap(local),3));g.setAttribute('uv',new T.Float32BufferAttribute(roof.indexed.positions.flatMap(p=>{const q=local(p);return[q[0]/2.5,q[2]/2.5];}),2));g.setIndex(roof.indexed.indices);g.setAttribute('normal',new T.Float32BufferAttribute(roof.indexed.normals.flat(),3));const colours=new Float32Array(roof.indexed.positions.length*3);for(let i=0;i<roof.indexed.positions.length;i++)colour.toArray(colours,i*3);g.setAttribute('color',new T.BufferAttribute(colours,3));h.mesh(g,preparedRoofMaterial);return true;}
+
+   for(const triangles of [roof.surfaceTriangles,roof.capTriangles]){
+    if(!triangles.length)continue;
+    const mesh=h.surface(triangles.map(t=>t.map(local)),preparedRoofMaterial),count=mesh.geometry.attributes.position.count,colours=new Float32Array(count*3);
+    for(let i=0;i<count;i++)colour.toArray(colours,i*3);
+    mesh.geometry.setAttribute('color',new T.BufferAttribute(colours,3));
+   }
+   return true;
+  },
   renderMass(b,rings,k,h){
-   if(renderFinanceMass(b,rings,k,h,options.detail)||renderClubMass(b,rings,k,h,options.detail))return true;
+   if(renderValcoSupermarketMain(b,rings,k,h,frontageSignMap,options.detail)||renderValcoNorthShop(b,rings,k,h)||renderValcoYellowFrontage(b,rings,k,h)||renderCivicValcoCompound(b,rings,k,h,options.detail)||renderCivicWestOffice(b,rings,k,h,options.detail)||renderCivicRoadsideMass(b,rings,k,h,options.detail)||renderFinanceMass(b,rings,k,h,options.detail)||renderClubMass(b,rings,k,h,options.detail))return true;
    const {box,mesh,beam}=k,{plate,faces,material,glass,trim,concrete,surface}=h;
+   if(b.family==='finance-north-entry-canopy'){
+    const paint=h.material('#d8d5c7','paint');paint.userData.civicFrontagePrepared=true;
+    const slab=h.plate(rings,paint,.25,2.85);slab.userData.civicPaintColour=b.roofColor;return true;
+   }
+   if(b.family==='finance-north-guardhouse'){
+    const paint=h.material('#d8d5c7','paint');paint.userData.civicFrontagePrepared=true;
+    const wall=h.plate(rings,paint,b.wallHeight);wall.userData.civicPaintColour='#c5bead';
+    h.roof(b,rings,h.material(b.roofColor,'roof-metal',true),{fascia:false});return true;
+   }
+   if(b.family==='finance-close-open-shelter'){
+    // The photographed low structure has open sides; supports/boundary share
+    // the prepared street batch. Do not restore an opaque native-body box.
+    h.roof(b,rings,material(b.roofColor,'roof-metal',true));return true;
+   }
+   const sectioned=preparedCivicRoofs.get(b.id);
+   if(sectioned?.kind==='sectioned-flat'){
+    const wall=material('#d8d5c7','paint');wall.userData.civicFrontagePrepared=true;
+    for(const section of sectioned.bodySections){
+     const localRings=section.rings.map(r=>r.map(h.local));
+     plate(localRings,wall,section.wallHeight);
+     const slab=plate(localRings,wall,.1,section.wallHeight);
+     slab.userData.civicPaintColour=sectioned.roofColor;
+    }
+    return true;
+   }
+   if(['finance-opposite-hip-office','finance-eastern-flat-office','finance-low-frontage','finance-close-screen-office'].includes(b.family)||(b.facadesNeutral&&b.preparedRoof&&b.roof==='flat')){
+    const wall=material('#d8d5c7','paint');wall.userData.civicFrontagePrepared=true;
+    plate(rings,wall,b.wallHeight);
+    if(b.roof==='flat'){
+     // Flat research roofs should not inherit generic corrugated metal. Bake
+     // their reference-estimated colour into the existing shared paint draw.
+     const slab=plate(rings,wall,.1,b.wallHeight);slab.userData.civicPaintColour=b.roofColor;
+    }else h.roof(b,rings,material(b.roofColor,'roof-metal',true));
+    return true;
+   }
+
    const white=material('#dbd7c9','paint'),dark=material('#303e40','glass'),ochre=material('#bb9a53','paint'),red=material('#9c4e42','paint');
    if(b.family==='stadium-bowl'){
     // Native crescent: match the open west ends and sample the inner/outer
@@ -57,8 +125,12 @@ export function createCivicNeighbourhood(site,options={}){
     box(white,7,.35,2.3,x,3,z+d/2+.9);k.sign('ELECTRO VOLTA HOUSE',16,x,3.6,z+d/2+.13);box(concrete,7,1.2,4,x,b.wallHeight+.6,z-1);
     return true;
    }
-   plate(rings,b.family==='water'?material('#aca99b','paint'):material(b.wallColor),b.wallHeight);
-   h.roof(b,rings,material(b.roofColor,'roof-metal'));
+   const wall=b.family==='water'?material('#aca99b','paint'):material(b.wallColor),roofMaterial=material(b.roofColor,'roof-metal',b.roofColorMode==='reference-estimate');
+   // Exact attribute indexing keeps the expanded western construction inside
+   // its existing gate without simplifying native contours or visible faces.
+   if(site.zone==='west-north'||(b.family==='mapped-context'&&b.preparedRoof)){wall.userData.civicFrontagePrepared=true;roofMaterial.userData.civicFrontagePrepared=true;}
+   plate(rings,wall,b.wallHeight);h.roof(b,rings,roofMaterial);
+   if(b.facadesNeutral)return true;
    const floors=b.family==='water'?4:Math.max(1,Math.floor(b.wallHeight/3.6));
    faces(rings,f=>{
     const n=Math.max(1,Math.floor(f.len/(b.family==='water'?2.8:4.2)));
@@ -69,8 +141,9 @@ export function createCivicNeighbourhood(site,options={}){
    return true;
   },
   decorate(k,h){
-   decorateCivicSpace(site,k,h);
-   decorateFinanceFrontage(site,k,h,options.detail);
+   decorateCivicSpace(site,k,h,options.detail);decorateCivicWestOffice(site,k,h,options.detail);decorateCivicValcoCompound(site,k,h,options.detail);
+   decorateValcoRoadsideUtility(site,k,h,frontageSignMap,options.detail);
+   decorateFinanceFrontage(site,k,h,options.detail);decorateCivicRoadside(site,k,h,options.detail);
    decorateCoast(site,k,h,options.detail);
    const {mesh,box,beam}=k,{material,surface}=h;
    const local=p=>civicLocal(site,p),white=material('#d9d3bf','stone'),paving=material('#b7aa94','paving'),bronze=material('#8d6849','metal'),dark=material('#42423c','stone');
@@ -111,6 +184,16 @@ export function createCivicNeighbourhood(site,options={}){
    }
   }
  });
+ if(site.zone==='west-south'&&options.detail!=='medium')applyPorchHeaderAtlas(result.group,frontageSignMap);
+ indexCivicStreetGeometry(result.group);
+ // Exact indexing of the stadium's textureless colour batch keeps the added
+ // memorial within the connected near budget without altering prior faces.
+ if(site.zone==='stadium'&&options.detail!=='medium')result.group.traverse(o=>{
+  if(o.isMesh&&o.material.vertexColors&&o.material.userData.surface==='paint')indexStaticGeometry(o.geometry);
+ });
+ // Exact attribute-bit indexing in this existing package funds the adjoining
+ // annex without removing triangles, changing seams or raising scene budgets.
+ if(['west-north','west-south'].includes(site.zone))result.group.traverse(o=>{if(o.isMesh)indexStaticGeometry(o.geometry);});
  result.group.userData.civic={zone:site.zone,sourceIds:site.sourceIds,dimensionsEstimated:true,contextOnly:CIVIC_BUILDINGS.filter(b=>b.zone===site.zone&&b.family==='mapped-context').map(b=>b.id)};
  return result;
 }

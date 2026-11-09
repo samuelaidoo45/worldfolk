@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "area": "Osu / OSU-01",
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1985121,
+        5.5508167
+      ],
+      "headingDegrees": 270,
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PSDcKfrbcwdjmZwc2-Jvwg&heading=270&pitch=0",
+      "imageSha256": "b78d8e591c5c3145f761bf1ef021329bc9775bbbb30f23bc1f3b41d9d315a6cd",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      }
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1985474,
+        5.5509078
+      ],
+      "headingDegrees": 250,
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mepjaLZgnNEtJqV2oknsYw&heading=250&pitch=0",
+      "imageSha256": "d24ff138c9ad231528dda3604bb1f91e51abddd3c42d2cbead97635a679ff90d",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      }
+    },
+    {
+      "id": "d",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "position": [
+        -0.1985924,
+        5.5508389
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 90,
+      "viewport": [
+        1728,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels redistributed/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uXgeYwdZPiJdXzRu1HTDKg&heading=270&pitch=0",
+      "imageSha256": "340b063059cb0ed5414c2b4847dc17c99cedd914eff0a6bd8109447087f03825",
+      "pixelFrame": {
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "beforeAfterObserved": true
+      }
+    }
+  ],
+  "maximumHorizontalResidualMetres": 0.2,
+  "maximumRelativeHeightSpreadMetres": 0.25,
+  "sourcePixelSelectionUncertaintyEstimated": 3,
+  "absoluteOpticsVerified": false,
+  "cameraLevelDatumVerified": false,
+  "sourceNativeRoads": "docs/realism/liberia-wave-native.json",
+  "sourceNativeRoadsSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "sourceRoadFiles": [
+    "public/maps/accra-v1/source-road-0.geojson.gz",
+    "public/maps/accra-v1/source-road-1.geojson.gz"
+  ],
+  "inputSha256": {
+    "docs/realism/liberia-wave-source.json": "d6817c8d3a9d0b155d646fcf9317e9b44d3096127cddc45a06a0dd34a470af92",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    "public/game/liberia-wave-data.js": "43a3e2f8be55cce7a8494f06b6d7020177ea1a78eaa5156f2fc481c437168364",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  },
+  "controls": [
+    {
+      "id": "northern-kerb-inlet",
+      "meaning": "Centre of the distinct small kerb drain mouth before the northern corner; the opposite carriageway camera supplies the third independent origin.",
+      "pixels": [
+        [
+          1099,
+          530
+        ],
+        [
+          861,
+          559
+        ],
+        [
+          1347,
+          703
+        ]
+      ],
+      "captureCondition": "All three September2024; no current-condition acceptance.",
+      "asphaltHeightMeasured": false,
+      "drainNetworkConnectionKnown": false
+    }
+  ],
+  "backEdge": {
+    "meaning": "Provisional straight soil/paving edge selections over the registered wall span; retain every view and reject disagreement, not an averaged activation polygon.",
+    "pixels": [
+      [
+        [
+          915,
+          522
+        ],
+        [
+          1088,
+          503
+        ]
+      ],
+      [
+        [
+          808,
+          530
+        ],
+        [
+          1059,
+          523
+        ]
+      ],
+      [
+        [
+          851,
+          624
+        ],
+        [
+          1152,
+          559
+        ]
+      ]
+    ],
+    "estimatedPavingAboveInletMetres": 0.07,
+    "maximumCrossViewSpreadMetres": 0.35,
+    "spanStartControl": "joint-south",
+    "spanEndControl": "joint-north"
+  },
+  "rejectedCapture": {
+    "imageSha256": "96088d10a7e39389e2fbcbcce27f1692873f8edd35144c84238b4246b09e6ab2",
+    "declaredViewport": [
+      1728,
+      958
+    ],
+    "actualImageDimensions": [
+      1728,
+      323
+    ],
+    "reason": "Image header is1728x323 while the intended control frame was1728x958. Viewport change, cropping or capture-backend behavior are unverified possible causes. Reject the mismatch rather than silently rescale observations."
+  },
+  "treeReview": {
+    "status": "candidate-counterpart-unverified",
+    "candidatePixelsX": [
+      722,
+      475,
+      946
+    ],
+    "priorCameraIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "fourthOriginCounterpartAccepted": false,
+    "constructed": false,
+    "note": "Repeated street-tree roots and parallax are not resolved by a low horizontal residual alone. Do not assign the visible fourth-camera trunk or root elevation by appearance/tuning."
+  },
+  "surfaceSemantics": {
+    "paving": "Block paving visible, full perimeter and level unverified.",
+    "bareVerge": "Bare soil between wall and paving visible; full outline/grade unresolved.",
+    "grass": "No grass polygon established. Green canopy pixels are not ground grass.",
+    "kerb": "Visible raised edge; width/height and opposite physical carriageway edge remain unmeasured.",
+    "water": "Drain mouth is not evidence of an open channel, connection or flood/surface flow model."
+  },
+  "reviewScope": "Northern public approach adjoining selected wall panels, no wider parcel/road/municipal acceptance.",
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "runtimeActivationAllowed": false,
+  "captureNotes": "All three active ground-study cameras were reacquired in their native902px viewports with consecutive before/screenshot/after observations and matching JPEG headers. Pixel observations were selected in these new frames, not silently rescaled from rejected/legacy frames. The earlier mismatched323px B exposure remains explicitly rejected."
+}

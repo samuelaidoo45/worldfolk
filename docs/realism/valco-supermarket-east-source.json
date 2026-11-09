@@ -1,0 +1,172 @@
+{
+  "reviewed": "2026-11-08",
+  "sourceIds": [
+    1762890730,
+    1762890722
+  ],
+  "captures": [
+    {
+      "id": "east-close",
+      "url": "https://www.google.com/maps/@5.5508811,-0.1965781,26a,28.6y,270h,90t/data=!3m7!1e1!3m5!1sBpuRRQD6UDEAM78azvBxWQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DBpuRRQD6UDEAM78azvBxWQ%26yaw%3D270!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1965781,
+        5.5508811
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 28.6,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; no provider pixels in runtime.",
+      "pano": "BpuRRQD6UDEAM78azvBxWQ",
+      "file": ".cache/city-valco-main-entry/east-close.png",
+      "sha256": "2457741a3cfb20aa9d021f2eb8d2794bc0fa4980b95b9d5c70c82c1aadf7114c",
+      "geometryUse": "Visual detail only. Zoom/pose optics and post counterpart are not independently calibrated; not ground controls."
+    },
+    {
+      "id": "mouth-close",
+      "url": "https://www.google.com/maps/@5.5509819,-0.1965152,26a,15y,270h,90t/data=!3m7!1e1!3m5!1sC73QijLJAN9_6H06v8zaEg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DC73QijLJAN9_6H06v8zaEg%26yaw%3D270!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1965152,
+        5.5509819
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 15,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "captureMonth": "2016-01",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; no provider pixels in runtime.",
+      "pano": "C73QijLJAN9_6H06v8zaEg",
+      "file": ".cache/city-valco-main-entry/mouth-close.png",
+      "sha256": "3a50774c8a99f6fb2f2033027046cb35c3ba50bd2ffd4dd997ab69f27a48bcd0",
+      "geometryUse": "Visual detail only. Zoom/pose optics and post counterpart are not independently calibrated; not ground controls."
+    },
+    {
+      "id": "northeast-close",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,32.5y,190h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D190!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 190,
+      "verticalFovDegreesEstimated": 32.5,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; no provider pixels in runtime.",
+      "pano": "zF0LtYpI5Gaf9d8qJStYog",
+      "file": ".cache/city-valco-main-entry/northeast-close.png",
+      "sha256": "7b1dd08e15ff9b25c958b21e683ee5b86983610034db6a0e9adfe1fe9f7cc482",
+      "geometryUse": "Visual detail only. Zoom/pose optics and post counterpart are not independently calibrated; not ground controls."
+    }
+  ],
+  "geometrySources": [
+    "docs/realism/valco-pwd-booth-source.json",
+    "docs/realism/valco-yellow-frontage-source.json"
+  ],
+  "eastNorthControl": [
+    [
+      "north-southwest",
+      833
+    ],
+    [
+      "upper-west",
+      1383
+    ]
+  ],
+  "eastBodyEdge": [
+    [
+      -0.19670482183809426,
+      5.550805401212413
+    ],
+    [
+      -0.19671265466209337,
+      5.550854776475273
+    ]
+  ],
+  "windowBoundsEstimated": [
+    0.335,
+    0.745
+  ],
+  "finFractionsEstimated": [
+    0.4375,
+    0.54,
+    0.6425
+  ],
+  "observed": {
+    "eastGlazedColumns": 4,
+    "eastProjectingFins": 3,
+    "eastBaseColour": "#596573",
+    "plinthHeightEstimated": 0.44,
+    "canopyBlueSupports": "Four in the clear2024 front view;2016 leaves/window frames obscure individual counterparts.",
+    "mainEntranceSixRisesProvisional": true
+  },
+  "entranceHold": {
+    "status": "ambiguous-independent-post-counterpart",
+    "reason": "Zoomed2016 cameras distinguish some front supports from door/window jambs, but a reliable corresponding post across the two2016 origins and2024 view is not established. Do not cut the aerial-derived body or activate a stair floor using a low-residual guessed pair.",
+    "groundRegistrationAccepted": false,
+    "canopyBuilt": false,
+    "mainStairsBuilt": false
+  },
+  "scope": "Selected eastern glazing, projecting fins and central blue-grey base. Native contours, whole body and roof remain unchanged. Fins are projected to the existing estimated wall, rather than floating on the surveyed-looking two-ray line.",
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false
+}

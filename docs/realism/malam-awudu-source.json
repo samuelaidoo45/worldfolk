@@ -1,0 +1,359 @@
+{
+  "reviewed": "2026-11-05",
+  "batch": "OSU-01",
+  "status": "historical-frontage-and-ground-estimate",
+  "currentAppearanceAccepted": false,
+  "frames": [
+    {
+      "id": "malam-awudu-street-2024-a",
+      "file": ".cache/city-malam-awudu/a.jpg",
+      "sha256": "3045dce1f2fb3747d6e14a9822e34a30eb4cac6a1a5c00d6ac4c0325ce06b3a2",
+      "url": "https://www.google.com/maps/@5.5509415,-0.1940887,24a,90y,300h,90t/data=!3m7!1e1!3m5!1scndyGRY4eUD3g2Wsnz62PQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DcndyGRY4eUD3g2Wsnz62PQ%26yaw%3D300!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedAt": "2026-11-05T12:55:05.687Z",
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No imagery or brand graphics included in the game.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "heading": 300
+    },
+    {
+      "id": "malam-awudu-street-2024-b",
+      "file": ".cache/city-malam-awudu/b.jpg",
+      "sha256": "f49aa3d760ad87a56f4c4c2a35381171737133e30eb94b9ff2bcf2c528ca8ef4",
+      "url": "https://www.google.com/maps/@5.5511148,-0.1945102,24a,90y,45h,90t/data=!3m7!1e1!3m5!1sOHSYa2bWYRM3OW6Glb_AHw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DOHSYa2bWYRM3OW6Glb_AHw%26yaw%3D45!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "capturedOn": null,
+      "capturedMonth": "2024-08",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedAt": "2026-11-05T12:55:29.484Z",
+      "credit": "Google Maps / Google Street View",
+      "rights": "Reference study only. No imagery or brand graphics included in the game.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "heading": 45
+    },
+    {
+      "id": "malam-awudu-plan-undated",
+      "file": ".cache/city-malam-awudu/plan-crop.jpg",
+      "sha256": "d089c7e6acff75bda4bbea29d2e738279fa90161317c724a2b6dd5d85e94ab5b",
+      "url": "https://www.google.com/maps/@5.551214,-0.194313,142m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "capturedOn": null,
+      "capturedMonth": null,
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedAt": "2026-11-05T12:59:52.782Z",
+      "credit": "Google Maps / Airbus / Maxar",
+      "rights": "Reference study only. No imagery or brand graphics included in the game.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "clip": {
+        "x": 468,
+        "y": 60,
+        "width": 1130,
+        "height": 836
+      }
+    }
+  ],
+  "nativeBuildings": [
+    {
+      "id": 1767274390,
+      "osmWay": 883637195,
+      "treatment": "Three storeys, pale painted front, red piers and plinth, white window groups and a row of AC boxes. Detailed window groups on outer ring edge 16. The short corner receives only the visible pale finish and red end trim. The red roof is a simplified native-contour cap."
+    },
+    {
+      "id": 1219844190,
+      "osmWay": 609922095,
+      "treatment": "Tan cap follows the native rectangular connector; native nine-metre wall height and neutral walls. No facade or use inferred."
+    },
+    {
+      "id": 1219844186,
+      "treatment": "Context only. Independent correspondence or frontage still open."
+    },
+    {
+      "id": 1810179372,
+      "treatment": "Context only. Independent correspondence or frontage still open."
+    },
+    {
+      "id": 878693890,
+      "treatment": "Context only. Independent correspondence or frontage still open."
+    }
+  ],
+  "roads": [
+    {
+      "id": 169135203,
+      "name": "G.S. Laryea Crescent",
+      "referenceLabel": "Malam Awudu Road"
+    },
+    {
+      "id": 11155713
+    },
+    {
+      "id": 352410323
+    },
+    {
+      "id": 1534764799
+    },
+    {
+      "id": 169135212
+    }
+  ],
+  "registration": {
+    "method": "Undated nadir view aligned to the previous entrance overhead through three shared POI pin tips. Visual overlay only; no survey or height datum.",
+    "prior": "docs/realism/stadium-presidential-entrance-source.json",
+    "priorPixels": [
+      [
+        879,
+        407
+      ],
+      [
+        912,
+        522
+      ],
+      [
+        553,
+        342
+      ]
+    ],
+    "fullPixels": [
+      [
+        1331,
+        578
+      ],
+      [
+        1347,
+        637
+      ],
+      [
+        1167,
+        546
+      ]
+    ],
+    "scaleFromPrior": 0.5,
+    "approximateCrossCheckResidualPixels": 2.3,
+    "control": [
+      -0.193459,
+      5.550943
+    ],
+    "controlPixel": [
+      1501.5,
+      674.5
+    ],
+    "degreesPerPixel": [
+      0.0000013419354838709676,
+      -0.000001325
+    ]
+  },
+  "surfaces": [
+    {
+      "id": "malam-awudu-frontage-grass",
+      "kind": "grass",
+      "elevation": 0.018,
+      "pixels": [
+        [
+          592,
+          344.99
+        ],
+        [
+          706,
+          427.41
+        ],
+        [
+          706,
+          456.41
+        ],
+        [
+          592,
+          373.99
+        ],
+        [
+          592,
+          344.99
+        ]
+      ],
+      "rings": [
+        [
+          [
+            -0.19467949,
+            5.5513796
+          ],
+          [
+            -0.19452651,
+            5.55127039
+          ],
+          [
+            -0.19452651,
+            5.55123197
+          ],
+          [
+            -0.19467949,
+            5.55134118
+          ],
+          [
+            -0.19467949,
+            5.5513796
+          ]
+        ]
+      ],
+      "position": [
+        -0.194603,
+        5.55127597
+      ]
+    },
+    {
+      "id": "malam-awudu-frontage-walk",
+      "kind": "paving",
+      "elevation": 0.06,
+      "pixels": [
+        [
+          592,
+          373.99
+        ],
+        [
+          706,
+          456.41
+        ],
+        [
+          706,
+          473.41
+        ],
+        [
+          592,
+          390.99
+        ],
+        [
+          592,
+          373.99
+        ]
+      ],
+      "rings": [
+        [
+          [
+            -0.19467949,
+            5.55134118
+          ],
+          [
+            -0.19452651,
+            5.55123197
+          ],
+          [
+            -0.19452651,
+            5.55120944
+          ],
+          [
+            -0.19467949,
+            5.55131865
+          ],
+          [
+            -0.19467949,
+            5.55134118
+          ]
+        ]
+      ],
+      "position": [
+        -0.194603,
+        5.55127597
+      ]
+    },
+    {
+      "id": "malam-awudu-frontage-verge",
+      "kind": "soil",
+      "elevation": 0.022,
+      "pixels": [
+        [
+          610,
+          404.01
+        ],
+        [
+          706,
+          473.41
+        ],
+        [
+          706,
+          486.41
+        ],
+        [
+          610,
+          413.01
+        ],
+        [
+          610,
+          404.01
+        ]
+      ],
+      "rings": [
+        [
+          [
+            -0.19465534,
+            5.5513014
+          ],
+          [
+            -0.19452651,
+            5.55120944
+          ],
+          [
+            -0.19452651,
+            5.55119222
+          ],
+          [
+            -0.19465534,
+            5.55128947
+          ],
+          [
+            -0.19465534,
+            5.5513014
+          ]
+        ]
+      ],
+      "position": [
+        -0.194603,
+        5.55127597
+      ]
+    }
+  ],
+  "limits": [
+    "The observed concrete strip, grass and exposed verge support the selected approximate section west of the road mouth. Full pavement and wall lines, unlocated tree trunks, drains, gates and utility runs remain open.",
+    "Archived street panoramas and undated overhead do not establish present condition, access or occupant. No tenant, signage, temporary obstacles, interior or private entrance added.",
+    "Ground height is a small gameplay step, without a field level or terrain datum. The released roads, map URLs and saved locations stay on their existing data."
+  ],
+  "nativeAudit": {
+    "shardRoot": "public/maps/accra-v1",
+    "shardSha256": {
+      "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+      "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+      "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+      "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+      "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+      "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+      "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+      "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+      "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+      "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+      "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+      "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+      "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+      "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+      "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+    },
+    "buildingCandidates": 4,
+    "roadSegments": 11,
+    "clearanceMetres": {
+      "11155713": 1.706,
+      "169135203": 46.878,
+      "352410323": 8.951,
+      "630245164": 12.509,
+      "1534764799": 5.492
+    },
+    "civicSolidOverlap": false
+  }
+}

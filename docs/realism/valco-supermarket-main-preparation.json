@@ -1,0 +1,160 @@
+{
+  "sourceFile": "docs/realism/valco-supermarket-main-source.json",
+  "reviewed": "2026-11-08",
+  "status": "prepared-not-gameplay-enabled",
+  "inputs": {
+    "docs/realism/valco-supermarket-main-source.json": "7a30844491908533630bed8236ab07ef4465f37ae89e4061cd8638893b45ed0e",
+    "scripts/realism/build-valco-supermarket-main.mjs": "ff5d9569233d3b6054f130b4b93c15f54e17d7b43e252bd41e4b9eabfd3d8b47",
+    "scripts/realism/roof-envelope.mjs": "b37cb9ef42f13c83b897e271c1a6a12830e26f2cec12746da11ed99f4d5c7d05",
+    "scripts/realism/native-hip-roof.mjs": "60d0bbfca4f2606d4cd722af1f788ce3e2116e273d469b69eccaa3fe6ffbf861",
+    "scripts/city/imagery-citation.mjs": "f5d2559b456e68c582b67c7f78999d30720d87f3a04ee6c1b797430490dddb38",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "public/game/motion.js": "1da47d552091a166ef666e92c7cd100f0804697c57f98cfc9593237b3bd116e4",
+    "docs/realism/valco-supermarket-frontage-source.json": "8e579f302266bf8afb94b169015df44bc2b29251b58bf7289eda9df89d75fc6c",
+    ".cache/city-valco-canopy/nov2018-north-upright.png": "e7d7c1a93cafdbddfa9b78569368c842b82052af2161a701fde554b25f59bc47",
+    ".cache/city-valco-canopy/nov2018-entrance-overview.png": "f9eaa8cff131e77147651d07812bcdc1d5788834e7d6dce81dfd54ab5fe1dc71",
+    ".cache/city-valco-canopy/nov2018-entrance-straight.png": "db78ebe7d3d77f755290b49326ac29e6a5ca3757b7311f60eb103a2459e5bb18",
+    "docs/realism/valco-low-shops-source.json": "6da286b7f26a1f94552129a0b778735289f19dd1065705c5b6ffb401f09d2f08",
+    "docs/realism/valco-yellow-frontage-source.json": "10ebb6338329b33ccf2f95ad39dea1d3ffd9b9948a8866d2e317a8fef88c9335",
+    "docs/realism/valco-supermarket-entrance-source.json": "d67a205ea9f84153b33f2e45d3fe38c508637500a29b77949a246c86cdf039a1",
+    ".cache/city-valco-main/roof-tile.jpg": "effd54fa3cf94f922a003c1990d79e674ea070e58f9efd4fb248755af9eed7ba",
+    ".cache/city-valco-main/roof-outline-review.jpg": "169c4bf1fb343269e83149104b93887ed8fcf52c580d2ed316385f09336b09d2",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz": "aba42ebe69d78e298cecd3230c4d4fd2243249a4fccd81c4be8303c238c9ea60",
+    "docs/realism/valco-pwd-link-source.json": "251bf3e1c90ef57c3aa9154cfd7b2f93d0279595d2e85e3efae44afe7173d5ee",
+    "docs/realism/valco-north-section-source.json": "589102bec318d17b0c66ee6133bfc54872de2d5c96e9ba8fe5f03e2ee363629c",
+    "docs/realism/valco-pwd-booth-source.json": "88153ecd464a4ae5a27cb3607183073a1f0734744ea71b1384ec5df61af0ccfb",
+    ".cache/city-valco-west/upper-west.jpg": "b5b642d11c93804118aa1f2f29523b39ce0500d0b9136af86a53255e1fbcb3b8",
+    ".cache/city-valco-west/north-southwest.jpg": "85d6d558391de9411d5bd0bf86b94767c069430d52404ac1d51197c6c2a847d2",
+    ".cache/city-valco-section/mouth-road-centered.jpg": "fcf62d59a1b2175fb4338ad9a4b2f55f73ce87a3be928aa80de037b2fedb4fb1",
+    "docs/realism/valco-supermarket-east-source.json": "a6dd122bddce4bd5301bfb55cfaad379d178d0bc775d763ce85fb2f19b1e8476",
+    ".cache/city-valco-main-entry/east-close.png": "2457741a3cfb20aa9d021f2eb8d2794bc0fa4980b95b9d5c70c82c1aadf7114c",
+    ".cache/city-valco-main-entry/mouth-close.png": "3a50774c8a99f6fb2f2033027046cb35c3ba50bd2ffd4dd997ab69f27a48bcd0",
+    ".cache/city-valco-main-entry/northeast-close.png": "7b1dd08e15ff9b25c958b21e683ee5b86983610034db6a0e9adfe1fe9f7cc482"
+  },
+  "cache": ".cache/city-valco-main/prepared.json",
+  "sha256": "09053a8fc9ede5b77a26f75cdb0ed3625c257339ff2601c91c2e5fd99b655aa7",
+  "imagery": [
+    {
+      "capturedOn": "2025-04-11",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-11-08",
+      "ageDays": 576,
+      "recentConfirmedCapture": false,
+      "sourceResolutionMetres": 0.31,
+      "sourceAccuracyMetres": 8.47,
+      "releaseLabel": "Raster Basemaps 2025.R07",
+      "captureDateNotReleaseOrReview": true,
+      "sourcePositionSurveyVerified": false,
+      "currentConditionAccepted": false
+    }
+  ],
+  "nativeRecords": [
+    {
+      "id": 1762890730,
+      "nativeWayId": 881445365,
+      "sourceHeightMetres": 4.5
+    },
+    {
+      "id": 1762890722,
+      "nativeWayId": 881445361,
+      "sourceHeightMetres": 4.5
+    }
+  ],
+  "nativeGeometryIdentical": true,
+  "frontControl": {
+    "position": [
+      -0.19686207258616148,
+      5.550964511236452
+    ],
+    "residuals": [
+      8.881784197001252e-16,
+      3.552713678800501e-15
+    ],
+    "maxResidualMetres": 3.552713678800501e-15,
+    "independentThirdRay": false,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false
+  },
+  "frontOffsetMetres": 0.10400948028811703,
+  "southControl": {
+    "position": [
+      -0.19670790137288555,
+      5.550791382266
+    ],
+    "residuals": [
+      0.008876333782309564,
+      0.03346967787495636,
+      0.026201526948595344
+    ],
+    "maxResidualMetres": 0.03346967787495636,
+    "independentThirdRay": true,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false
+  },
+  "southToTracedEaveMetres": 0.14273241456929092,
+  "bodyAreaMetres2": 293.6981049068641,
+  "supplementAreaMetres2": 163.56847704953432,
+  "otherNativeConflicts": [],
+  "roof": {
+    "parts": 2,
+    "sourceTriangles": 27,
+    "surfaceTriangles": 60,
+    "capTriangles": 52,
+    "peakHeightEstimated": 4.44999999202496
+  },
+  "eastFrontage": {
+    "northControl": {
+      "position": [
+        -0.1967153586323597,
+        5.550872258529207
+      ],
+      "residuals": [
+        7.771561172376096e-16,
+        3.552713678800501e-15
+      ],
+      "maxResidualMetres": 3.552713678800501e-15,
+      "independentThirdRay": false,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "southControl": {
+      "position": [
+        -0.19670790137288555,
+        5.550791382266
+      ],
+      "residuals": [
+        0.008876333782309564,
+        0.03346967787495636,
+        0.026201526948595344
+      ],
+      "maxResidualMetres": 0.03346967787495636,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "spanMetresEstimated": 9.040979969466246,
+    "maxWallProjectionMetres": 0.38343933916218237,
+    "currentAppearanceAccepted": false,
+    "canopyGroundRegistrationAccepted": false
+  },
+  "runtimeChanged": false,
+  "accessCollisionSaveReviewPassed": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "gaps": [
+    "Current2026 condition, admission and occupants",
+    "Ground-level wall inset and hidden rear boundaries beneath canopy",
+    "Exact roof levels, internal valley construction and facade dimensions",
+    "Main southern entrance/canopy, stairs and complete connected exterior access",
+    "November2018 entrance canopy and flared stairs are visible; their ground-wall/covered-landing registration against the estimated aerial body remains unresolved. Keep admission and walking floors closed until reconciled."
+  ]
+}

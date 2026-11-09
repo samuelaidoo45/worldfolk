@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-starlets-coupled-western-turn",
+  "reviewed": "2026-11-04",
+  "source": "docs/realism/liberia-incoming-outer-source.json",
+  "sourceSha256": "1d20706a7ad1264fca2161b35cf104cb1deb39171b70103f1fbd97f9d37acb0d",
+  "outerReview": "docs/realism/liberia-incoming-outer-review.json",
+  "contextSources": [
+    "docs/realism/liberia-north-signal-source.json",
+    "docs/realism/liberia-median-ground-source.json"
+  ],
+  "sourceRoadIds": [
+    514875713,
+    521717607,
+    522486267,
+    515937845,
+    521717608
+  ],
+  "upstreamId": 447600245,
+  "preCurveAnchorPixels": [
+    [
+      425,
+      182
+    ],
+    [
+      500,
+      182
+    ]
+  ],
+  "guideAnchorMeaning": "Estimated game driving targets within the retained asphalt union. Not surveyed markings, source-edge shifts or routing-node edits.",
+  "upstreamBlendMetres": 5,
+  "outgoingBlendMetres": 8,
+  "cornerInsetMetres": 0.85,
+  "guideSamples": 192,
+  "laneRange": [
+    -1.6,
+    2.53
+  ],
+  "maximumPresentationVertices": 1024,
+  "maximumPacketBytes": 131072,
+  "groundHeight": 0,
+  "runtimeActivated": false,
+  "physicalKerbConstructed": false,
+  "currentAppearanceAccepted": false,
+  "rejectedGuideAnchorPixels": [
+    {
+      "anchors": [
+        [
+          425,
+          182
+        ],
+        [
+          500,
+          190
+        ]
+      ],
+      "reason": "The outward NPC lane produced five leading bus-corner intersections at the beginning of the physical curve. Source kerb retained; adjust game approach target only."
+    }
+  ],
+  "previousCornerInsetMetres": 0.6,
+  "cornerInsetReason": "Game driving offset only: full rectangle/road-boundary checks caught a concave-edge intersection at the former 0.6m guide inset. Observed physical kerb and every native coordinate remain fixed."
+}

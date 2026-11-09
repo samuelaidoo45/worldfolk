@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Castle Drive eastern frontage · model review</title>
+<style>body{margin:0;background:#cbd4d5;color:#fff;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;left:16px;top:16px;padding:14px;background:#173b36ec;max-width:420px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{margin:6px 0}button{padding:8px;margin:6px 4px 0 0;cursor:pointer}output{display:block;font-size:12px;margin-top:8px;white-space:pre-wrap}</style>
+<canvas aria-label="Castle Drive eastern frontage"></canvas><header><h1>Castle Drive · eastern frontage</h1><p>Eight native roadside plates, two open parking canopies, divided islands and a patterned compound wall.</p><p>Historical February 2016 street context; current hidden facades and dimensions remain provisional. Fixture ground and lighting differ from gameplay.</p><button data-view="overview">Overview</button><button data-view="junction">Frontage</button><button data-view="canopies">Parking roofs</button><button data-view="route">Walking route</button><output>Preparing model…</output></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {createStaticLandmarkLoader} from '../static-landmark-loader.js';
+import {createCityLandmark} from '../city-landmarks.js';
+import {CASTLE_EAST,CASTLE_EAST_WALK} from '../castle-east-data.js';
+import {CASTLE_EAST_ROADS} from '../castle-east-map.js';
+import {areaLocal} from '../mahama-neighbourhood-data.js';
+import {roadWidth} from '../street-safety.js';
+import {castleLineRing} from '../castle-asomdwe-data.js';
+import {modelCost} from '../world-streaming.js';
+const scene=new T.Scene();scene.background=new T.Color('#c2d4df');const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+scene.add(new T.HemisphereLight(0xe3f0ff,0x8b806a,2));const sun=new T.DirectionalLight(0xfff1d9,2);sun.position.set(-90,100,40);scene.add(sun);
+const loader=createStaticLandmarkLoader(),worker=loader.canLoad(CASTLE_EAST.id),start=performance.now(),model=worker?await loader.load(CASTLE_EAST.id):createCityLandmark(CASTLE_EAST),construction=loader.snapshot();loader.close();scene.add(model.group);
+const ground=new T.Mesh(new T.PlaneGeometry(1000,1000),new T.MeshStandardMaterial({color:'#b5b1a1',roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-.04;scene.add(ground);
+const roadMat=new T.MeshStandardMaterial({color:'#666963',roughness:1});
+for(const r of CASTLE_EAST_ROADS)for(let i=1;i<r.geometry.coordinates.length;i++){const ring=castleLineRing(r.geometry.coordinates[i-1],r.geometry.coordinates[i],roadWidth(r.properties.class)),s=new T.Shape(ring.slice(0,-1).map(p=>{const [x,z]=areaLocal(CASTLE_EAST,p);return new T.Vector2(x,-z);})),mesh=new T.Mesh(new T.ShapeGeometry(s),roadMat);mesh.rotation.x=-Math.PI/2;scene.add(mesh);}
+for(const r of CASTLE_EAST_ROADS)for(const p of r.geometry.coordinates){const [x,z]=areaLocal(CASTLE_EAST,p),mesh=new T.Mesh(new T.CircleGeometry(roadWidth(r.properties.class)/2,16),roadMat);mesh.rotation.x=-Math.PI/2;mesh.position.set(x,0,z);scene.add(mesh);}
+const route=new T.Line(new T.BufferGeometry().setFromPoints(CASTLE_EAST_WALK.map(p=>{const [x,z]=areaLocal(CASTLE_EAST,p);return new T.Vector3(x,.2,z);})),new T.LineBasicMaterial({color:'#28b6af'}));route.visible=false;scene.add(route);
+const camera=new T.PerspectiveCamera(48,innerWidth/innerHeight,.5,1500),views={overview:{camera:[10,100,165],target:[-45,2,-5]},junction:{camera:[-133,9,25],target:[-95,3,-12]},canopies:{camera:[108,12,80],target:[77,3,15]},route:{camera:[-30,380,260],target:[-15,0,0]}};
+let view='overview';function draw(next=view){view=next;camera.position.set(...views[view].camera);camera.lookAt(...views[view].target);route.visible=view==='route';renderer.render(scene,camera);}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(b.dataset.view));let frames=0;function warm(){draw();if(++frames<3)requestAnimationFrame(warm);else{const cost=modelCost(model.group),out=document.querySelector('output');out.dataset.metrics=JSON.stringify({model:cost,worker,construction,readyMs:performance.now()-start,renderer:renderer.info.render});out.textContent=`${cost.vertices.toLocaleString()} vertices · ${cost.draws} model draws · ${worker?'Worker':'Main-thread fallback'}\nBuild ${construction.lastBuildMs.toFixed(1)} ms · hydration ${construction.lastHydrateMs.toFixed(1)} ms. Not a gameplay FPS benchmark.`;}}requestAnimationFrame(warm);
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw();});
+</script></html>

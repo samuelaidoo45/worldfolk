@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-trade-drive-small-annex",
+  "sourceId": 1275502154,
+  "osmType": "way",
+  "osmId": 637751077,
+  "sourceFile": "public/maps/accra-v1/source-building-1.geojson.gz",
+  "sourceSha256": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+  "geometrySha256": "eeec77069d91c02fd2e821d1f4734a8ef61d4978907f678f4caba3523f248e60",
+  "reviewed": "2026-11-02",
+  "position": [
+    -0.19804685,
+    5.5504089
+  ],
+  "width": 18,
+  "depth": 24,
+  "height": 4.5,
+  "eaves": 3,
+  "ridgeStart": 0.25,
+  "ridgeEnd": 0.75,
+  "wallColor": "#babdb5",
+  "roofColor": "#90695e",
+  "referenceId": "trade-drive-small-annex-overhead-unknown",
+  "roofSilhouetteEstimated": true,
+  "heightEstimated": true,
+  "hiddenFacadesNeutral": true,
+  "publicAdmissionGranted": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false
+}

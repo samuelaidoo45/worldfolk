@@ -1,0 +1,9 @@
+# Malam Awudu civic frontage
+
+5 November 2026. Osu OSU-01, ACC-287.
+
+August 2024 panoramas show three levels of pale walls, red piers and plinth, white window groups and outdoor cooling boxes facing Starlets ’91 Road. The undated overhead links the reddish roof to native plate 1767274390 and the tan connector to 1219844190. The roof caps follow both original polygons. The game uses a 9 m wall estimate for the three-storey wing and retains the connector's mapped three-level massing. Hidden walls use neutral finishes. Neither footprint has a verified tenant or entrance assignment. [Exact views, provenance and native audit](malam-awudu-source.json)
+
+The two street views show the low walk between the grass beside the building and an exposed verge nearer the road. The selected strip uses a 6 cm game step shared by rendering, pedestrian movement and server validation. Its minimum clearance from the nominal Starlets carriageway is 1.706 m. All 16 released road and building shards were checked against the three surface patches. Wider pavement, tree trunks, boundary walls, gates, drainage, utility placement and modern conditions remain open. The canonical road label G.S. Laryea Crescent stays on native feature 169135203. The Malam Awudu name identifies the reference view.
+
+The civic ledger records 47 authored partial exteriors and 111 native context records within its 158-footprint scope. Osu's full boundary and denominator still require reconciliation. The closed buildings provide no new private access. Only the east-north model and its three packed asset files changed. Chrome rendered the street-level, packed and overhead views. 600 connected and 837 smoke tests passed. All 144 public arrival rows match the previous build. Connected totals are 492,551 / 500,000 near vertices and 6,489,376 / 6,500,000 gzip bytes. Signed-in gameplay and device verification remain open.

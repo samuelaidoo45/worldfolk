@@ -11,6 +11,11 @@ them or grant rights to trademarks, private player content or research imagery.
 Map data: © OpenStreetMap contributors, ODbL.
 See public/maps/README.html and scripts/maps/README.md.
 
+Prepared terrain data: Mapzen / Tilezen Terrain Tiles on AWS Open Data.
+SRTM and GMTED2010 data courtesy of the U.S. Geological Survey; ETOPO1 data
+courtesy of NOAA. Historical merged DEM; individual source rights apply.
+See public/game/assets/terrain/ATTRIBUTION.md and its manifest source pins.
+
 Bundled notices include:
 - public/game/THREE-LICENSE.txt
 - public/game/vendor/MAPLIBRE-LICENSE.txt

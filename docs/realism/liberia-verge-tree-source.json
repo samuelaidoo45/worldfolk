@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "area": "Osu / OSU-01",
+  "id": "osu-liberia-pruned-verge-tree",
+  "name": "Single pruned verge tree adjoining the circular-opening boundary",
+  "cameras": [
+    {
+      "id": "a",
+      "position": [
+        -0.1985121,
+        5.5508167
+      ],
+      "headingDegrees": 270,
+      "pano": "PSDcKfrbcwdjmZwc2-Jvwg",
+      "viewport": [
+        1106,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PSDcKfrbcwdjmZwc2-Jvwg&heading=270&pitch=0",
+      "imageSha256": "71cef2b0fee8762e3049479950497a89f052b7bf8b9833896cea0f4fbdfb1d2e",
+      "pixelFrame": {
+        "imageWidth": 1106,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1106,
+          902
+        ],
+        "afterViewport": [
+          1106,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "rootPixel": [
+        421,
+        533
+      ]
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1985474,
+        5.5509078
+      ],
+      "headingDegrees": 250,
+      "pano": "mepjaLZgnNEtJqV2oknsYw",
+      "viewport": [
+        1106,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mepjaLZgnNEtJqV2oknsYw&heading=250&pitch=0",
+      "imageSha256": "03a9591e5fa063a247388ef18fc14a6b8e42c15381907d9c9bb9e34205fed2c6",
+      "pixelFrame": {
+        "imageWidth": 1106,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1106,
+          902
+        ],
+        "afterViewport": [
+          1106,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "rootPixel": [
+        185,
+        532
+      ]
+    },
+    {
+      "id": "c",
+      "position": [
+        -0.1984667,
+        5.5507123
+      ],
+      "headingDegrees": 285,
+      "pano": "95ZYe_BunESKzAYJpqioGg",
+      "viewport": [
+        1106,
+        902
+      ],
+      "pitchDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=95ZYe_BunESKzAYJpqioGg&heading=285&pitch=0",
+      "imageSha256": "36dd017855b883dae1f85f4ebeefb8f46474a74d7a27ded34df7c0c81c3f7805",
+      "pixelFrame": {
+        "imageWidth": 1106,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1106,
+          902
+        ],
+        "afterViewport": [
+          1106,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "rootPixel": [
+        632,
+        500
+      ]
+    },
+    {
+      "id": "d",
+      "pano": "uXgeYwdZPiJdXzRu1HTDKg",
+      "position": [
+        -0.1985924,
+        5.5508389
+      ],
+      "headingDegrees": 210,
+      "verticalFovDegreesEstimated": 90,
+      "viewport": [
+        1106,
+        902
+      ],
+      "pitchDegrees": 0,
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "rights": "Google Street View research only; no pixels redistributed/runtime textures.",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uXgeYwdZPiJdXzRu1HTDKg&heading=210&pitch=0",
+      "imageSha256": "b5fc85028dbd2bcd32728c71e5cda5db63b27c99f1452eafaeb60f494646097c",
+      "pixelFrame": {
+        "imageWidth": 1106,
+        "imageHeight": 902,
+        "beforeViewport": [
+          1106,
+          902
+        ],
+        "afterViewport": [
+          1106,
+          902
+        ],
+        "beforeAfterObserved": true
+      },
+      "rootPixel": [
+        522,
+        592
+      ]
+    }
+  ],
+  "control": {
+    "position": [
+      -0.19862059681719305,
+      5.550784242227313
+    ],
+    "horizontalResidualsMetres": [
+      0.09097392097251822,
+      0.07296608943224392,
+      0.07321671361710536,
+      0.13259431128385124
+    ],
+    "maxHorizontalResidualMetres": 0.13259431128385124,
+    "independentThirdRay": true,
+    "perCamera": [
+      {
+        "cameraId": "a",
+        "forwardMetres": 12.02123015589954,
+        "relativeHeightMetres": -2.1856782101635526
+      },
+      {
+        "cameraId": "b",
+        "forwardMetres": 12.325263695978647,
+        "relativeHeightMetres": -2.213628291295499
+      },
+      {
+        "cameraId": "c",
+        "forwardMetres": 18.543225356634085,
+        "relativeHeightMetres": -2.0146741518294236
+      },
+      {
+        "cameraId": "d",
+        "forwardMetres": 6.831409838921579,
+        "relativeHeightMetres": -2.1357622778003162
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.19895413946607565,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "sourceIds": [],
+  "nativeTreeId": null,
+  "constructed": false,
+  "dimensionsEstimated": true,
+  "speciesIdentified": false,
+  "currentAppearanceAccepted": false,
+  "wholeVergeAccepted": false,
+  "groundDatumMeasured": false,
+  "interpretation": "Compact pruned layered crown and narrow pale/grey stem, between larger broadleaf trees and adjoining circular-opening panels. Four newly observed902px frames identify the same tree; the D camera must look210degrees, not270degrees toward a different tree. Rotations do not add camera origins.",
+  "previousCandidate": "docs/realism/liberia-approach-source.json#treeReview",
+  "captureCondition": "All four September2024. Review date and2026copyright do not certify present condition; exact capture days, publication and upload dates remain unknown.",
+  "optics": "VerticalFOV90 is an uncalibrated pinhole hypothesis; residuals and relative camera levels are consistency diagnostics, not absolute survey accuracy.",
+  "ground": "Relative base consistency only. No height assigned by source review, DEM activation, inferred grass polygon or drain network.",
+  "referenceSearch": {
+    "queries": [
+      "\"Liberia Avenue\" Accra wall 2025 2026 photo",
+      "\"North Liberia Road\" Accra 2025 photo"
+    ],
+    "reviewDate": "2026-11-03",
+    "usableCurrentSiteCaptureFound": false,
+    "rejectedContext": [
+      "https://commons.wikimedia.org/wiki/Category:Liberia_Road_(Accra)",
+      "https://gh.geoview.info/liberia_avenue,125989143w"
+    ],
+    "reason": "Different northern road sections/institutions and map edit dates do not establish this boundary or its current capture."
+  },
+  "referenceIds": [
+    "liberia-wave-panel-sightlines-2024",
+    "liberia-public-approach-kerb-2024",
+    "liberia-pruned-tree-four-camera-2024"
+  ]
+}

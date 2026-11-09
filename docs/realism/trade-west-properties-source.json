@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "nativeSourceIds": [
+    1275502146,
+    1275502148,
+    1275502150,
+    1275502152
+  ],
+  "overhead": {
+    "serviceUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "frame": {
+      "kind": "web-mercator-cached-display-tiles",
+      "level": 19,
+      "tileSize": 256,
+      "originTile": [
+        261854,
+        254047
+      ],
+      "viewport": [
+        256,
+        512
+      ]
+    },
+    "citations": [
+      {
+        "id": 1275502146,
+        "position": [
+          -0.19859475000000001,
+          5.5502968500000005
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19859475000000001%2C5.5502968500000005&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596060,
+            "SRC_DATE": 20250306,
+            "SRC_RES": 0.46,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "GE01",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1741219200000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 40520.697967677865,
+            "Shape_Area": 14875317.5,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      },
+      {
+        "id": 1275502148,
+        "position": [
+          -0.198702775,
+          5.550244775
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.198702775%2C5.550244775&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596060,
+            "SRC_DATE": 20250306,
+            "SRC_RES": 0.46,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "GE01",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1741219200000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 40520.697967677865,
+            "Shape_Area": 14875317.5,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      },
+      {
+        "id": 1275502150,
+        "position": [
+          -0.198704575,
+          5.550327650000001
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.198704575%2C5.550327650000001&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596060,
+            "SRC_DATE": 20250306,
+            "SRC_RES": 0.46,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "GE01",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1741219200000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 40520.697967677865,
+            "Shape_Area": 14875317.5,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      },
+      {
+        "id": 1275502152,
+        "position": [
+          -0.1986299,
+          5.55018455
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1986299%2C5.55018455&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+        "attributes": [
+          {
+            "OBJECTID": 4596060,
+            "SRC_DATE": 20250306,
+            "SRC_RES": 0.46,
+            "SRC_ACC": 8.47,
+            "SAMP_RES": 0.3,
+            "SRC_DESC": "GE01",
+            "MinMapLevel": 19,
+            "MaxMapLevel": 19,
+            "NICE_NAME": "Vivid Advanced",
+            "DrawOrder": 80,
+            "SRC_DATE2": 1741219200000,
+            "NICE_DESC": "Vantor",
+            "Shape_Length": 40520.697967677865,
+            "Shape_Area": 14875317.5,
+            "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+            "ReleaseName": "Raster Basemaps 2025.R07"
+          }
+        ]
+      }
+    ],
+    "captureDate": "2025-03-06",
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "rights": "Esri / Vantor / Earthstar Geographics / GIS User Community research only; no source pixels in repository or runtime assets.",
+    "displayTiles": [
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254048/261854",
+        "sha256": "e3582ef0b9e3f981a4a2c0a6c15fa0a4803aaa1e5efca1101105798486e4ff81",
+        "z": 19,
+        "x": 261854,
+        "y": 254048
+      },
+      {
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261854",
+        "sha256": "bc8dd792b472afef43d2497ecbcc2fb1272351153c92240c57d69d54987ef4e7",
+        "z": 19,
+        "x": 261854,
+        "y": 254047
+      }
+    ],
+    "review": "Four distinct pale flat roof plates correspond to the retained native records. Low parapets and roof colour are estimates; imagery accuracy8.47m, parallax and rooftop equipment prevent surveyed outline/height/current-condition acceptance. Source bodies are not shifted to image roofs."
+  },
+  "street": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=285&pitch=0",
+    "camera": [
+      -0.1981808,
+      5.5500995
+    ],
+    "heading": 285,
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "sourceImageSha256": "b7d6b9b453f044d3b4aa8ea866de7dccb4be3a5ed46d8b1b44b930a83a183a75",
+    "rights": "Google Street View research only; no source pixels used as textures.",
+    "selectedFacadeSourceId": 1275502152,
+    "review": "Selected southern block east end: three-storey cream mass, two visible upper opening rows, pale horizontal bands and a red vertical end strip. Ground floor and substantial elevations are obscured. Counts, heights and dimensions estimated. Other three bodies receive no borrowed facade. Gates/walls/guardhouse/trees and current tenant, logo/flag/admission are outside this batch."
+  },
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false
+}

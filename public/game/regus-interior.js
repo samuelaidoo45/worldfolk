@@ -1,6 +1,6 @@
 import * as T from './three.module.js';import {createActor} from './human-character.js';
 import {cityEnvironment} from './graphics-materials.js';import {mobileFieldOfView} from './display-settings.js';
-import {interiorRenderer,disposeScene} from './render-utils.js';import {createRoomPhysics} from './room-physics.js';
+import {interiorRenderer,disposeScene,instanceAnimatedModels} from './render-utils.js';import {createRoomPhysics} from './room-physics.js';
 import {buildRegusInterior} from './regus-interior-model.js';
 import {REGUS_AREAS,createRegusVisit} from './airport-residential-data.js';
 export function createRegusInterior({avatar,identity,outfit,initialArea='workspace'}){
@@ -10,6 +10,7 @@ export function createRegusInterior({avatar,identity,outfit,initialArea='workspa
  const areas=Object.fromEntries(Object.keys(REGUS_AREAS).map(id=>{const m=buildRegusInterior(id);m.physics=createRoomPhysics(m.blockers,m.layout.bounds);scene.add(m.group);return [id,m];}));
  const visit=createRegusVisit(initialArea),actor=createActor(avatar,identity);actor.outfit(outfit);scene.add(actor.group);
  const crowd=[{id:'workspace',x:-3.2,z:3.3,name:'Workspace host'},{id:'courtyard',x:-1.7,z:-1,name:'Courtyard visitor',sit:true,yaw:-Math.PI/2}].map((p,i)=>({...p,actor:createActor(i%2?'👩🏾':'👨🏾','regus-visitor-'+i)}));crowd.forEach(p=>scene.add(p.actor.group));
+ const crowdRenderer=instanceAnimatedModels(crowd.map(p=>p.actor.group),{renderer});scene.add(crowdRenderer.group);
  let yaw=0,pitch=0,drag=null,last=0,width=0,height=0,moved=0,poseUntil=0;
  const target=new T.Vector3(),lookAt=new T.Vector3();
  function syncArea(){for(const [id,m] of Object.entries(areas))m.group.visible=id===visit.area;const roof=visit.area==='courtyard';scene.background=new T.Color(roof?'#a7c8d6':'#b8c3c5');hemi.intensity=roof?1.7:1.5;sun.intensity=roof?2.3:1.2;renderer.shadowMap.needsUpdate=true;yaw=0;pitch=0;const [x,z]=visit.position;camera.position.set(x,2.7,z+4);canvas.setAttribute('aria-label',REGUS_AREAS[visit.area].name);}
@@ -29,7 +30,7 @@ export function createRegusInterior({avatar,identity,outfit,initialArea='workspa
   }
   const a=yaw*Math.PI/180,physics=areas[visit.area].physics;let distance=mode==='first'?0:mode==='overview'?6.5:4;
   for(;distance>1;distance-=.2){const cx=x-Math.sin(a)*distance,cz=z+Math.cos(a)*distance;if(physics.clear(cx,cz)&&physics.visible([x,z],[cx,cz]))break;}
-  const px=seat?.x??x,pz=seat?.z??z;target.set(px-Math.sin(a)*distance,mode==='first'?1.65:Math.min(visit.area==='courtyard'?4:2.8,2.1+distance*.12+pitch),pz+Math.cos(a)*distance);lookAt.set(px+Math.sin(a)*2,1.25,pz-Math.cos(a)*2);actor.group.visible=mode!=='first';camera.position.lerp(target,1-Math.exp(-dt*10));camera.lookAt(lookAt);renderer.render(scene,camera);
+  const px=seat?.x??x,pz=seat?.z??z;target.set(px-Math.sin(a)*distance,mode==='first'?1.65:Math.min(visit.area==='courtyard'?4:2.8,2.1+distance*.12+pitch),pz+Math.cos(a)*distance);lookAt.set(px+Math.sin(a)*2,1.25,pz-Math.cos(a)*2);actor.group.visible=mode!=='first';camera.position.lerp(target,1-Math.exp(-dt*10));camera.lookAt(lookAt);crowdRenderer.update();renderer.render(scene,camera);
  }
- return {move,nearby,interact,render,look(a,b=0){yaw+=a;pitch=Math.max(-.45,Math.min(.6,pitch+b*.03));},setOutfit(id){actor.outfit(id);},playAction(){poseUntil=last+2;},get bearing(){return yaw;},get position(){return visit.position;},get name(){return REGUS_AREAS[visit.area].name;},get isActing(){return !!visit.active;},get description(){return REGUS_AREAS[visit.area].name+' · E interact · marked doors connect the public areas';},get programme(){return null;},destroy(){disposeScene(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove();}};
+ return {get entryStatus(){return renderer.entryStatus},move,nearby,interact,render,look(a,b=0){yaw+=a;pitch=Math.max(-.45,Math.min(.6,pitch+b*.03));},setOutfit(id){actor.outfit(id);},playAction(){poseUntil=last+2;},get bearing(){return yaw;},get position(){return visit.position;},get name(){return REGUS_AREAS[visit.area].name;},get isActing(){return !!visit.active;},get description(){return REGUS_AREAS[visit.area].name+' · E interact · marked doors connect the public areas';},get programme(){return null;},destroy(){disposeScene(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove();}};
 }

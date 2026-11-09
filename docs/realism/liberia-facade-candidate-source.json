@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-notched-facade-candidate",
+  "reviewed": "2026-11-04",
+  "status": "provisional-correspondences-not-construction",
+  "nativeBuildingContextId": 1275502116,
+  "nativeFaceIndex": 6,
+  "nativeGeometrySha256": "9fb6d9488904809f886b59f3266f18fce87f63c4a526b33fc04b733412ab3208",
+  "parents": [
+    {
+      "path": "docs/realism/liberia-paving-notch-source.json",
+      "sha256": "277a12662460a188dffbb538b84390387a209410ebb8e0eb4ad019e0d248bf30"
+    },
+    {
+      "path": "docs/realism/liberia-wave-source.json",
+      "sha256": "d6817c8d3a9d0b155d646fcf9317e9b44d3096127cddc45a06a0dd34a470af92"
+    }
+  ],
+  "cameraSelection": [
+    {
+      "parent": 0,
+      "id": "a",
+      "imageFile": ".cache/city-liberia-paving-extent/camera-a.jpg"
+    },
+    {
+      "parent": 0,
+      "id": "d",
+      "imageFile": ".cache/city-liberia-paving-extent/camera-d.jpg"
+    },
+    {
+      "parent": 1,
+      "id": "c",
+      "imageFile": ".cache/city-liberia-wave/camera-c.jpg"
+    }
+  ],
+  "maximumRelativeResidualMetres": 0.2,
+  "controls": [
+    {
+      "id": "provisional-south-window-start",
+      "pixelsX": [
+        726,
+        1280,
+        865
+      ],
+      "observedSharpInEverySelectedView": false,
+      "reason": "D selection is obscured by the foreground trunk. A low relative residual cannot establish this window correspondence or bind it to the native facade."
+    },
+    {
+      "id": "provisional-south-window-end",
+      "pixelsX": [
+        814,
+        1459,
+        900
+      ],
+      "observedSharpInEverySelectedView": true,
+      "reason": "Provisional edge pairing for independent-ray consistency review; no construction binding granted."
+    },
+    {
+      "id": "provisional-north-window-start",
+      "pixelsX": [
+        892,
+        1531,
+        null
+      ],
+      "observedSharpInEverySelectedView": false,
+      "reason": "Third-origin counterpart obscured/off-view; two remaining origins are weakly conditioned."
+    },
+    {
+      "id": "provisional-north-window-end",
+      "pixelsX": [
+        974,
+        1718,
+        null
+      ],
+      "observedSharpInEverySelectedView": false,
+      "reason": "Third-origin counterpart obscured/off-view; two remaining origins are weakly conditioned."
+    }
+  ],
+  "observations": [
+    "Historical views show pale vertically ribbed wall treatment, pale horizontal bands and dark framed glazing behind the circular-opening wall.",
+    "Occlusion, repeated windows, estimated desktop optics and source/native alignment prevent assigning complete glazing spans or upper/lower facade heights."
+  ],
+  "sourceDates": {
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-04"
+  },
+  "rights": "Google Street View research only; exact panorama URLs and individual capture records remain in the pinned parent packets. No image pixels are runtime textures or redistributed.",
+  "sourceIds": [],
+  "runtimeActivated": false,
+  "facadeConstructed": false,
+  "dimensionsMeasured": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "sourceGeometryShifted": false,
+  "newerContextSearch": {
+    "reviewDate": "2026-11-04",
+    "queries": [
+      "Accra Ministries 2026 walk tour youtube",
+      "Accra Liberia Road video 2026",
+      "Finance Drive 2026 Accra video"
+    ],
+    "usableDatedNativeMatchedFacadeFound": false,
+    "officialCurrentInstitutionContext": [
+      {
+        "url": "https://moc.gov.gh/2026/01/22/vice-president-jane-naana-opoku-agyemang-visits-ministry-of-communication-digital-technology-and-innovations/",
+        "publicationDate": "2026-01-22",
+        "captureDate": null,
+        "uploadDate": null,
+        "reviewDate": "2026-11-04",
+        "rights": "Ministry official publication; research only, no image reuse.",
+        "disposition": "Unbound to the Starlets native plate: official footer identifies MOC Office Complex, Abdul Diouf Road, Ridge, adjacent to Kofi Annan ICT Centre. Current institutional name does not bind photographs to old native23967999."
+      },
+      {
+        "url": "https://blog.google/intl/en-africa/products/explore-get-answers/experience-the-vibrant-beauty-of-ghana-like-never-before-with-updated-street-view/",
+        "publicationDate": "2026-06-17",
+        "captureDate": null,
+        "uploadDate": null,
+        "reviewDate": "2026-11-04",
+        "rights": "Google official publication, research context only.",
+        "disposition": "Announced Ghana-wide imagery expansion/new camera deployment. Does not establish a capture date or facade correspondence for this Liberia site."
+      }
+    ]
+  }
+}

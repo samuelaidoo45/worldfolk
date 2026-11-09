@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-03",
+  "queries": [
+    "\"Liberia Road\" Accra pavement 2025 2026",
+    "\"Liberia Avenue\" Accra footpath drainage 2025 2026"
+  ],
+  "scope": "Two focused public searches for the selected kerb-side feature and ground. Not an exhaustive claim that newer imagery does not exist.",
+  "usableDatedCurrentCoverCaptureFound": false,
+  "sources": [
+    {
+      "url": "https://ama.gov.gh/documents/Accra_Road_Safety_Report,_2024_Final.pdf",
+      "credit": "Accra Metropolitan Assembly",
+      "publishedMonth": "2025-08",
+      "publishedDate": null,
+      "captureDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "inspection": "PDF text/cover month and page35 caption accessible; screenshot retrieval failed. Embedded photograph not visually inspected.",
+      "assessment": "Caption identifies the National Theatre / Independence Avenue junction, not this selected Starlets/Liberia kerb-side cover. Does not establish its present condition or ground extent.",
+      "rights": "Publication/embedded image licence not established; no image copied into runtime or repository."
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/full/10.1080/21650020.2026.2624223",
+      "credit": "Primary Accra CBD walkability research publisher",
+      "publishedDate": null,
+      "searchReportedPublicationDate": "2026-02-08",
+      "captureDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "inspection": "Search metadata only; primary full-text request returned403. No article images or fieldwork capture dates inspected.",
+      "assessment": "Cannot certify the selected cover or current frontage from inaccessible full text/publication date.",
+      "rights": "Not established; no article images copied or used."
+    }
+  ],
+  "nativeContext": {
+    "file": "docs/realism/liberia-wave-native.json",
+    "sha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    "selectedHighwayWays": 11,
+    "separateFootwayAmongSelectedWays": false,
+    "realPavementAbsenceInferred": false,
+    "note": "Missing footway tags in this bounded context are not evidence that the photographed footpath is absent."
+  },
+  "geometryCreated": false,
+  "currentAppearanceAccepted": false
+}

@@ -1,0 +1,134 @@
+{
+  "sourceFile": "docs/realism/kinbu-bend-source.json",
+  "inputs": {
+    "docs/realism/kinbu-bend-source.json": "4fbd57e467c1cb4f33a36f3f32cc0a6d4d9a4a09d565d1f173f3f21cbcd7ff42",
+    ".cache/city-kinbu-bend/east.jpg": "079aba41fe90a0c87af800fea212cb651b5131d6796f341a559b93b10f9da6d1",
+    ".cache/city-kinbu-bend/middle.jpg": "35e54446bc81bac880248faad2d778b0305ce33c9efe40cd98ba6f1e61aba6c1",
+    ".cache/city-kinbu-bend/west.jpg": "d9d2d10fdc2d6a19cc02e93287dedc6376d3b4c1b7105c39bdd7c2c3b7733c71",
+    ".cache/city-kinbu-bend/end.jpg": "861e8bfb458cb5354b9b2bf3471a9acde4c0d1593f74f4fdfb1ac8775f65a935",
+    ".cache/city-kinbu-bend/return.jpg": "54641051b2cbc3f1cf15907de4e3d751b36f3542e25cce2ff6fc05d75deaa84a",
+    ".cache/city-kinbu-bend/overhead.jpg": "b4ddb88153586dace1c2665c868b186a712727c1031b0c098cd7760492736958",
+    "docs/realism/map-source-candidate.json": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "public/game/kinbu-neighbour-data.js": "7495700546389ea38aa990cfcf66d2a960520e60b0f591008b7c53e1298ad7f4",
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  },
+  "candidateDataThrough": "2026-10-22T20:21:33Z",
+  "yawResidualDegrees": 0.17219410730101004,
+  "sign": {
+    "position": [
+      -0.19529884619535365,
+      5.551149760644793
+    ],
+    "residuals": [
+      1.7763568394002505e-15,
+      1.7763568394002505e-15
+    ],
+    "maxResidualMetres": 1.7763568394002505e-15,
+    "independentThirdRay": false,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false,
+    "offsetFromFacadeMetres": 0.6055262103008842
+  },
+  "gates": {
+    "east": {
+      "position": [
+        -0.19523140947093845,
+        5.551244210438289
+      ],
+      "residuals": [
+        0.021638301074414557,
+        0.03895010368572294,
+        0.028443140272464973
+      ],
+      "maxResidualMetres": 0.03895010368572294,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "west": {
+      "position": [
+        -0.19531398681442091,
+        5.551237227995801
+      ],
+      "residuals": [
+        0.005593811393635129,
+        0.006447774954232877,
+        0.0032317412056137584
+      ],
+      "maxResidualMetres": 0.006447774954232877,
+      "independentThirdRay": true,
+      "estimated": true,
+      "absoluteAccuracyMetres": null,
+      "currentAppearanceAccepted": false
+    },
+    "openingMetres": 9.182355437250532
+  },
+  "tree": {
+    "position": [
+      -0.1953530109803665,
+      5.551243937520754
+    ],
+    "residuals": [
+      0.1908436264873723,
+      0.18809952523689777,
+      0.049674744179935004
+    ],
+    "maxResidualMetres": 0.1908436264873723,
+    "independentThirdRay": true,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false
+  },
+  "grate": {
+    "position": [
+      -0.19526060865854059,
+      5.5512969762859345
+    ],
+    "residuals": [
+      0.04086194340738292,
+      0.037730725018257694,
+      0.05593118036931877
+    ],
+    "maxResidualMetres": 0.05593118036931877,
+    "independentThirdRay": true,
+    "estimated": true,
+    "absoluteAccuracyMetres": null,
+    "currentAppearanceAccepted": false,
+    "offsetFromNominalEdgeMetres": -3.030113235918236
+  },
+  "nearbyBuildingCount": 8,
+  "roadClearanceMetres": {
+    "11155713": 8.070128898442881,
+    "352410323": 0.48902821873464664,
+    "1237979562": 2.5273669636183858,
+    "1535129607": 0.8685126490176902
+  },
+  "fixtureClearanceMetres": {
+    "11155713": 10.033767499935443,
+    "352410323": 2.5137354256752342,
+    "1237979562": 4.5196497402934,
+    "1535129607": 1.1611389273342518
+  },
+  "walkElevation": 0.095,
+  "nativePlateCount": 3,
+  "currentAppearanceAccepted": false,
+  "compoundAdmissionAdded": false
+}

@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-main-tree-envelope",
+  "reviewed": "2026-11-09",
+  "priorRejectedPointSource": "docs/realism/valco-outer-forecourt-source.json",
+  "priorRejectedPointReview": "docs/realism/valco-outer-forecourt-review.json",
+  "referenceIds": [
+    "valco-supermarket-east-south-2024",
+    "valco-middle-forecourt-20261108"
+  ],
+  "captures": [
+    {
+      "id": "east-south",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,190h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D190!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 190,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/east-south.jpg",
+      "sha256": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+      "silhouetteReviewDate": "2026-11-09",
+      "baseSilhouettePixels": [
+        1033,
+        599,
+        1110,
+        619
+      ],
+      "observation": "Conservative manually read lower bark/root-flare rectangle in the saved native frame. Irregular basal surfaces are not one point; occluded edges and panorama optics are uncertain. No pixels were moved to fit the prior rejected point."
+    },
+    {
+      "id": "west-southeast",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,150h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D150!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 150,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/west-southeast.jpg",
+      "sha256": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+      "silhouetteReviewDate": "2026-11-09",
+      "baseSilhouettePixels": [
+        397,
+        565,
+        447,
+        590
+      ],
+      "observation": "Conservative manually read lower bark/root-flare rectangle in the saved native frame. Irregular basal surfaces are not one point; occluded edges and panorama optics are uncertain. No pixels were moved to fit the prior rejected point."
+    },
+    {
+      "id": "middle-south",
+      "url": "https://www.google.com/maps/@5.5511567,-0.1969064,26a,75y,180h,90t/data=!3m7!1e1!3m5!1svz-unnd3cza8zaypsnKe-Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dvz-unnd3cza8zaypsnKe-Q%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "pano": "vz-unnd3cza8zaypsnKe-Q",
+      "position": [
+        -0.1969064,
+        5.5511567
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 902
+      },
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Google Street View",
+      "rights": "Research only; source pixels excluded from runtime.",
+      "file": ".cache/city-valco-outer/middle-south.jpg",
+      "sha256": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416",
+      "silhouetteReviewDate": "2026-11-09",
+      "baseSilhouettePixels": [
+        469,
+        561,
+        557,
+        583
+      ],
+      "observation": "Conservative manually read lower bark/root-flare rectangle in the saved native frame. Irregular basal surfaces are not one point; occluded edges and panorama optics are uncertain. No pixels were moved to fit the prior rejected point."
+    }
+  ],
+  "intervalPolicy": {
+    "maximumDiameterMetres": 2,
+    "maximumAreaMetres2": 2,
+    "maximumDistanceMetres": 100,
+    "pixelRoundingAllowance": 0,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "cameraGroundDatumVerified": false,
+    "method": "Intersect upright horizontal bearing wedges of the observed lower trunk silhouette. The finite polygon is conditional support, not a probability/confidence region, surveyed axis or proof of unchanged camera optics. Relative root-height ranges remain per-camera diagnostics."
+  },
+  "search": {
+    "reviewDate": "2026-11-09",
+    "queries": [
+      "\"CLOGSAG\" \"supermarket\" Accra 2026 photos",
+      "\"Clogsag supermarket\" tree Accra"
+    ],
+    "results": [
+      {
+        "url": "https://accrastreetjournal.com/business-directory-engine/clogsag-supermarket/",
+        "captureDate": null,
+        "publicationDate": null,
+        "uploadDate": null,
+        "role": "Directory lead only, no newer dated exterior established."
+      },
+      {
+        "url": "https://www.goafricaonline.com/gh/972654-clogsag-supermarket",
+        "captureDate": null,
+        "publicationDate": null,
+        "uploadDate": null,
+        "role": "Directory lead only; crawl recency is not image capture date."
+      }
+    ],
+    "newerDatedExteriorEstablished": false
+  },
+  "tree": {
+    "id": "valco-main-forecourt-tree-review",
+    "kind": "branching-broadleaf",
+    "height": 14.7,
+    "nearClusters": 8,
+    "clusterWidth": 3.5,
+    "clusterHeight": 2.9,
+    "branches": [
+      {
+        "a": [
+          0,
+          0,
+          0
+        ],
+        "b": [
+          0,
+          3.8,
+          0
+        ],
+        "radius": 0.57,
+        "tipRadius": 0.43
+      },
+      {
+        "a": [
+          0.15,
+          3.8,
+          0.1
+        ],
+        "b": [
+          -1.7,
+          7.2,
+          0.7
+        ],
+        "radius": 0.36,
+        "tipRadius": 0.19
+      },
+      {
+        "a": [
+          0.15,
+          3.8,
+          0.1
+        ],
+        "b": [
+          1.1,
+          8.9,
+          -0.5
+        ],
+        "radius": 0.36,
+        "tipRadius": 0.17
+      },
+      {
+        "a": [
+          -1.7,
+          7.2,
+          0.7
+        ],
+        "b": [
+          -4.4,
+          9.4,
+          1.5
+        ],
+        "radius": 0.18,
+        "tipRadius": 0.08
+      },
+      {
+        "a": [
+          1.1,
+          8.9,
+          -0.5
+        ],
+        "b": [
+          3.8,
+          10.8,
+          -1.4
+        ],
+        "radius": 0.17,
+        "tipRadius": 0.07
+      }
+    ],
+    "crowns": [
+      {
+        "center": [
+          -3.5,
+          9.5,
+          1
+        ],
+        "scale": [
+          4.9,
+          3.4,
+          4.4
+        ]
+      },
+      {
+        "center": [
+          0.5,
+          11.4,
+          -0.2
+        ],
+        "scale": [
+          4.7,
+          2.6,
+          4.5
+        ]
+      },
+      {
+        "center": [
+          4.1,
+          10.9,
+          -1.2
+        ],
+        "scale": [
+          4.2,
+          2.8,
+          4
+        ]
+      }
+    ],
+    "dimensionsEstimated": true,
+    "positionBasis": "Diagnostic centroid of conditional base support only; not activated placement.",
+    "speciesVerified": false,
+    "sourceGaps": [
+      "Crown extends outside/behind foliage in the historical frames; exact height/lobe/branch dimensions estimated.",
+      "Root edges, species, optical calibration and absolute ground datum unverified.",
+      "August 2024 is historical, not present-day tree certification."
+    ],
+    "dimensionsNote": "Unsurveyed review model bounded to14.7m, including its crown cards; root cap is vertical to meet retained ground0. Fork paths/lobes are original estimates from the visible branching silhouette."
+  },
+  "privateAccessAdded": false,
+  "currentConditionAccepted": false,
+  "worldConstructionAccepted": false,
+  "runtimeActivationAllowed": false
+}

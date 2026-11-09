@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "sourceId": 1275502154,
+  "reviewDate": "2026-11-02",
+  "overhead": {
+    "url": "https://www.google.com/maps/@5.5506,-0.1979417,107m/data=!3m1!1e3",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "credit": "Google Maps / Airbus / Maxar Technologies as displayed",
+    "rights": "Research only; no source pixels in runtime or repository assets.",
+    "sourceImageSha256": "2b5fdc9bbd788f95310f3e38b6cfb4bacd44d82a046004bd01a0061bf7597072",
+    "visibleControlPoints": [
+      {
+        "pixel": [
+          618,
+          425
+        ],
+        "coordinate": [
+          -0.198049,
+          5.550426
+        ],
+        "viewMetres": 214
+      },
+      {
+        "pixel": [
+          559,
+          525
+        ],
+        "coordinate": [
+          -0.19805,
+          5.55038
+        ],
+        "viewMetres": 107
+      }
+    ],
+    "review": "Visible brown/red pitched roof corresponds to the small native rectangular plate. Hip topology, ridge positions, eaves/peak heights and wall treatment estimated. Roof vent/hidden services and all other buildings not assigned. Google place labels do not establish current tenants."
+  },
+  "streetContext": [
+    {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fnvq55i0NZxi8xDHDR2KcA&heading=95&pitch=0",
+      "captureMonth": "2024-08",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "review": "Tree-obscured Starlets approach; not a bound annex facade."
+    },
+    {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r8gBmY0iIqhv9VviXEtsbQ&heading=270&pitch=0",
+      "captureMonth": "2016-01",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "review": "Viewpoint request resolves to Valco Drive and an already-authored courtyard; not the annex frontage and not current evidence."
+    }
+  ],
+  "sourceMap": {
+    "file": "public/maps/accra-v1/source-building-1.geojson.gz",
+    "sha256": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "nativeGeometryPreserved": true,
+    "sourceHeight": 4.5,
+    "sourceHeightProvenance": "Legacy map default/mapped distinction unavailable; not a surveyed height."
+  },
+  "currentAppearanceAccepted": false,
+  "facadeReferenceBound": false,
+  "publicAdmissionGranted": false
+}

@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-05",
+  "scope": "Osu / OSU-01, ordinary Starlets roadside and rear plates",
+  "status": "native-ownership-confirmed-appearance-correspondence-held",
+  "mapSource": {
+    "file": ".cache/city-production/sources/ghana-261022.osm.pbf",
+    "url": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+    "dataThrough": "2026-10-22T20:21:33Z",
+    "sha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+    "rights": "OpenStreetMap contributors / ODbL via Geofabrik",
+    "note": "Way version timestamps describe map edits. They do not date photographs. All six ways lack building use, height and roof tags. Existing 4.5 m values for the three target plates are runtime defaults."
+  },
+  "frames": [
+    {
+      "source": "a",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,90y,180h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-04T23:46:07.965Z",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "credit": "Google Maps",
+      "rights": "All rights retained by provider. Internal research only. No image pixels are included in the game.",
+      "viewpoint": "Same Street View camera, south-facing",
+      "captureFile": ".cache/city-starlets-ordinary-review/a.jpg",
+      "sha256": "9802146785d2e06d252f085b6906d168e2dfa1586aef3e16c7e3fd1faf9c208b",
+      "devicePixelRatio": 1,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "source": "a-rotate",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,90y,200h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D200!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-04T23:54:04.744Z",
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "credit": "Google Maps",
+      "rights": "All rights retained by provider. Internal research only. No image pixels are included in the game.",
+      "viewpoint": "Same Street View camera, south-facing",
+      "captureFile": ".cache/city-starlets-ordinary-review/a-rotate.jpg",
+      "sha256": "7ccd71ed5499ba3ec13b868e14a3529e41a8d0fea6d25a1dec90d693589a91c8",
+      "devicePixelRatio": 1,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "source": "aerial",
+      "url": "https://www.google.com/maps/@5.5509,-0.1971,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "reviewedAt": "2026-11-05T09:42:38.044Z",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "credit": "Google Maps",
+      "rights": "All rights retained by provider. Internal research only. No image pixels are included in the game.",
+      "viewpoint": "North-up overhead",
+      "captureFile": ".cache/city-starlets-ordinary-review/aerial.jpg",
+      "sha256": "4397f24d856b05751513999e00e8fc0f6ef511f24f1eed32a516653b1c72df16",
+      "devicePixelRatio": 1,
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "aerialRegistration": {
+    "controls": [
+      {
+        "pixel": [
+          986,
+          338
+        ],
+        "longitudeLatitude": [
+          -0.197018,
+          5.550975
+        ]
+      },
+      {
+        "pixel": [
+          600,
+          700
+        ],
+        "longitudeLatitude": [
+          -0.197277,
+          5.550734
+        ]
+      },
+      {
+        "pixel": [
+          1280,
+          520
+        ],
+        "longitudeLatitude": [
+          -0.196821,
+          5.550854
+        ]
+      }
+    ],
+    "fitControlCount": 2,
+    "independentControlCount": 1,
+    "independentPredictedPixel": [
+      1279.598,
+      519.751
+    ],
+    "independentResidualPixels": 0.472,
+    "visualRegions": [
+      {
+        "description": "Small pale rectangular patch",
+        "approximatePixelBounds": [
+          944,
+          224,
+          1000,
+          273
+        ]
+      },
+      {
+        "description": "Separate blue-grey patch further south",
+        "approximatePixelBounds": [
+          921,
+          289,
+          995,
+          373
+        ]
+      }
+    ],
+    "note": "Map menu coordinates in the exact recorded viewport calibrate the north-up map projection. The low residual checks menu-to-pixel registration only. Satellite capture date, roof parallax, surveyed ground corners and correspondence to particular buildings remain unknown."
+  },
+  "streetView": {
+    "panoramaId": "KEj2StYl1HV8PtWikUke0g",
+    "cameraLongitudeLatitude": [
+      -0.1970122,
+      5.5511481
+    ],
+    "headingsDegrees": [
+      180,
+      200
+    ],
+    "note": "Two headings at one camera origin show the low shop, kiosk and pale roadside booth. The viewpoints are not independent rays. The booth fascia extends west of the camera in the 180-degree frame, while both candidate plate centers are east. This is a reason to retain the hold, not a surveyed roof-position test. A historical open gate establishes no current admission."
+  },
+  "rows": [
+    {
+      "osmType": "way",
+      "osmId": 881445361,
+      "publishedAreaId": 1762890722,
+      "version": 1,
+      "timestamp": "2020-12-05T22:19:47+00:00",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeRefs": [
+        8197633842,
+        8197633841,
+        8197633840,
+        8197633839,
+        8197633842
+      ],
+      "owner": "independence-west-south",
+      "family": "mapped-context",
+      "name": "",
+      "nativeRings": [
+        [
+          [
+            -0.1967142,
+            5.5508704
+          ],
+          [
+            -0.1967128,
+            5.5508459
+          ],
+          [
+            -0.1967745,
+            5.5508425
+          ],
+          [
+            -0.1967758,
+            5.5508671
+          ],
+          [
+            -0.1967142,
+            5.5508704
+          ]
+        ]
+      ],
+      "runtimeWallHeightMetres": 4.5,
+      "runtimeRoof": "flat",
+      "aerialProjectedRings": [
+        [
+          [
+            1438.768,
+            495.117
+          ],
+          [
+            1440.854,
+            531.918
+          ],
+          [
+            1348.9,
+            537.025
+          ],
+          [
+            1346.962,
+            500.074
+          ],
+          [
+            1438.768,
+            495.117
+          ]
+        ]
+      ],
+      "disposition": "The plate crosses the east red-roof and foliage boundary. No independent wall/eave outline supports a separate roof, occupancy or access assignment."
+    },
+    {
+      "osmType": "way",
+      "osmId": 881445362,
+      "publishedAreaId": 1762890724,
+      "version": 1,
+      "timestamp": "2020-12-05T22:19:47+00:00",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeRefs": [
+        8197633846,
+        8197633843,
+        8197633844,
+        8197633845,
+        8197633846
+      ],
+      "owner": "independence-west-south",
+      "family": "starlets-gatehouse",
+      "name": "",
+      "nativeRings": [
+        [
+          [
+            -0.1969795,
+            5.5509817
+          ],
+          [
+            -0.1969769,
+            5.5509483
+          ],
+          [
+            -0.1970163,
+            5.5509452
+          ],
+          [
+            -0.197019,
+            5.5509786
+          ],
+          [
+            -0.1969795,
+            5.5509817
+          ]
+        ]
+      ],
+      "runtimeWallHeightMetres": 2.65,
+      "runtimeRoof": "mono",
+      "aerialProjectedRings": [
+        [
+          [
+            1043.378,
+            327.936
+          ],
+          [
+            1047.253,
+            378.105
+          ],
+          [
+            988.534,
+            382.762
+          ],
+          [
+            984.51,
+            332.593
+          ],
+          [
+            1043.378,
+            327.936
+          ]
+        ]
+      ],
+      "disposition": "Existing historical booth estimate. The native plate falls east of most of the visible blue patch. Keep the existing construction and its correspondence qualification."
+    },
+    {
+      "osmType": "way",
+      "osmId": 881445363,
+      "publishedAreaId": 1762890726,
+      "version": 1,
+      "timestamp": "2020-12-05T22:19:47+00:00",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeRefs": [
+        8197633850,
+        8197633849,
+        8197633848,
+        8197633847,
+        8197633850
+      ],
+      "owner": "independence-west-south",
+      "family": "starlets-kiosk",
+      "name": "",
+      "nativeRings": [
+        [
+          [
+            -0.1969278,
+            5.5509859
+          ],
+          [
+            -0.1969253,
+            5.5509507
+          ],
+          [
+            -0.1969722,
+            5.5509474
+          ],
+          [
+            -0.1969747,
+            5.5509826
+          ],
+          [
+            -0.1969278,
+            5.5509859
+          ]
+        ]
+      ],
+      "runtimeWallHeightMetres": 2.75,
+      "runtimeRoof": "flat",
+      "aerialProjectedRings": [
+        [
+          [
+            1120.429,
+            321.627
+          ],
+          [
+            1124.155,
+            374.5
+          ],
+          [
+            1054.258,
+            379.457
+          ],
+          [
+            1050.532,
+            326.584
+          ],
+          [
+            1120.429,
+            321.627
+          ]
+        ]
+      ],
+      "disposition": "Existing historical kiosk estimate. The dark overhead shape is not independently isolated on the full native plate."
+    },
+    {
+      "osmType": "way",
+      "osmId": 881445364,
+      "publishedAreaId": 1762890728,
+      "version": 1,
+      "timestamp": "2020-12-05T22:19:47+00:00",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeRefs": [
+        8197633858,
+        8197633854,
+        8197633852,
+        8197633851,
+        8197633853,
+        8197633857,
+        8197633856,
+        8197633855,
+        8197633858
+      ],
+      "owner": "independence-west-south",
+      "family": "mapped-context",
+      "name": "",
+      "nativeRings": [
+        [
+          [
+            -0.1969619,
+            5.550809
+          ],
+          [
+            -0.1969632,
+            5.5508428
+          ],
+          [
+            -0.1969329,
+            5.5508439
+          ],
+          [
+            -0.1969317,
+            5.5508102
+          ],
+          [
+            -0.1969128,
+            5.5508109
+          ],
+          [
+            -0.1969108,
+            5.5507588
+          ],
+          [
+            -0.1969674,
+            5.5507567
+          ],
+          [
+            -0.1969693,
+            5.5508088
+          ],
+          [
+            -0.1969619,
+            5.550809
+          ]
+        ]
+      ],
+      "runtimeWallHeightMetres": 4.5,
+      "runtimeRoof": "flat",
+      "aerialProjectedRings": [
+        [
+          [
+            1069.608,
+            587.344
+          ],
+          [
+            1067.671,
+            536.574
+          ],
+          [
+            1112.829,
+            534.922
+          ],
+          [
+            1114.617,
+            585.542
+          ],
+          [
+            1142.785,
+            584.49
+          ],
+          [
+            1145.765,
+            662.749
+          ],
+          [
+            1061.412,
+            665.903
+          ],
+          [
+            1058.58,
+            587.645
+          ],
+          [
+            1069.608,
+            587.344
+          ]
+        ]
+      ],
+      "disposition": "The L-shaped plate straddles dense tree cover and obscured edges. No complete separate roof or visible wall return can be assigned."
+    },
+    {
+      "osmType": "way",
+      "osmId": 881445365,
+      "publishedAreaId": 1762890730,
+      "version": 1,
+      "timestamp": "2020-12-05T22:19:47+00:00",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeRefs": [
+        8197633864,
+        8197633860,
+        8197633859,
+        8197633863,
+        8197633862,
+        8197633861,
+        8197633864
+      ],
+      "owner": "independence-west-south",
+      "family": "starlets-low-shop",
+      "name": "",
+      "nativeRings": [
+        [
+          [
+            -0.1969214,
+            5.5509458
+          ],
+          [
+            -0.1969229,
+            5.5509585
+          ],
+          [
+            -0.1968354,
+            5.5509685
+          ],
+          [
+            -0.1968274,
+            5.5508999
+          ],
+          [
+            -0.1969669,
+            5.5508839
+          ],
+          [
+            -0.1969734,
+            5.5509399
+          ],
+          [
+            -0.1969214,
+            5.5509458
+          ]
+        ]
+      ],
+      "runtimeWallHeightMetres": 3.25,
+      "runtimeRoof": "hip",
+      "aerialProjectedRings": [
+        [
+          [
+            1129.968,
+            381.861
+          ],
+          [
+            1127.732,
+            362.784
+          ],
+          [
+            1258.137,
+            347.763
+          ],
+          [
+            1270.06,
+            450.806
+          ],
+          [
+            1062.157,
+            474.839
+          ],
+          [
+            1052.469,
+            390.723
+          ],
+          [
+            1129.968,
+            381.861
+          ]
+        ]
+      ],
+      "disposition": "Existing historical shop estimate. Preserve the red roof treatment and the native contours; the photo extent does not establish current occupancy."
+    },
+    {
+      "osmType": "way",
+      "osmId": 881445366,
+      "publishedAreaId": 1762890732,
+      "version": 1,
+      "timestamp": "2020-12-05T22:19:47+00:00",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeRefs": [
+        8197633868,
+        8197633865,
+        8197633866,
+        8197633867,
+        8197633868
+      ],
+      "owner": "independence-west-north",
+      "family": "mapped-context",
+      "name": "",
+      "nativeRings": [
+        [
+          [
+            -0.1969766,
+            5.5510483
+          ],
+          [
+            -0.1969726,
+            5.5510042
+          ],
+          [
+            -0.1970203,
+            5.5509999
+          ],
+          [
+            -0.1970243,
+            5.551044
+          ],
+          [
+            -0.1969766,
+            5.5510483
+          ]
+        ]
+      ],
+      "runtimeWallHeightMetres": 4.5,
+      "runtimeRoof": "flat",
+      "aerialProjectedRings": [
+        [
+          [
+            1047.7,
+            227.898
+          ],
+          [
+            1053.662,
+            294.139
+          ],
+          [
+            982.572,
+            300.598
+          ],
+          [
+            976.611,
+            234.357
+          ],
+          [
+            1047.7,
+            227.898
+          ]
+        ]
+      ],
+      "disposition": "The north plate crosses the pale patch edge and adjacent dark surface. Neither the aerial nor the August 2024 road view isolates one complete structure on the native plate. Do not move or duplicate the west-south booth here."
+    }
+  ],
+  "decisions": {
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false,
+    "buildingOwnershipChanged": false,
+    "retainedExistingBooth": true,
+    "drainOrGroundActivated": false,
+    "next": "Review distinct dated camera origins or oblique dated footage before assigning these three plates. Continue other evidence-backed civic/coastal work in OSU-01 without advancing the locality."
+  }
+}

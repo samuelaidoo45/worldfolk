@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceId": 10518689,
+  "osmType": "relation",
+  "osmId": 5259344,
+  "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wpz8UpA7vE59UpTeEczRzg&heading=80&pitch=0",
+  "captureMonth": "2024-09",
+  "captureDay": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "credit": "Google Street View; Liberia Road camera5.5514678,-0.1987187, heading80, wide view re-inspected2November2026",
+  "rights": "Reference/research only; no source pixels shipped or redistributed. Original generated chainlink pattern is independent.",
+  "visibleComponents": [
+    "selected chainlink fence and dark poles",
+    "roadside pavement",
+    "earth/tree strip and lawn behind fence"
+  ],
+  "constructed": "Selected12m chainlink only;1.7mheight,22moffset from native west face and illustrated4mpole spacing are estimates, not surveyed/cadastral/current/full perimeter.",
+  "groundHold": "Candidate12m\u00d71.5m pavement ring intersects road522486265 centreline plus11m primary-class width and.6m total margin. The11m is a class default, not a source width tag or measured road width. The whole candidate stays unbuilt, untranslated and unclipped; no road edit.",
+  "newGroundPaint": false,
+  "currentAppearanceAccepted": false,
+  "completePerimeterAccepted": false,
+  "privateAdmissionGranted": false,
+  "rawReferenceSha256": {
+    ".cache/city-ministries-roadside/source-wide.jpg": "9d2beccd93e3cf07ab74edaec4a3b3515620e4adcfebf1cac54f8bd0c582e8be"
+  },
+  "candidateFile": "docs/realism/ministries-roadside.seed.json"
+}

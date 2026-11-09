@@ -1,0 +1,256 @@
+{
+  "sourceFile": "docs/realism/valco-north-section-source.json",
+  "reviewed": "2026-11-07",
+  "roadId": 123266665,
+  "nativeSegmentIndex": 5,
+  "thirdOriginControls": {
+    "northSteelRail": {
+      "position": [
+        -0.19662840988205305,
+        5.550878550032145
+      ],
+      "horizontalResidualsMetres": [
+        0.01618746016057443,
+        0.013631734735473522,
+        0.0212725491704302
+      ],
+      "maxHorizontalResidualMetres": 0.0212725491704302,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "north-southwest",
+          "forwardMetres": 5.574233612178675,
+          "relativeHeightMetres": -3.0489545018597344
+        },
+        {
+          "cameraId": "upper-north",
+          "forwardMetres": 8.977961578390286,
+          "relativeHeightMetres": -2.657852784052875
+        },
+        {
+          "cameraId": "mouth-road-centered",
+          "forwardMetres": 12.543426937585755,
+          "relativeHeightMetres": -2.83321985708603
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.3911017178068592,
+      "status": "relative-height-datum-review-required",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false,
+      "fraction": 0.7763746346387944,
+      "offsetMetres": 3.038415316386911
+    },
+    "northSlabEnd": {
+      "position": [
+        -0.19661498501685656,
+        5.550893384162106
+      ],
+      "horizontalResidualsMetres": [
+        0.005843561614376824,
+        0.007580910302730004,
+        0.008523290813796436
+      ],
+      "maxHorizontalResidualMetres": 0.008523290813796436,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "north-southwest",
+          "forwardMetres": 4.0867855848049945,
+          "relativeHeightMetres": -2.824062690126207
+        },
+        {
+          "cameraId": "upper-north",
+          "forwardMetres": 10.629296925630882,
+          "relativeHeightMetres": -2.3329110529088903
+        },
+        {
+          "cameraId": "mouth-road-centered",
+          "forwardMetres": 11.055978910212074,
+          "relativeHeightMetres": -2.72748821176434
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.4911516372173166,
+      "status": "relative-height-datum-review-required",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false,
+      "fraction": 0.8052512825115015,
+      "offsetMetres": 2.55000241804097
+    },
+    "farOpenEnd": {
+      "position": [
+        -0.1966084819545224,
+        5.55090536829182
+      ],
+      "horizontalResidualsMetres": [
+        0.008673125814317117,
+        0.012807990211784137,
+        0.011326624458385837
+      ],
+      "maxHorizontalResidualMetres": 0.012807990211784137,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "north-southwest",
+          "forwardMetres": 3.366259374726975,
+          "relativeHeightMetres": -2.8743216790466235
+        },
+        {
+          "cameraId": "upper-north",
+          "forwardMetres": 11.96337024543464,
+          "relativeHeightMetres": -2.3814602488054497
+        },
+        {
+          "cameraId": "mouth-road",
+          "forwardMetres": 8.519509754561126,
+          "relativeHeightMetres": -2.893313045747911
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.5118527969424611,
+      "status": "relative-height-datum-review-required",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false,
+      "fraction": 0.8254423891259758,
+      "offsetMetres": 2.5749525662360124
+    }
+  },
+  "mouthHeightEstimateMetres": 2.893313045747911,
+  "sourceSeams": {
+    "mouth-road": [
+      {
+        "position": [
+          -0.19651305214475787,
+          5.550946781553822
+        ],
+        "fraction": 0.9479301750921815,
+        "offsetMetres": -4.387110539992534
+      },
+      {
+        "position": [
+          -0.1965213574205379,
+          5.550935807039392
+        ],
+        "fraction": 0.9277420934874382,
+        "offsetMetres": -4.182922464553208
+      },
+      {
+        "position": [
+          -0.19652967590538192,
+          5.550923114774877
+        ],
+        "fraction": 0.9053238517965023,
+        "offsetMetres": -4.0710849420851405
+      },
+      {
+        "position": [
+          -0.1965414426721911,
+          5.550901579593396
+        ],
+        "fraction": 0.8689824690081845,
+        "offsetMetres": -4.108101576644279
+      }
+    ],
+    "northbound-baseline": [
+      {
+        "position": [
+          -0.1965463630344819,
+          5.55090764513255
+        ],
+        "fraction": 0.8732685652156867,
+        "offsetMetres": -3.3021492027736663
+      },
+      {
+        "position": [
+          -0.19653463382793862,
+          5.550921260216664
+        ],
+        "fraction": 0.8993441287099033,
+        "offsetMetres": -3.693192022050202
+      },
+      {
+        "position": [
+          -0.1965162667209309,
+          5.550945606047492
+        ],
+        "fraction": 0.9440879147299988,
+        "offsetMetres": -4.140627316364286
+      },
+      {
+        "position": [
+          -0.1964940738243581,
+          5.550981500541661
+        ],
+        "fraction": 1,
+        "offsetMetres": -4.328201020362608
+      },
+      {
+        "position": [
+          -0.1964530305677426,
+          5.551044911410078
+        ],
+        "fraction": 1,
+        "offsetMetres": -4.837084520179484
+      }
+    ]
+  },
+  "newBareApronAreaMetres2": 28.584751838080678,
+  "cameraMountHeightSurveyed": false,
+  "sharedVerticalDatumVerified": false,
+  "newerJunctionCaptureMonth": "2024-08",
+  "currentConditionAccepted": false,
+  "roadSectionActivated": false,
+  "drainPlaced": false,
+  "notes": "Horizontal triangulation is a historical correspondence estimate. Relative heights disagree across camera origins. The prepared seams cannot change rendering, road safety, routing or collision independently. Only a clipped ground-level bare apron is rendered.",
+  "inputs": {
+    "docs/realism/valco-pwd-link-source.json": "251bf3e1c90ef57c3aa9154cfd7b2f93d0279595d2e85e3efae44afe7173d5ee",
+    "docs/realism/valco-west-apron-source.json": "7b1b4acb1fdbaae56b4493c445b75e340f37949a52c85e63b42e0cdcfac41beb",
+    "docs/realism/valco-pwd-booth-source.json": "88153ecd464a4ae5a27cb3607183073a1f0734744ea71b1384ec5df61af0ccfb",
+    "docs/realism/valco-north-section-source.json": "589102bec318d17b0c66ee6133bfc54872de2d5c96e9ba8fe5f03e2ee363629c",
+    ".cache/city-valco-pwd/pwd-north.jpg": "04f6526989117e73fd368383ed930ff16f451f16fc4735ed9a9abb522a729335",
+    ".cache/city-valco-pwd/mid-north.jpg": "81d8c3a5066404362c6b88aaa45799e23c650f60b966cb269b7d162b42f63bc4",
+    ".cache/city-valco-pwd/north-south.jpg": "f5162a77fb76973849cdcc9b744b10e7efc8d54bd88913a34cfea2454eccdbe6",
+    ".cache/city-valco-pwd/mid-east.jpg": "1de6db310093a1c2ae88838c8988a712b08ee943f9173a3b3b6a41ac9ac08a9d",
+    ".cache/city-valco-pwd/mid-west.jpg": "ebae88b7dd50795ca20cd352cfc8762c4242d55c0fe0957ada72d5bf6d44168e",
+    ".cache/city-valco-west/upper-north.jpg": "626cc5a1f7ce9ad3da39c9e52b222bd79bc920e71c62d5b40b948927203f22c5",
+    ".cache/city-valco-west/north-southwest.jpg": "85d6d558391de9411d5bd0bf86b94767c069430d52404ac1d51197c6c2a847d2",
+    ".cache/city-valco-west/upper-west.jpg": "b5b642d11c93804118aa1f2f29523b39ce0500d0b9136af86a53255e1fbcb3b8",
+    ".cache/city-valco-section/mouth-road.jpg": "f3c5cc2678815bec1736d8da4469ac711d1e68e4d0fb86cbe9196dac52579c31",
+    ".cache/city-valco-section/mouth-road-centered.jpg": "fcf62d59a1b2175fb4338ad9a4b2f55f73ce87a3be928aa80de037b2fedb4fb1",
+    ".cache/city-valco-section/mouth-north.jpg": "066704a274ab30adf148a5998344361666905c705e900dc391ef716adf24dba8",
+    ".cache/city-valco-section/northbound-baseline.jpg": "b3d1384d9883ce9fc6ed70d2ac962c52295d9947f6e4972ae8cfcfe6e2a5c9ef",
+    ".cache/city-valco-section/starlets-valco-2024.jpg": "511a473a8db8ef2842d0767dbb5da4efe75abb579514b4031a602e84987df856",
+    "public/game/valco-main-forecourt-data.js": "b6e99fae88e9e422d78213d24aca488f3575ccab1bd9168b3333d38669db71bc",
+    "docs/realism/valco-main-forecourt-review.json": "0d29cb069a5e6d6005611ac7e75a401e6fc85dcf6cb442a85619b6843393fc7c",
+    "docs/realism/map-source-candidate.json": "897f5a3043febd8375c06ae13666cfe9cdbfdc7362d6673991df20d6d5fe92df",
+    "public/game/civic-roadside-map.js": "5076a4be8c3ce57d8f1ddd69b5a6ac3289f79f4786052b0b6c501662473f839e",
+    "public/game/valco-clogsag-data.js": "4809a9d7aff3744dc0990e3453cf59a316eb0f18b80d8492a3e4c4b2bd674d8f",
+    "public/maps/accra-v1/source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "public/maps/accra-v1/source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "public/maps/accra-v1/source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "public/maps/accra-v1/source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "public/maps/accra-v1/source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "public/maps/accra-v1/source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "public/maps/accra-v1/source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "public/maps/accra-v1/source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "public/maps/accra-v1/source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "public/maps/accra-v1/source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "public/maps/accra-v1/source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "public/maps/accra-v1/source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "public/maps/accra-v1/source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "public/maps/accra-v1/source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    ".cache/city-production/bundles/accra-20261022-v3/source-road-0.geojson.gz": "47a2de6ba5c460a85fe6907e5cf158e06b1a7441dfd234fbd95af78f65cb97b6"
+  }
+}

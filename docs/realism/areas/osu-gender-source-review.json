@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-10-31",
+  "areaId": "AREA-0fdc669012ca",
+  "parentBatch": "OSU-01",
+  "candidate": {
+    "publishedSourceId": 10518689,
+    "osmType": "relation",
+    "osmId": 5259344,
+    "sourceLabel": "Ministry of Women & Children's Affairs",
+    "status": "unbound-reference-hold",
+    "courtHolePreserved": true,
+    "sourceNameNotCurrentOccupant": true
+  },
+  "commonsApiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ADepartment+of+Children+Head+Office1.jpg&prop=imageinfo%7Ccoordinates&iiprop=url%7Cextmetadata%7Cmetadata&iiurlwidth=960",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Department_of_Children_Head_Office1.jpg",
+  "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Department_of_Children_Head_Office1.jpg/960px-Department_of_Children_Head_Office1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "captureMetadata": "2022-04-02T18:23:00",
+  "captureTimezone": null,
+  "publicationDate": null,
+  "reportedUploadMetadata": "2022-04-07T22:02:25",
+  "rights": "Amuzujoe, CC BY-SA 4.0 per reported Commons metadata; no runtime source-pixel use/redistribution in this batch.",
+  "imageInspected": true,
+  "gpsAvailable": false,
+  "nativeBindingGranted": false,
+  "currentAppearanceAccepted": false,
+  "constructionAccepted": false,
+  "observedComponents": [
+    "Pale raised timber hall on concrete posts",
+    "Screened openings and red/brown hipped roof/gable vent",
+    "Steps, foreground tree and lamp"
+  ],
+  "limitations": [
+    "Department of Children identity is distinct from a map label for Gender Ministry; do not transfer its architecture/tenant to a same-category nearby property.",
+    "Native 10518689 has a square external plate and courtyard hole; image orientation/scale and GPS do not establish its correspondence.",
+    "Old text describes a raised Ministries building but no source-native component geometry; keep context-only.",
+    "Browser control currently disabled, so requested adjoining Street View was not inspected; no live/current imagery claim.",
+    "Official gallery page read: visible album entries include 2020 activities; selected donation-album retrieval failed cache miss. That failure is not absence of newer imagery."
+  ],
+  "proofSha256": {
+    ".cache/city-gender-frontage/commons-metadata.json": "cebfc1f8ffa0421b90791ecc1b469c43e2fbd45eff35d23a869da186ad23d197",
+    ".cache/city-gender-frontage/children-office-reference.jpg": "ce1688a21afa35aabf2662a87f84343b700fb388ebbd5099af4713503016ca3f"
+  },
+  "nextAction": "Keep 10518689 source/photo binding open; obtain a georeferenced dated exterior/panorama/overhead pair and preserve the courtyard hole before constructing its facade. Continue supported adjoining Osu work while this remains held."
+}

@@ -1,0 +1,169 @@
+{
+  "reviewed": "2026-11-07",
+  "sourceId": 1762890722,
+  "nativeWayId": 881445361,
+  "activeTile": "public/maps/accra-v1/source-building-2.geojson.gz",
+  "candidateTile": ".cache/city-production/bundles/accra-20261022-v3/source-building-2.geojson.gz",
+  "streetSources": [
+    "docs/realism/valco-pwd-booth-source.json",
+    "docs/realism/valco-pwd-link-source.json",
+    "docs/realism/valco-north-section-source.json"
+  ],
+  "southCornerThirdRay": [
+    "mouth-road-centered",
+    245
+  ],
+  "overhead": {
+    "frame": {
+      "kind": "web-mercator-cached-display-tiles",
+      "level": 19,
+      "tileSize": 256,
+      "originTile": [
+        261857,
+        254046
+      ],
+      "viewport": [
+        512,
+        512
+      ]
+    },
+    "tiles": [
+      {
+        "file": ".cache/city-valco-yellow/254046-261857.jpg",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254046/261857",
+        "sha256": "56f0b967ce35fb557fdb91872e6e590157b8ae57867ccdecc445b0684ee82e3c"
+      },
+      {
+        "file": ".cache/city-valco-yellow/254046-261858.jpg",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254046/261858",
+        "sha256": "45157827a644e03654a4303fe33710b353b29e51653d83f7bdefabab0758f238"
+      },
+      {
+        "file": ".cache/city-valco-yellow/254047-261857.jpg",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261857",
+        "sha256": "effd54fa3cf94f922a003c1990d79e674ea070e58f9efd4fb248755af9eed7ba"
+      },
+      {
+        "file": ".cache/city-valco-yellow/254047-261858.jpg",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261858",
+        "sha256": "aeae8084a0fb0ad946860e741e131b8d0402e3e384f942850df7410eff15f855"
+      }
+    ],
+    "file": ".cache/city-valco-yellow/overhead.jpg",
+    "sha256": "d43c2940afe55498c85da1eef10fc73f57d56d6a6b0e8a60d2ceac684f4954e9",
+    "citationUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.196744%2C5.55084&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+    "attributes": [
+      {
+        "OBJECTID": 4596062,
+        "SRC_DATE": 20250411,
+        "SRC_RES": 0.31,
+        "SRC_ACC": 8.47,
+        "SAMP_RES": 0.3,
+        "SRC_DESC": "WV03",
+        "MinMapLevel": 19,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1744329600000,
+        "NICE_DESC": "Vantor",
+        "Shape_Length": 115891.86027783684,
+        "Shape_Area": 130154989,
+        "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      }
+    ],
+    "captureDate": "2025-04-11",
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewedAt": "2026-11-07",
+    "credit": "Esri World Imagery / Vantor, WV03",
+    "rights": "Reference only. Provider imagery is excluded from runtime assets.",
+    "observation": "Tree canopy obscures the small native northeast plate and the longer southern wall and stair footprint. The visible surroundings constrain location but cannot certify a complete building contour."
+  },
+  "nativeFinish": {
+    "observedFaces": [
+      0,
+      3
+    ],
+    "wallColour": "#ecebe3",
+    "plinthColour": "#596573",
+    "fasciaColour": "#29425a",
+    "plinthHeightEstimated": 0.44,
+    "fasciaHeightEstimated": 0.16,
+    "retainedHeightMetres": 4.5
+  },
+  "construction": "Historical finishes on the retained native northeast plate only. Original source contour, generic source attributes and solid envelope remain in the native inventory.",
+  "gaps": [
+    "Full southern frontage and four glazing bays exceed the mapped contour",
+    "Northern stair and canopy extent",
+    "Current appearance and admission",
+    "Roof height and rear elevations"
+  ],
+  "currentAppearanceAccepted": false,
+  "fullBuildingAccepted": false,
+  "supersededFinish": {
+    "captureMonth": "2016-01",
+    "observedFaces": [
+      0,
+      3
+    ],
+    "wallColour": "#e1d2ac",
+    "plinthColour": "#65717a",
+    "fasciaColour": "#66676b",
+    "plinthHeightEstimated": 0.44,
+    "fasciaHeightEstimated": 0.16,
+    "retainedHeightMetres": 4.5
+  },
+  "finishCaptureMonth": "2024-08",
+  "finishSourceCaptures": [
+    {
+      "id": "close-west-south",
+      "url": "https://www.google.com/maps/@5.5511481,-0.1970122,26a,65y,180h,90t/data=!3m7!1e1!3m5!1sKEj2StYl1HV8PtWikUke0g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DKEj2StYl1HV8PtWikUke0g%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-low/close-west-south.jpg",
+      "sha256": "5a3e899e4aa85f346fd0c9e962a8a5b3f425261952737fdfcc8f79594eb5f776",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1970122,
+        5.5511481
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels are excluded from runtime.",
+      "observation": "CLOGSAG Supermarket white frontage and red hipped roof, phone-accessories container, forecourt paving, steps and the ministry gate booth."
+    },
+    {
+      "id": "close-east-southwest",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,225h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D225!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-valco-low/close-east-southwest.jpg",
+      "sha256": "7dc8554b68e0700e44982b24c99e4fd060313c232b5a961d9134555bcb4189d1",
+      "viewport": [
+        1728,
+        902
+      ],
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 225,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels are excluded from runtime.",
+      "observation": "Public-road viewpoint of the white supermarket, phone shop, ministry frontage and connecting forecourt. Trees obscure some corners and the rear."
+    }
+  ],
+  "identityObservation": "The later street views show the same four-fin supermarket frontage painted white with blue-grey trim and a red roof. Its complete contour remains unresolved."
+}

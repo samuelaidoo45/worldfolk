@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-04",
+  "status": "held-connected-native-turn-and-body-alignment-required",
+  "registration": {
+    "imageSize": [
+      1728,
+      958
+    ],
+    "origin": [
+      -0.198612,
+      5.550879
+    ],
+    "originPixel": [
+      700,
+      420
+    ],
+    "xAxisMetres": [
+      0.07423465094841042,
+      0.00006746666655624956
+    ],
+    "yAxisMetres": [
+      2.3288576454488616e-15,
+      -0.07404466666660496
+    ],
+    "longitudeScale": 110797.9864901597,
+    "metresPerPixel": [
+      0.07423468160626424,
+      0.07404466666660496
+    ],
+    "maximumMetresPerPixel": 0.07424047047282091,
+    "anisotropy": 0.002566220474931047,
+    "orthogonality": 0.0009088294728837578,
+    "withheld": [
+      {
+        "pixel": [
+          500,
+          650
+        ],
+        "position": [
+          -0.198746,
+          5.550726
+        ],
+        "residualMetres": 0.011806666622625528
+      }
+    ],
+    "maxWithheldResidualMetres": 0.011806666622625528,
+    "absoluteAccuracyMetres": null,
+    "independentSurvey": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "nativeRoadId": 521717607,
+  "nativeCoordinates": [
+    [
+      -0.1986637,
+      5.5510308
+    ],
+    [
+      -0.198624,
+      5.5509299
+    ]
+  ],
+  "nativeLengthMetres": 12.062770559497027,
+  "nativeInterval": [
+    0.1,
+    1
+  ],
+  "samples": [
+    {
+      "t": 0.1,
+      "offset": 4.847334394410775,
+      "selectionAllowance": 0.6296058420381365,
+      "point": [
+        -0.1987004669405323,
+        5.5510048316602445
+      ]
+    },
+    {
+      "t": 0.2086769026857899,
+      "offset": 4.400824064524109,
+      "selectionAllowance": 0.6575577521723553,
+      "point": [
+        -0.19869240000000002,
+        5.550995328787879
+      ]
+    },
+    {
+      "t": 0.34514103670487917,
+      "offset": 3.8496126838895965,
+      "selectionAllowance": 0.7322247709241223,
+      "point": [
+        -0.19868235,
+        5.550983365151516
+      ]
+    },
+    {
+      "t": 0.46569620435682213,
+      "offset": 3.3826962864726116,
+      "selectionAllowance": 0.9610263574824716,
+      "point": [
+        -0.19867364,
+        5.550972730606061
+      ]
+    },
+    {
+      "t": 0.5601490680018689,
+      "offset": 3.111370186517456,
+      "selectionAllowance": 0.46202053025840134,
+      "point": [
+        -0.19866761000000002,
+        5.550964089090909
+      ]
+    },
+    {
+      "t": 0.7913030509310355,
+      "offset": 2.688572481605976,
+      "selectionAllowance": 0.471111900980139,
+      "point": [
+        -0.19865488,
+        5.550942150606061
+      ]
+    },
+    {
+      "t": 1,
+      "offset": 2.457325934476735,
+      "selectionAllowance": 0.471111900980139,
+      "point": [
+        -0.19864465133789339,
+        5.550921850574707
+      ]
+    }
+  ],
+  "ring": [
+    [
+      -0.1987004669405323,
+      5.5510048316602445
+    ],
+    [
+      -0.19869240000000002,
+      5.550995328787879
+    ],
+    [
+      -0.19868235,
+      5.550983365151516
+    ],
+    [
+      -0.19867364,
+      5.550972730606061
+    ],
+    [
+      -0.19866761000000002,
+      5.550964089090909
+    ],
+    [
+      -0.19865488,
+      5.550942150606061
+    ],
+    [
+      -0.19864465133789339,
+      5.550921850574707
+    ],
+    [
+      -0.19867862592260302,
+      5.550908608048586
+    ],
+    [
+      -0.19871435592260303,
+      5.550999418048587
+    ],
+    [
+      -0.1987004669405323,
+      5.5510048316602445
+    ]
+  ],
+  "observedEdgeCount": 7,
+  "artificialEdgeIndices": [
+    6,
+    7,
+    8
+  ],
+  "areaSquareMetres": 34.192897420492194,
+  "otherNativeAxisSamples": 5179,
+  "nativeAxisConflicts": [
+    {
+      "roadId": 515937845,
+      "highway": "primary_link",
+      "coordinates": [
+        [
+          -0.1988382,
+          5.5510401
+        ],
+        [
+          -0.1987188,
+          5.5510066
+        ],
+        [
+          -0.1986846,
+          5.5509852
+        ],
+        [
+          -0.198624,
+          5.5509299
+        ]
+      ],
+      "insideSamples": [
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.2608695652173913,
+          "position": [
+            -0.19870987826086955,
+            5.551001017391305
+          ],
+          "incomingFraction": 0.10125413352130026
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.30434782608695654,
+          "position": [
+            -0.19870839130434784,
+            5.551000086956522
+          ],
+          "incomingFraction": 0.11422966706851864
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.34782608695652173,
+          "position": [
+            -0.1987069043478261,
+            5.55099915652174
+          ],
+          "incomingFraction": 0.12720520061573698
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.391304347826087,
+          "position": [
+            -0.19870541739130435,
+            5.550998226086957
+          ],
+          "incomingFraction": 0.1401807341629554
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.43478260869565216,
+          "position": [
+            -0.1987039304347826,
+            5.5509972956521745
+          ],
+          "incomingFraction": 0.1531562677101737
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.4782608695652174,
+          "position": [
+            -0.19870244347826085,
+            5.550996365217392
+          ],
+          "incomingFraction": 0.1661318012573921
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.5217391304347826,
+          "position": [
+            -0.19870095652173914,
+            5.5509954347826085
+          ],
+          "incomingFraction": 0.17910733480461052
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.5652173913043478,
+          "position": [
+            -0.1986994695652174,
+            5.550994504347826
+          ],
+          "incomingFraction": 0.19208286835182886
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.6086956521739131,
+          "position": [
+            -0.19869798260869564,
+            5.550993573913043
+          ],
+          "incomingFraction": 0.20505840189904723
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.6521739130434783,
+          "position": [
+            -0.1986964956521739,
+            5.550992643478261
+          ],
+          "incomingFraction": 0.21803393544626556
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.6956521739130435,
+          "position": [
+            -0.19869500869565215,
+            5.550991713043478
+          ],
+          "incomingFraction": 0.23100946899348396
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.7391304347826086,
+          "position": [
+            -0.19869352173913044,
+            5.550990782608696
+          ],
+          "incomingFraction": 0.24398500254070238
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.782608695652174,
+          "position": [
+            -0.1986920347826087,
+            5.550989852173913
+          ],
+          "incomingFraction": 0.25696053608792074
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.8260869565217391,
+          "position": [
+            -0.19869054782608694,
+            5.550988921739131
+          ],
+          "incomingFraction": 0.26993606963513905
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.8695652173913043,
+          "position": [
+            -0.1986890608695652,
+            5.550987991304348
+          ],
+          "incomingFraction": 0.2829116031823574
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.9130434782608695,
+          "position": [
+            -0.19868757391304348,
+            5.5509870608695655
+          ],
+          "incomingFraction": 0.2958871367295758
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 0.9565217391304348,
+          "position": [
+            -0.19868608695652173,
+            5.550986130434783
+          ],
+          "incomingFraction": 0.30886267027679426
+        },
+        {
+          "nativeSegment": 1,
+          "nativeFraction": 1,
+          "position": [
+            -0.1986846,
+            5.5509852
+          ],
+          "incomingFraction": 0.32183820382401257
+        },
+        {
+          "nativeSegment": 2,
+          "nativeFraction": 0,
+          "position": [
+            -0.1986846,
+            5.5509852
+          ],
+          "incomingFraction": 0.32183820382401257
+        },
+        {
+          "nativeSegment": 2,
+          "nativeFraction": 0.021739130434782608,
+          "position": [
+            -0.19868328260869564,
+            5.550983997826087
+          ],
+          "incomingFraction": 0.33658085156696876
+        },
+        {
+          "nativeSegment": 2,
+          "nativeFraction": 0.043478260869565216,
+          "position": [
+            -0.1986819652173913,
+            5.550982795652175
+          ],
+          "incomingFraction": 0.35132349930992507
+        }
+      ]
+    }
+  ],
+  "routedFootprintConflicts": [
+    {
+      "roadId": 515937845,
+      "laneOffsetMetres": 1.25,
+      "bodySamples": 233,
+      "maxSelectedEdgeDistanceMetres": 2.5768888443333533,
+      "example": {
+        "pathMetres": 13.799999999999967,
+        "bodyPosition": [
+          -0.19872298613508263,
+          5.550996090639621
+        ],
+        "corner": [
+          -0.19870196808402033,
+          5.550970630387484
+        ]
+      },
+      "counterfactualOnly": true
+    },
+    {
+      "roadId": 515937845,
+      "laneOffsetMetres": 1.6,
+      "bodySamples": 260,
+      "maxSelectedEdgeDistanceMetres": 2.8057305655686924,
+      "example": {
+        "pathMetres": 14.099999999999966,
+        "bodyPosition": [
+          -0.19872217809984713,
+          5.550991901968425
+        ],
+        "corner": [
+          -0.19870116004893418,
+          5.550966441716288
+        ]
+      },
+      "counterfactualOnly": true
+    },
+    {
+      "roadId": 515937845,
+      "laneOffsetMetres": -0.8,
+      "bodySamples": 101,
+      "maxSelectedEdgeDistanceMetres": 1.5527410362508551,
+      "example": {
+        "pathMetres": 18.099999999999987,
+        "bodyPosition": [
+          -0.19868118272644725,
+          5.550991514326985
+        ],
+        "corner": [
+          -0.1987133452934198,
+          5.55099933083659
+        ]
+      },
+      "counterfactualOnly": true
+    }
+  ],
+  "runtimeActivationAllowed": false,
+  "worldSurfaceCreated": false,
+  "pixelSelectionUncertainty": 4,
+  "uncertaintyIncludesGeoreferencing": false,
+  "physicalKerbConstructed": false,
+  "pavingMaterialAssigned": false,
+  "groundHeight": 0,
+  "nativeGeometryChanged": false,
+  "currentAppearanceAccepted": false,
+  "inputSha256": {
+    "docs/realism/liberia-incoming-outer-source.json": "1d20706a7ad1264fca2161b35cf104cb1deb39171b70103f1fbd97f9d37acb0d",
+    "docs/realism/liberia-entry-source.json": "59509a785625bae236774a34207d1f2c8ea01e65bd684ec2d4aa09ae55477554",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    ".cache/city-liberia-entry/source.jpg": "466042ef5f5e2624c69be31c333574159f44da4529a8a2d1566ef7069869d5ea",
+    ".cache/city-liberia-median-ground/nw150.jpg": "8f506bc197a4db6102c10293295763c5e10624baf4500e55f98b86fe1fe77657",
+    ".cache/city-liberia-median-ground/nw150-frame.json": "9fe3212e09ec6da2f0d7f72b1e11c086895dcb4d56ed31ee77d7265c4049c05a",
+    ".cache/city-liberia-incoming/history.jpg": "998743546a698d39fda2dc35657cbb80c6ea1b75a9e0d257588555a54948f2ea",
+    "scripts/realism/build-liberia-incoming-outer.mjs": "4ebc45cda5a7239f437e882198bd3597eae032e1ee1805bea660331ff0a74e4d",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "public/game/traffic-routing.js": "a4f143770a044f9bb7fa5c000b8ba35c8beeb6ab591916e1f6f8a1346d6ef6ec",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-exclusion-data.js": "bc55b467f339a0494b22e03e3b11fc41f17b69af0b2a0b40748655aff5ff5186"
+  }
+}

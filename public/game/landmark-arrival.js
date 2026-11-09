@@ -1,3 +1,8 @@
+import {stateArrival} from './state-house-data.js';
+import {aiccArrival} from './aicc-data.js';
+import {geeseArrival} from './geese-frontage-data.js';
+import {castleEastArrival} from './castle-east-data.js';
+import {osuCastleArrival} from './osu-castle-data.js';
 import {civicForPlace} from './independence-neighbourhood-data.js';
 import {osuForPlace} from './osu-oxford-data.js';
 import {skyArrival} from './senchi-skyline-data.js';
@@ -38,6 +43,11 @@ import {NKRUMAH_PARK,parkPoint} from './nkrumah-park-data.js';
 import {offsetMetres} from './motion.js';
 import {SIGNATURE,SIGNATURE_ARRIVAL,isSignature} from './signature-data.js';
 export function landmarkArrival(place){
+ const state=stateArrival(place);if(state)return state;
+ const aicc=aiccArrival(place);if(aicc)return aicc;
+ const geese=geeseArrival(place);if(geese)return geese;
+ const castleEast=castleEastArrival(place);if(castleEast)return castleEast;
+ const castle=osuCastleArrival(place);if(castle)return castle;
  const civic=civicForPlace(place);if(civic)return {position:[...civic.position],target:civic.target,cameraPitch:14,indoor:civic.site==='stadium',hint:civic.text};
  const osu=osuForPlace(place);if(osu)return {position:[...osu.arrival],target:osu.target,cameraPitch:12,hint:osu.description+' E starts and stops the outdoor photo and guide activities.'};
  const skyline=skyArrival(place);if(skyline)return skyline;

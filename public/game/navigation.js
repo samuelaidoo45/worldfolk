@@ -10,17 +10,17 @@ export function routeProgress(coordinates,position){
   return {...best,total,remaining:Math.max(0,total-best.along)};
 }
 export function createNavigation({map,places,getPosition,getMode,onSelect,onAutoStart,onSkip,routeService=routeOnRoads}){
-  let route=null,destination=null,open=false,requestId=0,controller=null,lastUpdate=0,arrived=false,routeMode=null,autoDriving=false,autoRate=DEFAULT_RIDE_SPEED,autoBusy=false;
+  let route=null,destination=null,open=false,requestId=0,controller=null,lastUpdate=0,arrived=false,routeMode=null,autoDriving=false,autoRate=DEFAULT_RIDE_SPEED,autoBusy=false,stopReason='';
   const button=document.createElement('button');button.id='destinationsButton';button.className='destinations-button';button.textContent='N · Destinations';document.getElementById('roamHud').appendChild(button);
   const panel=document.createElement('section');panel.className='destination-panel hidden';panel.setAttribute('aria-label','Choose a destination');panel.innerHTML='<div class="destination-heading"><div><small>EXPLORE ACCRA</small><h2>Where are we going?</h2></div><button aria-label="Close destinations">×</button></div><input type="search" aria-label="Find a destination" placeholder="Find a neighbourhood or place…"><select aria-label="Destination category" class="destination-category"><option value="all">All places</option><option value="work">Work · earn money</option><option value="food">Restaurants & cafés</option><option value="worship">Churches & mosques</option><option value="shopping">Markets & malls</option><option value="education">Schools & universities</option><option value="leisure">Stadiums, beaches & culture</option></select><div class="destination-list"></div><p>Walking routes avoid motorways. Cross roads carefully; switch to driving directions when you enter your car.</p>';document.getElementById('roamHud').appendChild(panel);
   const travelMode=document.createElement('select');travelMode.className='destination-travel-mode';travelMode.setAttribute('aria-label','Driving travel mode');travelMode.innerHTML='<option value="auto">Auto-drive · fast-forward 4×</option><option value="manual">Drive myself · directions only</option><option value="skip">Skip to arrival in my vehicle</option>';panel.querySelector('input').after(travelMode);
   const card=document.createElement('section');card.className='navigation-card hidden';card.setAttribute('aria-label','Route guidance');card.setAttribute('aria-live','polite');card.innerHTML='<div><span class="nav-arrow">↗</span><div><strong class="nav-title"></strong><p class="nav-instruction"></p><small class="nav-distance"></small></div><button class="nav-cancel" aria-label="Cancel route">×</button></div><button class="nav-retry hidden">Recalculate route</button>';document.getElementById('roamHud').appendChild(card);
   const autoButton=document.createElement('button');autoButton.className='nav-auto hidden';autoButton.textContent='Auto-drive';autoButton.setAttribute('aria-pressed','false');card.append(autoButton);
-  function stopAuto(message){autoDriving=false;autoButton.textContent='Auto-drive';autoButton.setAttribute('aria-pressed','false');if(message)instruction.textContent=message;}
+  function stopAuto(message){autoDriving=false;stopReason=message||'';autoButton.textContent='Auto-drive';autoButton.setAttribute('aria-pressed','false');if(message)instruction.textContent=message;}
   const driveTools=document.createElement('div');driveTools.className='nav-drive-tools hidden';card.append(driveTools);
   const rateButton=document.createElement('button'),skipButton=document.createElement('button');rateButton.textContent=`Speed ${autoRate}×`;skipButton.textContent='Skip to arrival';driveTools.append(rateButton,skipButton);
   function drivingControls(){travelMode.hidden=getMode()!=='drive';const visible=!!route&&getMode()==='drive';autoButton.classList.toggle('hidden',!visible);driveTools.classList.toggle('hidden',!visible);autoButton.disabled=rateButton.disabled=skipButton.disabled=autoBusy}
-  async function startAuto(){if(!route||getMode()!=='drive'||autoBusy)return;autoBusy=true;drivingControls();try{const id=requestId;if(await onAutoStart?.(autoRate)&&id===requestId&&getMode()==='drive'){autoDriving=true;autoButton.textContent='Pause auto-drive';autoButton.setAttribute('aria-pressed','true')}}finally{autoBusy=false;drivingControls()}}
+  async function startAuto(){if(!route||getMode()!=='drive'||autoBusy)return;autoBusy=true;drivingControls();try{const id=requestId;if(await onAutoStart?.(autoRate)&&id===requestId&&getMode()==='drive'){stopReason='';autoDriving=true;autoButton.textContent='Pause auto-drive';autoButton.setAttribute('aria-pressed','true')}}finally{autoBusy=false;drivingControls()}}
   autoButton.onclick=async()=>{if(!route||getMode()!=='drive'||autoBusy)return;if(autoDriving){stopAuto('Auto-drive paused');return}await startAuto();autoButton.blur()};
   rateButton.onclick=async()=>{if(autoBusy)return;const next=nextRideSpeed(autoRate);autoBusy=true;drivingControls();try{if(!autoDriving||await onAutoStart?.(next)){autoRate=next;rateButton.textContent=`Speed ${autoRate}×`}}finally{autoBusy=false;drivingControls();rateButton.blur()}};
   skipButton.onclick=async()=>{if(!route||!destination||getMode()!=='drive'||autoBusy)return;autoBusy=true;stopAuto();drivingControls();skipButton.textContent='Arriving…';const id=requestId;try{if(await onSkip?.(destination)&&id===requestId){arrived=true;instruction.textContent='Arrived · press F to park'}}finally{autoBusy=false;skipButton.textContent='Skip to arrival';drivingControls()}};
@@ -41,6 +41,22 @@ export function createNavigation({map,places,getPosition,getMode,onSelect,onAuto
   }
   function cancel(){stopAuto();requestId++;controller?.abort();route=null;destination=null;arrived=false;card.classList.add('hidden');map.getSource('accralife-route')?.setData(empty)}
   card.querySelector('.nav-cancel').onclick=cancel;retry.onclick=()=>destination&&to(destination);
-  function update(now,force=false){drivingControls();if(getMode()!=='drive'&&autoDriving)stopAuto();if(destination&&['walk','drive'].includes(getMode())&&routeMode!==(getMode()==='drive'?'driving':'walking')){to(destination);return}if(!route||!getPosition()||!force&&now-lastUpdate<400)return;lastUpdate=now;const p=routeProgress(route.coordinates,getPosition()),end=route.coordinates.at(-1);arrived=p.remaining<45&&distanceMetres(getPosition(),end)<24;title.textContent=destination.name;retry.classList.toggle('hidden',p.distance<35);const next=route.steps.find(s=>s.at>p.along+6)||route.steps.at(-1);arrow.textContent=arrived?'✓':next?.modifier.includes('left')?'↰':next?.modifier.includes('right')?'↱':'↑';instruction.textContent=autoDriving?`Auto-driving ${autoRate}× · steer or brake to take over`:arrived?(getMode()==='drive'?'Arrived · stop and press F to park':'Arrived · explore on foot'):p.distance>35?'Return to the gold route or recalculate':next?.instruction||'Follow the gold route';distance.textContent=arrived?'Destination reached':`${p.remaining>=1000?(p.remaining/1000).toFixed(1)+' km':Math.round(p.remaining)+' m'} remaining${getMode()==='walk'?' · F near your car to drive':''}`;}
+  function update(now,force=false){
+    drivingControls();
+    if(getMode()!=='drive'&&autoDriving)stopAuto();
+    if(destination&&['walk','drive'].includes(getMode())&&routeMode!==(getMode()==='drive'?'driving':'walking')){to(destination);return}
+    if(!route||!getPosition()||!force&&now-lastUpdate<400)return;
+    lastUpdate=now;
+    const p=routeProgress(route.coordinates,getPosition()),end=route.coordinates.at(-1);
+    arrived=p.remaining<45&&distanceMetres(getPosition(),end)<24;
+    title.textContent=destination.name;
+    retry.classList.toggle('hidden',arrived||p.distance<35&&!/blocked|Off route/.test(stopReason));
+    const next=route.steps.find(s=>s.at>p.along+6)||route.steps.at(-1);
+    arrow.textContent=arrived?'✓':next?.modifier.includes('left')?'↰':next?.modifier.includes('right')?'↱':'↑';
+    instruction.textContent=autoDriving?`Auto-driving ${autoRate}× · steer or brake to take over`
+      :arrived?(getMode()==='drive'?'Arrived · stop and press F to park':'Arrived · explore on foot')
+      :stopReason||(p.distance>35?'Return to the gold route or recalculate':next?.instruction||'Follow the gold route');
+    distance.textContent=arrived?'Destination reached':`${p.remaining>=1000?(p.remaining/1000).toFixed(1)+' km':Math.round(p.remaining)+' m'} remaining${getMode()==='walk'?' · F near your car to drive':''}`;
+  }
   return {toggle,to,cancel,update,stopAuto,get autoRate(){return autoRate},get autoDriving(){return autoDriving},get isOpen(){return open},get coordinates(){return route?.coordinates||[]},get destination(){return destination},get arrived(){return arrived}};
 }

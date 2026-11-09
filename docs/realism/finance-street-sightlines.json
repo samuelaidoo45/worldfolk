@@ -1,0 +1,4439 @@
+{
+  "schemaVersion": 1,
+  "status": "native-occlusion-diagnostic-not-appearance-binding",
+  "reviewedOn": "2026-10-29",
+  "cameras": [
+    {
+      "id": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "position": [
+        -0.1971073742272528,
+        5.549305425196546
+      ],
+      "height": 2.5,
+      "positionBasis": "Google public Embed a map textbox observed29Oct2026; nominal panorama GPS, not surveyed",
+      "heightBasis": "assumed2.5m, capture height/datum unknown",
+      "capturedOn": null,
+      "capturedMonth": "2016-01",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=F3UNXXgySSQ0qn5S7pDGWQ&heading=170&pitch=8&fov=50"
+    },
+    {
+      "id": "5AfUqo-W4OTxtecKUx4hvQ",
+      "position": [
+        -0.19702,
+        5.5492952
+      ],
+      "height": 2.5,
+      "positionBasis": "Previously bound public panorama GPS in existing frontage brief; not surveyed",
+      "heightBasis": "assumed2.5m, capture height/datum unknown",
+      "capturedOn": null,
+      "capturedMonth": "2016-01",
+      "publishedOn": null,
+      "uploadedOn": null,
+      "reviewedOn": "2026-10-29",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5AfUqo-W4OTxtecKUx4hvQ&heading=180&pitch=8&fov=50"
+    }
+  ],
+  "photoCorrespondence": {
+    "status": "conditional-pose-consistency-not-identity-proof",
+    "method": "bounded FOV grid with common angular-bias trials, not calibrated photogrammetry",
+    "constructionAuthorized": false,
+    "results": [
+      {
+        "id": "1275502160:centre",
+        "nativeId": 1275502160,
+        "position": [
+          -0.19700445,
+          5.54874875
+        ],
+        "expectedBearingDegrees": [
+          169.57283541943,
+          178.3776433185092
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -5.15289778606234,
+          "requiredIndependentBiasDegrees": [
+            -2.2422526144172252,
+            -8.063542957707455
+          ],
+          "residualPixels": [
+            69.17111316353271,
+            -69.38541995334549
+          ],
+          "maxNormalizedPixelResidual": 8.673177494168186,
+          "residualDegrees": [
+            2.9106451716451147,
+            -2.9106451716451147
+          ],
+          "maxResidualDegrees": 2.9106451716451147
+        },
+        "bestSharedFit": {
+          "fovDegrees": 91.30000000000001,
+          "sharedHeadingBiasDegrees": -9.995103287325264,
+          "requiredIndependentBiasDegrees": [
+            -4.411683030301219,
+            -15.578523544349196
+          ],
+          "residualPixels": [
+            61.05753368736646,
+            -62.387099232841024
+          ],
+          "maxNormalizedPixelResidual": 7.798387404105128,
+          "residualDegrees": [
+            5.583420257024045,
+            -5.583420257023931
+          ],
+          "maxResidualDegrees": 5.583420257024045
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:corner0",
+        "nativeId": 1275502160,
+        "position": [
+          -0.1969573,
+          5.5488008
+        ],
+        "expectedBearingDegrees": [
+          163.51105590367393,
+          172.80582861704374
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -10,
+          "requiredIndependentBiasDegrees": [
+            -8.304032130173255,
+            -13.635357659172882
+          ],
+          "residualPixels": [
+            40.25441700974079,
+            -86.57996679285372
+          ],
+          "maxNormalizedPixelResidual": 10.822495849106716,
+          "residualDegrees": [
+            1.6959678698267453,
+            -3.6353576591728824
+          ],
+          "maxResidualDegrees": 3.6353576591728824
+        },
+        "bestSharedFit": {
+          "fovDegrees": 39.2,
+          "sharedHeadingBiasDegrees": -9.996389337455525,
+          "requiredIndependentBiasDegrees": [
+            -7.874645893134129,
+            -12.118132781776922
+          ],
+          "residualPixels": [
+            65.95517501492463,
+            -66.07310756356765
+          ],
+          "maxNormalizedPixelResidual": 8.259138445445956,
+          "residualDegrees": [
+            2.121743444321396,
+            -2.121743444321396
+          ],
+          "maxResidualDegrees": 2.121743444321396
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": false,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:edge0",
+        "nativeId": 1275502160,
+        "position": [
+          -0.1969505,
+          5.5487570999999996
+        ],
+        "expectedBearingDegrees": [
+          164.1053669385301,
+          172.67464150395747
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -10,
+          "requiredIndependentBiasDegrees": [
+            -7.70972109531715,
+            -13.76654477225918
+          ],
+          "residualPixels": [
+            54.39160994324584,
+            -89.6900764995737
+          ],
+          "maxNormalizedPixelResidual": 11.211259562446713,
+          "residualDegrees": [
+            2.2902789046828502,
+            -3.7665447722591807
+          ],
+          "maxResidualDegrees": 3.7665447722591807
+        },
+        "bestSharedFit": {
+          "fovDegrees": 41.900000000000006,
+          "sharedHeadingBiasDegrees": -10,
+          "requiredIndependentBiasDegrees": [
+            -7.384640910525718,
+            -12.61846296592887
+          ],
+          "residualPixels": [
+            75.65282446066249,
+            -75.85208137843165
+          ],
+          "maxNormalizedPixelResidual": 9.481510172303956,
+          "residualDegrees": [
+            2.615359089474282,
+            -2.6184629659288703
+          ],
+          "maxResidualDegrees": 2.6184629659288703
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": false,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:corner1",
+        "nativeId": 1275502160,
+        "position": [
+          -0.1969437,
+          5.5487134
+        ],
+        "expectedBearingDegrees": [
+          164.61473235331712,
+          172.56322238042165
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -10,
+          "requiredIndependentBiasDegrees": [
+            -7.200355680530151,
+            -13.877963895795006
+          ],
+          "residualPixels": [
+            66.52480409697239,
+            -92.33101418213653
+          ],
+          "maxNormalizedPixelResidual": 11.541376772767066,
+          "residualDegrees": [
+            2.7996443194698486,
+            -3.8779638957950056
+          ],
+          "maxResidualDegrees": 3.8779638957950056
+        },
+        "bestSharedFit": {
+          "fovDegrees": 44.1,
+          "sharedHeadingBiasDegrees": -9.998518803313345,
+          "requiredIndependentBiasDegrees": [
+            -6.9616696051455165,
+            -13.03536800148106
+          ],
+          "residualPixels": [
+            83.07788126801859,
+            -83.16836439428243
+          ],
+          "maxNormalizedPixelResidual": 10.396045549285304,
+          "residualDegrees": [
+            3.036849198167829,
+            -3.0368491981677153
+          ],
+          "maxResidualDegrees": 3.036849198167829
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": false,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:edge1",
+        "nativeId": 1275502160,
+        "position": [
+          -0.19699765,
+          5.54870505
+        ],
+        "expectedBearingDegrees": [
+          169.69045503151338,
+          177.84130133996007
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -5.362258969295226,
+          "requiredIndependentBiasDegrees": [
+            -2.124633002333894,
+            -8.599884936256558
+          ],
+          "residualPixels": [
+            76.9714823160516,
+            -77.14636670058974
+          ],
+          "maxNormalizedPixelResidual": 9.643295837573717,
+          "residualDegrees": [
+            3.237625966961332,
+            -3.237625966961332
+          ],
+          "maxResidualDegrees": 3.237625966961332
+        },
+        "bestSharedFit": {
+          "fovDegrees": 89.9,
+          "sharedHeadingBiasDegrees": -9.993253515579681,
+          "requiredIndependentBiasDegrees": [
+            -4.197836734397811,
+            -15.788670296761438
+          ],
+          "residualPixels": [
+            64.9560349135852,
+            -66.17852636927864
+          ],
+          "maxNormalizedPixelResidual": 8.27231579615983,
+          "residualDegrees": [
+            5.795416781181871,
+            -5.795416781181757
+          ],
+          "maxResidualDegrees": 5.795416781181871
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:corner2",
+        "nativeId": 1275502160,
+        "position": [
+          -0.1970516,
+          5.5486967
+        ],
+        "expectedBearingDegrees": [
+          174.78931145518325,
+          -176.99180428183155
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -0.2293835683560701,
+          "requiredIndependentBiasDegrees": [
+            2.974223421335978,
+            -3.432990558048232
+          ],
+          "residualPixels": [
+            76.15957625312672,
+            -76.33916004598075
+          ],
+          "maxNormalizedPixelResidual": 9.542395005747593,
+          "residualDegrees": [
+            3.203606989692048,
+            -3.2036069896921617
+          ],
+          "maxResidualDegrees": 3.2036069896921617
+        },
+        "bestSharedFit": {
+          "fovDegrees": 100,
+          "sharedHeadingBiasDegrees": -6.503816010365995,
+          "requiredIndependentBiasDegrees": [
+            0.14720180347558198,
+            -13.154833824207572
+          ],
+          "residualPixels": [
+            62.752615149875055,
+            -64.54595527621655
+          ],
+          "maxNormalizedPixelResidual": 8.068244409527068,
+          "residualDegrees": [
+            6.651017813841577,
+            -6.651017813841577
+          ],
+          "maxResidualDegrees": 6.651017813841577
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:edge2",
+        "nativeId": 1275502160,
+        "position": [
+          -0.1970584,
+          5.5487404
+        ],
+        "expectedBearingDegrees": [
+          175.06930335174837,
+          -176.0591343850815
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 0.3769473283014122,
+          "requiredIndependentBiasDegrees": [
+            3.254215317901071,
+            -2.500320661298133
+          ],
+          "residualPixels": [
+            68.3752982757112,
+            -68.59290774780038
+          ],
+          "maxNormalizedPixelResidual": 8.574113468475048,
+          "residualDegrees": [
+            2.877267989599659,
+            -2.877267989599545
+          ],
+          "maxResidualDegrees": 2.877267989599659
+        },
+        "bestSharedFit": {
+          "fovDegrees": 100,
+          "sharedHeadingBiasDegrees": -5.897485113708399,
+          "requiredIndependentBiasDegrees": [
+            0.4271937000407888,
+            -12.222163927457586
+          ],
+          "residualPixels": [
+            59.61959102650758,
+            -61.451793541108145
+          ],
+          "maxNormalizedPixelResidual": 7.681474192638518,
+          "residualDegrees": [
+            6.324678813749188,
+            -6.324678813749188
+          ],
+          "maxResidualDegrees": 6.324678813749188
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:corner3",
+        "nativeId": 1275502160,
+        "position": [
+          -0.1970652,
+          5.5487841
+        ],
+        "expectedBearingDegrees": [
+          175.39653387398636,
+          -174.96966225589523
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 1.0852986540136271,
+          "requiredIndependentBiasDegrees": [
+            3.5814458401391676,
+            -1.4108485321119133
+          ],
+          "residualPixels": [
+            59.293463844076314,
+            -59.539313542101354
+          ],
+          "maxNormalizedPixelResidual": 7.442414192762669,
+          "residualDegrees": [
+            2.4961471861255404,
+            -2.4961471861255404
+          ],
+          "maxResidualDegrees": 2.4961471861255404
+        },
+        "bestSharedFit": {
+          "fovDegrees": 95.80000000000001,
+          "sharedHeadingBiasDegrees": -4.470266365930797,
+          "requiredIndependentBiasDegrees": [
+            1.0856303733985442,
+            -10.026163105260139
+          ],
+          "residualPixels": [
+            56.21536784122202,
+            -57.81610219723234
+          ],
+          "maxNormalizedPixelResidual": 7.2270127746540425,
+          "residualDegrees": [
+            5.5558967393293415,
+            -5.5558967393293415
+          ],
+          "maxResidualDegrees": 5.5558967393293415
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1275502160:edge3",
+        "nativeId": 1275502160,
+        "position": [
+          -0.19701125,
+          5.5487924500000005
+        ],
+        "expectedBearingDegrees": [
+          169.43528878914026,
+          179.00758114093026
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -4.906702189996622,
+          "requiredIndependentBiasDegrees": [
+            -2.3797992447069873,
+            -7.433605135286371
+          ],
+          "residualPixels": [
+            60.02600283630727,
+            -60.27021959960041
+          ],
+          "maxNormalizedPixelResidual": 7.533777449950051,
+          "residualDegrees": [
+            2.5269029452896348,
+            -2.5269029452897485
+          ],
+          "maxResidualDegrees": 2.5269029452897485
+        },
+        "bestSharedFit": {
+          "fovDegrees": 92.9,
+          "sharedHeadingBiasDegrees": -9.996325677347613,
+          "requiredIndependentBiasDegrees": [
+            -4.662185374987075,
+            -15.330465979708038
+          ],
+          "residualPixels": [
+            56.71138541044422,
+            -58.15209937445866
+          ],
+          "maxNormalizedPixelResidual": 7.269012421807332,
+          "residualDegrees": [
+            5.334140302360538,
+            -5.334140302360424
+          ],
+          "maxResidualDegrees": 5.334140302360538
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:centre",
+        "nativeId": 1017661994,
+        "position": [
+          -0.1970847,
+          5.54901935
+        ],
+        "expectedBearingDegrees": [
+          175.48937991079595,
+          -166.85971879141695
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 5.18669340465749,
+          "requiredIndependentBiasDegrees": [
+            3.6742918769487005,
+            6.699094932366393
+          ],
+          "residualPixels": [
+            -35.83159480222514,
+            36.34589300523612
+          ],
+          "maxNormalizedPixelResidual": 4.543236625654515,
+          "residualDegrees": [
+            -1.5124015277087892,
+            1.512401527708903
+          ],
+          "maxResidualDegrees": 1.512401527708903
+        },
+        "bestSharedFit": {
+          "fovDegrees": 75.7,
+          "sharedHeadingBiasDegrees": 2.464297960712088,
+          "requiredIndependentBiasDegrees": [
+            2.463119466674698,
+            2.465476454749478
+          ],
+          "residualPixels": [
+            -0.01677633506460552,
+            0.017288508553065185
+          ],
+          "maxNormalizedPixelResidual": 0.002161063569133148,
+          "residualDegrees": [
+            -0.00117849403739001,
+            0.00117849403739001
+          ],
+          "maxResidualDegrees": 0.00117849403739001
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:corner0",
+        "nativeId": 1017661994,
+        "position": [
+          -0.1970505,
+          5.5490638
+        ],
+        "expectedBearingDegrees": [
+          166.81461050203373,
+          -172.52612429434006
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -1.9838940511851888,
+          "requiredIndependentBiasDegrees": [
+            -5.000477531813544,
+            1.0326894294432805
+          ],
+          "residualPixels": [
+            -71.45844988441661,
+            72.76110650486885
+          ],
+          "maxNormalizedPixelResidual": 9.095138313108606,
+          "residualDegrees": [
+            -3.0165834806283556,
+            3.0165834806284693
+          ],
+          "maxResidualDegrees": 3.0165834806284693
+        },
+        "bestSharedFit": {
+          "fovDegrees": 95.30000000000001,
+          "sharedHeadingBiasDegrees": -7.4574436705490825,
+          "requiredIndependentBiasDegrees": [
+            -7.458656113084999,
+            -7.45623122801328
+          ],
+          "residualPixels": [
+            -0.012245616815789617,
+            0.013005672144686287
+          ],
+          "maxNormalizedPixelResidual": 0.0016257090180857858,
+          "residualDegrees": [
+            -0.001212442535916125,
+            0.0012124425358024382
+          ],
+          "maxResidualDegrees": 0.001212442535916125
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:edge0",
+        "nativeId": 1017661994,
+        "position": [
+          -0.19704505,
+          5.5490249
+        ],
+        "expectedBearingDegrees": [
+          167.53091900698232,
+          -174.72992291213296
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -2.727639107607274,
+          "requiredIndependentBiasDegrees": [
+            -4.284169026864902,
+            -1.1711091883496465
+          ],
+          "residualPixels": [
+            -36.87668550180149,
+            37.41016187792616
+          ],
+          "maxNormalizedPixelResidual": 4.67627023474077,
+          "residualDegrees": [
+            -1.5565299192576276,
+            1.5565299192576276
+          ],
+          "maxResidualDegrees": 1.5565299192576276
+        },
+        "bestSharedFit": {
+          "fovDegrees": 76.4,
+          "sharedHeadingBiasDegrees": -5.5355737392309265,
+          "requiredIndependentBiasDegrees": [
+            -5.533712315338448,
+            -5.537435163123405
+          ],
+          "residualPixels": [
+            0.026167661128283726,
+            -0.02698727739380047
+          ],
+          "maxNormalizedPixelResidual": 0.0033734096742250586,
+          "residualDegrees": [
+            0.0018614238924783422,
+            -0.0018614238924783422
+          ],
+          "maxResidualDegrees": 0.0018614238924783422
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:corner1",
+        "nativeId": 1017661994,
+        "position": [
+          -0.1970396,
+          5.548986
+        ],
+        "expectedBearingDegrees": [
+          168.07541757943739,
+          -176.3898621122017
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": -3.285359421414114,
+          "requiredIndependentBiasDegrees": [
+            -3.739670454409861,
+            -2.831048388418367
+          ],
+          "residualPixels": [
+            -10.767493916574495,
+            10.892867982071039
+          ],
+          "maxNormalizedPixelResidual": 1.3616084977588798,
+          "residualDegrees": [
+            -0.45431103299574715,
+            0.45431103299574715
+          ],
+          "maxResidualDegrees": 0.45431103299574715
+        },
+        "bestSharedFit": {
+          "fovDegrees": 58.400000000000006,
+          "sharedHeadingBiasDegrees": -4.100208812982146,
+          "requiredIndependentBiasDegrees": [
+            -4.100400434011135,
+            -4.10001719195327
+          ],
+          "residualPixels": [
+            -0.0037905882824134096,
+            0.0038488175878228503
+          ],
+          "maxNormalizedPixelResidual": 0.0004811021984778563,
+          "residualDegrees": [
+            -0.0001916210289891751,
+            0.00019162102887548826
+          ],
+          "maxResidualDegrees": 0.0001916210289891751
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:edge1",
+        "nativeId": 1017661994,
+        "position": [
+          -0.19707925,
+          5.54898045
+        ],
+        "expectedBearingDegrees": [
+          175.07686000086525,
+          -169.38796076063406
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 3.7163124650836608,
+          "requiredIndependentBiasDegrees": [
+            3.261771967018035,
+            4.1708529631492866
+          ],
+          "residualPixels": [
+            -10.772931262727525,
+            10.898374954571068
+          ],
+          "maxNormalizedPixelResidual": 1.3622968693213835,
+          "residualDegrees": [
+            -0.4545404980656258,
+            0.4545404980656258
+          ],
+          "maxResidualDegrees": 0.4545404980656258
+        },
+        "bestSharedFit": {
+          "fovDegrees": 58.400000000000006,
+          "sharedHeadingBiasDegrees": 2.901463073515515,
+          "requiredIndependentBiasDegrees": [
+            2.901041987416761,
+            2.901884159614383
+          ],
+          "residualPixels": [
+            -0.008329794477276664,
+            0.008457758899339751
+          ],
+          "maxNormalizedPixelResidual": 0.001057219862417469,
+          "residualDegrees": [
+            -0.00042108609875413094,
+            0.0004210860988678178
+          ],
+          "maxResidualDegrees": 0.0004210860988678178
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:corner2",
+        "nativeId": 1017661994,
+        "position": [
+          -0.1971189,
+          5.5489749
+        ],
+        "expectedBearingDegrees": [
+          -178.01219561078025,
+          -162.9164499238646
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 10,
+          "requiredIndependentBiasDegrees": [
+            10.172716355372472,
+            10.642363799918712
+          ],
+          "residualPixels": [
+            4.094846587646543,
+            15.407785443815897
+          ],
+          "maxNormalizedPixelResidual": 1.925973180476987,
+          "residualDegrees": [
+            0.1727163553724722,
+            0.6423637999187122
+          ],
+          "maxResidualDegrees": 0.6423637999187122
+        },
+        "bestSharedFit": {
+          "fovDegrees": 54.400000000000006,
+          "sharedHeadingBiasDegrees": 9.98801653622695,
+          "requiredIndependentBiasDegrees": [
+            9.987155716323286,
+            9.988877356130615
+          ],
+          "residualPixels": [
+            -0.01851666488551018,
+            0.018755151115328772
+          ],
+          "maxNormalizedPixelResidual": 0.0023443938894160965,
+          "residualDegrees": [
+            -0.0008608199036643782,
+            0.0008608199036643782
+          ],
+          "maxResidualDegrees": 0.0008608199036643782
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": false,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:edge2",
+        "nativeId": 1017661994,
+        "position": [
+          -0.19712435,
+          5.5490138
+        ],
+        "expectedBearingDegrees": [
+          -176.68409770921295,
+          -159.7415755879696
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 10,
+          "requiredIndependentBiasDegrees": [
+            11.500814256939805,
+            13.817238135813795
+          ],
+          "residualPixels": [
+            35.61626644326793,
+            92.27141055218704
+          ],
+          "maxNormalizedPixelResidual": 11.53392631902338,
+          "residualDegrees": [
+            1.5008142569397478,
+            3.8172381358137955
+          ],
+          "maxResidualDegrees": 3.8172381358137955
+        },
+        "bestSharedFit": {
+          "fovDegrees": 75.10000000000001,
+          "sharedHeadingBiasDegrees": 10,
+          "requiredIndependentBiasDegrees": [
+            10.322242338460967,
+            9.696448326370842
+          ],
+          "residualPixels": [
+            4.638436591269169,
+            -4.494049092208002
+          ],
+          "maxNormalizedPixelResidual": 0.5798045739086461,
+          "residualDegrees": [
+            0.3222423384609101,
+            -0.30355167362915836
+          ],
+          "maxResidualDegrees": 0.3222423384609101
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": false,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:corner3",
+        "nativeId": 1017661994,
+        "position": [
+          -0.1971298,
+          5.5490527
+        ],
+        "expectedBearingDegrees": [
+          -174.95273730228385,
+          -155.74074501950182
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 10,
+          "requiredIndependentBiasDegrees": [
+            13.232174663868932,
+            17.818068704281586
+          ],
+          "residualPixels": [
+            76.84137432949763,
+            191.4177801152332
+          ],
+          "maxNormalizedPixelResidual": 23.92722251440415,
+          "residualDegrees": [
+            3.232174663868932,
+            7.818068704281586
+          ],
+          "maxResidualDegrees": 7.818068704281586
+        },
+        "bestSharedFit": {
+          "fovDegrees": 95.5,
+          "sharedHeadingBiasDegrees": 10,
+          "requiredIndependentBiasDegrees": [
+            10.758984593297214,
+            9.278720147355557
+          ],
+          "residualPixels": [
+            7.647131844800924,
+            -7.687877926509827
+          ],
+          "maxNormalizedPixelResidual": 0.9609847408137284,
+          "residualDegrees": [
+            0.7589845932972139,
+            -0.721279852644443
+          ],
+          "maxResidualDegrees": 0.7589845932972139
+        },
+        "consistentUnderSharedAssumptions": false,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": false,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      },
+      {
+        "id": "1017661994:edge3",
+        "nativeId": 1017661994,
+        "position": [
+          -0.19709015,
+          5.54905825
+        ],
+        "expectedBearingDegrees": [
+          176.03245028212646,
+          -163.58151949692032
+        ],
+        "requestedParameterFit": {
+          "fovDegrees": null,
+          "sharedHeadingBiasDegrees": 7.097328237571105,
+          "requiredIndependentBiasDegrees": [
+            4.217362248279187,
+            9.977294226863023
+          ],
+          "residualPixels": [
+            -68.22175434974383,
+            69.4412985098046
+          ],
+          "maxNormalizedPixelResidual": 8.680162313725575,
+          "residualDegrees": [
+            -2.879965989291918,
+            2.879965989291918
+          ],
+          "maxResidualDegrees": 2.879965989291918
+        },
+        "bestSharedFit": {
+          "fovDegrees": 93.7,
+          "sharedHeadingBiasDegrees": 1.8814809017305834,
+          "requiredIndependentBiasDegrees": [
+            1.877250845681715,
+            1.885710957779338
+          ],
+          "residualPixels": [
+            -0.0439282806181609,
+            0.04650364513304339
+          ],
+          "maxNormalizedPixelResidual": 0.005812955641630424,
+          "residualDegrees": [
+            -0.004230056048868391,
+            0.0042300560487547045
+          ],
+          "maxResidualDegrees": 0.004230056048868391
+        },
+        "consistentUnderSharedAssumptions": true,
+        "requestedConsistentUnderSharedAssumptions": false,
+        "independentRequestedBiasFits": true,
+        "appearanceBound": false,
+        "constructionAuthorized": false,
+        "currentConditionAccepted": false
+      }
+    ],
+    "fitSamples": 901,
+    "nativeSamples": 18,
+    "summary": [
+      {
+        "nativeId": 1275502160,
+        "bestSampleId": "1275502160:corner3",
+        "bestSharedFit": {
+          "fovDegrees": 95.80000000000001,
+          "sharedHeadingBiasDegrees": -4.470266365930797,
+          "requiredIndependentBiasDegrees": [
+            1.0856303733985442,
+            -10.026163105260139
+          ],
+          "residualPixels": [
+            56.21536784122202,
+            -57.81610219723234
+          ],
+          "maxNormalizedPixelResidual": 7.2270127746540425,
+          "residualDegrees": [
+            5.5558967393293415,
+            -5.5558967393293415
+          ],
+          "maxResidualDegrees": 5.5558967393293415
+        },
+        "consistentSamples": 0,
+        "requestedConsistentSamples": 0,
+        "independentRequestedBiasSamples": 6,
+        "appearanceBound": false,
+        "constructionAuthorized": false
+      },
+      {
+        "nativeId": 1017661994,
+        "bestSampleId": "1017661994:corner1",
+        "bestSharedFit": {
+          "fovDegrees": 58.400000000000006,
+          "sharedHeadingBiasDegrees": -4.100208812982146,
+          "requiredIndependentBiasDegrees": [
+            -4.100400434011135,
+            -4.10001719195327
+          ],
+          "residualPixels": [
+            -0.0037905882824134096,
+            0.0038488175878228503
+          ],
+          "maxNormalizedPixelResidual": 0.0004811021984778563,
+          "residualDegrees": [
+            -0.0001916210289891751,
+            0.00019162102887548826
+          ],
+          "maxResidualDegrees": 0.0001916210289891751
+        },
+        "consistentSamples": 8,
+        "requestedConsistentSamples": 0,
+        "independentRequestedBiasSamples": 6,
+        "appearanceBound": false,
+        "constructionAuthorized": false
+      }
+    ],
+    "appearanceBound": false,
+    "currentConditionAccepted": false,
+    "wholeFeatureAccepted": false,
+    "reviewedOn": "2026-10-29",
+    "observedFeature": "Small pale gabled structure roof apex seen above lower sheds; visually selected approximate pixel centres, not a surveyed object/control point.",
+    "views": [
+      {
+        "id": "F3UNXXgySSQ0qn5S7pDGWQ",
+        "position": [
+          -0.1971073742272528,
+          5.549305425196546
+        ],
+        "height": 2.5,
+        "positionBasis": "Google public Embed a map textbox observed29Oct2026; nominal panorama GPS, not surveyed",
+        "heightBasis": "assumed2.5m, capture height/datum unknown",
+        "capturedOn": null,
+        "capturedMonth": "2016-01",
+        "publishedOn": null,
+        "uploadedOn": null,
+        "reviewedOn": "2026-10-29",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=F3UNXXgySSQ0qn5S7pDGWQ&heading=170&pitch=8&fov=50",
+        "requestedHeading": 170,
+        "requestedPitch": 8,
+        "requestedFov": 50,
+        "viewport": [
+          1280,
+          720
+        ],
+        "observedPixel": [
+          683,
+          344
+        ],
+        "pixelSelectionUncertainty": 8,
+        "frameFile": "review-artifacts/finance-remaining-source-gap-20261029.png",
+        "frameSha256": "3a11f3ab49d0696f39d6bfef0fb09c31db5c2c3861b48bf7e85e7de25a2621ff",
+        "observedHeading": null,
+        "observedPitch": null,
+        "observedFov": null
+      },
+      {
+        "id": "5AfUqo-W4OTxtecKUx4hvQ",
+        "position": [
+          -0.19702,
+          5.5492952
+        ],
+        "height": 2.5,
+        "positionBasis": "Previously bound public panorama GPS in existing frontage brief; not surveyed",
+        "heightBasis": "assumed2.5m, capture height/datum unknown",
+        "capturedOn": null,
+        "capturedMonth": "2016-01",
+        "publishedOn": null,
+        "uploadedOn": null,
+        "reviewedOn": "2026-10-29",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5AfUqo-W4OTxtecKUx4hvQ&heading=180&pitch=8&fov=50",
+        "requestedHeading": 180,
+        "requestedPitch": 8,
+        "requestedFov": 50,
+        "viewport": [
+          1280,
+          720
+        ],
+        "observedPixel": [
+          793,
+          332
+        ],
+        "pixelSelectionUncertainty": 8,
+        "frameFile": "review-artifacts/finance-remaining-source-second-20261029.png",
+        "frameSha256": "ce3bd4137846d936351104d6442d49333d43ca9c5a0ec623520b9b175397bc7f",
+        "observedHeading": null,
+        "observedPitch": null,
+        "observedFov": null
+      }
+    ],
+    "assumptions": [
+      "Two frames share a rectilinear projection/FOV, their requested relative yaw and pitch, one common heading bias and nominal GPS positions. These conditions are NOT established by the screenshots or requested URLs.",
+      "Unknown independent camera errors, focal/projection differences, stitch/roll errors, datum, GPS and visually chosen apex pixels can change the result.",
+      "Candidate samples are native corners/edge midpoints/centres; none is an observed surveyed roof vertex or proof that the selected apex belongs to a native building.",
+      "HistoricalJan2016 only; exactcapture/publication/upload unknown. No photo pixels are redistributed; private source frames are hash-pinned."
+    ]
+  },
+  "sourceSha256": {
+    "docs/realism/finance-street-sightlines.seed.json": "2a588db8835d21a17edbb0506290b31d6a9031e2fca8fe96043b8e8474b84ee8",
+    "tests/fixtures/independence-neighbourhood-context.json": "715f6d41b180459086459300c87205282b4f09d8a4cb89630619c2d2397a356c",
+    "docs/realism/finance-photo-correspondence.seed.json": "4cf792e57539dc94225f8935dee189bfe0212f6bfd2ca02b223df55774565b3a",
+    "scripts/city/photo-ray-consistency.mjs": "94b0bf37a94229a39a73aa72c27159be893036ae295d8af796d212c719872fe2",
+    "scripts/city/street-sightline.mjs": "7d0b4c933cc493597be4e002fe62955a811a6e2077bf4ed7c36472bf79ed78f1",
+    "scripts/city/audit-finance-sightlines.mjs": "fbb47444d0026be4aa08c19c00ec13156f08e4c62816953cfe5c42317ddb30fd"
+  },
+  "reports": [
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 63.00963828077307,
+      "bearingDegrees": 169.57283541768902,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 2.212027446720403,
+          "maxRayHeight": 2.281479579802983,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 2.0599367787289062,
+          "maxRayHeight": 2.1528483652705708,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 2.212027446720403,
+          "maxRayHeight": 2.281479579802983,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 2.0599367787289062,
+          "maxRayHeight": 2.1528483652705708,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 63.00963828077307,
+      "bearingDegrees": 169.57283541768902,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 3.374081680788068,
+          "maxRayHeight": 3.651890213118388,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 3.888606538917718,
+          "maxRayHeight": 4.260252885084375,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 3.374081680788068,
+          "maxRayHeight": 3.651890213118388,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 3.888606538917718,
+          "maxRayHeight": 4.260252885084375,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 63.00963828077307,
+      "bearingDegrees": 169.57283541768902,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 4.4666837817731535,
+          "maxRayHeight": 5.091752979516373,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 5.624364712564865,
+          "maxRayHeight": 6.460568991439844,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 4.4666837817731535,
+          "maxRayHeight": 5.091752979516373,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 5.624364712564865,
+          "maxRayHeight": 6.460568991439844,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 63.00963828077307,
+      "bearingDegrees": 169.57283541768902,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.53778526715316,
+          "exitMetres": 36.290092833876116,
+          "minRayHeight": 5.7778063029552555,
+          "maxRayHeight": 6.819588299193955,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": false
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 7.707274520941442,
+          "maxRayHeight": 9.100948319066408,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.747797865760816,
+          "exitMetres": 55.45644878592685,
+          "minRayHeight": 7.707274520941442,
+          "maxRayHeight": 9.100948319066408,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 59.413714266897074,
+      "bearingDegrees": 164.79449788061186,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 2.03066776148463,
+          "maxRayHeight": 2.1297568751713087,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 2.03066776148463,
+          "maxRayHeight": 2.1297568751713087,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 59.413714266897074,
+      "bearingDegrees": 164.79449788061186,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 3.980972499314765,
+          "maxRayHeight": 4.377328954061481,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 3.980972499314765,
+          "maxRayHeight": 4.377328954061481,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 59.413714266897074,
+      "bearingDegrees": 164.79449788061186,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 5.832188123458222,
+          "maxRayHeight": 6.7239901466383305,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 5.832188123458222,
+          "maxRayHeight": 6.7239901466383305,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 59.413714266897074,
+      "bearingDegrees": 164.79449788061186,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 8.05364687243037,
+          "maxRayHeight": 9.539983577730553,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.995038455709945,
+          "exitMetres": 55.76954303079077,
+          "minRayHeight": 8.05364687243037,
+          "maxRayHeight": 9.539983577730553,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 67.24663010059443,
+      "bearingDegrees": 165.54275555715992,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 2.0858926232222395,
+          "maxRayHeight": 2.1733225227886708,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 2.0858926232222395,
+          "maxRayHeight": 2.1733225227886708,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 67.24663010059443,
+      "bearingDegrees": 165.54275555715992,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 3.8067099088453165,
+          "maxRayHeight": 4.156429507111041,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 3.8067099088453165,
+          "maxRayHeight": 4.156429507111041,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 67.24663010059443,
+      "bearingDegrees": 165.54275555715992,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 5.440097294901962,
+          "maxRayHeight": 6.226966390999843,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 5.440097294901962,
+          "maxRayHeight": 6.226966390999843,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 67.24663010059443,
+      "bearingDegrees": 165.54275555715992,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 7.400162158169937,
+          "maxRayHeight": 8.711610651666405,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 43.93591894445123,
+          "exitMetres": 55.69465117620308,
+          "minRayHeight": 7.400162158169937,
+          "maxRayHeight": 8.711610651666405,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 66.99511987811476,
+      "bearingDegrees": 173.80938823184033,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 2.2292648506775783,
+          "maxRayHeight": 2.2945597317581954,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 2.085769481440475,
+          "maxRayHeight": 2.1244524308223567,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 2.2292648506775783,
+          "maxRayHeight": 2.2945597317581954,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 2.085769481440475,
+          "maxRayHeight": 2.1244524308223567,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 66.99511987811476,
+      "bearingDegrees": 173.80938823184033,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 3.3217610729672185,
+          "maxRayHeight": 3.5829405972896877,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 4.002190276710572,
+          "maxRayHeight": 4.1569220742381,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 3.3217610729672185,
+          "maxRayHeight": 3.5829405972896877,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 4.002190276710572,
+          "maxRayHeight": 4.1569220742381,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 66.99511987811476,
+      "bearingDegrees": 173.80938823184033,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 4.348962414176242,
+          "maxRayHeight": 4.936616343901797,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 5.8799281225987885,
+          "maxRayHeight": 6.228074667035724,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 4.348962414176242,
+          "maxRayHeight": 4.936616343901797,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 5.8799281225987885,
+          "maxRayHeight": 6.228074667035724,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 66.99511987811476,
+      "bearingDegrees": 173.80938823184033,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.52699079730351,
+          "exitMetres": 36.27586756814991,
+          "minRayHeight": 5.58160402362707,
+          "maxRayHeight": 6.561027239836328,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": false
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 8.133213537664648,
+          "maxRayHeight": 8.713457778392874,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 50.3197088339816,
+          "exitMetres": 55.50284649613803,
+          "minRayHeight": 8.133213537664648,
+          "maxRayHeight": 8.713457778392874,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 59.12810904816792,
+      "bearingDegrees": 174.157373060684,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.532796364247197,
+          "exitMetres": 36.28351831280116,
+          "minRayHeight": 2.1931787698195855,
+          "maxRayHeight": 2.267176755628884,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 2.030509579327364,
+          "maxRayHeight": 2.0743455498744625,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.532796364247197,
+          "exitMetres": 36.28351831280116,
+          "minRayHeight": 2.1931787698195855,
+          "maxRayHeight": 2.267176755628884,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 2.030509579327364,
+          "maxRayHeight": 2.0743455498744625,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 59.12810904816792,
+      "bearingDegrees": 174.157373060684,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.532796364247197,
+          "exitMetres": 36.28351831280116,
+          "minRayHeight": 3.431292977484464,
+          "maxRayHeight": 3.727284920721658,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 4.20261780050215,
+          "maxRayHeight": 4.377961682690544,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.532796364247197,
+          "exitMetres": 36.28351831280116,
+          "minRayHeight": 3.431292977484464,
+          "maxRayHeight": 3.727284920721658,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 4.20261780050215,
+          "maxRayHeight": 4.377961682690544,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 59.12810904816792,
+      "bearingDegrees": 174.157373060684,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.532796364247197,
+          "exitMetres": 36.28351831280116,
+          "minRayHeight": 4.595409199340045,
+          "maxRayHeight": 5.261391071623731,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": false
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 6.3308900511298365,
+          "maxRayHeight": 6.725413786053724,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 6.3308900511298365,
+          "maxRayHeight": 6.725413786053724,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 59.12810904816792,
+      "bearingDegrees": 174.157373060684,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 27.532796364247197,
+          "exitMetres": 36.28351831280116,
+          "minRayHeight": 5.992348665566741,
+          "maxRayHeight": 7.102318452706217,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": false
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 8.884816751883061,
+          "maxRayHeight": 9.54235631008954,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 50.336285487721455,
+          "exitMetres": 55.5201615812037,
+          "minRayHeight": 8.884816751883061,
+          "maxRayHeight": 9.54235631008954,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 31.944831248511097,
+      "bearingDegrees": 175.4893799080411,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 31.944831248511097,
+      "bearingDegrees": 175.4893799080411,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 31.944831248511097,
+      "bearingDegrees": 175.4893799080411,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 31.944831248511097,
+      "bearingDegrees": 175.4893799080411,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 28.4330277085839,
+      "bearingDegrees": 168.75678439184549,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 28.4330277085839,
+      "bearingDegrees": 168.75678439184549,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 28.4330277085839,
+      "bearingDegrees": 168.75678439184549,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 28.4330277085839,
+      "bearingDegrees": 168.75678439184549,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 35.41928651836688,
+      "bearingDegrees": 169.4091470499767,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 35.41928651836688,
+      "bearingDegrees": 169.4091470499767,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 35.41928651836688,
+      "bearingDegrees": 169.4091470499767,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 35.41928651836688,
+      "bearingDegrees": 169.4091470499767,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 35.80819398668785,
+      "bearingDegrees": 180.83074872065043,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 35.80819398668785,
+      "bearingDegrees": 180.83074872065043,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 35.80819398668785,
+      "bearingDegrees": 180.83074872065043,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 35.80819398668785,
+      "bearingDegrees": 180.83074872065043,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 28.91404991430384,
+      "bearingDegrees": 182.9446235775035,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 28.91404991430384,
+      "bearingDegrees": 182.9446235775035,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 28.91404991430384,
+      "bearingDegrees": 182.9446235775035,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "F3UNXXgySSQ0qn5S7pDGWQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 28.91404991430384,
+      "bearingDegrees": 182.9446235775035,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 60.855208176567324,
+      "bearingDegrees": 178.3776433126368,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 2.2432694631934744,
+          "maxRayHeight": 2.3109340514756527,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 2.062550017793434,
+          "maxRayHeight": 2.15951086873383,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 2.2432694631934744,
+          "maxRayHeight": 2.3109340514756527,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 2.062550017793434,
+          "maxRayHeight": 2.15951086873383,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 60.855208176567324,
+      "bearingDegrees": 178.3776433126368,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 3.2562637940973884,
+          "maxRayHeight": 3.5269221472261014,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 3.86195652506468,
+          "maxRayHeight": 4.249799928826263,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 3.2562637940973884,
+          "maxRayHeight": 3.5269221472261014,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 3.86195652506468,
+          "maxRayHeight": 4.249799928826263,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 60.855208176567324,
+      "bearingDegrees": 178.3776433126368,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 4.201593536719124,
+          "maxRayHeight": 4.810574831258728,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 5.56440218139553,
+          "maxRayHeight": 6.437049839859093,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 4.201593536719124,
+          "maxRayHeight": 4.810574831258728,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 5.56440218139553,
+          "maxRayHeight": 6.437049839859093,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1275502160,
+      "position": [
+        -0.19700445,
+        5.54874875
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 60.855208176567324,
+      "bearingDegrees": 178.3776433126368,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 5.335989227865207,
+          "maxRayHeight": 6.35095805209788,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 7.607336968992549,
+          "maxRayHeight": 9.06174973309849,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 23.011295313098614,
+          "exitMetres": 31.24678052528596,
+          "minRayHeight": 5.335989227865207,
+          "maxRayHeight": 6.35095805209788,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 41.44107393012266,
+          "exitMetres": 53.24221946803249,
+          "minRayHeight": 7.607336968992549,
+          "maxRayHeight": 9.06174973309849,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 56.504555267216915,
+      "bearingDegrees": 174.00419022208075,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 2.032097953541803,
+          "maxRayHeight": 2.2977700581628415,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 2.032097953541803,
+          "maxRayHeight": 2.2977700581628415,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 56.504555267216915,
+      "bearingDegrees": 174.00419022208075,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 3.308919767348634,
+          "maxRayHeight": 4.371608185832788,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 3.308919767348634,
+          "maxRayHeight": 4.371608185832788,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 56.504555267216915,
+      "bearingDegrees": 174.00419022208075,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 4.320069476534426,
+          "maxRayHeight": 6.711118418123774,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 4.320069476534426,
+          "maxRayHeight": 6.711118418123774,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1275502160,
+      "position": [
+        -0.19696673,
+        5.548790390000001
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 56.504555267216915,
+      "bearingDegrees": 174.00419022208075,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 5.533449127557377,
+          "maxRayHeight": 9.518530696872958,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.85382585044757,
+          "exitMetres": 52.87719408748219,
+          "minRayHeight": 5.533449127557377,
+          "maxRayHeight": 9.518530696872958,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 64.37254666834271,
+      "bearingDegrees": 173.6607473560074,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 2.0894076132655717,
+          "maxRayHeight": 2.322539442515111,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 2.0894076132655717,
+          "maxRayHeight": 2.322539442515111,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 64.37254666834271,
+      "bearingDegrees": 173.6607473560074,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 3.2098422299395555,
+          "maxRayHeight": 4.142369546937713,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 3.2098422299395555,
+          "maxRayHeight": 4.142369546937713,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 64.37254666834271,
+      "bearingDegrees": 173.6607473560074,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 4.097145017363999,
+          "maxRayHeight": 6.195331480609855,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 4.097145017363999,
+          "maxRayHeight": 6.195331480609855,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1275502160,
+      "position": [
+        -0.19695585,
+        5.548720469999999
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 64.37254666834271,
+      "bearingDegrees": 173.6607473560074,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 5.161908362273332,
+          "maxRayHeight": 8.658885801016424,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 22.847176036972236,
+          "exitMetres": 52.86175515345641,
+          "minRayHeight": 5.161908362273332,
+          "maxRayHeight": 8.658885801016424,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 65.51224662317803,
+      "bearingDegrees": 182.1488231870078,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 2.08928051861291,
+          "maxRayHeight": 2.180318018661221,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 2.08928051861291,
+          "maxRayHeight": 2.180318018661221,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 65.51224662317803,
+      "bearingDegrees": 182.1488231870078,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 3.7787279253551147,
+          "maxRayHeight": 4.14287792554836,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 3.7787279253551147,
+          "maxRayHeight": 4.14287792554836,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 65.51224662317803,
+      "bearingDegrees": 182.1488231870078,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 5.377137832049009,
+          "maxRayHeight": 6.19647533248381,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 5.377137832049009,
+          "maxRayHeight": 6.19647533248381,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1275502160,
+      "position": [
+        -0.19704217,
+        5.54870711
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 65.51224662317803,
+      "bearingDegrees": 182.1488231870078,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 7.2952297200816805,
+          "maxRayHeight": 8.66079222080635,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 41.88616960490453,
+          "exitMetres": 53.81431191514963,
+          "minRayHeight": 7.2952297200816805,
+          "maxRayHeight": 8.66079222080635,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 57.79880162097024,
+      "bearingDegrees": 183.63244681644827,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 34.42299241471691,
+          "exitMetres": 34.4913461403106,
+          "minRayHeight": 2.2016257675505453,
+          "maxRayHeight": 2.2022170750143397,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 2.0319328964666186,
+          "maxRayHeight": 2.1356823796342734,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 34.42299241471691,
+          "exitMetres": 34.4913461403106,
+          "minRayHeight": 2.2016257675505453,
+          "maxRayHeight": 2.2022170750143397,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 2.0319328964666186,
+          "maxRayHeight": 2.1356823796342734,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 57.79880162097024,
+      "bearingDegrees": 183.63244681644827,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 34.42299241471691,
+          "exitMetres": 34.4913461403106,
+          "minRayHeight": 3.691131699942642,
+          "maxRayHeight": 3.6934969297978193,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 3.9572704814629063,
+          "maxRayHeight": 4.372268414133526,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1017661994,
+          "entryMetres": 34.42299241471691,
+          "exitMetres": 34.4913461403106,
+          "minRayHeight": 3.691131699942642,
+          "maxRayHeight": 3.6934969297978193,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": true
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 3.9572704814629063,
+          "maxRayHeight": 4.372268414133526,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 57.79880162097024,
+      "bearingDegrees": 183.63244681644827,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 34.42299241471691,
+          "exitMetres": 34.4913461403106,
+          "minRayHeight": 5.180046324870944,
+          "maxRayHeight": 5.185368092045094,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": false
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 5.778858583291539,
+          "maxRayHeight": 6.712603931800432,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 5.778858583291539,
+          "maxRayHeight": 6.712603931800432,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1275502160,
+      "position": [
+        -0.19705305,
+        5.54877703
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 57.79880162097024,
+      "bearingDegrees": 183.63244681644827,
+      "targetGeometrySha256": "2955a23b8cb452465cbdc182390225220d1b1daecd4c81ee87a7d6fb31e83ce1",
+      "foreground": [
+        {
+          "id": 1017661994,
+          "entryMetres": 34.42299241471691,
+          "exitMetres": 34.4913461403106,
+          "minRayHeight": 6.966743874784908,
+          "maxRayHeight": 6.975613486741822,
+          "base": 0,
+          "top": 4.5,
+          "heightBasis": "retained map/default height; not surveyed",
+          "heightIntersects": false
+        },
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 7.964764305485898,
+          "maxRayHeight": 9.52100655300072,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "blockers": [
+        {
+          "id": 1275502162,
+          "entryMetres": 42.11424373308515,
+          "exitMetres": 54.1074353248561,
+          "minRayHeight": 7.964764305485898,
+          "maxRayHeight": 9.52100655300072,
+          "base": 0,
+          "top": 14.5,
+          "heightBasis": "Existing authored14.4m body +0.1m cap, historical photo estimate; uniform height sensitivity assumption, not survey",
+          "heightIntersects": true
+        }
+      ],
+      "status": "blocked-under-declared-height-assumptions",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 31.53327729740816,
+      "bearingDegrees": 193.14028122054876,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 31.53327729740816,
+      "bearingDegrees": 193.14028122054876,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 31.53327729740816,
+      "bearingDegrees": 193.14028122054876,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 0,
+      "targetId": 1017661994,
+      "position": [
+        -0.1970847,
+        5.54901935
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 31.53327729740816,
+      "bearingDegrees": 193.14028122054876,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 27.067137271747864,
+      "bearingDegrees": 188.79211595424889,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 27.067137271747864,
+      "bearingDegrees": 188.79211595424889,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 27.067137271747864,
+      "bearingDegrees": 188.79211595424889,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 1,
+      "targetId": 1017661994,
+      "position": [
+        -0.19705734,
+        5.54905491
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 27.067137271747864,
+      "bearingDegrees": 188.79211595424889,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 33.82660118030717,
+      "bearingDegrees": 185.37904388643085,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 33.82660118030717,
+      "bearingDegrees": 185.37904388643085,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 33.82660118030717,
+      "bearingDegrees": 185.37904388643085,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 2,
+      "targetId": 1017661994,
+      "position": [
+        -0.19704862,
+        5.5489926700000005
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 33.82660118030717,
+      "bearingDegrees": 185.37904388643085,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 36.135641256989686,
+      "bearingDegrees": 196.39586871247727,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 36.135641256989686,
+      "bearingDegrees": 196.39586871247727,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 36.135641256989686,
+      "bearingDegrees": 196.39586871247727,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 3,
+      "targetId": 1017661994,
+      "position": [
+        -0.19711206,
+        5.54898379
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 36.135641256989686,
+      "bearingDegrees": 196.39586871247727,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 2,
+      "baselineMetres": 29.900833781896484,
+      "bearingDegrees": 201.92810098707636,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 4.5,
+      "baselineMetres": 29.900833781896484,
+      "bearingDegrees": 201.92810098707636,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 7,
+      "baselineMetres": 29.900833781896484,
+      "bearingDegrees": 201.92810098707636,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    },
+    {
+      "cameraId": "5AfUqo-W4OTxtecKUx4hvQ",
+      "sampleIndex": 4,
+      "targetId": 1017661994,
+      "position": [
+        -0.19712078,
+        5.5490460299999995
+      ],
+      "sampleHeight": 10,
+      "baselineMetres": 29.900833781896484,
+      "bearingDegrees": 201.92810098707636,
+      "targetGeometrySha256": "6aeeca5c54bb561d1645c705e1cd71d8b2469ca04ef7b365f91ec3e1c81efff4",
+      "foreground": [],
+      "blockers": [],
+      "status": "no-modelled-blocker-not-proof-of-visibility",
+      "appearanceBound": false,
+      "currentConditionAccepted": false,
+      "wholeFeatureAccepted": false,
+      "unmodelled": [
+        "Trees, foliage, sheds, walls, vehicles and image stitching.",
+        "Unknown capture height/datum, source GPS error and facade/roof height estimates.",
+        "Pixel correspondence, observed identity and current conditions require independent image review."
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "id": 1275502160,
+      "rays": 40,
+      "blockedUnderAssumptions": 40,
+      "foregroundIds": [
+        1017661994,
+        1275502162
+      ],
+      "appearanceBound": false
+    },
+    {
+      "id": 1017661994,
+      "rays": 40,
+      "blockedUnderAssumptions": 0,
+      "foregroundIds": [],
+      "appearanceBound": false
+    }
+  ],
+  "wholeBlockAccepted": false
+}

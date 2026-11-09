@@ -1,6 +1,7 @@
 import * as T from './three.module.js';
 import {batchStaticMeshes} from './render-utils.js';
 import {tagSurface} from './graphics-materials.js';
+import {createMaterialAnimations} from './material-animation.js';
 import {SIGNATURE_TOWERS,SIGNATURE_BOUNDARY,signatureLocal,COURT} from './signature-data.js';
 
 // Original geometry reconstructed from the official courtyard and twin-tower
@@ -10,6 +11,7 @@ export function createSignature(){
  const material=(color,kind,roughness=.75,metalness=0)=>tagSurface(new T.MeshStandardMaterial({color,roughness,metalness}),kind);
  const white=material('#eeeae0','plaster'),bronze=material('#9b613e','metal',.45,.45),dark=material('#323d3f','metal',.38,.6),glass=material('#61838b','glass',.19,.48),paving=material('#a5a49b','paving'),stone=material('#807c70','stone'),green=material('#4c7140','foliage'),wood=material('#76553c','wood');
  const water=material('#34878e','glass',.17,.3);water.emissive.set('#123435');water.emissiveIntensity=.15;
+ water.userData.worldfolkPoolPulse={base:.12,frequency:.7,amplitude:.025};
  const glow=material('#efd6a0','smooth');glow.emissive.set('#ffcc7b');glow.emissiveIntensity=.2;
  const mesh=(geo,m,x=0,y=0,z=0,parent=group)=>{const o=new T.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;parent.add(o);return o};
  const box=(m,w,h,d,x,y,z,p=group)=>mesh(new T.BoxGeometry(w,h,d),m,x,y,z,p);
@@ -72,5 +74,5 @@ export function createSignature(){
  }
  group.userData.signature={floorSpecs,towers:2,footprints:SIGNATURE_TOWERS.map(t=>t.sourceId),reference:'official-courtyard-and-twin-tower-photos',dimensions:'estimated',privateApartments:false};
  batchStaticMeshes(group);
- return {group,update(t){water.emissiveIntensity=.12+Math.sin(t*.7)*.025;}};
+ return {group,update:createMaterialAnimations(group)};
 }

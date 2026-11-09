@@ -1,8 +1,113 @@
 # Accra coverage and update tracker
 
-**Latest release, 20 October 2026:** the Polo / Mahama railway / Shangri-La neighbourhood passes are deployed at [Worldfolk](https://worldfolk.world/game/), version `0f71d1b6-bd59-4a10-8ff1-4fd9bafa6544`. Their accuracy/access/device status remains Partial.
+**24 October priority:** complete one area at a time, beginning with Osu's
+unfinished civic/coastal precinct, then its remaining ordinary blocks. Build
+structures, infrastructure, environment and life before dedicated performance
+optimization. Follow [town-by-town construction](town-by-town-construction.md)
+and the active [production state](city-production-state.json). Earlier
+performance-first sequencing is historical; existing area/reference gaps remain.
 
-Updated **20 October 2026**. This is the working index for rebuilding the whole everyday city, one address or street block at a time.
+
+**Latest verified release, 23 October 2026:** the prepared world-entry/performance release is deployed at [Worldfolk](https://worldfolk.world/game/), runtime commit `ea08a78`, Worker version `69f8daff-c58f-44f2-a48b-18ad563eedb9`. See the [release context](../project-context.md). Smooth gameplay and device acceptance remain unverified; the local city batches below are not part of that release.
+
+Updated **23 October 2026**. This is the working index for rebuilding the whole everyday city, one address or street block at a time.
+
+**23 October local continuation:** [Osu Castle's first exterior pass](osu-castle.md)
+and [Castle Drive eastern frontage](castle-drive-east.md) are now implemented
+locally. Eight eastern plates extend ACC-292 to seventeen plates overall,
+including open parking roofs, divided islands and a collision-tested 602 m
+player walk from the memorial approach to the castle. Both batches remain
+Partial with current-facade and live-visit/device gaps. [Geese Park ACC-293](geese-park.md)
+now has a Partial roadside pass plus a closed grey entrance, original plaque,
+guard booth and connected apron. The maintainer delegated provisional placement
+from the approach/native road; it remains an estimate. Outdoor activities and
+explicit worker/LOD budgets are covered. Current separate facilities/access and
+exact entrance coordinates remain unverified; the interior stays closed.
+
+**23 October northern connection:** [AICC ACC-019](aicc.md) now has a Partial
+native-plate exterior, twin stepped glass lanterns, stepped windows, open canopy,
+shared walkable steps and clipped planted islands. Outdoor guide/photo arrival
+and approach are tested. March renovation closure and October temporary congress
+reopening are both recorded; general admission/interiors are deferred. Five draws,
+worker construction and the unchanged 6.5 MB distant-asset gate are covered.
+[State House / Parliament / Job 600 ACC-018](state-house.md) now adds a Partial
+four-native-plate exterior, Castle Road viewpoints and two-flight shared stairs.
+The gate pavilion has a closed security grille; office/chamber interiors are
+closed. Current facade/access and live/device acceptance remain open. Next:
+separate Banquet Hall / Grand Arena and remaining Castle Road frontage survey.
+Local only.
+
+## Town, neighbourhood and whole-region progress register
+
+**23 October 2026:** [Readable alphabetical list](accra-town-progress.txt) ·
+[sortable detailed CSV](accra-town-progress.csv) ·
+[29 administrative checkpoints](accra-administrative-coverage.csv) ·
+[summary / known gaps](accra-town-progress-summary.json).
+
+The register retains **all 443 existing map-area IDs**, with **187 supplementary
+community, historical-gazetteer, city-parent and production-scope records**:
+**630 records / 616 distinct name strings**. This is not 630 distinct towns.
+Duplicate names, aliases and overlapping scopes are retained for geographic
+reconciliation; source dates and exact URLs are attached. All current 69 active
+work items have explicit scoped area links, not guessed nearest-point boundaries.
+
+The Greater Accra planning envelope uses the Local Government Service's
+[29-area directory](https://lgs.gov.gh/greater-accra/) as an administrative
+coverage checklist. It includes Tema, Ashaiman, Ga settlements, Ningo-Prampram,
+Shai-Osudoku and Ada; it is broader than Accra Metropolitan Assembly. Legal
+boundary polygons and current complete community lists still need reconciliation.
+The initial extract includes likely Eastern Region fringe labels and ends well
+before much of the eastern region. Preserve these records as boundary checks,
+not as certified Greater Accra settlements. Neither the 443 labels nor this
+expanded register is a verified exhaustive locality census.
+
+**Whole-town completion percentages are not yet measurable.** No town has a
+complete surveyed boundary plus a denominator of all required blocks, addresses,
+roads and simulation work. Every area-wide record is still Not surveyed. The
+export leaves `whole_area_completion_percent` blank and explains why. Its separate
+`verified_area_signoff_percent` is **0% (0/10 applicable area checklist gates
+Verified)** for every current record. This is acceptance sign-off, not an estimate
+of how much has been built; shared models and scoped local work do exist.
+Do not present those zeroes as actual town construction percentages.
+
+The scoped inventory has **69 / 293 entries In progress (23.5% started)**, and
+none Complete. Entries differ in scope, overlap and include parent families;
+this is not a city completion percentage. Active scoped work is recorded for
+Osu/square/coast, Airport Residential, Airport City, Airport West, the mall/Spanner/
+Shiashie edge, Shangri-La, Senchi and bypass/Polo approaches. Dzorwulu's link is
+an aggregate parent only, not proof of detailed neighbourhood implementation.
+Local and deployed acceptance must still be checked in each linked brief.
+
+Supplementary community names are evidenced in historical official plans or
+current assembly pages, including [Ada East's plan](https://www.ndpc.gov.gh/media/GR_Ada_East_MTDP_2018-2021.pdf),
+[Ada West's census report](https://www2.statsghana.gov.gh/docfiles/2010_District_Report/Greater%20Accra/ADA%20WEST.pdf),
+[Ningo-Prampram's report](https://www2.statsghana.gov.gh/docfiles/2010_District_Report/Greater%20Accra/Ningo%20Prampram.pdf),
+[Shai-Osudoku project locations](https://soda.gov.gh/index.php/projects?page=1),
+[Ga South's area list](https://www.gsma.gov.gh/faq.html), and
+[Kpone-Katamanso's community visit](https://kkma.gov.gh/mce-embarks-on-community-engagement/).
+Additional [Ghana Place Names](https://sites.google.com/view/ghanaplacenames-greater-accra/home)
+entries are research candidates only: the gazetteer itself warns of incomplete
+and historical district assignments. Historical community tables establish names,
+not 2026 building condition or a complete present-day settlement list.
+
+Next completeness work: obtain current community registers for **each of the 29
+administrative areas**, resolve aliases/same-name points and cross-region fringe,
+then divide each boundary into non-overlapping blocks and road segments. Inventory
+unnamed properties, services, infrastructure, open land, drainage, coast and water
+as well as named landmarks. Once units and acceptance criteria are fixed, report
+accepted units / all scoped units for each category; expose category counts and
+weighting instead of averaging unequal parents, buildings and districts.
+
+Regenerate after changing maintained inventories or explicit source/link inputs:
+
+```sh
+python3 scripts/realism/build-town-progress.py
+```
+
+Inputs: `neighbourhood-coverage.csv`, `coverage-work-items.csv`,
+`accra-town-supplements.csv`, `accra-town-work-links.csv` and
+`accra-administrative-coverage.csv`. This generator does not modify the game's map
+or mark any area complete.
 
 ## Current priority: Independence Square and its surrounding streets
 
@@ -35,7 +140,7 @@ Existing Airport City, terminal and East Airport work is retained. The new Osu d
 
 - **[Current image references](current-reference-images.md):** dated recent photographs, maintained galleries, source credits and explicit photo gaps; [all inventory reference states](reference-coverage.csv).
 
-- **[Work queue](coverage-work-items.csv):** 291 named-place, address-family and street/district packages. This is the current source of progress for these work items.
+- **[Work queue](coverage-work-items.csv):** 293 named-place, address-family and street/district packages. This is the current source of progress for these work items.
 - **[Neighbourhood coverage](neighbourhood-coverage.csv):** all 443 suburb, neighbourhood, village, town, quarter, locality and hamlet records in the current extract. These are map label points, not surveyed district boundaries.
 - **[Area chapters](coverage-chapters.csv):** 41 proposed production groupings to organize block-by-block work.
 - **[Shared world checklist](shared-world-coverage.csv):** 72 components covering homes, shops, surfaces, water, people, vehicles and technical behaviour.

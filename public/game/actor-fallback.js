@@ -10,6 +10,7 @@ export function createFallbackActor(icon,identity=''){
  let wardrobe=0;for(const char of identity)wardrobe=(Math.imul(wardrobe,31)+char.charCodeAt(0))>>>0;
  const colors=colorForAvatar(icon),group=new THREE.Group(),skin=new THREE.MeshStandardMaterial({color:colors.skin,roughness:.72}),shirt=new THREE.MeshStandardMaterial({color:colors.shirt,roughness:.86}),pants=new THREE.MeshStandardMaterial({color:0x26323d,roughness:.94}),hair=new THREE.MeshStandardMaterial({color:colors.hair,roughness:.98}),shoes=new THREE.MeshStandardMaterial({color:0x232525,roughness:.64});
  if(identity){shirt.color.setHex([0xbcb3a1,0x3b6477,0x9e7544,0x566648,0x95564e,0xd3c9b0,0x3c4249,0x886877][wardrobe%8]);pants.color.setHex([0x303942,0x4b453b,0x273c50,0x646157][(wardrobe>>>4)%4]);}
+ group.userData.crowdRig='fallback-v1';
  tagSurface(skin,'skin');tagSurface(shirt,'fabric');tagSurface(pants,'fabric');tagSurface(hair,'rubber');tagSurface(shoes,'rubber');
  const part=(parent,geo,mat,x,y,z)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=true;parent.add(m);return m};
  const torso=part(group,new THREE.LatheGeometry([[.17,0],[.18,.08],[.185,.2],[.225,.39],[.215,.46],[.12,.53]].map(p=>new THREE.Vector2(...p)),24),shirt,0,.88,0);torso.scale.z=.67;

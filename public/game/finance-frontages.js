@@ -28,6 +28,15 @@ export function renderFinanceMass(b,rings,k,h,detail='near'){
    if(medium)quad(f,white,0,(floor+1)*step-.18,f.len,.22,.1);else f.part(white,f.len,.22,.45,0,(floor+1)*step-.18,.2);
   }
   if(b.family==='finance'){
+   // Native canopy1215731844 shares its rear edge with parent16546541 face18.
+   // January2016 street baselines show ground-floor glazing behind the canopy;
+   // keep it on the parent owner, with the enclosed office collider unchanged.
+   // Pane spacing/height remain historical estimates, not current admission.
+   if(b.id===16546541&&f.ringIndex===0&&f.faceIndex===18){
+    quad(f,recess,0,1.65,f.len-.18,2.5,.055);
+    const panes=6;for(let j=1;j<panes;j++)quad(f,white,-f.len/2+j*f.len/panes,1.65,.055,2.5,.065);
+    quad(f,white,0,.40,f.len,.07,.07);quad(f,white,0,2.90,f.len,.07,.07);
+   }
    // South facade: official 2021 photograph shows a pale fretwork end and
    // angular ochre / brown cladding replacing the earlier plain end screen.
    if(south&&p[2]>frontZ){
@@ -66,7 +75,7 @@ export function decorateFinanceFrontage(site,k,h,detail='near'){
   for(let i=0;!medium&&i<=n;i++){const x=A[0]+(B[0]-A[0])*i/n,z=A[1]+(B[1]-A[1])*i/n;wire(s.kind==='screen'?pale:metal,[x,.62,z],[x,s.height,z],s.kind==='screen'?.055:.022);if(s.kind==='screen'&&i<n){const X=A[0]+(B[0]-A[0])*(i+1)/n,Z=A[1]+(B[1]-A[1])*(i+1)/n;wire(pale,[x,.7,z],[X,s.height-.1,Z],.04);}}
  }
  for(const s of FINANCE_PAVING.filter(s=>s.zone===site.zone)){line(s.a,s.b,s.width,.025,.061,ground);line(s.a,s.b,.12,.025,.08,pale);}
- for(const g of FINANCE_GATES.filter(s=>s.zone===site.zone)){const [x,z]=local(g.position);for(const dx of [-g.width/2-.35,g.width/2+.35]){box(pale,.6,2,.6,x+dx,1,z);box(pale,.8,.15,.8,x+dx,2.04,z);}/* Gate leaves are folded alongside the posts; the seven metre gap stays open. */}
+ for(const g of FINANCE_GATES.filter(s=>s.zone===site.zone&&s.enabled!==false)){const [x,z]=local(g.position);for(const dx of [-g.width/2-.35,g.width/2+.35]){box(pale,.6,2,.6,x+dx,1,z);box(pale,.8,.15,.8,x+dx,2.04,z);}/* Gate leaves are folded alongside the posts; the seven metre gap stays open. */}
  for(const t of FINANCE_TREES.filter(s=>!medium&&s.zone===site.zone)){const [x,z]=local(t.position);box(grass,3,.03,2.8,x,.055,z);if(t.palm)k.palm(x,z,t.height);else{mesh(new T.CylinderGeometry(.12,.22,t.height,6),k.m.wood,x,t.height/2,z);const crown=mesh(new T.IcosahedronGeometry(1,1),material('#63714d','foliage'),x,t.height,z);crown.scale.set(3,2.1,2.8);}}
  for(const s of FINANCE_PARKING.filter(s=>!medium&&s.zone===site.zone)){const A=local(s.a),B=local(s.b),len=Math.hypot(B[0]-A[0],B[1]-A[1]),n=Math.floor(len/2.8),nx=-(B[1]-A[1])/len,nz=(B[0]-A[0])/len;for(let i=0;i<=n;i++){const x=A[0]+(B[0]-A[0])*i/n,z=A[1]+(B[1]-A[1])*i/n;beam(mark,[x-nx*s.width/2,.075,z-nz*s.width/2],[x+nx*s.width/2,.075,z+nz*s.width/2],.035);}}
  if(site.zone==='finance'){

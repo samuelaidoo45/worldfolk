@@ -1,0 +1,631 @@
+{
+  "reviewed": "2026-11-03",
+  "sourceFile": ".cache/city-production/sources/ghana-261022.osm.pbf",
+  "sourceUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+  "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "sourceDataThrough": "2026-10-22T20:21:33Z",
+  "bounds": [
+    -0.1992,
+    5.55045,
+    -0.1983,
+    5.5511
+  ],
+  "rights": "OpenStreetMap contributors / ODbL1.0",
+  "scope": "Full native barrier ways intersecting review rectangle, all eleven connected active-v1 roadway IDs/three northern building ways, and every way sharing gate node9901764852. Relations and untagged physical boundaries are not reconstructed. Map edit dates are not image capture/current condition. No map activation or admission.",
+  "selectedNodeBudget": 500000,
+  "selectedNodes": 25665,
+  "missingCoordinateWays": [],
+  "ways": [
+    {
+      "osmType": "way",
+      "osmId": 447600244,
+      "nodeIds": [
+        5037547635,
+        4446892216,
+        3579274497
+      ],
+      "tags": {
+        "highway": "secondary",
+        "maxspeed": "30",
+        "name": "Starlets '91 Road",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 7,
+      "lastMapEdit": "2026-06-20 13:21:53+00:00",
+      "coordinates": [
+        [
+          -0.1988859,
+          5.5511125
+        ],
+        [
+          -0.1990911,
+          5.5510862
+        ],
+        [
+          -0.1992393,
+          5.5510535
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 447600245,
+      "nodeIds": [
+        3579274497,
+        4446892215,
+        5037547634
+      ],
+      "tags": {
+        "highway": "secondary",
+        "maxspeed": "30",
+        "name": "Starlets '91 Road",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 7,
+      "lastMapEdit": "2026-06-20 13:21:53+00:00",
+      "coordinates": [
+        [
+          -0.1992393,
+          5.5510535
+        ],
+        [
+          -0.1990657,
+          5.5510469
+        ],
+        [
+          -0.1988382,
+          5.5510401
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 514875713,
+      "nodeIds": [
+        5037547631,
+        3579274494,
+        9901764853,
+        9939117211,
+        4455195535,
+        6008119901,
+        102669370,
+        6008115450,
+        102669371,
+        6007988999,
+        5037452741,
+        102669374,
+        4446864553
+      ],
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "Liberia Avenue",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 10,
+      "lastMapEdit": "2023-11-01 15:57:41+00:00",
+      "coordinates": [
+        [
+          -0.198624,
+          5.5509299
+        ],
+        [
+          -0.1983879,
+          5.5503308
+        ],
+        [
+          -0.1983257,
+          5.550188
+        ],
+        [
+          -0.1982966,
+          5.5501132
+        ],
+        [
+          -0.1981014,
+          5.5496479
+        ],
+        [
+          -0.1980215,
+          5.5493894
+        ],
+        [
+          -0.1979016,
+          5.549038
+        ],
+        [
+          -0.1978585,
+          5.5488442
+        ],
+        [
+          -0.1978236,
+          5.548668
+        ],
+        [
+          -0.1977139,
+          5.548169
+        ],
+        [
+          -0.197692,
+          5.5480553
+        ],
+        [
+          -0.1976826,
+          5.5480049
+        ],
+        [
+          -0.1976654,
+          5.5479198
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 515937845,
+      "nodeIds": [
+        5037547634,
+        5037547633,
+        5037547632,
+        5037547631
+      ],
+      "tags": {
+        "highway": "primary_link",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Starlets '91 Road",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 7,
+      "lastMapEdit": "2026-06-20 13:21:53+00:00",
+      "coordinates": [
+        [
+          -0.1988382,
+          5.5510401
+        ],
+        [
+          -0.1987188,
+          5.5510066
+        ],
+        [
+          -0.1986846,
+          5.5509852
+        ],
+        [
+          -0.198624,
+          5.5509299
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 521717607,
+      "nodeIds": [
+        3579274496,
+        5037547631
+      ],
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Liberia Avenue",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 2,
+      "lastMapEdit": "2024-09-18 20:27:45+00:00",
+      "coordinates": [
+        [
+          -0.1986637,
+          5.5510308
+        ],
+        [
+          -0.198624,
+          5.5509299
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 521717608,
+      "nodeIds": [
+        5037547634,
+        3579274496
+      ],
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Starlets '91 Road",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 6,
+      "lastMapEdit": "2026-06-20 13:21:53+00:00",
+      "coordinates": [
+        [
+          -0.1988382,
+          5.5510401
+        ],
+        [
+          -0.1986637,
+          5.5510308
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 522486265,
+      "nodeIds": [
+        102671098,
+        102670902,
+        5037547628,
+        1686172290,
+        6480103287,
+        4314537794,
+        110594841
+      ],
+      "tags": {
+        "alt_name": "North Liberia Road",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "Liberia Avenue",
+        "oneway": "yes",
+        "smoothness": "excellent",
+        "surface": "asphalt"
+      },
+      "version": 4,
+      "lastMapEdit": "2025-05-22 12:47:14+00:00",
+      "coordinates": [
+        [
+          -0.1985725,
+          5.5510335
+        ],
+        [
+          -0.1986073,
+          5.5511389
+        ],
+        [
+          -0.1986495,
+          5.5512648
+        ],
+        [
+          -0.1988831,
+          5.5519615
+        ],
+        [
+          -0.1989207,
+          5.5520829
+        ],
+        [
+          -0.1991073,
+          5.5526734
+        ],
+        [
+          -0.199206,
+          5.5529897
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 522486267,
+      "nodeIds": [
+        104595101,
+        4455195534,
+        4369634558,
+        3579274493,
+        102671098
+      ],
+      "tags": {
+        "alt_name": "North Liberia Road",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "Liberia Avenue",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 2,
+      "lastMapEdit": "2023-11-01 15:57:44+00:00",
+      "coordinates": [
+        [
+          -0.1978794,
+          5.5492516
+        ],
+        [
+          -0.1980075,
+          5.5495985
+        ],
+        [
+          -0.1981131,
+          5.5498979
+        ],
+        [
+          -0.1982936,
+          5.5503265
+        ],
+        [
+          -0.1985725,
+          5.5510335
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 522486271,
+      "nodeIds": [
+        3579274496,
+        102671098
+      ],
+      "tags": {
+        "alt_name": "Sir Charles Quist Street",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Starlets '91 Road",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 5,
+      "lastMapEdit": "2026-06-20 13:21:53+00:00",
+      "coordinates": [
+        [
+          -0.1986637,
+          5.5510308
+        ],
+        [
+          -0.1985725,
+          5.5510335
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 525669425,
+      "nodeIds": [
+        5037547638,
+        102665939,
+        3579274496
+      ],
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Liberia Avenue",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 2,
+      "lastMapEdit": "2024-09-18 20:26:07+00:00",
+      "coordinates": [
+        [
+          -0.1987511,
+          5.5512917
+        ],
+        [
+          -0.1986999,
+          5.5511309
+        ],
+        [
+          -0.1986637,
+          5.5510308
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 637751058,
+      "nodeIds": [
+        6012001290,
+        6012000780,
+        6012000779,
+        6012000778,
+        6012000777,
+        6012000776,
+        6012000775,
+        6012001287,
+        6012001288,
+        6012000784,
+        6012000783,
+        6012000782,
+        6012000781,
+        6012001285,
+        6012001286,
+        6012001289,
+        6012001290
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "version": 1,
+      "lastMapEdit": "2018-10-25 07:39:43+00:00",
+      "coordinates": [
+        [
+          -0.1988848,
+          5.5508591
+        ],
+        [
+          -0.1988765,
+          5.550862
+        ],
+        [
+          -0.1988838,
+          5.5508823
+        ],
+        [
+          -0.1988737,
+          5.5508858
+        ],
+        [
+          -0.1988817,
+          5.5509082
+        ],
+        [
+          -0.19883,
+          5.5509265
+        ],
+        [
+          -0.1988215,
+          5.5509029
+        ],
+        [
+          -0.1987835,
+          5.5509163
+        ],
+        [
+          -0.1987126,
+          5.5507175
+        ],
+        [
+          -0.1987317,
+          5.5507107
+        ],
+        [
+          -0.1987257,
+          5.5506941
+        ],
+        [
+          -0.1987401,
+          5.550689
+        ],
+        [
+          -0.1987321,
+          5.5506666
+        ],
+        [
+          -0.1987923,
+          5.5506453
+        ],
+        [
+          -0.1988137,
+          5.5507053
+        ],
+        [
+          -0.1988281,
+          5.5507003
+        ],
+        [
+          -0.1988848,
+          5.5508591
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 637751059,
+      "nodeIds": [
+        6012001294,
+        6012001291,
+        6012001292,
+        6012001293,
+        6012001294
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "version": 1,
+      "lastMapEdit": "2018-10-25 07:39:43+00:00",
+      "coordinates": [
+        [
+          -0.1990186,
+          5.5508805
+        ],
+        [
+          -0.1990235,
+          5.5509275
+        ],
+        [
+          -0.1989629,
+          5.5509339
+        ],
+        [
+          -0.1989579,
+          5.5508868
+        ],
+        [
+          -0.1990186,
+          5.5508805
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 637751066,
+      "nodeIds": [
+        6012001322,
+        6012001319,
+        6012001320,
+        6012001321,
+        6012001322
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "version": 1,
+      "lastMapEdit": "2018-10-25 07:39:43+00:00",
+      "coordinates": [
+        [
+          -0.1989086,
+          5.5508044
+        ],
+        [
+          -0.1988699,
+          5.5508158
+        ],
+        [
+          -0.1988384,
+          5.5507096
+        ],
+        [
+          -0.1988771,
+          5.5506983
+        ],
+        [
+          -0.1989086,
+          5.5508044
+        ]
+      ]
+    },
+    {
+      "osmType": "way",
+      "osmId": 1096884134,
+      "nodeIds": [
+        102671098,
+        102665242
+      ],
+      "tags": {
+        "alt_name": "Sir Charles Quist Street",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Starlets '91 Road",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "version": 4,
+      "lastMapEdit": "2026-06-20 13:21:53+00:00",
+      "coordinates": [
+        [
+          -0.1985725,
+          5.5510335
+        ],
+        [
+          -0.1980295,
+          5.551048
+        ]
+      ]
+    }
+  ],
+  "barrierNodes": [],
+  "activated": false
+}

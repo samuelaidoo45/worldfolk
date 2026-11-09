@@ -87,7 +87,7 @@ export function createVenueScene({kind,name,avatar,identity,outfit,design={}}){
  let animationDistance=0,animationTime=0;
  function move(dx,dz){if(watching)return;const previous=[x,z];[x,z]=physics.move([x,z],[dx,dz]);animationDistance+=Math.hypot(x-previous[0],z-previous[1]);if(Math.hypot(dx,dz)>.001)actor.group.rotation.y=Math.atan2(-dx,-dz)}
  for(const a of [actor,...animated,...residents])a.group.traverse(o=>o.castShadow=false);
- const crowd=instanceAnimatedModels([...animated,...residents].map(a=>a.group));scene.add(crowd.group);
+ const crowd=instanceAnimatedModels([...animated,...residents].map(a=>a.group),{renderer});scene.add(crowd.group);
  function render(t,moving,cameraMode='third'){const dt=last?Math.min(.1,t-last):1/60;last=t;if(width!==innerWidth||height!==innerHeight){width=innerWidth;height=innerHeight;renderer.setSize(width,height,false);camera.aspect=width/height;camera.fov=mobileFieldOfView(64,width,height,matchMedia('(any-pointer: coarse)').matches||navigator.maxTouchPoints>0);camera.updateProjectionMatrix()}
   actor.animate(t,moving&&!watching,{speed:animationDistance/Math.max(.001,t-animationTime)});animationTime=t;animationDistance=0;actor.group.position.set(x,actor.group.position.y,z);
   if(kind==='stadium'){
@@ -102,5 +102,5 @@ export function createVenueScene({kind,name,avatar,identity,outfit,design={}}){
   if(!watching){const a=viewYaw*Math.PI/180;let distance=cameraMode==='first'?0:cameraMode==='overview'?20:6.8;for(;distance>1.3;distance-=.3){const cx=x-Math.sin(a)*distance,cz=z+Math.cos(a)*distance;if(physics.clear(cx,cz)&&physics.visible([x,z],[cx,cz]))break}cameraTarget.set(x-Math.sin(a)*distance,cameraMode==='first'?1.65:Math.min(5.5,2.1+distance*.14)+viewPitch,z+Math.cos(a)*distance);lookTarget.set(x+Math.sin(a)*1.2,1.15,z-Math.cos(a)*1.2)}else if(kind!=='stadium'){cameraTarget.set(x,2.1,z+1);lookTarget.set(0,2,-17)}camera.position.lerp(cameraTarget,1-Math.exp(-dt*7));actor.group.visible=cameraMode!=='first';camera.lookAt(lookTarget);renderer.render(scene,camera);
  }
  function destroy(){disposeScene(scene);for(const a of [...animated,...residents])disposeScene(a.group);renderer.dispose();renderer.forceContextLoss();canvas.remove()}
- return {setOutfit(id){actor.outfit(id)},move,nearby,render,destroy,interact,look(yaw,pitch=0){viewYaw+=yaw;viewPitch=Math.max(-.6,Math.min(1,viewPitch+pitch*.03))},get bearing(){return viewYaw},playAction(){},get isActing(){return false},get position(){return [x,z]},get name(){return name},description:layout.description,stats};
+ return {get entryStatus(){return renderer.entryStatus},setOutfit(id){actor.outfit(id)},move,nearby,render,destroy,interact,look(yaw,pitch=0){viewYaw+=yaw;viewPitch=Math.max(-.6,Math.min(1,viewPitch+pitch*.03))},get bearing(){return viewYaw},playAction(){},get isActing(){return false},get position(){return [x,z]},get name(){return name},description:layout.description,stats};
 }

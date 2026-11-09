@@ -1,0 +1,424 @@
+{
+  "reviewed": "2026-11-03",
+  "nativeFile": "public/maps/accra-v1/source-building-1.geojson.gz",
+  "nativeFileSha256": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1275502116,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1988765,
+              5.550862
+            ],
+            [
+              -0.1988838,
+              5.5508823
+            ],
+            [
+              -0.1988737,
+              5.5508858
+            ],
+            [
+              -0.1988817,
+              5.5509082
+            ],
+            [
+              -0.19883,
+              5.5509265
+            ],
+            [
+              -0.1988215,
+              5.5509029
+            ],
+            [
+              -0.1987835,
+              5.5509163
+            ],
+            [
+              -0.1987126,
+              5.5507175
+            ],
+            [
+              -0.1987317,
+              5.5507107
+            ],
+            [
+              -0.1987257,
+              5.5506941
+            ],
+            [
+              -0.1987401,
+              5.550689
+            ],
+            [
+              -0.1987321,
+              5.5506666
+            ],
+            [
+              -0.1987923,
+              5.5506453
+            ],
+            [
+              -0.1988137,
+              5.5507053
+            ],
+            [
+              -0.1988281,
+              5.5507003
+            ],
+            [
+              -0.1988848,
+              5.5508591
+            ],
+            [
+              -0.1988765,
+              5.550862
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "height": 4.5,
+        "min_height": 0,
+        "class": "yes",
+        "name": "",
+        "amenity": "",
+        "shop": "",
+        "religion": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1275502118,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1989629,
+              5.5509339
+            ],
+            [
+              -0.1989579,
+              5.5508868
+            ],
+            [
+              -0.1990186,
+              5.5508805
+            ],
+            [
+              -0.1990235,
+              5.5509275
+            ],
+            [
+              -0.1989629,
+              5.5509339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "height": 4.5,
+        "min_height": 0,
+        "class": "yes",
+        "name": "",
+        "amenity": "",
+        "shop": "",
+        "religion": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1275502132,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1988699,
+              5.5508158
+            ],
+            [
+              -0.1988384,
+              5.5507096
+            ],
+            [
+              -0.1988771,
+              5.5506983
+            ],
+            [
+              -0.1989086,
+              5.5508044
+            ],
+            [
+              -0.1988699,
+              5.5508158
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "height": 4.5,
+        "min_height": 0,
+        "class": "yes",
+        "name": "",
+        "amenity": "",
+        "shop": "",
+        "religion": ""
+      }
+    }
+  ],
+  "citations": [
+    {
+      "sourceId": 1275502116,
+      "position": [
+        -0.1988069875,
+        5.55079199375
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1988069875%2C5.55079199375&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "sha256": "119c95567d6a8032eff37b1265296fb75af91df6a2656691d3382a67c5e971b7",
+      "attributes": [
+        {
+          "OBJECTID": 4596060,
+          "SRC_DATE": 20250306,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SAMP_RES": 0.3,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 19,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1741219200000,
+          "NICE_DESC": "Vantor",
+          "Shape_Length": 40520.697967677865,
+          "Shape_Area": 14875317.5,
+          "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502118,
+      "position": [
+        -0.19899072499999998,
+        5.550907175000001
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19899072499999998%2C5.550907175000001&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "sha256": "119c95567d6a8032eff37b1265296fb75af91df6a2656691d3382a67c5e971b7",
+      "attributes": [
+        {
+          "OBJECTID": 4596060,
+          "SRC_DATE": 20250306,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SAMP_RES": 0.3,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 19,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1741219200000,
+          "NICE_DESC": "Vantor",
+          "Shape_Length": 40520.697967677865,
+          "Shape_Area": 14875317.5,
+          "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        }
+      ]
+    },
+    {
+      "sourceId": 1275502132,
+      "position": [
+        -0.1988735,
+        5.550757025
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.1988735%2C5.550757025&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=pjson",
+      "sha256": "119c95567d6a8032eff37b1265296fb75af91df6a2656691d3382a67c5e971b7",
+      "attributes": [
+        {
+          "OBJECTID": 4596060,
+          "SRC_DATE": 20250306,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SAMP_RES": 0.3,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 19,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1741219200000,
+          "NICE_DESC": "Vantor",
+          "Shape_Length": 40520.697967677865,
+          "Shape_Area": 14875317.5,
+          "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        }
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "level": 19,
+      "x": 261853,
+      "y": 254047,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261853",
+      "sha256": "413bac1c539b47a1f0cfe700bcfcbeb22f05ab4b08d1cabefe43f2559d62a1c3"
+    },
+    {
+      "level": 19,
+      "x": 261854,
+      "y": 254047,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261854",
+      "sha256": "bc8dd792b472afef43d2497ecbcc2fb1272351153c92240c57d69d54987ef4e7"
+    },
+    {
+      "level": 19,
+      "x": 261855,
+      "y": 254047,
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254047/261855",
+      "sha256": "142dfaa876e86b5c52861c139cf03176e2d6b102e9c54b859880474f9838b8b9"
+    }
+  ],
+  "schemaVersion": 1,
+  "nativeSourceRights": "OpenStreetMap contributors / ODbL1.0; whole native contours retained",
+  "rawSourcePin": "docs/realism/map-source-candidate.json",
+  "rawWayTags": [
+    {
+      "osmType": "way",
+      "osmId": 637751058,
+      "tags": {
+        "building": "yes"
+      },
+      "version": 1,
+      "lastMapEdit": "2018-10-25 07:39:43+00:00"
+    },
+    {
+      "osmType": "way",
+      "osmId": 637751059,
+      "tags": {
+        "building": "yes"
+      },
+      "version": 1,
+      "lastMapEdit": "2018-10-25 07:39:43+00:00"
+    },
+    {
+      "osmType": "way",
+      "osmId": 637751066,
+      "tags": {
+        "building": "yes"
+      },
+      "version": 1,
+      "lastMapEdit": "2018-10-25 07:39:43+00:00"
+    }
+  ],
+  "roofObservation": {
+    "url": "https://www.google.com/maps/@5.550792,-0.1987829,67m/data=!3m1!1e3",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "viewport": [
+      1728,
+      902
+    ],
+    "dpr": 2,
+    "imageSha256": "0ab6fb1d07b99707c569ab6186d1475c9c853b52c71116028205ef82e7767f9f",
+    "rights": "Google / Airbus / Maxar research only; no source pixels redistributed or used as runtime textures.",
+    "independentAcquisitionVerified": false,
+    "acceptedInteriorControls": [
+      {
+        "sourceId": 1275502116,
+        "pixel": [
+          825,
+          480
+        ],
+        "position": [
+          -0.198809,
+          5.550773
+        ],
+        "imageSha256": "7d3af0e2fc6b5104eab9aea283aafd30121c70c16780662c440eac8a89b934e2"
+      },
+      {
+        "sourceId": 1275502116,
+        "pixel": [
+          862,
+          620
+        ],
+        "position": [
+          -0.198784,
+          5.550679
+        ],
+        "imageSha256": "5d03ab5e935e52f760d5615aa09a4fd0893615a1f7295f466c03c6b71289fedb"
+      },
+      {
+        "sourceId": 1275502132,
+        "pixel": [
+          742,
+          527
+        ],
+        "position": [
+          -0.198865,
+          5.550741
+        ],
+        "imageSha256": "b78a37cff93c673af35fdc28dd90ea91226c76dc52271ccf62129e4c85feef7d"
+      }
+    ],
+    "rejectedControls": [
+      {
+        "sourceId": 1275502118,
+        "pixel": [
+          575,
+          336
+        ],
+        "position": [
+          -0.198977,
+          5.550869
+        ],
+        "imageSha256": "0815652d81d17f87cc1d7a1c44e53809248af52a910c05478d394596ec1156f0",
+        "reason": "Ambiguous pale line under canopy is outside the native plate. It may be a wall/eave; not accepted as a roof interior and not tuned to fit."
+      }
+    ],
+    "observations": [
+      "Irregular main plate has a dark hipped roof with several short edge setbacks.",
+      "Separate western long annex has a pale roof; pitch/assembly unverified.",
+      "Northern small roof is obscured; the pale line correspondence is not accepted.",
+      "A pale edge is apparent beside the dark main roof. The continuous0.12m eaves band is an estimated original treatment; hidden span/width and actual fascia assembly remain unverified."
+    ],
+    "limits": "Coordinate menu values identify displayed-map locations only. Rounding, imagery alignment, eaves, pitch, heights and hidden elevations are not surveyed. Google capture date unknown; March2025 Esri context cannot date these selected Google roof shapes."
+  },
+  "streetContext": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PSDcKfrbcwdjmZwc2-Jvwg&heading=270&pitch=0",
+    "camera": [
+      -0.1985121,
+      5.5508167
+    ],
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "imageSha256": "3eb9fc1203c2653685698e22c9fe6660401b4e7ffa33774c0c853bd6fc5099cf",
+    "rights": "Google Street View research only; no source pixels redistributed.",
+    "visible": "Dense street trees, private wave/circular-opening boundary, bare tree edge and pavement. Building faces largely occluded; visible taller southern frontage must not be copied to the target main plate.",
+    "facadeBindingAccepted": false,
+    "groundBoundaryExtentsRegistered": false
+  },
+  "northernReview": {
+    "sourceId": 1275502118,
+    "osmId": 637751059,
+    "status": "roof-correspondence-unverified-under-canopy",
+    "nativeOwnershipAdded": false,
+    "constructed": false,
+    "publicAdmissionGranted": false,
+    "currentAppearanceAccepted": false,
+    "wholePropertyAccepted": false
+  },
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "interpretationLimits": "Canopy and source resolution obscure much of the dated aerial. Green/brown pixels are not evidence of demolition, absent buildings, grass or a measured ground extent. Accepted roof-shape controls come from the separately displayed undated Google view; no acquisition independence or current condition is established."
+}

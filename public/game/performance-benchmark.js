@@ -1,6 +1,6 @@
 import {gameplayProfiler} from './gameplay-profiler.js';
 // Explicit opt-in, local-only measurements. Viewport emulation is not a phone test.
-const PHASES=['preparation','camera','players','streaming','crowd','effects','render'];
+const PHASES=['preparation','camera','vegetation','players','streaming','crowd','effects','render'];
 function distribution(values){
  const sorted=values.filter(Number.isFinite).sort((a,b)=>a-b),p=n=>sorted.length?+sorted[Math.min(sorted.length-1,Math.ceil(sorted.length*n)-1)].toFixed(2):null;
  return {samples:sorted.length,p50Ms:p(.5),p95Ms:p(.95),p99Ms:p(.99),maxMs:sorted.length?+sorted.at(-1).toFixed(2):null,over50Ms:sorted.filter(v=>v>50).length,over100Ms:sorted.filter(v=>v>100).length};

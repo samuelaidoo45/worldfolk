@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osu Castle · exterior model review</title>
+<style>body{margin:0;background:#dae1df;color:#fff;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;left:16px;top:16px;padding:14px;background:#173b36e8;max-width:430px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{margin:6px 0}button{padding:8px;margin:6px 4px 0 0;cursor:pointer}output{display:block;font-size:12px;margin-top:8px}</style>
+<canvas aria-label="Osu Castle exterior"></canvas><header><h1>Osu Castle · exterior review</h1><p>Native contours and courtyard; white ramparts, arched openings, clay roofs.</p><p>Historical photo reconstruction. Dimensions and hidden elevations are estimated. Fixture lighting differs from gameplay.</p><button data-view="approach">Approach</button><button data-view="overhead">Courtyard</button><button data-view="coast">Coastal elevation</button><output>Preparing model…</output></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {createCityLandmark} from '../city-landmarks.js';
+import {OSU_CASTLE} from '../osu-castle-data.js';
+import {modelCost} from '../world-streaming.js';
+import {createStaticLandmarkLoader} from '../static-landmark-loader.js';
+const scene=new T.Scene();scene.background=new T.Color('#bed1d9');
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;
+scene.add(new T.HemisphereLight(0xe6f0ff,0x9b8c73,2));const sun=new T.DirectionalLight(0xfff2d9,2.2);sun.position.set(-45,85,-35);scene.add(sun);
+const loader=createStaticLandmarkLoader(),worker=loader.canLoad(OSU_CASTLE.id),start=performance.now(),model=worker?await loader.load(OSU_CASTLE.id):createCityLandmark(OSU_CASTLE),loadMs=performance.now()-start,construction=loader.snapshot();loader.close();scene.add(model.group);
+const ground=new T.Mesh(new T.PlaneGeometry(500,190),new T.MeshStandardMaterial({color:'#b5af9d',roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.set(0,-.04,-50);scene.add(ground);
+const sea=new T.Mesh(new T.PlaneGeometry(500,350),new T.MeshStandardMaterial({color:'#3e838d',roughness:.65}));sea.rotation.x=-Math.PI/2;sea.position.set(0,-.04,220);scene.add(sea);
+const camera=new T.PerspectiveCamera(48,innerWidth/innerHeight,.1,1000),views={approach:[60,21,-85],overhead:[-80,185,-120],coast:[90,22,95]};
+function draw(view='approach'){camera.position.set(...views[view]);camera.lookAt(-30,4,0);renderer.render(scene,camera);}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(b.dataset.view));let frames=0;function warm(){draw();if(++frames<3)requestAnimationFrame(warm);else {const output=document.querySelector('output'),cost=modelCost(model.group);output.dataset.metrics=JSON.stringify({model:cost,worker,loadMs,construction,readyMs:performance.now()-start,renderer:renderer.info.render});output.textContent=`${cost.vertices.toLocaleString()} vertices · ${cost.draws} model draws · ${worker?'Worker':'Main-thread fallback'}\nConstruction ${construction.lastBuildMs.toFixed(1)} ms · hydration ${construction.lastHydrateMs.toFixed(1)} ms. Fixture results are not gameplay FPS.`;}}requestAnimationFrame(warm);
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw();});
+</script></html>

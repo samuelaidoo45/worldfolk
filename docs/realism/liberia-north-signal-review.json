@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "prepared-mast-horizontal-road-clearance-reviewed-ground-and-median-open",
+  "frames": [
+    {
+      "cameraId": "a",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "b",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "viewport": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "planFrame": {
+    "format": "jpeg",
+    "imageDimensions": [
+      1728,
+      902
+    ],
+    "viewport": [
+      1728,
+      902
+    ],
+    "frameMatches": true,
+    "opticsCalibrated": false
+  },
+  "control": {
+    "position": [
+      -0.1985932456576801,
+      5.550957486059894
+    ],
+    "horizontalResidualsMetres": [
+      0.03428704887211165,
+      0.02529781798306363,
+      0.01101846397166284
+    ],
+    "maxHorizontalResidualMetres": 0.03428704887211165,
+    "independentThirdRay": true,
+    "perCamera": [
+      {
+        "cameraId": "a",
+        "forwardMetres": 18.06800177882076,
+        "relativeHeightMetres": -1.9374058691843985
+      },
+      {
+        "cameraId": "b",
+        "forwardMetres": 7.502869132891403,
+        "relativeHeightMetres": -1.929448431120051
+      },
+      {
+        "cameraId": "d",
+        "forwardMetres": 13.20100018745066,
+        "relativeHeightMetres": -1.9291649543247307
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.008240914859667825,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "relativeHeights": [
+    {
+      "cameraId": "a",
+      "selectedTopPixel": [
+        870,
+        414
+      ],
+      "relativeHeightMetres": 2.952981526418156
+    },
+    {
+      "cameraId": "b",
+      "selectedTopPixel": [
+        914,
+        302
+      ],
+      "relativeHeightMetres": 2.9561906319660785
+    },
+    {
+      "cameraId": "d",
+      "selectedTopPixel": [
+        866,
+        439
+      ],
+      "relativeHeightMetres": 3.031544928224577
+    }
+  ],
+  "relativeHeightRange": [
+    2.952981526418156,
+    3.031544928224577
+  ],
+  "relativeHeightSpreadMetres": 0.07856340180642096,
+  "rejectedBollard": {
+    "position": [
+      -0.19859234500895612,
+      5.5509438996393206
+    ],
+    "horizontalResidualsMetres": [
+      0.04470472373827317,
+      0.03084686173837259,
+      0.018309066380618688
+    ],
+    "maxHorizontalResidualMetres": 0.04470472373827317,
+    "independentThirdRay": true,
+    "perCamera": [
+      {
+        "cameraId": "a",
+        "forwardMetres": 16.708294986348243,
+        "relativeHeightMetres": -3.034172236680426
+      },
+      {
+        "cameraId": "b",
+        "forwardMetres": 6.3628500743611625,
+        "relativeHeightMetres": -2.0862563863070878
+      },
+      {
+        "cameraId": "d",
+        "forwardMetres": 11.688559849211444,
+        "relativeHeightMetres": -2.3181903667538353
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.947915850373338,
+    "status": "rejected-relative-height-datum-review-required",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "planRegistration": {
+    "imageSize": [
+      1728,
+      902
+    ],
+    "origin": [
+      -0.198679,
+      5.550974
+    ],
+    "originPixel": [
+      600,
+      250
+    ],
+    "xAxisMetres": [
+      0.07424309684637667,
+      -0.00007647938930857194
+    ],
+    "yAxisMetres": [
+      0.00021144650502737792,
+      -0.07426998473294116
+    ],
+    "longitudeScale": 110797.9686360823,
+    "metresPerPixel": [
+      0.07424313623788703,
+      0.0742702857262297
+    ],
+    "maximumMetresPerPixel": 0.07440116076798049,
+    "anisotropy": 0.0003655498033594551,
+    "orthogonality": 0.0038771015423181648,
+    "withheld": [
+      {
+        "pixel": [
+          500,
+          700
+        ],
+        "position": [
+          -0.198746,
+          5.550674
+        ],
+        "residualMetres": 0.09597869816886358
+      }
+    ],
+    "maxWithheldResidualMetres": 0.09597869816886358,
+    "absoluteAccuracyMetres": null,
+    "independentSurvey": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "planComparison": {
+    "conditionalSignalPixel": [
+      727.9068554112431,
+      274.6203036258819
+    ],
+    "selectedMoundPixel": [
+      735,
+      286
+    ],
+    "selectedMoundPosition": [
+      -0.1985884709923664,
+      5.550949888931298
+    ],
+    "separationMetres": 0.9975444694446827,
+    "identityAccepted": false,
+    "sourceTranslatedOrAveraged": false
+  },
+  "roadConflicts": [],
+  "horizontalRoadExclusionReviewed": true,
+  "signalFootprintAccepted": false,
+  "runtimeActivationAllowed": false,
+  "medianPolygonCreated": false,
+  "physicalGroundDatumAssigned": false,
+  "trafficControlEnabled": false,
+  "currentAppearanceAccepted": false,
+  "inputSha256": {
+    "docs/realism/liberia-north-signal-source.json": "f621881343f34100da7ee179410c414bb2810aff83c5ab223fc62cac8066c20e",
+    "docs/realism/liberia-north-signal.seed.json": "dbc5533945abb1cacf486fd75c8505b2788ce84861869a36a90b6d9114384c27",
+    "docs/realism/liberia-kerb-cover-perimeter-source.json": "2fd0090d45932d4da4f2597a90c310baa737040963b64da7353ee35ea60d07fa",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    "scripts/realism/build-liberia-north-signal.mjs": "ad63218d3d7b942cf4b963636c3548637300bad464503491a3f24471b95d6957",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-exclusion.js": "ddf8180a55ea08b83a829df739cc2b36e12485d11dc0d5ac589ea0c07f5da5a5",
+    "public/game/liberia-road-exclusion-data.js": "bc55b467f339a0494b22e03e3b11fc41f17b69af0b2a0b40748655aff5ff5186",
+    ".cache/city-liberia-median-signal/camera-a.jpg": "93d8c6b1c007ca0637faf85433f1930ed739c2569386c713bf1a02c344841bcb",
+    ".cache/city-liberia-median-signal/camera-a-frame.json": "d45f6c076dae39b24f9d2cfc6e7128a71cbc877729b2ce29c8966726a7e2d0e6",
+    ".cache/city-liberia-median-signal/camera-b.jpg": "0313afe184ae4054e3e1a9e4596cab25d0ed926e819f97f0e48dd621f5bf168e",
+    ".cache/city-liberia-median-signal/camera-b-frame.json": "4ca638e624a043076c15f462dccf1a495bc7ce3631a869aabe43105788150459",
+    ".cache/city-liberia-median-signal/camera-d.jpg": "dc2973f5e36d5302c651adb642be92b240beb73a84469db9c13d95da5ab4f50b",
+    ".cache/city-liberia-median-signal/camera-d-frame.json": "4c77d2e468bd3a8b89f82189a12c901f29863a503f1c0889591caf1a846ffe5a",
+    ".cache/city-liberia-median-signal/plan-final.jpg": "97251d9c1645d9a79523ee0de7d911839071da1e9b98c59283fc199ed7b3a53c",
+    ".cache/city-liberia-median-signal/plan-final-frame.json": "08760fbf2bed9b8ff877e2230465e6bdde5c7a926b7370c6b418101d68a7ae0b",
+    ".cache/city-liberia-median-signal/coordinate-1.jpg": "a7d6a1955e2e3ea01e2e358af48439b85080da28b08b98fa3d4ba6a8152882c5",
+    ".cache/city-liberia-median-signal/coordinate-2.jpg": "08196bfb7d2f3ef2d1be619fbaa662c2ff5129c4f1f312d7fa6fed116c4993e7",
+    ".cache/city-liberia-median-signal/coordinate-3.jpg": "88cfdd188a62c115079ad970deda03cb6371ecb18ef7a39c02f48b85a0cb805b",
+    ".cache/city-liberia-median-signal/coordinate-4.jpg": "b6a8b0ea8403b5eb8a7df603583717e9910fafa0f21dfbc1ff6311acc1da94a6"
+  }
+}

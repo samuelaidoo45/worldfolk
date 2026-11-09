@@ -1,9 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createGameplayLoop,isEditingTarget} from '../public/game/gameplay-loop.js';
+import {createGameplayLoop,isEditingTarget,pauseUnidentifiedGameplay} from '../public/game/gameplay-loop.js';
 import {chaseCamera} from '../public/game/chase-camera.js';
 import {distanceMetres} from '../public/game/motion.js';
 const origin=[-.18,5.56];
+test('a lost profile pauses input and inertia without changing the saved journey, then resumes in place',()=>{
+ const state={roam:true,self:null,keys:new Set(['KeyW']),joystick:{x:1,y:1},walkVelocity:[3,4],carSpeed:12,movementSpeed:12,lastFrame:100,position:origin.slice(),mode:'drive',revision:8,carPosition:origin.slice()};
+ const saved={position:state.position.slice(),carPosition:state.carPosition.slice(),mode:state.mode,revision:state.revision};
+ assert.equal(pauseUnidentifiedGameplay(state,500),true);
+ assert.equal(state.keys.size,0);assert.deepEqual(state.walkVelocity,[0,0]);assert.equal(state.carSpeed,0);assert.equal(state.lastFrame,500);
+ assert.deepEqual({position:state.position,carPosition:state.carPosition,mode:state.mode,revision:state.revision},saved);
+ state.self={handle:'fixture_player'};state.keys.add('KeyW');
+ assert.equal(pauseUnidentifiedGameplay(state,516),false);assert.equal(state.keys.has('KeyW'),true);
+});
 test('quick exit/re-entry and duplicate starts leave exactly one simulation/camera callback',()=>{
  const callbacks=new Map();let id=0,steps=0;const loop=createGameplayLoop(()=>steps++,{request:fn=>{callbacks.set(++id,fn);return id},cancel:i=>callbacks.delete(i)});
  loop.start();loop.start();assert.equal(callbacks.size,1);const stale=callbacks.get(id);loop.stop();loop.start();stale(10);assert.equal(steps,0);assert.equal(callbacks.size,1);let [key,fn]=[...callbacks][0];callbacks.delete(key);fn(16);assert.equal(steps,1);assert.equal(callbacks.size,1);loop.stop();assert.equal(callbacks.size,0);

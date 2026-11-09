@@ -66,3 +66,58 @@ test('overlapping cars and buses separate gradually without new contacts or wall
  const player={position:p(-2.7,0),driving:true,heading:0};
  for(let i=0;i<300;i++){separateTraffic(trapped,physics,1/60,player);for(const car of trapped)assert.equal(vehiclesOverlap(car.position,0,player.position,0,car.vehicle,'car'),false)}
 });
+
+test('route passing is swept, bounded by mapped carriageway, and returns to its lane',()=>{
+ const wall=b=>b[1]>p(0,5)[1]&&b[1]<p(0,18)[1]&&b[0]>p(-.7,0)[0];
+ const physics={moveVehicle:(a,b)=>({position:wall(b)?a:b,blocked:wall(b)}),vehicleCollision:wall};
+ const roadAt=position=>({onRoad:true,distance:Math.abs((position[0]-origin[0])*111320*Math.cos(origin[1]*Math.PI/180)),width:7,a:origin,b:p(0,100)});
+ const run=(context,actors=[])=>{
+  const path=makeRoadPath([origin,p(0,100)],1.6);let value={distance:0,speed:5},minimum=1.6;
+  for(let frame=0;frame<5000&&value.distance<path.total;frame++){
+   const previous=path.at(value.distance).position;
+   value=advanceRoad(path,value.distance,value.speed,1/60,physics,actors,'car',Infinity,{now:frame*1000/60,...context});
+   assert.ok(distanceMetres(previous,value.position)<22/60+.8/60+.001,'no teleport around a wall');
+   assert.equal(wall(value.position),false);minimum=Math.min(minimum,path.lane);
+  }
+  return {path,value,minimum};
+ };
+ const passed=run({roadAt});assert.equal(passed.value.distance,passed.path.total);assert.ok(passed.minimum<-.69&&passed.minimum>=-1.6);assert.equal(passed.path.lane,passed.path.preferredLane);
+ const unknown=run({});assert.ok(unknown.value.distance<6);assert.ok(unknown.minimum>=0,'unknown roads cannot authorize passing');
+ const narrow=run({roadAt:position=>({...roadAt(position),width:2})});assert.ok(narrow.value.distance<6);assert.ok(narrow.minimum>=0,'cannot use the pavement of a narrow road');
+ const oncoming={id:'oncoming',position:p(-1.6,8),heading:180,driving:true,vehicle:'car',speed:8};
+ const waiting=run({roadAt},[oncoming]);assert.ok(waiting.value.distance<6);assert.ok(waiting.minimum>=0,'yield before entering the opposing lane');
+});
+
+test('native Lokko Street geometry clears for bus, minibus and car without dropping walls',async()=>{
+ const fs=await import('node:fs');
+ const {createBuildingPhysics}=await import('../public/game/building-physics.js');
+ const {createStreetSafety}=await import('../public/game/street-safety.js');
+ const fixture=JSON.parse(fs.readFileSync(new URL('./fixtures/lokko-transit-clearance.json',import.meta.url)));
+ for(const kind of ['bus','minibus','car']){
+  const map={queryRenderedFeatures:()=>fixture.building,querySourceFeatures:(_,options)=>options.sourceLayer==='road'?fixture.road:fixture.building,getSource:()=>true,project:()=>({x:0,y:0}),isSourceLoaded:()=>true};
+  const physics=createBuildingPhysics(map),safety=createStreetSafety(map,physics),path=makeRoadPath(fixture.coordinates,1.6);let value={distance:0,speed:0},minimum=1.6;
+  for(let frame=0;frame<20000&&value.distance<path.total;frame++){
+   const previous=path.at(value.distance).position;physics.refresh(previous,frame%30===0);
+   value=advanceRoad(path,value.distance,value.speed,1/30,physics,[],kind,Infinity,{now:frame/30*1000,roadAt:safety.at});
+   assert.equal(physics.vehicleCollision(value.position,value.heading,kind),false,`${kind} remains outside every loaded building`);
+   assert.ok(distanceMetres(previous,value.position)<22/30+.8/30+.002);
+   minimum=Math.min(minimum,path.lane);
+  }
+  assert.equal(value.distance,path.total,`${kind} finishes the entire route`);
+  assert.ok(minimum<0&&minimum>=-1.6,`${kind} uses checked passing space`);
+  assert.equal(path.lane,path.preferredLane,`${kind} returns to its driving lane`);
+ }
+});
+
+test('a passing vehicle can return right when an oncoming car appears ahead',()=>{
+ const path=makeRoadPath([origin,p(0,100)],1.6);path.lane=-1.2;
+ const physics={moveVehicle:(a,b)=>({position:b,blocked:false}),vehicleCollision:()=>false};
+ const roadAt=position=>({onRoad:true,distance:Math.abs((position[0]-origin[0])*111320*Math.cos(origin[1]*Math.PI/180)),width:7,a:origin,b:p(0,100)});
+ const oncoming={id:'approaching',position:p(-1.6,35),heading:180,driving:true,vehicle:'car',speed:5};
+ let value={distance:0,speed:0};
+ for(let frame=0;frame<240;frame++){
+  value=advanceRoad(path,value.distance,value.speed,1/60,physics,[oncoming],'car',Infinity,{now:frame*1000/60,roadAt});
+  assert.equal(vehiclesOverlap(value.position,value.heading,oncoming.position,oncoming.heading,'car','car'),false);
+ }
+ assert.equal(path.lane,path.preferredLane,'safe return movement must not be mistaken for entering the opposing lane');
+});

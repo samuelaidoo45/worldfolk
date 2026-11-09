@@ -1,0 +1,90 @@
+{
+  "reviewed": "2026-11-08",
+  "sourceFile": "docs/realism/valco-roadside-utility-source.json",
+  "inputs": {
+    "docs/realism/valco-roadside-utility-source.json": "bb65189a9811d279696005f9d9a3e3910125b30a039c369828e553a4f8a95804",
+    "scripts/realism/build-valco-roadside-utility.mjs": "5336eb3bf0b0596253ee473b72c17f42dc5d9e773ad169acd77104dbc22ceda0",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "public/game/motion.js": "1da47d552091a166ef666e92c7cd100f0804697c57f98cfc9593237b3bd116e4",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/game/road-elevation.js": "03f7039b6dfef0c464dad6621ff96c94fe147c7f8daf7d2804cb20d732912336",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416"
+  },
+  "output": "public/game/valco-roadside-utility-data.js",
+  "outputSha256": "d3b562e9119ade1bbf015d28ba9bfb1f128a6138e2b24fca213de45da5d8e324",
+  "control": {
+    "position": [
+      -0.19689352799213858,
+      5.551084761357514
+    ],
+    "horizontalResidualsMetres": [
+      0.014918536539402893,
+      0.016438433829268462,
+      0.017780790502726518
+    ],
+    "maxHorizontalResidualMetres": 0.017780790502726518,
+    "independentThirdRay": true,
+    "perCamera": [
+      {
+        "cameraId": "east-south",
+        "forwardMetres": 10.653250825685038,
+        "relativeHeightMetres": -2.125324409801715
+      },
+      {
+        "cameraId": "west-southeast",
+        "forwardMetres": 12.680528438697703,
+        "relativeHeightMetres": -2.310520032709109
+      },
+      {
+        "cameraId": "middle-south",
+        "forwardMetres": 8.008209681504717,
+        "relativeHeightMetres": -2.220889606394929
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.1851956229073939,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "boardHeights": [
+    {
+      "cameraId": "east-south",
+      "estimatedCentreHeightMetres": 3.0179606619184356
+    },
+    {
+      "cameraId": "west-southeast",
+      "estimatedCentreHeightMetres": 3.018854641276865
+    }
+  ],
+  "dimensionsEstimated": {
+    "height": 11,
+    "radius": 0.11,
+    "sides": 6,
+    "boardWidth": 1.1,
+    "boardHeight": 1.2,
+    "boardBase": 2.42,
+    "boardOutset": 0.14,
+    "boardDepth": 0.035
+  },
+  "preparedVertices": 16,
+  "nearVertices": 20,
+  "mediumVertices": 16,
+  "boardThicknessFromCollider": true,
+  "groundFloorMetres": 0,
+  "overheadConnectionsConstructed": false,
+  "currentAppearanceAccepted": false,
+  "wholeInfrastructureAccepted": false,
+  "privateAccessAdded": false,
+  "sourcePixelsShipped": false
+}

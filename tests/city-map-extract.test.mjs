@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const root = fileURLToPath(new URL('../', import.meta.url));
+const python = process.env.CITY_MAP_PYTHON || path.join(root, '.cache/city-map-tools/bin/python');
+test('real map extraction preserves missing surfaces, mapped pavement/road tags and individual vegetation', {skip: !fs.existsSync(python)}, () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'worldfolk-map-extract-'));
+  try {
+    const nodes = [[1,-.3999,5.4001],[2,-.3997,5.4001],[3,-.3997,5.4003],[4,-.3999,5.4003],[5,-.3996,5.4004],[6,-.3994,5.4004],[7,-.3994,5.4006],[8,-.3996,5.4006]];
+    const nodeXml = nodes.map(([id,lon,lat]) => `<node id="${id}" lon="${lon}" lat="${lat}" version="1"/>`).join('');
+    const source = path.join(dir, 'fixture.osm');
+    fs.writeFileSync(source, `<?xml version="1.0"?><osm version="0.6" generator="Worldfolk test">${nodeXml}<node id="9" lon="-.3995" lat="5.4005" version="1"><tag k="natural" v="tree"/><tag k="genus" v="Ficus"/></node><node id="20" lon="-.39955" lat="5.40045" version="1"><tag k="name" v="Node Café"/><tag k="amenity" v="cafe"/></node><way id="10" version="1"><nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="4"/><nd ref="1"/><tag k="building" v="yes"/><tag k="name" v="Way Shop"/><tag k="shop" v="convenience"/><tag k="building:levels" v="2"/><tag k="roof:material" v="metal"/></way><way id="11" version="1"><nd ref="1"/><nd ref="5"/><tag k="highway" v="residential"/><tag k="surface" v="asphalt"/><tag k="width" v="8"/><tag k="sidewalk" v="both"/><tag k="sidewalk:surface" v="paving_stones"/></way><way id="12" version="1"><nd ref="2"/><nd ref="6"/><tag k="highway" v="service"/></way><way id="13" version="1"><nd ref="5"/><nd ref="6"/><tag k="barrier" v="hedge"/></way><way id="14" version="1"><nd ref="5"/><nd ref="6"/><nd ref="7"/><nd ref="8"/><nd ref="5"/><tag k="landuse" v="grass"/><tag k="surface" v="grass"/></way><way id="15" version="1"><nd ref="5"/><nd ref="6"/><nd ref="7"/><nd ref="8"/><nd ref="5"/></way><relation id="21" version="1"><member type="way" ref="15" role="outer"/><tag k="type" v="multipolygon"/><tag k="building" v="school"/><tag k="name" v="Relation School"/></relation></osm>`);
+    const output = path.join(dir, 'out');
+    const result = spawnSync(python, ['scripts/maps/extract.py', '--source-url', 'https://example.org/fixture.osm', source, output], {cwd: root, encoding: 'utf8', timeout: 30000});
+    assert.equal(result.status, 0, result.stderr);
+    const layers = JSON.parse(fs.readFileSync(path.join(output, 'layers.json')));
+    const road = layers.road.find(f => f.id === 11).properties, unknown = layers.road.find(f => f.id === 12).properties;
+    assert.equal(road.surface, 'asphalt'); assert.equal(road.width, 8); assert.equal(road.sidewalk, 'both'); assert.equal(road['sidewalk:surface'], 'paving_stones');
+    assert.equal(unknown.surface, ''); assert.equal(unknown.surface_source, 'missing');
+    assert.equal(layers.vegetation.find(f => f.id === 9).properties.genus, 'Ficus');
+    assert.ok(layers.vegetation.some(f => f.properties.class === 'hedge'));
+    assert.equal(layers.surface[0].properties.surface, 'grass');
+    assert.equal(layers.building[0].properties['roof:material'], 'metal');
+    assert.equal(layers.building[0].properties.height_source, 'mapped levels');
+    assert.equal(layers.building.find(f=>f.id===20).properties.osm_id,10,'published area ID remains stable while native lineage is explicit');
+    assert.equal(layers.building.find(f=>f.id===20).properties.osm_type,'way');
+    assert.equal(layers.building.find(f=>f.id===43).properties.osm_id,21);
+    assert.equal(layers.building.find(f=>f.id===43).properties.osm_type,'relation');
+    assert.equal(road.osm_type,'way');assert.equal(road.osm_id,11);
+    assert.equal(layers.vegetation.find(f=>f.id===9).properties.osm_type,'node');
+    const places=JSON.parse(fs.readFileSync(path.join(output,'places.json')));
+    assert.ok(places.some(p=>p.name==='Node Café'&&p.osm_type==='node'&&p.osm_id===20));
+    assert.ok(places.some(p=>p.name==='Way Shop'&&p.osm_type==='way'&&p.osm_id===10),'same numeric legacy POI ID does not overwrite another namespace');
+    const metadata=JSON.parse(fs.readFileSync(path.join(output,'source.json')));
+    assert.equal(metadata.source,'https://example.org/fixture.osm');assert.match(metadata.sha256,/^[a-f0-9]{64}$/);
+  } finally {fs.rmSync(dir, {recursive: true, force: true});}
+});

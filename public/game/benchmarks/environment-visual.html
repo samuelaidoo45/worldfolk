@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Worldfolk · vegetation streaming review</title>
+<style>body{margin:0;background:#b6c9d2;color:white;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;left:16px;top:16px;max-width:370px;background:#153a35ed;padding:14px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{line-height:1.4}output{display:block;white-space:pre-wrap}button{padding:8px;margin:6px 4px 0 0}@media(max-width:600px){header{max-width:275px;font-size:12px}p{margin:5px 0}}</style>
+<canvas aria-label="Original estimated vegetation streamed from local map chunks"></canvas><header><h1>Vegetation · streaming review</h1><p>Estimated trees inside mapped wood, with matching trunk collisions. Flat fixture ground and lighting; this does not verify surveyed planting, gameplay or physical-phone performance.</p><output>Loading bounded local chunks…</output>
+<button data-action="mobile">Switch desktop / mobile budget</button><button data-action="east">Move east 80 m</button><button data-action="forest">Return to forest</button><button data-action="city">Travel to central Accra</button><button data-action="pause">Pause streaming</button></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {createEnvironmentStream} from '../environment-stream.js';
+import {createEnvironmentModel} from '../environment-model.js';
+import {createPreparationQueue} from '../render-preparation.js';
+import {createBuildingPhysics} from '../building-physics.js';
+import {disposeScene} from '../render-utils.js';
+// Native wood 27950592: Achimota Forest Reserve, near its mapped eastern edge.
+const forest=[-.225,5.627],scene=new T.Scene();scene.background=new T.Color('#bfd1d9');scene.fog=new T.Fog('#bfd1d9',120,400);
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;
+scene.add(new T.HemisphereLight(0xf0f8ff,0x7a7356,1.5));const light=new T.DirectionalLight(0xffedd1,2.3);light.position.set(-60,80,40);scene.add(light);
+const ground=new T.Mesh(new T.PlaneGeometry(900,900),new T.MeshStandardMaterial({color:'#858970',roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;scene.add(ground);
+const camera=new T.PerspectiveCamera(55,innerWidth/innerHeight,.1,1100);camera.position.set(35,12,-45);camera.lookAt(-30,4,35);
+const physics=createBuildingPhysics({queryRenderedFeatures:()=>[],project:()=>({x:0,y:0})});physics.refresh(forest);
+const queue=createPreparationQueue();let stream,visibleGroup=null,position=[...forest],mobile=false,active=true,lastOutput=0,maxBuildMs=0,disposed=0;
+function createStream(){return createEnvironmentStream({mobile,
+ async stage(rows,{origin,mobile,valid}){let model;try{const built=await queue.enqueue({},()=>{const start=performance.now();model=createEnvironmentModel(rows,{origin,mobile});maxBuildMs=Math.max(maxBuildMs,performance.now()-start)},valid);if(!built||!model){if(model)disposeScene(model.group);return null}const ready=await queue.enqueue(model.group,()=>renderer.compileAsync(model.group,camera,scene),valid);if(!ready){disposeScene(model.group);return null}return model}catch(error){if(model)disposeScene(model.group);throw error}},
+ activate(model){if(visibleGroup)scene.remove(visibleGroup);visibleGroup=model?.group||null;if(visibleGroup)scene.add(visibleGroup);physics.setEnvironmentColliders(model?.colliders||[])},
+ release(model){disposeScene(model.group);disposed++}
+})}stream=createStream();
+document.querySelector('[data-action="mobile"]').onclick=()=>{stream.close();mobile=!mobile;stream=createStream()};
+document.querySelector('[data-action="east"]').onclick=()=>{position=[position[0]+80/(111320*Math.cos(position[1]*Math.PI/180)),position[1]]};
+document.querySelector('[data-action="forest"]').onclick=()=>{position=[...forest]};
+document.querySelector('[data-action="city"]').onclick=()=>{position=[-.1949,5.552]};
+document.querySelector('[data-action="pause"]').onclick=event=>{active=!active;event.target.textContent=active?'Pause streaming':'Resume streaming'};
+function frame(now){queue.pump();stream.update(position,now,active,[position]);stream.pump();if(stream.model){const p=stream.model.origin;stream.model.group.position.set((p[0]-position[0])*111320*Math.cos(position[1]*Math.PI/180),0,(position[1]-p[1])*111320)}renderer.render(scene,camera);if(now-lastOutput>200){lastOutput=now;const snapshot=stream.snapshot(),data={...snapshot,mobile,active,colliders:physics.count,disposed,maxBuildMs,preparation:queue.snapshot(),fixtureDraws:renderer.info.render.calls,geometries:renderer.info.memory.geometries,textures:renderer.info.memory.textures,programs:renderer.info.programs.length};const output=document.querySelector('output');output.dataset.metrics=JSON.stringify(data);output.textContent=`${mobile?'Mobile':'Desktop'} · ${snapshot.ready?'prepared':snapshot.error?'load failed':'preparing'}\n${snapshot.cost?.counts?.join(' / ')||'0 / 0 / 0'} trees / shrubs / grass\n${snapshot.cost?.draws||0} vegetation draws · ${snapshot.cost?.instanceVertices||0} instance vertices\n${snapshot.cached} cached chunks · ${snapshot.decodedBytes} decoded bytes\n${snapshot.requests} requests · peak ${snapshot.peakRequests} / 2\n${physics.count} matching trunks · ${disposed} models disposed\n${maxBuildMs.toFixed(1)} ms max model build (fixture only)\n${snapshot.error?snapshot.message:'Estimates, not accepted city completion.'}`;}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()});addEventListener('pagehide',()=>{stream.close();queue.close();disposeScene(scene);renderer.dispose()},{once:true});
+</script></html>

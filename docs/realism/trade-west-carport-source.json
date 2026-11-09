@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-02",
+  "parentNativeSourceId": 1202583894,
+  "parentOsmId": 601291947,
+  "nativeCanopyId": null,
+  "overhead": {
+    "url": "https://www.google.com/maps/@5.55026,-0.1981,107m/data=!3m1!1e3",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "rights": "Google / Airbus / Maxar research only; no source pixels in runtime assets.",
+    "controls": [
+      {
+        "corner": "NW",
+        "position": [
+          -0.198125,
+          5.550257
+        ],
+        "pixel": [
+          621,
+          362
+        ]
+      },
+      {
+        "corner": "NE",
+        "position": [
+          -0.198097,
+          5.550257
+        ],
+        "pixel": [
+          642,
+          362
+        ]
+      },
+      {
+        "corner": "SE",
+        "position": [
+          -0.198088,
+          5.550189
+        ],
+        "pixel": [
+          649,
+          413
+        ]
+      },
+      {
+        "corner": "SW",
+        "position": [
+          -0.198119,
+          5.550187
+        ],
+        "pixel": [
+          626,
+          415
+        ]
+      }
+    ],
+    "review": "Selected dark strip beside the western end only. Roof versus shadow edges are uncertain: envelope and registration estimated, not surveyed eaves or an entire parking complex. Copyright2026 is not capture date.",
+    "sourceImageSha256": "ef3377224ca8f25abe4ac85136c601f276db0be0caf28aa7951acf73397ac600"
+  },
+  "streetView": {
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=45&pitch=0",
+    "pano": "2xiP0FDatJWKdfNAaMKZsg",
+    "camera": [
+      -0.1981808,
+      5.5500995
+    ],
+    "captureMonth": "2024-09",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "rights": "Google Street View research only; original geometry and colours.",
+    "review": "Brown/dark low canopy with angled supports beside western white office end. Selected four paired frames are an illustrative estimate, not a verified count or hidden support layout. Northern blue-roof extension, transient parked cars and ground extents excluded.",
+    "sourceImageSha256": "da7e967074a8852afbcd017abb4ebe62f673f84d503fdb386c3888a8b139beb6"
+  },
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false,
+  "wholeCarportAccepted": false
+}

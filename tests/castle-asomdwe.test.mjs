@@ -4,6 +4,8 @@ import {CASTLE_PARKING,castleVehicleSpawn,CASTLE_SITES,CASTLE_BUILDINGS,CASTLE_V
 import {CIVIC_SITES,civicPeople} from '../public/game/independence-neighbourhood-data.js';
 import {CASTLE_SOURCE_HASHES} from '../public/game/castle-asomdwe-map.js';import {ASOM_LAYOUT_HASHES,ASOM_GROUND,CASTLE_VERGES,ASOM_WALLS} from '../public/game/castle-asomdwe-layout.js';
 import {CITY_LANDMARKS,createCityLandmark} from '../public/game/city-landmarks.js';import {createCastleAsomdwe} from '../public/game/castle-asomdwe.js';import {areaInside,areaLocal} from '../public/game/mahama-neighbourhood-data.js';import {createBuildingPhysics} from '../public/game/building-physics.js';import {distanceMetres,projectOnSegment} from '../public/game/motion.js';import {roadWidth} from '../public/game/street-safety.js';import {precinctFloors,validatedElevation} from '../public/game/precinct-navigation.js';import {modelCost} from '../public/game/world-streaming.js';import {disposeScene} from '../public/game/render-utils.js';import {START_PLACES} from '../public/game/city-places.js';import {landmarkArrival,isOutdoorLandmark} from '../public/game/landmark-arrival.js';import {indexPlaces,searchPlaceIndex} from '../public/game/place-search.js';
+import {ASOM_URN,ASOM_APPROACH_KERBS} from '../public/game/castle-asomdwe-data.js';
+import {asomUrnGeometry,asomMarkerGeometry} from '../public/game/asomdwe-garden.js';
 const context=JSON.parse(readFileSync(new URL('./fixtures/castle-asomdwe-context.json',import.meta.url))),physics=()=>createBuildingPhysics({project:()=>({x:0,y:0}),queryRenderedFeatures:()=>context.buildings,isSourceLoaded:()=>true});
 test('Castle Drive native inventory has one owner and preserves park / terrace contours separately from appearance',()=>{
  assert.equal(CASTLE_BUILDINGS.length,9);assert.equal(context.buildings.length,13);for(const f of context.buildings)assert.equal(CITY_LANDMARKS.filter(s=>(s.sourceIds||[s.sourceId]).includes(f.id)).length,1,'owner '+f.id);
@@ -38,4 +40,29 @@ test('boundary openings, seats and garden objects have clear approaches and matc
 test('static memorial stays bounded and its distant model retains open access and national-colour backdrop',()=>{
  let vertices=0;for(const s of CASTLE_SITES){const m=createCityLandmark(s),cost=modelCost(m.group);vertices+=cost.vertices;assert.ok(!m.update);assert.ok(cost.draws<=14);m.group.updateMatrixWorld(true);const b=new T.Box3().setFromObject(m.group);assert.ok(Number.isFinite(b.max.y)&&b.max.y<15);m.group.traverse(o=>{if(o.isMesh)assert.ok(o.geometry.attributes.position.array.every(Number.isFinite));});disposeScene(m.group);}assert.ok(vertices<50000);let connected=vertices;for(const s of CIVIC_SITES){const m=createCityLandmark(s);connected+=modelCost(m.group).vertices;disposeScene(m.group);}assert.ok(connected<500000,'connected precinct vertex gate');
  const near=createCastleAsomdwe(CASTLE_SITES[0]),medium=createCastleAsomdwe(CASTLE_SITES[0],{detail:'medium'});assert.ok(modelCost(medium.group).vertices<modelCost(near.group).vertices*.4);const colors=new Set();medium.group.traverse(o=>{if(o.isMesh)colors.add(o.material.color.getHexString());});for(const c of ['ac443e','d0ad4e','477452','e4dfd2'])assert.ok(colors.has(c),c);disposeScene(near.group);disposeScene(medium.group);
+});
+test('reference-shaped urns and sloped markers stay inside their physical bounds with outward normals',()=>{
+ for(const options of [{},{collar:true},{medium:true}]){
+  const g=asomUrnGeometry(options);g.computeBoundingBox();const b=g.boundingBox;
+  assert.ok(b.max.y<=ASOM_URN.height&&b.min.y>=0);
+  assert.ok(Math.max(Math.abs(b.min.x),Math.abs(b.max.x),Math.abs(b.min.z),Math.abs(b.max.z))<=ASOM_URN.radius);
+  const p=g.attributes.position,n=g.attributes.normal;
+  for(let i=0;i<p.count;i++)assert.ok(p.getX(i)*n.getX(i)+p.getZ(i)*n.getZ(i)>0,'surface normal points out of the urn');
+  assert.ok(g.attributes.position.array.every(Number.isFinite));g.dispose();
+ }
+ const g=asomMarkerGeometry();g.computeBoundingBox();assert.ok(g.boundingBox.max.y<1.31);
+ assert.ok(g.boundingBox.max.x<=.75&&g.boundingBox.min.x>=-.75&&g.boundingBox.max.z<=.75&&g.boundingBox.min.z>=-.75);
+ const p=g.attributes.position;assert.ok(Array.from({length:p.count},(_,i)=>p.getY(i)).some(y=>Math.abs(y-.75)<.001),'inclined front has a lower shoulder');g.dispose();
+});
+test('shared low approach kerbs can be stepped across and cannot reset a walker or block the memorial route',()=>{
+ const p=physics();
+ for(const kerb of ASOM_APPROACH_KERBS){
+  const start=asomPoint(kerb.x-.6,-29),end=asomPoint(kerb.x+.6,-29);let position=start,elevation=0,raised=false;
+  for(let i=1;i<=20;i++){
+   const to=start.map((v,k)=>v+(end[k]-v)*i/20);p.refresh(position,true);const step=p.moveWalker(position,to,elevation);
+   assert.ok(distanceMetres(step.position,to)<.02);position=step.position;elevation=step.elevation;raised||=Math.abs(elevation-kerb.y)<.001;
+  }
+  assert.ok(raised,'actual walker uses the rendered kerb top');assert.equal(elevation,0);
+  const top=asomPoint(kerb.x,kerb.z);assert.ok(precinctFloors(top).includes(kerb.y));assert.equal(validatedElevation(start,top,0,kerb.y),kerb.y);
+ }
 });

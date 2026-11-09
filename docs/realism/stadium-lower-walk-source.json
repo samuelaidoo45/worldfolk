@@ -1,0 +1,523 @@
+{
+  "reviewed": "2026-11-05",
+  "scope": "Osu OSU-01 / ACC-163 / ACC-287",
+  "status": "historical-estimate-selected-pavement",
+  "frames": [
+    {
+      "id": "a",
+      "position": [
+        -0.1938111,
+        5.5508392
+      ],
+      "headingDegrees": 29,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565674,
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "pano": "Wquk8iWA2b4I210ACFpogQ",
+      "url": "https://www.google.com/maps/@5.5508392,-0.1938111,23a,90y,29h,90t/data=!3m7!1e1!3m5!1sWquk8iWA2b4I210ACFpogQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DWquk8iWA2b4I210ACFpogQ%26yaw%3D29!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-stadium-lower-walk/street-a.jpg",
+      "sha256": "5a80f5162bfa5bbd58792856c05cac9cbaf92879f9a336eff7fda00d4e4ff6a3",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T12:05:35.090Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. Imagery remains with Google. No source pixels ship in the game."
+    },
+    {
+      "id": "b",
+      "position": [
+        -0.1939003,
+        5.5508725
+      ],
+      "headingDegrees": 83,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565674,
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "pano": "SzT4Z-JuLsjfoTaolCpcxw",
+      "url": "https://www.google.com/maps/@5.5508725,-0.1939003,23a,90y,83h,90t/data=!3m7!1e1!3m5!1sSzT4Z-JuLsjfoTaolCpcxw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DSzT4Z-JuLsjfoTaolCpcxw%26yaw%3D83!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-stadium-lower-walk/street-b.jpg",
+      "sha256": "80f71794f71ea1f6d637cf27967d508ab4115ba00dadafaff304f657a7b0d38b",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T12:03:10.869Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. Imagery remains with Google. No source pixels ship in the game."
+    },
+    {
+      "id": "c",
+      "position": [
+        -0.1936017,
+        5.5507643
+      ],
+      "headingDegrees": 307,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "verticalFovDegreesEstimated": 58.00780973565674,
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          958
+        ],
+        "afterViewport": [
+          1728,
+          958
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 958
+      },
+      "pano": "ZG_UtSj5aCMwdpJeRFxRcA",
+      "url": "https://www.google.com/maps/@5.5507643,-0.1936017,23a,90y,307h,90t/data=!3m7!1e1!3m5!1sZG_UtSj5aCMwdpJeRFxRcA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DZG_UtSj5aCMwdpJeRFxRcA%26yaw%3D307!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+      "file": ".cache/city-stadium-lower-walk/street-c.jpg",
+      "sha256": "28b307ddfe8cf5cb40bfddcb8b39dec26e8a6597da8383d1f03ef67f148019ba",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        958
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false,
+      "captureDate": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-05T12:04:25.428Z",
+      "credit": "Google Street View",
+      "rights": "Reference only. Imagery remains with Google. No source pixels ship in the game."
+    }
+  ],
+  "aerial": {
+    "key": "aerial",
+    "url": "https://www.google.com/maps/@5.5510424,-0.1936981,67m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+    "imageUrl": null,
+    "credit": "Google Maps",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewedAt": "2026-11-05T10:08:13.775Z",
+    "rights": "Reference only. Provider and photographer retain rights. No research image pixels in the game.",
+    "purpose": "North-up overhead, showing the roof line crossing the mapped approach, adjoining roofs and the forecourt. Capture date and roof parallax are unknown.",
+    "file": ".cache/city-stadium-presidential-entrance/aerial.jpg",
+    "sha256": "e63cd6b19208e0e6a73098f64258c246bc0fd6d2c512c539e84fd2d76b9eea27",
+    "displayDevicePixelRatio": 2,
+    "format": "jpeg",
+    "imageDimensions": [
+      1728,
+      902
+    ],
+    "viewport": [
+      1728,
+      902
+    ],
+    "frameMatches": true,
+    "opticsCalibrated": false
+  },
+  "roadIds": [
+    11155713,
+    169135212
+  ],
+  "registration": [
+    {
+      "pixel": [
+        1220,
+        600
+      ],
+      "longitudeLatitude": [
+        -0.193459,
+        5.550943
+      ]
+    },
+    {
+      "pixel": [
+        600,
+        520
+      ],
+      "longitudeLatitude": [
+        -0.193875,
+        5.550996
+      ]
+    },
+    {
+      "pixel": [
+        990,
+        300
+      ],
+      "longitudeLatitude": [
+        -0.193614,
+        5.551143
+      ]
+    }
+  ],
+  "lower": {
+    "outlinePixels": [
+      [
+        720,
+        615
+      ],
+      [
+        735,
+        600
+      ],
+      [
+        715,
+        588
+      ],
+      [
+        690,
+        597
+      ],
+      [
+        670,
+        610
+      ],
+      [
+        658,
+        625
+      ],
+      [
+        660,
+        637
+      ],
+      [
+        672,
+        647
+      ],
+      [
+        692,
+        656
+      ],
+      [
+        718,
+        667
+      ],
+      [
+        746,
+        677
+      ],
+      [
+        775,
+        687
+      ],
+      [
+        804,
+        696
+      ],
+      [
+        833,
+        705
+      ],
+      [
+        862,
+        706
+      ],
+      [
+        878,
+        696
+      ],
+      [
+        857,
+        665
+      ],
+      [
+        820,
+        683
+      ],
+      [
+        771,
+        671
+      ],
+      [
+        733,
+        653
+      ],
+      [
+        720,
+        615
+      ]
+    ],
+    "outline": [
+      [
+        -0.193794484,
+        5.550933063
+      ],
+      [
+        -0.193784419,
+        5.550943
+      ],
+      [
+        -0.193797839,
+        5.55095095
+      ],
+      [
+        -0.193814613,
+        5.550944988
+      ],
+      [
+        -0.193828032,
+        5.550936375
+      ],
+      [
+        -0.193836084,
+        5.550926438
+      ],
+      [
+        -0.193834742,
+        5.550918488
+      ],
+      [
+        -0.19382669,
+        5.550911863
+      ],
+      [
+        -0.193813271,
+        5.5509059
+      ],
+      [
+        -0.193795826,
+        5.550898613
+      ],
+      [
+        -0.193777039,
+        5.550891988
+      ],
+      [
+        -0.193757581,
+        5.550885362
+      ],
+      [
+        -0.193738123,
+        5.5508794
+      ],
+      [
+        -0.193718665,
+        5.550873437
+      ],
+      [
+        -0.193699206,
+        5.550872775
+      ],
+      [
+        -0.193688471,
+        5.5508794
+      ],
+      [
+        -0.193702561,
+        5.550899938
+      ],
+      [
+        -0.193727387,
+        5.550888012
+      ],
+      [
+        -0.193760265,
+        5.550895963
+      ],
+      [
+        -0.193785761,
+        5.550907888
+      ],
+      [
+        -0.193794484,
+        5.550933063
+      ]
+    ],
+    "elevation": 0.08,
+    "curbStart": 5,
+    "curbEnd": 14
+  },
+  "lamp": {
+    "pickedBasePixels": [
+      [
+        1329,
+        579
+      ],
+      [
+        917,
+        523
+      ],
+      [
+        961,
+        520
+      ]
+    ],
+    "fit": {
+      "position": [
+        -0.19373334925696703,
+        5.5508859463973526
+      ],
+      "horizontalResidualsMetres": [
+        0.2768578252956031,
+        0.3681237375326498,
+        0.1851205824720612
+      ],
+      "maxHorizontalResidualMetres": 0.3681237375326498,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "a",
+          "forwardMetres": 8.727807595746071,
+          "relativeHeightMetres": -1.0101629161743138
+        },
+        {
+          "cameraId": "b",
+          "forwardMetres": 18.542348054971896,
+          "relativeHeightMetres": -0.9442862435402354
+        },
+        {
+          "cameraId": "c",
+          "forwardMetres": 19.798860396186093,
+          "relativeHeightMetres": -0.9395292549116087
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.0706336612627051,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    },
+    "position": [
+      -0.19373334925696703,
+      5.5508859463973526
+    ],
+    "height": 5.9,
+    "radius": 0.095,
+    "armEast": 0.88,
+    "armNorth": 0.37
+  },
+  "heldDrain": {
+    "candidatePixels": [
+      [
+        1165,
+        717
+      ],
+      [
+        947,
+        563
+      ],
+      null
+    ],
+    "fit": {
+      "position": [
+        -0.19376981594906809,
+        5.5508759296974475
+      ],
+      "horizontalResidualsMetres": [
+        0,
+        1.3322676295501878e-15
+      ],
+      "maxHorizontalResidualMetres": 1.3322676295501878e-15,
+      "independentThirdRay": false,
+      "perCamera": [
+        {
+          "cameraId": "a",
+          "forwardMetres": 5.793712586968489,
+          "relativeHeightMetres": -1.5959532357621533
+        },
+        {
+          "cameraId": "b",
+          "forwardMetres": 14.396137010909207,
+          "relativeHeightMetres": -1.399624431616173
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.1963288041459803,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    },
+    "geometryCreated": false,
+    "reason": "Two distinct views give a candidate only 0.396 m outside the nominal Starlets ’91 Road. A third precise correspondence, safe full footprint and connected drainage are unverified."
+  },
+  "limits": [
+    "The selected west and south portion is inset from the historical curb and the released road envelope. Exact kerb extent, present pavement and surface datum are unverified.",
+    "The relative fit estimates the lamp base. Actual height, lamp type and utility connections were not surveyed. No new dynamic lights.",
+    "The original ground-level remembrance apron and raised inner island are excluded from the new polygon to preserve their position and existing shared heights.",
+    "The east panorama shows the upturned eave of the southern gate-side wing. The images still do not resolve the long north roof and southeast L footprint as the two photographed gate wings."
+  ],
+  "nativeAudit": {
+    "shardRoot": "public/maps/accra-v1",
+    "shardSha256": {
+      "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+      "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+      "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+      "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+      "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+      "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+      "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+      "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+      "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+      "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+      "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+      "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+      "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+      "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+      "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+      "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+    },
+    "buildingCandidates": 3,
+    "roadSegments": 13,
+    "clearanceMetres": {
+      "11155713": 1.631,
+      "169135203": 30.122,
+      "169135212": 3.292,
+      "352410323": 8.614,
+      "448517114": 16.17,
+      "1443683128": 28.818
+    },
+    "drainCandidateClearanceMetres": 0.396,
+    "civicSolidOverlap": false
+  }
+}

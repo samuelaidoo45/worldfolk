@@ -34,21 +34,21 @@ test('arrival waits for selected landmark upgrades, facades, characters, materia
   {preparation:{queued:1}},{preparation:{active:true}},{pbr:{textures:3,loaded:2,skyReady:true}},{pbr:{textures:3,loaded:3,skyReady:false}}];
  for(const change of cases)assert.equal(worldEntryReadiness({...readyScene(),...change}).ready,false,JSON.stringify(change));
  assert.equal(worldEntryReadiness({...readyScene(),plan:{selected:[]}}).ready,true,'an area without authored landmarks can enter');
- for(const change of [{preparation:{failed:1}},{pbr:{failed:1}},{actors:[{group:{userData:{assetError:'failed'}}}]}]){
+ for(const change of [{shaders:{failures:1}},{shaders:{lost:true}},{preparation:{failed:1}},{pbr:{failed:1}},{actors:[{group:{userData:{assetError:'failed'}}}]}]){
   const result=worldEntryReadiness({...readyScene(),...change});assert.equal(result.ready,false);assert.equal(result.error,true);
  }
 });
 
 test('loading controller keeps an opaque entry cover on source events, timeout and graphics loss',()=>{
  const saved={document:globalThis.document,performance:globalThis.performance,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
- let now=0,tiles=false,visual={ready:false,frame:0},began=0,completed=0,removed=false;
+ let playing=true,mode='walk',now=0,tiles=false,visual={ready:false,frame:0},began=0,completed=0,removed=false;
  const classes=()=>({values:new Set(),add(...x){x.forEach(v=>this.values.add(v))},remove(...x){x.forEach(v=>this.values.delete(v))},contains(x){return this.values.has(x)}});
  const element=()=>({classList:classes(),children:[],hidden:false,setAttribute(){},append(...x){this.children.push(...x)},remove(){removed=true}});
- const body=element(),controls=element(),events={},canvasEvents={};controls.inert=false;body.append(controls);
+ const body=element(),controls=element(),events={},canvasEvents={},documentEvents={};controls.inert=false;body.append(controls);
  const map={on(type,fn){events[type]=fn},getCenter:()=>({lng:-.18,lat:5.55}),getCanvas:()=>({addEventListener(type,fn){canvasEvents[type]=fn}}),isStyleLoaded:()=>true,isSourceLoaded:()=>tiles,triggerRepaint(){}};
- Object.assign(globalThis,{document:{body,createElement:element},performance:{now:()=>now},setInterval:()=>1,clearInterval(){}});
+ Object.assign(globalThis,{document:{body,createElement:element,addEventListener:(name,fn)=>documentEvents[name]=fn,removeEventListener:name=>delete documentEvents[name]},performance:{now:()=>now},setInterval:()=>1,clearInterval(){}});
  try{
-  const loading=createSceneLoading(map,()=> 'walk',{getVisualStatus:()=>visual,onBegin:()=>began++,onComplete:()=>completed++});
+  const loading=createSceneLoading(map,()=>mode,{isActive:()=>playing,getVisualStatus:()=>visual,onBegin:()=>began++,onComplete:()=>completed++});
   const panel=body.children[1];loading.begin();assert.equal(controls.inert,true);assert.equal(began,1);assert.equal(panel.hidden,false);assert.equal(loading.ready,false);
   tiles=true;now=100;events.sourcedata({sourceId:'accralife-streets',isSourceLoaded:true});assert.equal(panel.hidden,false);
   now=21000;loading.update();assert.equal(loading.entering,true);assert.equal(panel.children[1].hidden,false,'retry appears without revealing the scene');
@@ -57,6 +57,13 @@ test('loading controller keeps an opaque entry cover on source events, timeout a
   canvasEvents.webglcontextrestored();now=23000;loading.update();now=23500;visual.frame=3;loading.update();
   assert.equal(loading.entering,false);assert.equal(panel.hidden,true);assert.equal(completed,1);assert.equal(controls.inert,false);
   loading.begin();assert.equal(panel.hidden,false);loading.cancel();assert.equal(panel.hidden,true);assert.equal(body.classList.contains('world-entering'),false);
-  events.remove();assert.equal(removed,true);
+  mode='indoor';visual={ready:false,frame:0};now=26000;documentEvents['worldfolk-room-preparing']();assert.equal(loading.entering,true,'room preparation covers input immediately without waiting for a poll');loading.update();
+  assert.equal(loading.entering,true,'recreated room starts its own covered entry');assert.equal(controls.inert,true);
+  visual={ready:true,frame:1};now=27000;loading.update();visual.frame=2;now=27500;loading.update();assert.equal(loading.entering,false);
+  visual={ready:false,error:true,frame:3,message:'fixture shader failure'};now=28000;loading.update();
+  assert.equal(loading.entering,true,'late room graphics failure brings back the opaque cover');assert.equal(panel.hidden,false);assert.equal(panel.children[1].hidden,false);
+  loading.cancel();playing=false;mode='walk';now=29000;loading.update();assert.equal(loading.entering,false,'returning to the launcher cannot trap the player in a stale failure gate');
+  playing=true;now=30000;loading.update();assert.equal(loading.entering,true,'late city shader failure also covers active gameplay');
+  events.remove();assert.equal(removed,true);assert.equal(documentEvents['worldfolk-room-preparing'],undefined);
  }finally{Object.assign(globalThis,saved)}
 });

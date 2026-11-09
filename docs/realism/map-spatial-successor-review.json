@@ -1,0 +1,1329 @@
+{
+  "schemaVersion": 1,
+  "status": "spatial-successor-candidates-not-identity-or-route-acceptance",
+  "mapActivationAccepted": false,
+  "candidateSourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "inputSha256": {
+    "comparison": "14c77df8c476ead3f5768a15fa6837fee565271cd0e69c991b28285da3fe586c",
+    "changes": "33dc3f2912460d71b9e3fd6bc7a6e853ceeead2acad6f39672ea7ed7e6f68332",
+    "candidateLayers": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5",
+    "candidateMetadata": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55",
+    "recipe": "f3043505f94ed3a6e2b04c8ec25961388d0d26be4f561d9ae36877e5f33f0185",
+    "decoder": "2b4cd8251e73583cf57abd242bf9258ea6337ed6b5304a6415f39862843162ca"
+  },
+  "reviewedTargets": 768,
+  "candidateRecordsScanned": 830209,
+  "candidateGeometriesShaped": 1998,
+  "coverageCounts": {
+    "building": {
+      "no-overlap": 37,
+      "95-to-99-percent-overlap": 2,
+      "less-than-50-percent-overlap": 7,
+      "50-to-95-percent-overlap": 8,
+      "at-least-99-percent-overlap": 6
+    },
+    "road": {
+      "at-least-99-percent-overlap": 241,
+      "50-to-95-percent-overlap": 138,
+      "less-than-50-percent-overlap": 248,
+      "95-to-99-percent-overlap": 19,
+      "no-overlap": 60
+    },
+    "landuse": {
+      "at-least-99-percent-overlap": 1
+    },
+    "water": {
+      "no-overlap": 1
+    }
+  },
+  "lineToleranceMetres": 2,
+  "areaToleranceMetres": 0,
+  "metricApproximation": {
+    "longitudeScaleMetres": 110785.86646133545,
+    "latitudeScaleMetres": 111320,
+    "origin": [
+      -0.14,
+      5.615
+    ]
+  },
+  "maxCandidatesPerTarget": 256,
+  "targetsAtCandidateLimit": 0,
+  "candidateDecoderPeakCharacters": 120748,
+  "examples": {
+    "building:no-overlap": [
+      {
+        "legacyPublishedId": 1181728560,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1333973694,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1775645468,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1775645470,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1775645474,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1828393148,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      }
+    ],
+    "building:95-to-99-percent-overlap": [
+      {
+        "legacyPublishedId": 1274267136,
+        "targetOverlapFraction": 0.978531,
+        "candidates": [
+          {
+            "publishedId": 3134118354,
+            "osmType": "way",
+            "osmId": 1567059177,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.978531
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2872142458,
+        "targetOverlapFraction": 0.987611,
+        "candidates": [
+          {
+            "publishedId": 2872142456,
+            "osmType": "way",
+            "osmId": 1436071228,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.987611
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "building:less-than-50-percent-overlap": [
+      {
+        "legacyPublishedId": 1671081158,
+        "targetOverlapFraction": 0.012232,
+        "candidates": [
+          {
+            "publishedId": 1671081160,
+            "osmType": "way",
+            "osmId": 835540580,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.012232
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1671081162,
+        "targetOverlapFraction": 0.323546,
+        "candidates": [
+          {
+            "publishedId": 1671081170,
+            "osmType": "way",
+            "osmId": 835540585,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.323546
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1828393124,
+        "targetOverlapFraction": 0.001135,
+        "candidates": [
+          {
+            "publishedId": 3133972440,
+            "osmType": "way",
+            "osmId": 1566986220,
+            "class": "residential",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.001135
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2275516756,
+        "targetOverlapFraction": 0.415449,
+        "candidates": [
+          {
+            "publishedId": 3139244430,
+            "osmType": "way",
+            "osmId": 1569622215,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.415449
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2488124320,
+        "targetOverlapFraction": 0.109772,
+        "candidates": [
+          {
+            "publishedId": 2717947180,
+            "osmType": "way",
+            "osmId": 1358973590,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.109772
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2760073676,
+        "targetOverlapFraction": 0.070463,
+        "candidates": [
+          {
+            "publishedId": 3134109930,
+            "osmType": "way",
+            "osmId": 1567054965,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.070463
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "building:50-to-95-percent-overlap": [
+      {
+        "legacyPublishedId": 1799770636,
+        "targetOverlapFraction": 0.847457,
+        "candidates": [
+          {
+            "publishedId": 3134109930,
+            "osmType": "way",
+            "osmId": 1567054965,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.847457
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 1799770786,
+        "targetOverlapFraction": 0.916427,
+        "candidates": [
+          {
+            "publishedId": 3134107942,
+            "osmType": "way",
+            "osmId": 1567053971,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.916427
+          },
+          {
+            "publishedId": 3134107944,
+            "osmType": "way",
+            "osmId": 1567053972,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.916427
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2464139314,
+        "targetOverlapFraction": 0.539482,
+        "candidates": [
+          {
+            "publishedId": 3134108496,
+            "osmType": "way",
+            "osmId": 1567054248,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.539482
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2762364954,
+        "targetOverlapFraction": 0.674065,
+        "candidates": [
+          {
+            "publishedId": 2764246152,
+            "osmType": "way",
+            "osmId": 1382123076,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.674065
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2872142450,
+        "targetOverlapFraction": 0.909739,
+        "candidates": [
+          {
+            "publishedId": 2872142448,
+            "osmType": "way",
+            "osmId": 1436071224,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.900685
+          },
+          {
+            "publishedId": 2872142452,
+            "osmType": "way",
+            "osmId": 1436071226,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.009053
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2904956814,
+        "targetOverlapFraction": 0.938697,
+        "candidates": [
+          {
+            "publishedId": 2904956812,
+            "osmType": "way",
+            "osmId": 1452478406,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.938697
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "building:at-least-99-percent-overlap": [
+      {
+        "legacyPublishedId": 1828393152,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 3133972444,
+            "osmType": "way",
+            "osmId": 1566986222,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2275516758,
+        "targetOverlapFraction": 0.994,
+        "candidates": [
+          {
+            "publishedId": 3139244430,
+            "osmType": "way",
+            "osmId": 1569622215,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.994
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2762364956,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 2764246152,
+            "osmType": "way",
+            "osmId": 1382123076,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2762364958,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 2764246152,
+            "osmType": "way",
+            "osmId": 1382123076,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2765106234,
+        "targetOverlapFraction": 1.0,
+        "candidates": [
+          {
+            "publishedId": 2764695414,
+            "osmType": "way",
+            "osmId": 1382347707,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1.0
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 2765106244,
+        "targetOverlapFraction": 1.0,
+        "candidates": [
+          {
+            "publishedId": 2764695396,
+            "osmType": "way",
+            "osmId": 1382347698,
+            "class": "yes",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1.0
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "road:at-least-99-percent-overlap": [
+      {
+        "legacyPublishedId": 42825194,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 42824610,
+            "osmType": "way",
+            "osmId": 42824610,
+            "class": "tertiary",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          },
+          {
+            "publishedId": 42826978,
+            "osmType": "way",
+            "osmId": 42826978,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.016133
+          },
+          {
+            "publishedId": 584133742,
+            "osmType": "way",
+            "osmId": 584133742,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.015853
+          },
+          {
+            "publishedId": 584133744,
+            "osmType": "way",
+            "osmId": 584133744,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.015688
+          },
+          {
+            "publishedId": 42825365,
+            "osmType": "way",
+            "osmId": 42825365,
+            "class": "tertiary",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.007784
+          },
+          {
+            "publishedId": 448827716,
+            "osmType": "way",
+            "osmId": 448827716,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.007783
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 236174693,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 236174680,
+            "osmType": "way",
+            "osmId": 236174680,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 247296400,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 630840661,
+            "osmType": "way",
+            "osmId": 630840661,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          },
+          {
+            "publishedId": 247296398,
+            "osmType": "way",
+            "osmId": 247296398,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.036306
+          },
+          {
+            "publishedId": 247022137,
+            "osmType": "way",
+            "osmId": 247022137,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.018426
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 247651766,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 247651624,
+            "osmType": "way",
+            "osmId": 247651624,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          },
+          {
+            "publishedId": 320868332,
+            "osmType": "way",
+            "osmId": 320868332,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.013884
+          },
+          {
+            "publishedId": 320868337,
+            "osmType": "way",
+            "osmId": 320868337,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006931
+          },
+          {
+            "publishedId": 637469092,
+            "osmType": "way",
+            "osmId": 637469092,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006921
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 254406056,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 254406051,
+            "osmType": "way",
+            "osmId": 254406051,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          },
+          {
+            "publishedId": 1566665080,
+            "osmType": "way",
+            "osmId": 1566665080,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.014278
+          },
+          {
+            "publishedId": 577589410,
+            "osmType": "way",
+            "osmId": 577589410,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.011272
+          },
+          {
+            "publishedId": 254406017,
+            "osmType": "way",
+            "osmId": 254406017,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.005736
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 255266116,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 255266108,
+            "osmType": "way",
+            "osmId": 255266108,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          },
+          {
+            "publishedId": 477758773,
+            "osmType": "way",
+            "osmId": 477758773,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.024372
+          },
+          {
+            "publishedId": 620216978,
+            "osmType": "way",
+            "osmId": 620216978,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.012179
+          },
+          {
+            "publishedId": 255265972,
+            "osmType": "way",
+            "osmId": 255265972,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006097
+          },
+          {
+            "publishedId": 477748466,
+            "osmType": "way",
+            "osmId": 477748466,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.00609
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "road:50-to-95-percent-overlap": [
+      {
+        "legacyPublishedId": 205113422,
+        "targetOverlapFraction": 0.700931,
+        "candidates": [
+          {
+            "publishedId": 1380817318,
+            "osmType": "way",
+            "osmId": 1380817318,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.683741
+          },
+          {
+            "publishedId": 205113572,
+            "osmType": "way",
+            "osmId": 205113572,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004974
+          },
+          {
+            "publishedId": 1380306803,
+            "osmType": "way",
+            "osmId": 1380306803,
+            "class": "path",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004917
+          },
+          {
+            "publishedId": 1008052933,
+            "osmType": "way",
+            "osmId": 1008052933,
+            "class": "service",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004871
+          },
+          {
+            "publishedId": 148522632,
+            "osmType": "way",
+            "osmId": 148522632,
+            "class": "secondary",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.002427
+          },
+          {
+            "publishedId": 578241178,
+            "osmType": "way",
+            "osmId": 578241178,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.002417
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 254406014,
+        "targetOverlapFraction": 0.659429,
+        "candidates": [
+          {
+            "publishedId": 476732126,
+            "osmType": "way",
+            "osmId": 476732126,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.659429
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 254406046,
+        "targetOverlapFraction": 0.94701,
+        "candidates": [
+          {
+            "publishedId": 1567977523,
+            "osmType": "way",
+            "osmId": 1567977523,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.256364
+          },
+          {
+            "publishedId": 254406036,
+            "osmType": "way",
+            "osmId": 254406036,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.234388
+          },
+          {
+            "publishedId": 1567924281,
+            "osmType": "way",
+            "osmId": 1567924281,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.231935
+          },
+          {
+            "publishedId": 1567924282,
+            "osmType": "way",
+            "osmId": 1567924282,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.197315
+          },
+          {
+            "publishedId": 1567924280,
+            "osmType": "way",
+            "osmId": 1567924280,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.010528
+          },
+          {
+            "publishedId": 254406034,
+            "osmType": "way",
+            "osmId": 254406034,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.00832
+          },
+          {
+            "publishedId": 254406038,
+            "osmType": "way",
+            "osmId": 254406038,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.007333
+          },
+          {
+            "publishedId": 954187652,
+            "osmType": "way",
+            "osmId": 954187652,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.000828
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 448843648,
+        "targetOverlapFraction": 0.761885,
+        "candidates": [
+          {
+            "publishedId": 448833050,
+            "osmType": "way",
+            "osmId": 448833050,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.721591
+          },
+          {
+            "publishedId": 448843647,
+            "osmType": "way",
+            "osmId": 448843647,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.02015
+          },
+          {
+            "publishedId": 634076380,
+            "osmType": "way",
+            "osmId": 634076380,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.020145
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 448845213,
+        "targetOverlapFraction": 0.835283,
+        "candidates": [
+          {
+            "publishedId": 448845198,
+            "osmType": "way",
+            "osmId": 448845198,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.807257
+          },
+          {
+            "publishedId": 1113246255,
+            "osmType": "way",
+            "osmId": 1113246255,
+            "class": "service",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.00555
+          },
+          {
+            "publishedId": 477770931,
+            "osmType": "way",
+            "osmId": 477770931,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.005547
+          },
+          {
+            "publishedId": 477771551,
+            "osmType": "way",
+            "osmId": 477771551,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.005544
+          },
+          {
+            "publishedId": 42839111,
+            "osmType": "way",
+            "osmId": 42839111,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.003071
+          },
+          {
+            "publishedId": 518607132,
+            "osmType": "way",
+            "osmId": 518607132,
+            "class": "tertiary",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.002773
+          },
+          {
+            "publishedId": 448840719,
+            "osmType": "way",
+            "osmId": 448840719,
+            "class": "tertiary",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.00277
+          },
+          {
+            "publishedId": 29695935,
+            "osmType": "way",
+            "osmId": 29695935,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.00277
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 475366062,
+        "targetOverlapFraction": 0.946919,
+        "candidates": [
+          {
+            "publishedId": 391992558,
+            "osmType": "way",
+            "osmId": 391992558,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.946919
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "road:less-than-50-percent-overlap": [
+      {
+        "legacyPublishedId": 205115897,
+        "targetOverlapFraction": 0.459984,
+        "candidates": [
+          {
+            "publishedId": 1569791330,
+            "osmType": "way",
+            "osmId": 1569791330,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.426415
+          },
+          {
+            "publishedId": 168515420,
+            "osmType": "way",
+            "osmId": 168515420,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004911
+          },
+          {
+            "publishedId": 579954526,
+            "osmType": "way",
+            "osmId": 579954526,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004779
+          },
+          {
+            "publishedId": 205177880,
+            "osmType": "way",
+            "osmId": 205177880,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004777
+          },
+          {
+            "publishedId": 420689933,
+            "osmType": "way",
+            "osmId": 420689933,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004776
+          },
+          {
+            "publishedId": 205178015,
+            "osmType": "way",
+            "osmId": 205178015,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004773
+          },
+          {
+            "publishedId": 420689937,
+            "osmType": "way",
+            "osmId": 420689937,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.004773
+          },
+          {
+            "publishedId": 205115957,
+            "osmType": "way",
+            "osmId": 205115957,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.002391
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 236174683,
+        "targetOverlapFraction": 0.173657,
+        "candidates": [
+          {
+            "publishedId": 236174679,
+            "osmType": "way",
+            "osmId": 236174679,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.167292
+          },
+          {
+            "publishedId": 637438838,
+            "osmType": "way",
+            "osmId": 637438838,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006365
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 254406053,
+        "targetOverlapFraction": 0.126608,
+        "candidates": [
+          {
+            "publishedId": 254406045,
+            "osmType": "way",
+            "osmId": 254406045,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.094301
+          },
+          {
+            "publishedId": 1566665077,
+            "osmType": "way",
+            "osmId": 1566665077,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006665
+          },
+          {
+            "publishedId": 254406051,
+            "osmType": "way",
+            "osmId": 254406051,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006423
+          },
+          {
+            "publishedId": 637475395,
+            "osmType": "way",
+            "osmId": 637475395,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006414
+          },
+          {
+            "publishedId": 254406016,
+            "osmType": "way",
+            "osmId": 254406016,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.00641
+          },
+          {
+            "publishedId": 637469089,
+            "osmType": "way",
+            "osmId": 637469089,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.006396
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 448829040,
+        "targetOverlapFraction": 0.285336,
+        "candidates": [
+          {
+            "publishedId": 340533046,
+            "osmType": "way",
+            "osmId": 340533046,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.245555
+          },
+          {
+            "publishedId": 42823926,
+            "osmType": "way",
+            "osmId": 42823926,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.039781
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 448833053,
+        "targetOverlapFraction": 0.05355,
+        "candidates": [
+          {
+            "publishedId": 448833050,
+            "osmType": "way",
+            "osmId": 448833050,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.05355
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 476685407,
+        "targetOverlapFraction": 0.106626,
+        "candidates": [
+          {
+            "publishedId": 476685409,
+            "osmType": "way",
+            "osmId": 476685409,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.106626
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "road:95-to-99-percent-overlap": [
+      {
+        "legacyPublishedId": 475396997,
+        "targetOverlapFraction": 0.974924,
+        "candidates": [
+          {
+            "publishedId": 42839394,
+            "osmType": "way",
+            "osmId": 42839394,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.974924
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 476715874,
+        "targetOverlapFraction": 0.950262,
+        "candidates": [
+          {
+            "publishedId": 476715872,
+            "osmType": "way",
+            "osmId": 476715872,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.914077
+          },
+          {
+            "publishedId": 476715873,
+            "osmType": "way",
+            "osmId": 476715873,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.036184
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 477726394,
+        "targetOverlapFraction": 0.968868,
+        "candidates": [
+          {
+            "publishedId": 247296444,
+            "osmType": "way",
+            "osmId": 247296444,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.968868
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 590771812,
+        "targetOverlapFraction": 0.962414,
+        "candidates": [
+          {
+            "publishedId": 590771811,
+            "osmType": "way",
+            "osmId": 590771811,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.947763
+          },
+          {
+            "publishedId": 1533545234,
+            "osmType": "way",
+            "osmId": 1533545234,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.009751
+          },
+          {
+            "publishedId": 29514386,
+            "osmType": "way",
+            "osmId": 29514386,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.0049
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 591194495,
+        "targetOverlapFraction": 0.972712,
+        "candidates": [
+          {
+            "publishedId": 1569239883,
+            "osmType": "way",
+            "osmId": 1569239883,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.946114
+          },
+          {
+            "publishedId": 587716454,
+            "osmType": "way",
+            "osmId": 587716454,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.017766
+          },
+          {
+            "publishedId": 587716453,
+            "osmType": "way",
+            "osmId": 587716453,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.008832
+          }
+        ],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 628486231,
+        "targetOverlapFraction": 0.97283,
+        "candidates": [
+          {
+            "publishedId": 628486229,
+            "osmType": "way",
+            "osmId": 628486229,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.847183
+          },
+          {
+            "publishedId": 1570187838,
+            "osmType": "way",
+            "osmId": 1570187838,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.088926
+          },
+          {
+            "publishedId": 169206264,
+            "osmType": "way",
+            "osmId": 169206264,
+            "class": "street",
+            "accountingScope": "region",
+            "targetOverlapFraction": 0.036722
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "road:no-overlap": [
+      {
+        "legacyPublishedId": 476706065,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 591232293,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 619112503,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 619378103,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 626823917,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      },
+      {
+        "legacyPublishedId": 626883867,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      }
+    ],
+    "landuse:at-least-99-percent-overlap": [
+      {
+        "legacyPublishedId": 2492011120,
+        "targetOverlapFraction": 1,
+        "candidates": [
+          {
+            "publishedId": 3005131388,
+            "osmType": "way",
+            "osmId": 1502565694,
+            "class": "residential",
+            "accountingScope": "region",
+            "targetOverlapFraction": 1
+          }
+        ],
+        "candidateLimitReached": false
+      }
+    ],
+    "water:no-overlap": [
+      {
+        "legacyPublishedId": 35464775,
+        "targetOverlapFraction": 0,
+        "candidates": [],
+        "candidateLimitReached": false
+      }
+    ]
+  },
+  "detailsSha256": "2db4bf1d55c83cdefcac7fe2c7d80bfa5e549ed5479f301d3bfdf4b087ad7c66",
+  "limitations": [
+    "Overlap nominates review candidates; it does not prove identical real-world objects or native lineage.",
+    "Road coverage uses approximate local metric coordinates and a 2 m tolerance; it does not prove legal access, connectivity, direction or vehicle clearance.",
+    "Road structures/layers must agree; crossing bridges do not count as ground road coverage.",
+    "Area coverage can combine split/new footprints and says nothing about facades, interiors, height or current photographs.",
+    "A truncated candidate set gives a lower-bound overlap; zero overlap is not demolition evidence.",
+    "No source geometry, save, selector or terrain was changed."
+  ],
+  "detailsFile": ".cache/city-production/map-spatial-successors-v3.csv"
+}

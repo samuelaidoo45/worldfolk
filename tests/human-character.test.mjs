@@ -65,3 +65,44 @@ test('wardrobe recolours a single player and keeps fabric at a fine weave scale'
  assert.ok(Math.abs(a.leftLeg.rotation.x)<.001&&Math.abs(a.group.position.y)<.001,'stopping settles to an upright idle');
  disposeScene(a.group);disposeScene(b.group);
 });
+
+function paletteFor(mesh){const shader={uniforms:{},vertexShader:'#include <skinning_pars_vertex>\n#include <color_vertex>',fragmentShader:'#include <color_fragment>'};(Array.isArray(mesh.material)?mesh.material[0]:mesh.material).onBeforeCompile(shader);return shader.uniforms.crowdPalette?.value}
+function palettePoint(mesh,palette,instance,vertex){
+ const width=palette.image.width,data=palette.image.data,row=instance*width*4,read=offset=>new T.Matrix4().fromArray(data,row+offset);
+ const geometry=mesh.geometry,indices=new T.Vector4().fromBufferAttribute(geometry.attributes.skinIndex,vertex),weights=new T.Vector4().fromBufferAttribute(geometry.attributes.skinWeight,vertex),base=new T.Vector3().fromBufferAttribute(geometry.attributes.position,vertex).applyMatrix4(read(0)),out=new T.Vector3(),tmp=new T.Vector3();
+ for(let j=0;j<4;j++)out.addScaledVector(tmp.copy(base).applyMatrix4(read(32+indices.getComponent(j)*16)),weights.getComponent(j));
+ const instanceMatrix=new T.Matrix4();mesh.getMatrixAt(instance,instanceMatrix);return out.applyMatrix4(read(16)).applyMatrix4(instanceMatrix).applyMatrix4(mesh.matrixWorld);
+}
+
+test('22 real independently animated people use bounded draws and preserve skinning in world space',()=>{
+ const actors=Array.from({length:22},(_,i)=>createRiggedActor(i%2?female:male,i%2?'👩🏾':'👨🏽','crowd-'+i));
+ const crowd=instanceAnimatedModels(actors.map(a=>a.group));crowd.group.position.set(13,2,-7);crowd.group.rotation.y=.37;
+ actors.forEach((a,i)=>{a.animate(1+i*.17,false,{action:['dance','sit','shower','drive'][i%4]});a.group.position.x=i*2;a.group.rotation.y=i*.31});crowd.update();
+ assert.ok(crowd.drawCalls<20,`${crowd.drawCalls} actual material draws`);assert.ok(crowd.stats.paletteBytes<1024*1024,JSON.stringify({stats:crowd.stats,parts:crowd.group.children.filter(o=>o.isInstancedMesh).map(o=>({count:o.count,groups:o.geometry.groups.length,bones:paletteFor(o)?.image.width}))}));assert.equal(crowd.stats.passthrough,false);
+ const body=actors[0].group.getObjectsByProperty('isSkinnedMesh',true).find(o=>Array.isArray(o.material));
+ const batch=crowd.group.children.find(o=>o.isInstancedMesh&&Array.isArray(o.material)),palette=paletteFor(batch);assert.ok(palette);
+ for(const vertex of [0,100,1000,5000,body.geometry.attributes.position.count-1]){
+  const expected=new T.Vector3().fromBufferAttribute(body.geometry.attributes.position,vertex);body.applyBoneTransform(vertex,expected);expected.applyMatrix4(body.matrixWorld);
+  assert.ok(expected.distanceTo(palettePoint(batch,palette,0,vertex))<1e-4,'palette preserves weighted positions including transformed parents');
+ }
+ const sibling=actors[2].group.getObjectsByProperty('isSkinnedMesh',true).find(o=>Array.isArray(o.material));
+ actors[0].outfit('coastal');const before=sibling.material[1].color.getHex();crowd.update();assert.equal(sibling.material[1].color.getHex(),before);
+ const colorColumn=(body.skeleton.bones.length+2)*4;assert.ok(Math.abs(palette.image.data[(colorColumn+1)*4]-body.material[1].color.r)<1e-6);
+ actors[0].group.visible=false;crowd.update();assert.equal(batch.count,10,'hidden actor is removed from its sex-specific batch');
+ assert.equal(crowd.stats.rebuilds,1,'poses, visibility and outfits never rebuild geometry');
+ let textureDisposals=0;palette.addEventListener('dispose',()=>textureDisposals++);disposeScene(crowd.group);crowd.dispose();crowd.update();assert.equal(textureDisposals,1);assert.equal(body.layers.mask,1,'release restores source render layers');
+});
+
+test('crowds survive asynchronous fallback replacement and LOD changes without stale rigs',()=>{
+ const {group:root}=createRiggedActor(male,'👨🏾','swap'),other=createRiggedActor(female,'👩🏾','other');
+ root.userData.entryAssetPending=true;const crowd=instanceAnimatedModels([root,other.group]);assert.equal(crowd.stats.passthrough,true);assert.ok(root.getObjectsByProperty('isSkinnedMesh',true).every(m=>m.layers.mask===1));
+ const fresh=createRiggedActor(female,'👩🏾','fresh');for(const child of [...root.children])child.removeFromParent();for(const child of [...fresh.group.children])root.add(child);root.userData.entryAssetPending=false;crowd.update();assert.equal(crowd.stats.passthrough,false);
+ const body=root.getObjectsByProperty('isSkinnedMesh',true).find(o=>Array.isArray(o.material));const replacement=body.geometry.clone();replacement.userData.shared=true;body.geometry=replacement;crowd.update();assert.equal(crowd.stats.rebuilds,3);assert.ok(crowd.group.children.some(m=>m.isInstancedMesh&&m.geometry.attributes.position.count===replacement.attributes.position.count));
+ disposeScene(crowd.group);replacement.dispose();
+});
+
+
+test('a legacy WebGL renderer keeps the real skeleton instead of compiling an unsupported palette shader',()=>{
+ const actor=createRiggedActor(male),crowd=instanceAnimatedModels([actor.group],{renderer:{capabilities:{isWebGL2:false}}});
+ assert.equal(crowd.stats.passthrough,true);assert.equal(crowd.stats.paletteBytes,0);crowd.update();assert.equal(crowd.stats.rebuilds,1);assert.ok(actor.group.getObjectsByProperty('isSkinnedMesh',true).every(m=>m.layers.mask===1));disposeScene(crowd.group);
+});

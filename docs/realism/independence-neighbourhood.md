@@ -64,3 +64,16 @@ The [Finance Drive pass](finance-drive-frontages.md) replaces four additional co
 ## Ghana Club / coastal follow-up — 21 October 2026
 
 See [the coastal brief](ghana-club-coast.md) for the raised club exterior, bounded compound, original soil/grass/compacted verge coverage, reference dates and public-access limits. Native building inventory remains 158 records / 138 provisional ordinary plates. Thirteen near packages now total 454,276 vertices; 44 static + two human medium assets stay within the 6.5 MB compressed gate. Nine canonical visits include the coastal-road guide. 58 focused tests + one local API test and build passed; live club photo pose verified. Local only; current exact appearance and physical-phone acceptance remain Partial.
+
+
+## Starlets civic roadside follow-up — 24 October 2026
+
+The [roadside block pass](osu-civic-roadside.md) reconstructs three more native
+plates around the Old Race Course road mouth, including the rounded stair
+screen, low annex, employment wing and connecting ground. Ordinary context-only
+plates are now135. The [component ledger](osu-civic-component-ledger.json)
+accounts for158 building and151 intersecting road records in this immediate
+ring, with ownership, label conflicts and open compound/life/reference work.
+Newest offered street capture there is August2024, so current-condition
+acceptance remains open. Stay in OSU-01 for the adjacent northern roadside
+properties; dedicated performance work and another town remain deferred.

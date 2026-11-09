@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Civic native plate survey</title>
+<style>body{margin:0;background:#e7e5da;font:14px system-ui;color:#183b34}canvas{display:block;width:100vw;height:100vh}aside{position:fixed;left:16px;top:16px;max-width:380px;background:#fffffff0;padding:16px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{line-height:1.5}button{padding:8px;margin-right:5px}output{display:block;margin-top:8px;white-space:pre-wrap}</style>
+<canvas aria-label="Native civic footprints and roads, north up"></canvas><aside><h1>Civic native plate survey</h1><p>North up · original OSM geometry. Select a plate to identify its exact native record, source label and current model family. No satellite pixels or current-appearance claim.</p><button data-view="north">Northern block</button><button data-view="ring">Civic ring</button><button data-view="rear">Interior rear block</button><output>Select a footprint.</output></aside>
+<script type="module">
+import {CIVIC_BUILDINGS,CIVIC_ROADS,CIVIC_BOUNDS} from '../independence-neighbourhood-map.js';
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),views={north:[-.19715,5.5507,-.1951,5.5527],rear:[-.19580,5.55175,-.19485,5.55258],ring:CIVIC_BOUNDS};let view='north',selected;
+function point(p){const b=views[view],usable=innerWidth-440,scale=Math.min(usable/((b[2]-b[0])*110800),(innerHeight-60)/((b[3]-b[1])*111320));return[420+(p[0]-b[0])*110800*scale,innerHeight-30-(p[1]-b[1])*111320*scale];}
+function ring(r){r.forEach((p,i)=>{const q=point(p);i?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.closePath();}
+function draw(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.scale(devicePixelRatio,devicePixelRatio);ctx.fillStyle='#e7e5da';ctx.fillRect(0,0,innerWidth,innerHeight);
+ for(const r of CIVIC_ROADS){ctx.beginPath();r.coordinates.forEach((p,i)=>{const q=point(p);i?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.strokeStyle='#9baba3';ctx.lineWidth=r.class==='secondary'?8:4;ctx.stroke();}
+ for(const b of CIVIC_BUILDINGS){ctx.beginPath();for(const r of b.rings)ring(r);ctx.fillStyle=b.id===selected?'#e9ae45':b.family==='mapped-context'?'#bbb9aa':'#4b8877';ctx.fill('evenodd');ctx.strokeStyle='#39564e';ctx.lineWidth=1;ctx.stroke();const p=b.rings[0].slice(0,-1),c=[0,1].map(k=>p.reduce((n,q)=>n+q[k],0)/p.length),q=point(c);ctx.fillStyle='#16352f';ctx.font='11px system-ui';ctx.fillText(String(b.id),q[0]-25,q[1]);}
+ ctx.fillStyle='#173b36';ctx.font='bold 18px system-ui';ctx.fillText('N ↑',innerWidth-70,35);
+}
+canvas.onclick=e=>{selected=undefined;for(const b of CIVIC_BUILDINGS){ctx.beginPath();for(const r of b.rings)ring(r);if(ctx.isPointInPath(e.offsetX*devicePixelRatio,e.offsetY*devicePixelRatio,'evenodd')){selected=b.id;document.querySelector('output').textContent=JSON.stringify({id:b.id,sourceName:b.name,family:b.family,height:b.wallHeight,observedIdentity:b.observedIdentity||null,roofEvidence:b.roofEvidence||null,sourceHeight:b.sourceWallHeight||null,currentAppearanceVerified:b.currentAppearanceVerified||false},null,2);break;}}draw();};
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.view;draw()});addEventListener('resize',draw);draw();
+</script></html>

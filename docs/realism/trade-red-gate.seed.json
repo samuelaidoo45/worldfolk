@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "id": "osu-trade-red-gate",
+  "name": "Liberia Road \u00b7 selected red gate",
+  "sourceIds": [],
+  "associatedBuildingSourceIds": [
+    1275502146,
+    1275502148,
+    1275502150,
+    1275502152
+  ],
+  "nativeBoundaryId": null,
+  "gateThickness": 0.14,
+  "wallThickness": 0.22,
+  "wallHeight": 2.0,
+  "pillarWidth": 0.45,
+  "pillarHeight": 2.3,
+  "capWidth": 0.52,
+  "capHeight": 0.08,
+  "gateBase": 0.06,
+  "gateEdgeHeight": 2.05,
+  "gateArchRise": 0.4,
+  "spikeHeight": 0.11,
+  "gateSegments": 8,
+  "dimensionsEstimated": true,
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false,
+  "wholePropertyAccepted": false,
+  "historicalClosedGateEstimate": true,
+  "referenceIds": [
+    "trade-red-gate-sightlines-2024"
+  ],
+  "northWallConstructed": false,
+  "hiddenCompoundConstructed": false,
+  "wallConstructed": false,
+  "wallHold": "Whole selected southern cream-wall run conflicts with unchanged service way1080265814; do not clip, shift or narrow the road."
+}

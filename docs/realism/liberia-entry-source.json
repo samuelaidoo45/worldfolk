@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-liberia-western-entry-section",
+  "reviewed": "2026-11-03",
+  "parentSource": "docs/realism/liberia-median-outline-source.json",
+  "parentSourceSha256": "24650759d5e44d720a6fe4f19d726de5c80aded0e73bd31ccaa815c2bbe8b4fa",
+  "sourceId": 514875713,
+  "predecessorId": 521717607,
+  "viewport": [
+    1728,
+    958
+  ],
+  "pixelFrame": {
+    "imageWidth": 1728,
+    "imageHeight": 958,
+    "beforeViewport": [
+      1728,
+      958
+    ],
+    "afterViewport": [
+      1728,
+      958
+    ]
+  },
+  "url": "https://www.google.com/maps/@5.55084,-0.1985018,71m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+  "imageFile": ".cache/city-liberia-entry/source.jpg",
+  "imageSha256": "466042ef5f5e2624c69be31c333574159f44da4529a8a2d1566ef7069869d5ea",
+  "controlCheck": {
+    "pixel": [
+      700,
+      420
+    ],
+    "position": [
+      -0.198612,
+      5.550879
+    ],
+    "imageFile": ".cache/city-liberia-entry/control-check.jpg",
+    "imageSha256": "b465445a2d39594ab8334d6d7a53462a92f3c5040caf24e241aa929b60ae1c68"
+  },
+  "frameMeaning": "Same exact map URL/viewport as parent with label overlay hidden. Native control position unchanged; this is not new independently dated imagery.",
+  "captureDate": null,
+  "captureMonth": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "reviewDate": "2026-11-03",
+  "credit": "Google Maps satellite display / Airbus / Maxar Technologies",
+  "rights": "Research and original modelling only. Source pixels remain ignored; no Git/runtime texture redistribution.",
+  "coordinateControls": [
+    {
+      "pixel": [
+        700,
+        420
+      ],
+      "position": [
+        -0.198612,
+        5.550879
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control1.jpg",
+      "imageSha256": "41903d8d99391f9df87e3afe6513408bebcd1c623c8b256bfdb0aaa7d834029b"
+    },
+    {
+      "pixel": [
+        1000,
+        300
+      ],
+      "position": [
+        -0.198411,
+        5.550959
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control2.jpg",
+      "imageSha256": "132a24172501b1382e283883799e0ddc3fc579f0fb4f4e291a6d71f56adb6659"
+    },
+    {
+      "pixel": [
+        1100,
+        700
+      ],
+      "position": [
+        -0.198344,
+        5.550693
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control3.jpg",
+      "imageSha256": "e2c5ce5788625468541e7ac1911458a7196d31537475071eb3697c7ce952fd04"
+    },
+    {
+      "pixel": [
+        500,
+        650
+      ],
+      "position": [
+        -0.198746,
+        5.550726
+      ],
+      "imageFile": ".cache/city-liberia-median-outline/control4.jpg",
+      "imageSha256": "baf1fab403bca0fdc0f29a11846d62210146392dfcd55a11b9ab8936423b963f"
+    }
+  ],
+  "maximumWithheldResidualMetres": 0.2,
+  "pixelSelectionUncertainty": 4,
+  "edges": [
+    {
+      "id": "western-roadside-kerb",
+      "pixels": [
+        [
+          617,
+          292
+        ],
+        [
+          636,
+          325
+        ],
+        [
+          652,
+          357
+        ],
+        [
+          665,
+          388
+        ],
+        [
+          674,
+          418
+        ],
+        [
+          680,
+          434
+        ],
+        [
+          692,
+          465
+        ],
+        [
+          707,
+          500
+        ],
+        [
+          721,
+          537
+        ]
+      ]
+    },
+    {
+      "id": "western-face-of-median",
+      "pixels": [
+        [
+          719,
+          319
+        ],
+        [
+          725,
+          326
+        ],
+        [
+          733,
+          339
+        ],
+        [
+          752,
+          381
+        ],
+        [
+          772,
+          431
+        ],
+        [
+          792,
+          484
+        ],
+        [
+          813,
+          535
+        ]
+      ]
+    }
+  ],
+  "stations": [
+    0,
+    0.05,
+    0.1,
+    0.14
+  ],
+  "maximumWidthSelectionAllowanceMetres": 1.5,
+  "rejectedSelections": [
+    {
+      "pixels": [
+        [
+          564,
+          245
+        ],
+        [
+          580,
+          275
+        ],
+        [
+          599,
+          308
+        ],
+        [
+          619,
+          343
+        ],
+        [
+          636,
+          379
+        ],
+        [
+          654,
+          419
+        ],
+        [
+          675,
+          468
+        ],
+        [
+          696,
+          523
+        ]
+      ],
+      "reason": "Initial selection followed paving interior rather than the bright road-facing kerb. Its7.7m road estimate was rejected after label-free close inspection; not blended into construction."
+    }
+  ],
+  "nativeSource": "docs/realism/liberia-wave-native.json",
+  "nativeSourceSha256": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+  "groundHeight": 0,
+  "groundBasis": "Existing shared client/server ground. No surveyed grade, median height or DEM activation.",
+  "wholeJunctionAccepted": false,
+  "currentAppearanceAccepted": false,
+  "physicalMedianConstructed": false,
+  "sourceGeometryChanged": false,
+  "rejectedControlFrame": {
+    "file": ".cache/city-liberia-entry/rejected-resized-control.jpg",
+    "dimensions": [
+      1728,
+      902
+    ],
+    "reason": "Browser viewport changed after menu observation. Not resized or used for registration."
+  }
+}

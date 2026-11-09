@@ -1,0 +1,11 @@
+# Starlets ’91 west passage
+
+5 November 2026. Osu OSU-01, ACC-287.
+
+August 2024 Street View shows a continuous paved margin, a cream solid wall changing to a plinth with iron pickets, a broad tree behind it and several drain covers. The build places the grate and three boundary controls from three separate panorama origins. The largest ray disagreement is 0.10 m. Agreement between the views measures the fit only. The absolute survey error, tree root and species, exact kerb width and height, hidden compound surfaces and present condition remain unverified. The available newer publications establish institutional context. They do not place the CLOGSAG entrance on this frontage or resolve the older south office’s native Civil Service Polyclinic label and Hedge Pensions Trust signage. [Exact sources, dates and rights](starlets-west-passage-source.json)
+
+The bounded reconstruction joins the previous 9.5 cm pavement along its exact shared edge. It steps down to the existing office path and reaches the same public photo spot, with its ID and position preserved. The route is 48.2 m from the previous bend checkpoint to the stop. The new edge clears the nominal south Starlets carriageway by at least 0.58 m. The grate sits 0.17 m outside that nominal edge and remains passable. Other covers and the underground network are unresolved. The extension avoids all six native building polygons found in the audit bounds. Existing road and building ownership, route data and compound admission are preserved. [Geometry audit](starlets-west-passage-review.json)
+
+The movement regression follows the shared floor through the join, reaches the existing photo spot and returns, tests the solid wall, fence and tree, and crosses the grate without collision. The scene uses the existing paving and vertex-colour batches. The new fixtures do not add a draw to the near model. Provider pixels remain reference material.
+
+Chrome displayed the near and packed roadside models and the overhead connection with the older office package. 606 connected tests and 837 smoke tests passed. All 144 public arrival results are identical. The connected models use 495,320 / 500,000 near vertices and 6,497,936 / 6,500,000 gzip bytes. Signed-in gameplay and device checks remain open.

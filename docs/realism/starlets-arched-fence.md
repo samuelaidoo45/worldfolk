@@ -1,0 +1,30 @@
+# Starlets selected arched fence rails
+
+4 November 2026 · Osu / OSU-01 · historical partial refinement.
+
+## Construction
+
+The 11 existing selected public-side fence panels now have shallow arched upper rails. They replace the former straight bars inside the same closed barrier. Posts, pickets, plinths, every collider, ground/floor polygon, activity, native contour/hole and road remain unchanged. The 0.28m rise, thickness, depth, panel spacing and native alignment are estimates. Complete perimeter, returns, gates/admission, current condition and private interiors are not accepted.
+
+Eight segments per near arch and four per authored distant arch share cross-section vertices. The rails use the existing material/batch; no new draw, texture, light, animation, timer, actor or runtime clipping is added.
+
+## References and rejected placement
+
+The [source review](starlets-drain-and-fence-review.json) registers exact B/C/D panorama URLs, raw hashes/headers, separate capture/publication/upload/review dates, rights and viewport evidence. [B](https://www.google.com/maps/@?api=1&map_action=pano&pano=NmjowFWSSjV6WbYAAD7PWw&heading=213&pitch=0) and [reverse C](https://www.google.com/maps/@?api=1&map_action=pano&pano=RsZmCHs5D56Kva5iYfcL_Q&heading=110&pitch=0) show the arched rails and paved apron. Capture is August 2024; C's date selector also offers February 2016. Exact capture day, publication/upload dates and present condition remain unknown. Images are research only; no source pixels or third-party ads become textures.
+
+The drainage detail shows a concrete rim, central divider and dark recessed openings, not a complete intact multi-bar grate. Similar openings along the road must not be conflated. D and the close-detail images are actually 1728×902 while their recorded before/after viewport was 1728×958. Their quantitative frame audit fails: they are qualitative context only. Earlier provisional B/D and three-view calculations are invalid, not accepted measurements. B/C's tentative two-ray check has 0.188m relative-height spread, without a third ray, calibrated optics, verified camera datum or assigned ground height. Its candidate lies 2.494m from native road514454853's centre, inside the estimated 4.5m half-width. No pit, full apron, surveyed kerb, road narrowing or visual-only negative ground is activated. Reacquire the third frame and resolve correspondence/source/native/level disagreement first. The old qualitative follow-up's horizontal-FOV field was an uncalibrated hypothesis, not a placement control; the new review retains only a labelled vertical-FOV hypothesis for conditional checks.
+
+## Verification and preservation
+
+- 64 focused civic checks, 590 connected checks, 22 inventory/source checks and all 835 smoke checks pass; production build passes.
+- Triangle comparison isolates the replacement: 132 old straight-rail triangles removed, 748 arched-rail triangles added within the existing fence envelopes. The other 18,096 expanded triangles/attributes remain exact. The reviewed snapshot and connected count expectations are refreshed after this proof; gates are unchanged.
+- Near model: 31,066 vertices /18 draws (+132 vertices). Authored distant: 18,571 vertices /17 draws (95 fewer). Packed binary: 624,504 bytes (2,496 fewer); gzip152,303 (+383). Connected total496,814 /500,000; all LOD gzip6,497,838 /6,500,000. Road presentation996 /1,024 and query outline159 /256 remain unchanged. This is bounded construction, not smooth-FPS or phone acceptance.
+- 41 receipts /3,501 pins, four area outputs, three frontage outputs and 777 saved-reference report pins match. All 144 complete public-entry rows, including nearby colliders, remain unchanged.
+- Only six runtime files change: renderer, LOD catalog/manifest and the three west-south packed files. All 14,761 public files /230,883,594 bytes match the build;120 distinct served assets match hashes. Other66 near models,204 packed files and629 environment payloads/URLs remain exact. Maps, graph, ownership, saves and access boundaries are preserved.
+- Built static-worker near and packed distant views show the arches with no fixture warnings/errors. Raw before/after images are both1728×902; the old view is qualitative comparison, not a newly calibrated source. Fixture lighting differs from gameplay. The prior signed-in walking/photo/stop/reload visit remains recorded; it was not rerun for this decorative-only change. Full junction driving, prior navigation warnings, multiplayer and physical-device acceptance remain open.
+
+Local proof: `.cache/city-starlets-arched-rail/`. Local preview uses the existing saved-state Worker on port3002. No account reset, migration, commit, push, deployment or provider login.
+
+The complete frontage remains133 buildings /93 roads;18 separately authored partial properties,13 Starlets built estimates and19 open component reviews. No property/town completion percentage is inferred.
+
+Next: Continue Osu OSU-01 on the same Starlets office/booth/kiosk/shop native plates 23967999/1762890724/1762890726/1762890730. Retain the corrected bare-verge/paving order and new selected arched rails. Reacquire D with matching actual screenshot/viewport dimensions before any independent third-ray drainage fit; keep the two-ray B/C result tentative, resolve its conflict with native road514454853 and shared kerb/paving levels before activating a pit or full apron. Complete source-bound boundary returns and remaining exterior components with current dated references where available, historical estimates explicitly labelled. No uniform lawn, guessed full perimeter, private admission or new property acceptance. Preserve 13 built estimates /19 open component reviews, roof/booth/hidden-side/current-image/Osu-denominator holds. The prior scoped signed-in walk/photo/stop/reload visit remains evidence; actual Liberia junction guided driving/contact/stop/recovery/saved-trip and four navigation tile-warning causes remain separate open checks. No new locality, provider login/publication, D1 reset or prepared map/DEM activation.

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "historical-northern-context-not-ground-registration",
+  "referenceId": "liberia-median-northern-approach-2024",
+  "sourceUrl": "https://www.google.com/maps/@5.5509987,-0.1985868,27a,90y,180h,90t/data=!3m7!1e1!3m5!1sR00qIHZ_DBuDyazcZ8dLHw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DR00qIHZ_DBuDyazcZ8dLHw%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+  "pano": "R00qIHZ_DBuDyazcZ8dLHw",
+  "position": [
+    -0.1985868,
+    5.5509987
+  ],
+  "headingDegrees": 180,
+  "pitchDegrees": 0,
+  "verticalFovDegreesEstimated": 90,
+  "viewport": [
+    1240,
+    950
+  ],
+  "imageFile": ".cache/city-liberia-median-signal/camera-north.jpg",
+  "imageSha256": "bccf6f7c2dc96e43ca57a6968bd07b0ce10f86fe6b9baab21462160440139c11",
+  "frameMetadataFile": ".cache/city-liberia-median-signal/camera-north-frame.json",
+  "frameMetadataSha256": "c4df4444825a347ceeffe38306f4ff7452d5d64f319d600445f4f923b3b2f313",
+  "captureDate": null,
+  "captureMonth": "2024-09",
+  "publicationDate": null,
+  "uploadDate": null,
+  "credit": "Google Street View / Google Maps",
+  "rights": "Research and original modelling only; source pixels remain ignored, no runtime texture redistribution.",
+  "observed": [
+    "Rear of straight green signal pole and housing",
+    "Narrow raised paved median with rounded northern end",
+    "Alternating dark/pale bollards",
+    "Crossing paint visible on both sides",
+    "Small rectangular cover and dry vegetation or debris around the pole base"
+  ],
+  "unresolved": [
+    "Exact closed kerb perimeter and shared elevations",
+    "Whether crossing paint is a stop line or crossing marking",
+    "Source/native road envelope registration",
+    "Independent counterpart selections at this new origin",
+    "Current condition since September2024"
+  ],
+  "controlPixelsSelected": [],
+  "geometryGenerated": false,
+  "groundDatumAssigned": false,
+  "runtimeActivationAllowed": false,
+  "currentAppearanceAccepted": false
+}

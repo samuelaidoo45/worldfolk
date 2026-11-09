@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-not-gameplay-enabled",
+  "version": "d58cff9fb260e233",
+  "zoom": 12,
+  "gridSize": 257,
+  "encoding": "int32-le-decimetres",
+  "sampleLocation": "pixel-centre-east-south-overlap",
+  "bounds": [
+    -0.5197049,
+    5.4706519,
+    0.6722593,
+    6.1076145
+  ],
+  "tileRange": [
+    2042,
+    1978,
+    2055,
+    1985
+  ],
+  "compressedBytes": 3601654,
+  "min": -245.0,
+  "max": 664.0,
+  "noDataValue": -2147483648,
+  "noDataSamplesIncludingSharedEdges": 2722,
+  "qualityGate": "Flag samples outside regional review range [-250,1500] m as missing; preserve source bytes. Investigate Greenwich seam artifacts before gameplay activation.",
+  "nominalSampleSpacingMetres": 38.02,
+  "limitations": [
+    "Historical merged DEM, not a current 2026 ground survey.",
+    "Approximately 38 m sample spacing cannot resolve kerbs, gutters, stairs or every small mound.",
+    "Merged DEM may include canopy/building artifacts and shoreline uncertainty; validate before grounding authored places.",
+    "Negative bathymetric heights are retained; water surfaces need separate consistent geometry.",
+    "Gameplay integration requires shared camera, object, road, bridge, collision and server height rules."
+  ],
+  "chunkCount": 112,
+  "sourceTileCount": 135,
+  "manifest": "public/game/assets/terrain/manifest.json",
+  "sourceIdentitySha256": "d58cff9fb260e23317c80caedb9b15712b1fb5da5f79fe561884c6d09da55c25"
+}

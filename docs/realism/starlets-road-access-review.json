@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "sourceUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+  "sourceFile": ".cache/city-production/sources/ghana-261022.osm.pbf",
+  "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "providerDataThrough": "2026-10-22T20:21:33Z",
+  "rights": "OpenStreetMap contributors / ODbL1.0",
+  "inspectorFile": "scripts/city/inspect-starlets-barriers.py",
+  "inspectorSha256": "5458298cc24b0fc6f2ccc4216bd13141968f0e8bb8b777314283bb027e6da489",
+  "rawReportSha256": "eaccce105bfbc879383ef5733501e3b6780d0a3015700954238c70db98cd5dd0",
+  "inspectionBounds": [
+    -0.1988,
+    5.5505,
+    -0.1978,
+    5.5514
+  ],
+  "nativeBarrierWays": 0,
+  "nativeBarrierNodes": 0,
+  "missingCoordinates": [],
+  "nativeRoad": {
+    "osmType": "way",
+    "osmId": 1096884134,
+    "nodeIds": [
+      102671098,
+      102665242
+    ],
+    "tags": {
+      "alt_name": "Sir Charles Quist Street",
+      "highway": "secondary",
+      "lanes": "2",
+      "maxspeed": "50",
+      "name": "Starlets '91 Road",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "version": 4,
+    "lastMapEdit": "2026-06-20 13:21:53+00:00",
+    "coordinates": [
+      [
+        -0.1985725,
+        5.5510335
+      ],
+      [
+        -0.1980295,
+        5.551048
+      ]
+    ]
+  },
+  "activeSource": "public/maps/accra-v1/source-road-1.geojson.gz",
+  "activeSourceSha256": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+  "widthVerified": false,
+  "barrierAbsenceVerified": false,
+  "sourceLimit": "No barrier geometry is mapped in this bounded raw-way/node review; this does not establish physical absence. Relations/unmapped structures and current appearance remain unverified. Width/sidewalk tags are missing. Map edit/provider dates are not image capture dates.",
+  "aerial": {
+    "url": "https://www.google.com/maps/@5.55102,-0.19824,107m/data=!3m1!1e3",
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-02",
+    "credit": "Google Maps satellite; Airbus/Maxar as displayed",
+    "rights": "Research only; no pixels redistributed.",
+    "review": "Tree canopy obscures the selected wall/ground edge. Independent wall/road-edge placement is not established.",
+    "rawSha256": "5577ffdb49302c3ec2409f65f97e2cbf281bb2f0c71e04ec0b2911ff5a8a2299"
+  },
+  "activated": false
+}

@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-starlets-existing-office-ensemble",
+  "reviewed": "2026-11-04",
+  "purpose": "Reconcile already-authored historical partial construction into the complete native frontage ledger. No new geometry or whole-property acceptance.",
+  "ownerId": "independence-west-south",
+  "referenceId": "starlets-west-office-2024",
+  "renderer": "public/game/civic-west-office.js",
+  "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KEj2StYl1HV8PtWikUke0g&heading=205&pitch=5",
+  "captureMonth": "2024-08",
+  "captureDate": null,
+  "publicationDate": null,
+  "uploadDate": null,
+  "rights": "Google Street View research only. Existing original meshes and procedural materials; source pixels are not runtime textures.",
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "records": [
+    {
+      "sourceId": 23967999,
+      "family": "starlets-blue-office",
+      "geometrySha256": "dc14d494c4ddbebfb5e54d3b46abd481bba39f789fd51079390f476cf5a9c8f1",
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Four-storey authored native body and open courtyard hole; 13.6m height is an August2024 photo estimate, not a surveyed height."
+        },
+        {
+          "kind": "roof",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing neutral native flat closure preserves the courtyard hole; complete roof assembly/equipment and current condition remain unverified."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Selected north/east four-storey white/blue bands, dark glazing and cooling-unit envelopes are already rendered. Repeated details and other elevations remain estimates, not current replicas."
+        },
+        {
+          "kind": "boundary",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing selected public-side plinth, pickets and pale/blue posts only; estimated alignment/dimensions, no complete compound perimeter or gate-admission claim."
+        },
+        {
+          "kind": "ground",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Selected shallow public paving retained; the existing bare-earth strip is moved to the fence side after a second August2024 panorama resolves surface order. Native-frame widths/offset and complete perimeter remain estimates; no uniform lawn, surveyed kerb/drain or current acceptance."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "activity",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing public-side starlets-west-office-photo stop and text are preserved. Viewing the ensemble grants no compound, booth, kiosk or shop admission; full signed-in activity/stop/return/resume remains open."
+        },
+        {
+          "kind": "persistence",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        }
+      ]
+    },
+    {
+      "sourceId": 1762890724,
+      "family": "starlets-gatehouse",
+      "geometrySha256": "964d9088db725b2f259520acf4dd0b05b8c79e67a761452b769033fbf759f17c",
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing small pale native booth body; 2.65m height and hidden sides estimated."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing shallow blue-edged booth roof / red low-shop hipped roof is an historical estimate; unseen construction and current condition remain open."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Selected road-facing dark booth window and pale trim are already rendered; no observed doorway or current use inferred."
+        },
+        {
+          "kind": "boundary",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "ground",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "activity",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "persistence",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        }
+      ]
+    },
+    {
+      "sourceId": 1762890726,
+      "family": "starlets-kiosk",
+      "geometrySha256": "d8f3567c92d49f554eaa9eb689351eb77582954a23f89e691156d16538f20498",
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing native dark kiosk body; 2.75m height and hidden sides estimated."
+        },
+        {
+          "kind": "roof",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing neutral flat kiosk closure is not a dated roof-assembly reconstruction."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Selected dark framed front display is already rendered. Dated lettering is historical; current tenant, trading and advertising are not accepted."
+        },
+        {
+          "kind": "boundary",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "ground",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "activity",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "persistence",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        }
+      ]
+    },
+    {
+      "sourceId": 1762890730,
+      "family": "starlets-low-shop",
+      "geometrySha256": "42b625520eee5a2d449e9287987f9b3b0da12a46a94d1bf0b04e886653215405",
+      "components": [
+        {
+          "kind": "structure",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing native L-shaped low-shop body; 3.25m height estimated, complete source outline retained."
+        },
+        {
+          "kind": "roof",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Existing shallow blue-edged booth roof / red low-shop hipped roof is an historical estimate; unseen construction and current condition remain open."
+        },
+        {
+          "kind": "facade",
+          "status": "built-estimate",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Selected pale frontage, dark gridded openings and fascia are already rendered. Historical shop lettering does not prove current trading or public admission."
+        },
+        {
+          "kind": "boundary",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "ground",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "access",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "activity",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        },
+        {
+          "kind": "persistence",
+          "status": "review-open",
+          "referenceIds": [
+            "starlets-west-office-2024"
+          ],
+          "note": "Complete current perimeter/ground, private access, appropriate activity and signed-in persistence remain unverified for this native plate; adjacent public viewing is not admission."
+        }
+      ]
+    }
+  ]
+}

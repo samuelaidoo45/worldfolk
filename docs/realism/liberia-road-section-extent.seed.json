@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "source": "docs/realism/liberia-road-plan-source.json",
+  "sourceSha256": "5467556fddeacaa0bf12a34688518b39ebfefd88dbfb49c8d3b768bc33e90c5f",
+  "stations": [
+    0.17,
+    0.2,
+    0.4,
+    0.6,
+    0.7
+  ],
+  "baselineStations": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "maximumWidthSelectionAllowanceMetres": 1.5,
+  "scope": "Extend the same straight-section estimate within the common overlap of both already recorded physical edge polylines. The northern rounded median and wall-span inlet remain outside. Cuts are work limits, not invented physical tapers or pavement boundaries.",
+  "reason": "Three-origin paving-notch controls cross the old t0.2 work cut. Preserve complete physical contours rather than clipping a footpath to the old generic11m envelope.",
+  "currentConditionAccepted": false,
+  "physicalWidthSurveyed": false,
+  "groundHeight": 0,
+  "nativeGeometryChanged": false,
+  "graphChanged": false
+}

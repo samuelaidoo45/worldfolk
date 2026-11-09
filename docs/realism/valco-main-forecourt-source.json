@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-08",
+  "id": "valco-main-shop-forecourt",
+  "nativeIds": [
+    1762890730,
+    1762890722
+  ],
+  "sourceIds": [
+    "valco-nov2018-entrance-overview",
+    "valco-supermarket-east-south-2024"
+  ],
+  "captures": [
+    {
+      "id": "entrance-wide-2018",
+      "url": "https://www.google.com/maps/place/Clogsag+Supermarket/@5.551015,-0.1966434,3a,75y,225h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIC4t5TLRA!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U9qW74tYIL8K74D_0uQ9IfCDHjs5CNEGwtvR8t3TZVOmLoFwBsR895l6Mj7lE_rG9Kx4Luxe9Ie30Nzj1QsHVX1f2QMm1Uv50LZJT0VDXWYz0mIM6gktyarCMDAgiBhgcsDhFLm%3Dw900-h600-k-no-pi0-ya346-ro0-fo100!7i8704!8i4352!4m9!3m8!1s0xfdf91afb1580a8d:0xc983758cd084c9c6!8m2!3d5.5508594!4d-0.196849!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11fcsqfv1k?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1966434,
+        5.551015
+      ],
+      "headingDegrees": 225,
+      "verticalFovDegreesEstimated": 75,
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        902
+      ],
+      "pixelFrame": {
+        "beforeViewport": [
+          1728,
+          902
+        ],
+        "afterViewport": [
+          1728,
+          902
+        ],
+        "imageWidth": 1728,
+        "imageHeight": 902,
+        "note": "Actual saved frame is1728x902. Earlier private958-high calculation is rejected and is not an accepted construction control."
+      },
+      "pano": "CIHM0ogKEICAgIC4t5TLRA",
+      "captureMonth": "2018-11",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-08",
+      "credit": "Daniel Apaloo / Google Maps",
+      "rights": "Research reference only; source pixels not licensed runtime assets.",
+      "file": ".cache/city-valco-main-porch/entrance-wide.jpg",
+      "sha256": "1e73b7e94b36ab67b802a34626bcbf40ab3967c8840076280c369d1312f34715"
+    },
+    {
+      "id": "east-south",
+      "url": "https://www.google.com/maps/@5.5511654,-0.1967993,26a,65y,190h,90t/data=!3m7!1e1!3m5!1szF0LtYpI5Gaf9d8qJStYog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DzF0LtYpI5Gaf9d8qJStYog%26yaw%3D190!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "position": [
+        -0.1967993,
+        5.5511654
+      ],
+      "headingDegrees": 190,
+      "verticalFovDegreesEstimated": 65,
+      "pitchDegrees": 0,
+      "captureMonth": "2024-08",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. Source pixels excluded from runtime.",
+      "viewport": [
+        1728,
+        958
+      ],
+      "file": ".cache/city-valco-supermarket/east-south.jpg",
+      "sha256": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a"
+    }
+  ],
+  "extent": {
+    "basis": "Selected inner work scope within the continuously paved forecourt visible in Nov2018 and corroborated in Aug2024. The outer line is a construction coverage boundary, not a surveyed material edge or kerb.",
+    "anchor": "outer front edge of existing historical estimated main stair tread5",
+    "depthMetresEstimated": 8,
+    "entireForecourtComplete": false,
+    "physicalOuterBoundaryVerified": false
+  },
+  "surface": {
+    "kind": "interlocking-paving",
+    "colour": "#a8a394",
+    "paverWidthMetresEstimated": 0.22,
+    "paverDepthMetresEstimated": 0.125,
+    "pattern": "Original restrained staggered pavers; exact joint counts, weathering and drainage grade are not surveyed.",
+    "visualOffsetMetres": 0.017,
+    "gameplayFloorMetres": 0
+  },
+  "supersededGround": {
+    "kind": "west-north-bare-apron",
+    "basis": "Only its overlap with the later reference-backed selected paving scope is removed. Retain all uncovered historical apron portions and prior source records."
+  },
+  "currentReferenceSearch": {
+    "reviewed": "2026-11-08",
+    "queries": [
+      "\"CLOGSAG supermarket\" \"2026\"",
+      "\"Public Works Department\" \"Valco Drive\" tree entrance photos"
+    ],
+    "pwdArticle": {
+      "url": "https://pwd.gov.gh/news-and-events/public-works-department-joins-national-sanitation-day-exercise/",
+      "publicationDate": "2026-07-11",
+      "eventDate": "2026-07-10",
+      "imageCaptureDate": null,
+      "imageUploadDate": null,
+      "credit": "Public Works Department Ghana",
+      "rights": "Research reference only; no source pixels shipped.",
+      "scope": "Article names five operational sites. Image-to-site identity cannot be inferred from this group caption.",
+      "imageInspection": "Web image fetches returned cache misses. Direct HTTPS retrieval failed certificate validation; no certificate bypass used. Images were not visually inspected and cannot accept current entrance/tree condition."
+    }
+  },
+  "dimensionsEstimated": true,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "publicAdmissionGranted": false,
+  "treePlacementChanged": false,
+  "terrainEnabled": false,
+  "activity": {
+    "id": "valco-main-shop-frontage-photo",
+    "kind": "photo",
+    "label": "Photograph the supermarket frontage",
+    "depthFraction": 0.5,
+    "text": "Pause outside the reconstructed supermarket frontage. The low roof, blue supports, steps and paved apron follow historical November 2018 and August 2024 imagery; unmeasured proportions and current tenants remain unverified. This exterior photo pose does not provide admission to the closed shop. Stop taking photos whenever you choose."
+  }
+}

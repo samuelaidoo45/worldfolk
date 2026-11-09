@@ -1,0 +1,2618 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-10-30",
+  "areaId": "AREA-0fdc669012ca",
+  "parentBatch": "OSU-01",
+  "status": "candidate-reconciliation-only",
+  "cellIds": [
+    "87_64",
+    "88_64",
+    "87_65",
+    "88_65"
+  ],
+  "cellScope": "256 m accounting cells touching the existing Finance pilot; not legal Osu boundaries, surveyed street-block polygons or construction authorization. Long/crossing source geometry must be reviewed whole.",
+  "counts": {
+    "buildings": 128,
+    "roads": 71,
+    "existingPilotLinkedFeatures": 31
+  },
+  "records": [
+    {
+      "key": "building:relation:11983999",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:relation:5259344",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:relation:8273270",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:relation:8448043",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:relation:8448044",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:157017164",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:206834938",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:206834951",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:206834992",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:206834993",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:206834998",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:292987480",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:292987481",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:292987482",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:292987483",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:293258282",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:294838464",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:298258279",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:298258280",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:298258281",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:439346942",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:439346943",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:439346945",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:439346950",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:439346955",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:508828421",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:508830997",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:514265889",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:585921874",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:585921875",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:585921876",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:585921879",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:585921880",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:601291933",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:601291937",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:601291944",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:601291947",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:601291951",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607815912",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607815913",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607815914",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607815915",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607815916",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865919",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865922",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865924",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865926",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865929",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865930",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607865932",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890892",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890893",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890894",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890895",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890896",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890909",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890919",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:607890924",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:609922095",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637745778",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637745779",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637745782",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637745783",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637748314",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637748317",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637748318",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637748320",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751058",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751066",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751073",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751074",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751075",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751076",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751077",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751079",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751080",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751081",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751082",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751083",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:637751084",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:879759169",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:879759170",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:879759171",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:879759172",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:879759176",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445359",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445360",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445361",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445362",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445363",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445364",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445365",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445366",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445367",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445368",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445369",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445371",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881445372",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881446218",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881449753",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:881449754",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882489289",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882490045",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882490046",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492817",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492818",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492819",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492820",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492821",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492822",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492823",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492824",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492825",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:882492826",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883637189",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883637190",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883637191",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883637192",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883637193",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883637195",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:883909943",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:888719649",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:888719650",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:888719732",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:895806508",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:895807155",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:902206653",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "building:way:911238466",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1022158522",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1074756714",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1080265814",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1084626403",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1084626404",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1084626405",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1084626406",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1096884134",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:11691142",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:11691165",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:11691497",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1212429901",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1230758738",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:123266665",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1237979562",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1323093588",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1383913405",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1443187998",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1443187999",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1534764799",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1534795108",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1534795109",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:1535129607",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:156362160",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:169135218",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:304155352",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:352160506",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:352410323",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:439346944",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:439346954",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:447598493",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:448869628",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514036164",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514454853",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514454854",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514454855",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514454856",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514875712",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:514875713",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:515927646",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:515927647",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:515937844",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:515937845",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:515937846",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:521717607",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:521717608",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:522486267",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:522486271",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:525669424",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:525669425",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:601291954",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:601291955",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:607815917",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:607815920",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:607865915",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:607865916",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:607865935",
+      "homeCell": "88_64",
+      "candidateCells": [
+        "88_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:630245164",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:630245165",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:637255939",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:637255940",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:637255941",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": true,
+      "status": "existing-pilot-partial",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:637255943",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:846061877",
+      "homeCell": "87_65",
+      "candidateCells": [
+        "87_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:902206649",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:902206651",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:905089685",
+      "homeCell": "88_65",
+      "candidateCells": [
+        "88_65"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:911238462",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:911238463",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:911238464",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    },
+    {
+      "key": "road:way:911238465",
+      "homeCell": "87_64",
+      "candidateCells": [
+        "87_64"
+      ],
+      "pilotLinked": false,
+      "status": "boundary-review-not-assigned",
+      "versionPresence": [
+        "prepared-v3",
+        "released-v1"
+      ]
+    }
+  ],
+  "ledgerSha256": "7bb2082ba1e8523d248801234ef2f940121781e5e7adb779234401fc92d7a34d",
+  "constructionAuthorizedByThisFile": false,
+  "wholeBlockAccepted": false,
+  "fullTownAccepted": false,
+  "nextSteps": [
+    "Review whole native geometry and existing owners before assigning the adjoining civic block; a home-cell group is not a frontage survey.",
+    "Preserve every Finance pilot/context link and all held component work; main Finance parcel16546541 remains a separate partial/context assignment.",
+    "Attach native-matched current/historical references with exact capture/publication/upload/review dates, visible component extents, rights and missing/private access.",
+    "Create a source-backed connected property/road manifest before construction; retain unresolved Osu boundary/address gaps and do not open another locality."
+  ]
+}

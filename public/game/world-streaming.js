@@ -26,7 +26,7 @@ export function landmarkRange(data,mobile=false){
 }
 // Keep recognizable exteriors within the same GPU budget. Reserve a few slots
 // for prominent towers: small nearby street packages must not erase the skyline.
-export function planLandmarkStream(items,position,{mobile=false}={}){
+export function planLandmarkStream(items,position,{mobile=false,reserved={vertices:0,draws:0}}={}){
  const budget=STREAM_BUDGETS[mobile?'mobile':'desktop'];
  const ranked=items.map(item=>{
   const distance=distanceMetres(item.data.position,position),radius=Math.hypot(item.data.width||0,item.data.depth||0)*.5;
@@ -39,7 +39,7 @@ export function planLandmarkStream(items,position,{mobile=false}={}){
  .slice(0,mobile?3:4);
  const priority=[...new Set([ranked[0],...skyline,...ranked].filter(Boolean))];
  const chosen=[],usage={models:0,vertices:0,draws:0};
- const fits=cost=>usage.vertices+cost.vertices<=budget.vertices&&usage.draws+cost.draws<=budget.draws;
+ const fits=cost=>usage.vertices+cost.vertices+reserved.vertices<=budget.vertices&&usage.draws+cost.draws+reserved.draws<=budget.draws;
  for(const {item} of priority){
   if(usage.models>=budget.models)break;
   const preferred=item.preferredDetail??item.desiredDetail;
@@ -48,7 +48,7 @@ export function planLandmarkStream(items,position,{mobile=false}={}){
   const closestNear=item===ranked[0]?.item&&preferred==='near'&&item.costs?.near;
   const detail=hasMedium(item)?(closestNear&&fits(closestNear)?'near':'medium'):preferred;
   const cost=item.costs?.[detail]||item.cost||{vertices:0,draws:0};
-  if(chosen.length&&!fits(cost))continue;
+  if(!fits(cost))continue;
   chosen.push({item,detail,preferred,cost});usage.models++;usage.vertices+=cost.vertices;usage.draws+=cost.draws;
  }
  for(const {item} of ranked){
@@ -58,7 +58,7 @@ export function planLandmarkStream(items,position,{mobile=false}={}){
   if(fits(extra)){usage.vertices+=extra.vertices;usage.draws+=extra.draws;entry.detail='near';entry.cost=cost;}
  }
  const selected=chosen.map(entry=>{entry.item.desiredDetail=entry.detail;return entry.item;}),keep=new Set(selected);
- return {selected,evict:items.filter(i=>i.model&&!keep.has(i)),next:selected.find(i=>!i.model)||selected.find(i=>i.desiredDetail&&i.detail!==i.desiredDetail),usage,budget};
+ return {selected,evict:items.filter(i=>i.model&&!keep.has(i)),next:selected.find(i=>!i.model)||selected.find(i=>i.desiredDetail&&i.detail!==i.desiredDetail),usage,budget,reserved};
 }
 
 // A bounded ring collects CPU submission and frame interval samples without

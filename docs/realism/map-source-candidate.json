@@ -1,0 +1,16 @@
+{
+  "url": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+  "checksumUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf.md5",
+  "providerPage": "https://download.geofabrik.de/africa/ghana.html",
+  "providerDataThrough": "2026-10-22T20:21:33Z",
+  "expectedBytes": 116552765,
+  "reviewed": "2026-10-23",
+  "file": ".cache/city-production/sources/ghana-261022.osm.pbf",
+  "bytes": 116552765,
+  "md5": "b11f18d394f8688288643c313aab417a",
+  "sha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "providerLastModified": "Fri, 23 Oct 2026 01:55:01 GMT",
+  "checksumVerified": true,
+  "preparedOnly": true,
+  "note": "Fresh source downloaded and pinned. Existing published map URLs, route graph, saved players and geometry have not been replaced."
+}

@@ -3,6 +3,7 @@ import {createMahamaNeighbourhood} from './mahama-neighbourhood.js';
 import {areaLocal} from './mahama-neighbourhood-data.js';
 import {CASTLE_BUILDINGS,ASOM_NATIVE_GARDENS,ASOM_FRAME,ASOM_NAVIGATION,asomPoint,ASOM_POTS,ASOM_MARKERS,ASOM_LAMPS,ASOM_SEATS,ASOM_TREES,CASTLE_ROAD_TREES} from './castle-asomdwe-data.js';
 import {ASOM_GROUND,CASTLE_VERGES,ASOM_WALLS} from './castle-asomdwe-layout.js';
+import {asomUrnGeometry,asomMarkerGeometry,asomGardenTexture} from './asomdwe-garden.js';
 let pavingTexture;
 function memorialPaving(){if(pavingTexture)return pavingTexture;const n=128,a=new Uint8Array(n*n*4);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const i=(y*n+x)*4,v=x<1||y<1?226:240;a[i]=a[i+1]=a[i+2]=v;a[i+3]=255;}const t=new T.DataTexture(a,n,n);t.name='worldfolk-asomdwe-paving';t.wrapS=t.wrapT=T.RepeatWrapping;t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=true;t.anisotropy=4;t.userData.shared=true;t.colorSpace=T.SRGBColorSpace;t.needsUpdate=true;pavingTexture=t;return t;}
 // Original meshes from the 2026/2023 photo brief. No reference pixels/textures.
@@ -50,10 +51,20 @@ export function createCastleAsomdwe(site,{detail='near'}={}){
  if(!medium)for(let i=-4;i<=4;i++)if(Math.abs(i)>0){const x=i*5.25,z=3.57;const ribbon=[[-.65,1.75],[-.8,1.65],[-.65,1.45],[-.42,.4],[-.15,.3],[.15,.3],[.42,.4],[.65,1.45],[.8,1.65],[.65,1.75]];for(let j=1;j<ribbon.length;j++)line(dark,pt(x+ribbon[j-1][0],ribbon[j-1][1],z),pt(x+ribbon[j][0],ribbon[j][1],z),.075);}
  for(const [i,p] of ASOM_POTS.entries()){
   if(medium&&i>=4)continue;
-  const pot=material('#aa7955','paint');mesh(new T.CylinderGeometry(.7,.4,1.25,medium?6:10),pot,p.x,.7,p.z);if(!medium)mesh(new T.TorusGeometry(.67,.07,4,12),white,p.x,1.36,p.z).rotation.x=Math.PI/2;
-  if(!medium)for(let j=0;j<7;j++){const a=j*Math.PI*2/7,q=pt(p.x,1.5,p.z),r=pt(p.x+Math.cos(a)*.75,1.85,p.z+Math.sin(a)*.75),s=pt(p.x+Math.cos(a+.4)*1.1,1.5,p.z+Math.sin(a+.4)*1.1);surface([[q,r,s]],grass);}
+  const pot=material('#aa7955','paint');pot.map=asomGardenTexture('clay');mesh(asomUrnGeometry({medium}),pot,p.x,0,p.z);
+  if(!medium){
+   mesh(asomUrnGeometry({collar:true}),white,p.x,0,p.z);
+   const soilTop=mesh(new T.CircleGeometry(.55,8),soil,p.x,1.28,p.z);soilTop.rotation.x=-Math.PI/2;
+   mesh(new T.CylinderGeometry(.025,.04,.53,4),material('#7b715c','wood'),p.x,1.53,p.z);
+   const leaf=material('#719345','foliage');leaf.map=asomGardenTexture('leaves');
+   for(const [dx,y,dz,w] of [[-.18,1.64,.04,.62],[.13,1.88,-.04,.48]]){
+    const geometry=new T.IcosahedronGeometry(1,0),positions=geometry.attributes.position,normals=geometry.attributes.normal;
+    for(let j=0;j<positions.count;j++)normals.setXYZ(j,positions.getX(j),positions.getY(j),positions.getZ(j));
+    const crown=mesh(geometry,leaf,p.x+dx,y,p.z+dz);crown.scale.set(w,.16,w*.82);crown.rotation.y=i*.71;
+   }
+  }
  }
- if(!medium)for(const p of ASOM_MARKERS){box(dark,1.4,1.1,1.4,p.x,.6,p.z);const cap=box(dark,1.4,.22,1.5,p.x,1.22,p.z);cap.rotation.x=-.25;}
+ if(!medium)for(const p of ASOM_MARKERS){const marker=mesh(asomMarkerGeometry(),dark,p.x,0,p.z);marker.rotation.y=yaw;}
  // Original, simplified bust on a dark plinth; exact portrait likeness is provisional.
  box(dark,1.8,1.5,1.7,-12,.8,-5);const torso=mesh(medium?new T.IcosahedronGeometry(1,0):new T.SphereGeometry(1,16,10),bronze,-12,2,-5);torso.scale.set(.72,.75,.38);mesh(new T.CylinderGeometry(.2,.24,.3,8),bronze,-12,2.5,-5);const head=mesh(medium?new T.IcosahedronGeometry(1,0):new T.SphereGeometry(1,16,12),bronze,-12,2.98,-5);head.scale.set(.33,.45,.32);const nose=mesh(new T.SphereGeometry(.09,6,4),bronze,-12,2.97,-5.31);nose.scale.z=1.5;
  if(!medium){for(const side of [-1,1])surface([[pt(-12,2.1,-5.38),pt(-12+side*.46,2.4,-5.27),pt(-12+side*.16,2.6,-5.27)]],gold);k.sign('JOHN EVANS ATTA MILLS',2.2,...pt(-12,1,-5.87),yaw+Math.PI);}

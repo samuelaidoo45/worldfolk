@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "valco-supermarket-roadside-paving",
+  "reviewed": "2026-11-09",
+  "referenceReview": "docs/realism/valco-finite-kerb-review.json",
+  "referenceSource": "docs/realism/valco-finite-kerb-source.json",
+  "nativeRoadId": 514454853,
+  "endInsetMetres": 0.4,
+  "roadsideInsetMetres": 0.5,
+  "selectedDepthMetres": 4,
+  "roadMarginMetres": 0.32,
+  "colour": "#a8a394",
+  "visualOffsetMetres": 0.017,
+  "gameplayFloorMetres": 0,
+  "extentBasis": "Selected connected northern/eastern interlocking apron coverage from the retained dated views. The original finite western work frame remains an anchor; clipping and explicit unbuilt holds restrict the connection. Cut edges are not surveyed material boundaries. Camera/road datum and current condition remain uncertain.",
+  "unobservedFacadeCorrection": {
+    "sourceId": 878693900,
+    "observedFaces": [
+      0,
+      3
+    ],
+    "unobservedFacesNeutral": true,
+    "reason": "No reference observation establishes windows or fascia on the remaining faces. Preserve native body, roof, observed facades, solar arrays and collision."
+  },
+  "currentConditionAccepted": false,
+  "physicalOuterBoundaryVerified": false,
+  "raisedKerbBuilt": false,
+  "drainBuilt": false,
+  "terrainEnabled": false,
+  "privateAccessAdded": false,
+  "connection": {
+    "enabled": true,
+    "innerSource": "public/game/valco-main-forecourt-data.js",
+    "bodySource": "public/game/valco-supermarket-main-data.js",
+    "treeHoldSource": "docs/realism/valco-outer-forecourt-review.json",
+    "treeWorkHoldHalfSizeMetres": 3,
+    "treeWorkHoldBasis": "Conservative unbuilt work exclusion around the rejected two-ray root hypothesis. This is not an accepted tree placement or physical soil/grass bed.",
+    "coverageBasis": "Selected exterior envelope connects the historically observed northern road-facing paving to the existing southeastern shop-porch paving. November2018 and August2024 show interlocking surfaces on these public-facing approaches; hidden/occluded edges remain estimated. Native bodies, porch solids, previously authored ground, retained roads and the tree work hold are excluded. The work envelope is not a surveyed full material/property boundary.",
+    "textureBasis": "Offline clipping into the existing inner-forecourt UV cells keeps the same approximate paver scale and all sampling inside the original atlas slot.",
+    "route": [
+      [
+        -0.1969327,
+        5.551077
+      ],
+      [
+        -0.196925,
+        5.55106
+      ],
+      [
+        -0.196889,
+        5.551024
+      ],
+      [
+        -0.196845,
+        5.551005
+      ],
+      [
+        -0.196805,
+        5.550993
+      ]
+    ],
+    "innerImageSource": "docs/realism/valco-main-forecourt-source.json",
+    "roadNodeExclusion": {
+      "sides": 32,
+      "basis": "Circumscribed minimum-clearance masks around retained carriageway nodes close the gaps between straight segment strips. These are conservative non-paving exclusions, not rendered kerbs or surveyed road widening."
+    }
+  },
+  "additionalNeutralFacadeCorrections": [
+    1764985646,
+    1215731858,
+    1215731860
+  ]
+}

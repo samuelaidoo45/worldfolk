@@ -1,0 +1,16 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {createScenery} from '../../public/game/scenery.js';
+import {CIVIC_ROADS} from '../../public/game/independence-neighbourhood-map.js';
+import {FINANCE_ROAD_PRESENTATION as profile} from '../../public/game/finance-road-presentation-data.js';
+const position=[-.19685,5.54915];
+const features=CIVIC_ROADS.map(({id,coordinates,...properties})=>({id,properties,geometry:{type:'LineString',coordinates}}));
+const sample=roads=>{const scene=createScenery({querySourceFeatures:()=>roads},{collision:()=>false,findOpen:p=>p});scene.update(position);return scene.items;};
+const control=features.map(f=>profile.roadIds.includes(f.id)?{...f,id:f.id+1000000000}:f);
+const baseline=sample(control),retained=sample(features),held=baseline.filter(i=>!retained.some(r=>r.id===i.id));
+if(held.length!==3||JSON.stringify(held.map(i=>i.kind).sort())!=='["billboard","billboard","lamp"]')throw Error('Native-road candidate distribution changed; review the bounded furniture fixture.');
+if(JSON.stringify(retained)!==JSON.stringify(baseline.filter(i=>!held.includes(i))))throw Error('Unrelated placements/advertising slots moved.');
+const files=['scripts/realism/audit-finance-road-furniture.mjs','public/game/scenery.js','public/game/traffic-signals.js','public/game/road-presentation.js','public/game/road-cache.js','public/game/finance-road-presentation-data.js','public/game/independence-neighbourhood-map.js','docs/realism/finance-road-presentation.seed.json','docs/realism/finance-road-access-review.json'];
+const result={schemaVersion:1,id:'finance-road-furniture-source-hold',blockId:profile.blockId,reviewedOn:profile.reviewedOn,sourceRoadIds:profile.roadIds,bounds:profile.bounds,referenceIds:profile.referenceIds,historicalFrame:profile.historicalGroundReview,rights:'Native OSM data: ODbL1.0, OpenStreetMap contributors. Google research frame is not a runtime texture licence.',fixture:{position,geometry:'Actual pinned CIVIC native roads; held-way IDs replaced only in the control to expose the procedural baseline.',collision:'No-obstacle stub: candidate accounting, not observed live rendered counts or clearance acceptance.',baselineCandidates:baseline.length,retainedCandidates:retained.length,held,retained},claims:{nativeGeometryChanged:false,neighbourPlacementsChanged:false,authoredUtilitiesChanged:false,serviceRecordsChanged:false,newGpuResources:false,physicalAbsenceVerified:false,currentAppearanceVerified:false,browserVisualAccepted:false,wholeBlockAccepted:false},limits:['January2016 images cannot establish current/full-street lighting, signage or billboard absence.','Native road nodes do not provide an exhaustive street-light census.','Simulated junction phases remain on unreviewed roads. Basic collision/yielding remains authoritative.','Held candidates retain density/advertising-selection slots; no replacement poles or ads migrate to neighbours.'],sourceSha256:Object.fromEntries(files.map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]))};
+writeFileSync('docs/realism/finance-road-furniture.json',JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({baseline:baseline.length,retained:retained.length,held:held.map(i=>i.kind),currentAppearanceVerified:false}));

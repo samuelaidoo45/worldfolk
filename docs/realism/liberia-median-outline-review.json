@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "horizontal-cap-section-estimate-ground-and-road-alignment-open",
+  "registration": {
+    "imageSize": [
+      1728,
+      958
+    ],
+    "origin": [
+      -0.198612,
+      5.550879
+    ],
+    "originPixel": [
+      700,
+      420
+    ],
+    "xAxisMetres": [
+      0.07423465094841042,
+      0.00006746666655624956
+    ],
+    "yAxisMetres": [
+      2.3288576454488616e-15,
+      -0.07404466666660496
+    ],
+    "longitudeScale": 110797.9864901597,
+    "metresPerPixel": [
+      0.07423468160626424,
+      0.07404466666660496
+    ],
+    "maximumMetresPerPixel": 0.07424047047282091,
+    "anisotropy": 0.002566220474931047,
+    "orthogonality": 0.0009088294728837578,
+    "withheld": [
+      {
+        "pixel": [
+          500,
+          650
+        ],
+        "position": [
+          -0.198746,
+          5.550726
+        ],
+        "residualMetres": 0.011806666622625528
+      }
+    ],
+    "maxWithheldResidualMetres": 0.011806666622625528,
+    "absoluteAccuracyMetres": null,
+    "independentSurvey": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "positions": [
+    [
+      -0.19859927000000002,
+      5.5509461918181815
+    ],
+    [
+      -0.19859927000000002,
+      5.550952178181818
+    ],
+    [
+      -0.19859726000000003,
+      5.550956170909091
+    ],
+    [
+      -0.19859257000000002,
+      5.550959500909091
+    ],
+    [
+      -0.19858788000000002,
+      5.55096017030303
+    ],
+    [
+      -0.19858386,
+      5.550958178484849
+    ],
+    [
+      -0.19858051000000002,
+      5.550954190606061
+    ],
+    [
+      -0.19857783,
+      5.550946211212121
+    ],
+    [
+      -0.19856376,
+      5.550912301212121
+    ],
+    [
+      -0.19854768,
+      5.550874402121212
+    ],
+    [
+      -0.19853428,
+      5.550841821818182
+    ],
+    [
+      -0.19855036,
+      5.550836486060606
+    ],
+    [
+      -0.19856376,
+      5.550871726969697
+    ],
+    [
+      -0.19857716,
+      5.5509049724242425
+    ],
+    [
+      -0.19858989000000002,
+      5.550932897272728
+    ],
+    [
+      -0.19859525,
+      5.550941539393939
+    ],
+    [
+      -0.19859927000000002,
+      5.5509461918181815
+    ]
+  ],
+  "edges": [
+    {
+      "from": [
+        -0.19859927000000002,
+        5.5509461918181815
+      ],
+      "to": [
+        -0.19859927000000002,
+        5.550952178181818
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19859927000000002,
+        5.550952178181818
+      ],
+      "to": [
+        -0.19859726000000003,
+        5.550956170909091
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19859726000000003,
+        5.550956170909091
+      ],
+      "to": [
+        -0.19859257000000002,
+        5.550959500909091
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19859257000000002,
+        5.550959500909091
+      ],
+      "to": [
+        -0.19858788000000002,
+        5.55096017030303
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19858788000000002,
+        5.55096017030303
+      ],
+      "to": [
+        -0.19858386,
+        5.550958178484849
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19858386,
+        5.550958178484849
+      ],
+      "to": [
+        -0.19858051000000002,
+        5.550954190606061
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19858051000000002,
+        5.550954190606061
+      ],
+      "to": [
+        -0.19857783,
+        5.550946211212121
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19857783,
+        5.550946211212121
+      ],
+      "to": [
+        -0.19856376,
+        5.550912301212121
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19856376,
+        5.550912301212121
+      ],
+      "to": [
+        -0.19854768,
+        5.550874402121212
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19854768,
+        5.550874402121212
+      ],
+      "to": [
+        -0.19853428,
+        5.550841821818182
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19853428,
+        5.550841821818182
+      ],
+      "to": [
+        -0.19855036,
+        5.550836486060606
+      ],
+      "kind": "artificial-review-cut"
+    },
+    {
+      "from": [
+        -0.19855036,
+        5.550836486060606
+      ],
+      "to": [
+        -0.19856376,
+        5.550871726969697
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19856376,
+        5.550871726969697
+      ],
+      "to": [
+        -0.19857716,
+        5.5509049724242425
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19857716,
+        5.5509049724242425
+      ],
+      "to": [
+        -0.19858989000000002,
+        5.550932897272728
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19858989000000002,
+        5.550932897272728
+      ],
+      "to": [
+        -0.19859525,
+        5.550941539393939
+      ],
+      "kind": "selected-physical-edge-estimate"
+    },
+    {
+      "from": [
+        -0.19859525,
+        5.550941539393939
+      ],
+      "to": [
+        -0.19859927000000002,
+        5.5509461918181815
+      ],
+      "kind": "selected-physical-edge-estimate"
+    }
+  ],
+  "areaSquareMetres": 25.87012139900626,
+  "selectionAllowanceMetres": 0.29696188189128364,
+  "selectionAllowanceExcludesGeoreferencingAndIdentity": true,
+  "artificialReviewCuts": 1,
+  "wholeMedianTraced": false,
+  "sourceRoadGeometryChanged": false,
+  "roadWidthsChanged": false,
+  "roadEnvelopeReview": [
+    {
+      "roadId": 514875713,
+      "nativeVertices": 13,
+      "minimumSampledMarginMetres": -2.214128797482112,
+      "overlappingBoundarySamples": 22,
+      "defaultWidthMetres": 11,
+      "sampledOnly": true
+    },
+    {
+      "roadId": 521717607,
+      "nativeVertices": 2,
+      "minimumSampledMarginMetres": -2.287301528862318,
+      "overlappingBoundarySamples": 42,
+      "defaultWidthMetres": 11,
+      "sampledOnly": true
+    },
+    {
+      "roadId": 522486267,
+      "nativeVertices": 5,
+      "minimumSampledMarginMetres": -1.6434436844457743,
+      "overlappingBoundarySamples": 74,
+      "defaultWidthMetres": 11,
+      "sampledOnly": true
+    }
+  ],
+  "physicalMedianConstructed": false,
+  "groundHeights": null,
+  "loweredCrossingProfile": null,
+  "nativeOwnershipAssigned": false,
+  "currentAppearanceAccepted": false,
+  "runtimeActivationAllowed": false,
+  "inputSha256": {
+    "docs/realism/liberia-median-outline-source.json": "24650759d5e44d720a6fe4f19d726de5c80aded0e73bd31ccaa815c2bbe8b4fa",
+    "scripts/realism/build-liberia-median-outline.mjs": "d85a1249c76d186b9a9526462af0cdfe68fcdd4792660b11c869c9287304e724",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "public/game/motion.js": "1da47d552091a166ef666e92c7cd100f0804697c57f98cfc9593237b3bd116e4",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    "docs/realism/liberia-median-ground-source.json": "1b66c7bbd5eafce2b52489fd69654e7a87140674a96575e072af3e3ffe52a448",
+    ".cache/city-liberia-median-outline/source.jpg": "65d19f4bfad227654c0f38bd9d9146263e24a07cdf789c0f5cec5c6476bf03ac",
+    ".cache/city-liberia-median-outline/control1.jpg": "41903d8d99391f9df87e3afe6513408bebcd1c623c8b256bfdb0aaa7d834029b",
+    ".cache/city-liberia-median-outline/control2.jpg": "132a24172501b1382e283883799e0ddc3fc579f0fb4f4e291a6d71f56adb6659",
+    ".cache/city-liberia-median-outline/control3.jpg": "e2c5ce5788625468541e7ac1911458a7196d31537475071eb3697c7ce952fd04",
+    ".cache/city-liberia-median-outline/control4.jpg": "baf1fab403bca0fdc0f29a11846d62210146392dfcd55a11b9ab8936423b963f"
+  }
+}

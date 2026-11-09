@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "docs/realism/valco-outer-forecourt-source.json",
+  "inputs": {
+    "docs/realism/valco-outer-forecourt-source.json": "4bbf3c300347d396584b96bec1163fcbb2276319f5bb5190c2fa737c3ce4b165",
+    "scripts/realism/audit-valco-outer-forecourt.mjs": "152eac84b89974efea3565f1036c6ba65907f7d6320cd4724a587abeb82c4c1e",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865",
+    "scripts/city/panorama-resection.mjs": "f90804565fc0d51e68956f604da40fb29a8d227562904e188a3f6dc7b6f52e4d",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    ".cache/city-valco-supermarket/west-southeast.jpg": "9b78c3f6544f9f83ad34feeae2784a145444d453dbede3aada7eb741546db777",
+    ".cache/city-valco-outer/middle-south.jpg": "f6121e093d5f4d94be692eacebe4a998d4e9c257b3ccdecc33f2b447660d9416",
+    ".cache/city-valco-outer/dates-witness.jpg": "d1050f049a71a02708efe57f73db776b7a2972ab71a1f7cfcb99c07f0c0b7f0d"
+  },
+  "reviewed": "2026-11-08",
+  "middleFrame": {
+    "format": "jpeg",
+    "imageDimensions": [
+      1728,
+      902
+    ],
+    "viewport": [
+      1728,
+      902
+    ],
+    "frameMatches": true,
+    "opticsCalibrated": false
+  },
+  "twoRayHypothesis": {
+    "position": [
+      -0.19685191970441904,
+      5.551058487293075
+    ],
+    "horizontalResidualsMetres": [
+      8.881784197001252e-16,
+      0
+    ],
+    "maxHorizontalResidualMetres": 8.881784197001252e-16,
+    "independentThirdRay": false,
+    "perCamera": [
+      {
+        "cameraId": "east-south",
+        "forwardMetres": 12.733107363806445,
+        "relativeHeightMetres": -2.3031654028484296
+      },
+      {
+        "cameraId": "west-southeast",
+        "forwardMetres": 17.518560657989255,
+        "relativeHeightMetres": -2.446467997437361
+      }
+    ],
+    "relativeHeightSpreadMetres": 0.14330259458893124,
+    "status": "relative-consistency-only",
+    "cameraLevelDatumVerified": false,
+    "absoluteAccuracyMetres": null,
+    "opticsCalibrated": false,
+    "groundHeightAssigned": null,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "independentThirdOrigin": {
+    "accepted": false,
+    "rejection": "Inconsistent control; inspect correspondence rather than force a fit",
+    "picks": [
+      [
+        1081,
+        615
+      ],
+      [
+        418,
+        584
+      ],
+      [
+        515,
+        579
+      ]
+    ],
+    "maximumResidualMetres": 0.2,
+    "note": "Tentative broad/occluded trunk-root picks; third origin is a correspondence check, not a surveyed point. Do not adjust picks to force a fit."
+  },
+  "kerb": "The two earlier visible finite kerb segments do not overlap in longitude. Infinite-line extrapolation across the unobserved gap is not physical edge evidence. No averaged polygon or new material boundary is permitted.",
+  "pwdTree": "Separate January2016 three-ray PWD trunk still intersects native low wing1762890744; do not relocate it through the wall or carve the native contour.",
+  "currentConditionAccepted": false,
+  "runtimeActivationAllowed": false,
+  "averagedPolygonCreated": false,
+  "sourcePixelsShipped": false
+}

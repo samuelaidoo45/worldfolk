@@ -19,3 +19,89 @@ targetRules = ["generic-api-key"]
 paths = ['''(?:^|/)docs/realism/coverage-work-items\.csv$''']
 regexTarget = "secret"
 regexes = ['''^cafe/gym/parking$''']
+
+# 9 November 2026: exact SHA-256 source pins, verified against their named files.
+# Full scanner match AND containing path must match; credentials stay scanned.
+
+[[allowlists]]
+description = "Exact verified source-checksum records in docs/realism/finance-road-furniture.json"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)docs/realism/finance-road-furniture\.json$''']
+regexTarget = "match"
+regexes = [
+  '''^finance-road-access-review\.json": "cc2258f9a385ede75b5c6933c8e7909358edddfb73f0643c1390157c6afbc24d"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in docs/realism/map-route-retention-controls.json"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)docs/realism/map-route-retention-controls\.json$''']
+regexTarget = "match"
+regexes = [
+  '''^airport-access-data\.js": "c4067b790ab2eb469a5d15be777645ba7703f953562a86620cfd5dd3757bb11f"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in docs/realism/public-entry-clearance.json"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)docs/realism/public-entry-clearance\.json$''']
+regexTarget = "match"
+regexes = [
+  '''^airport-access-data\.js": "c4067b790ab2eb469a5d15be777645ba7703f953562a86620cfd5dd3757bb11f"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in docs/realism/saved-reference-catalog.json"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)docs/realism/saved-reference-catalog\.json$''']
+regexTarget = "match"
+regexes = [
+  '''^airport-access-data\.js": "c4067b790ab2eb469a5d15be777645ba7703f953562a86620cfd5dd3757bb11f"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in docs/realism/areas/osu-civic-frontage-survey.json"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)docs/realism/areas/osu-civic-frontage-survey\.json$''']
+regexTarget = "match"
+regexes = [
+  '''^starlets-road-access-review\.json": "50800bbd606dae3489d7a82ced6bbb9887e2268598b0b357b5588bdf4052fbb5"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in docs/realism/city-production-state.json"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)docs/realism/city-production-state\.json$''']
+regexTarget = "match"
+regexes = [
+  '''^airport-access-data\.js": "c4067b790ab2eb469a5d15be777645ba7703f953562a86620cfd5dd3757bb11f"$''',
+  '''^finance-road-access-review\.json": "cc2258f9a385ede75b5c6933c8e7909358edddfb73f0643c1390157c6afbc24d"$''',
+  '''^finance-road-access-review\.md": "e88f5738f414ea9c5ac67d760b8370855f0fe16c3a9f8f5519cab26b7ec72f4b"$''',
+  '''^valco-southwest-tree-access\.md": "90fc91cbd9e425e76a3594c77f5c8ec89450b61d6af6bb12cf0d279c4c069380"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in public/game/finance-road-presentation-data.js"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)public/game/finance-road-presentation-data\.js$''']
+regexTarget = "match"
+regexes = [
+  '''^finance-road-access-review\.json":"cc2258f9a385ede75b5c6933c8e7909358edddfb73f0643c1390157c6afbc24d"$''',
+]
+
+[[allowlists]]
+description = "Exact verified source-checksum records in public/game/starlets-road-presentation-data.js"
+condition = "AND"
+targetRules = ["generic-api-key"]
+paths = ['''(?:^|/)public/game/starlets-road-presentation-data\.js$''']
+regexTarget = "match"
+regexes = [
+  '''^starlets-road-access-review\.json":"50800bbd606dae3489d7a82ced6bbb9887e2268598b0b357b5588bdf4052fbb5"$''',
+]

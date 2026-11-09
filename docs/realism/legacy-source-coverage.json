@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "status": "legacy-source-coverage-classified-not-migrated",
+  "mapActivationAccepted": false,
+  "activeSourceSha256": "0b4f9f78d1fa2d1f8bb7c1772c7bfc139a00a0cf9c92bed15f7b367346052a1c",
+  "activeBounds": [
+    -0.4,
+    5.4,
+    0.12,
+    5.83
+  ],
+  "nativeRegionBounds": [
+    -0.5197049,
+    5.4706519,
+    0.6722593,
+    6.1076145
+  ],
+  "nativeRegionInputSha256": "95715940a703d39ea81b6c67ceccc10b85e803a9787ad47a0e1142f1d8a5c231",
+  "sourceArchivesSha256": {
+    "source-building-0.geojson.gz": "3c6c43ebb0b031118bc9299f1df727618e03aadf0f06ae096ad085387942f6c9",
+    "source-building-1.geojson.gz": "d2b989412bd503e82230781cfe671a77db4b3f2a1a896d1389c70bb493747f49",
+    "source-building-2.geojson.gz": "b2e91ffb5773837fa9f32d5a7193c360d4c84e21018e02012702ae8e552d49a7",
+    "source-building-3.geojson.gz": "d7e61195ae4252dac241bd21e2708ad9931a512d338210599ad660125591a1d1",
+    "source-building-4.geojson.gz": "5b8fda3c8b21eeaaa46811a4fdc2c45156370c3c354ee6c9a36f7670b6797e83",
+    "source-building-5.geojson.gz": "39c1ec5f5a63847c4a98398c09dbc1cc3e0c940ea08978125bd84c23ea22c5da",
+    "source-building-6.geojson.gz": "4c22a49b128efe046ae1325f43f1e15509c6ae60f9a8af202dae05f9fe32b69c",
+    "source-building-7.geojson.gz": "831d95fdf4a2824d6db79079f4ec1742cc7cfd8d7adbb89bfc181a2f08b1c87c",
+    "source-building-8.geojson.gz": "579ec7c06e468cb823fdac8f8ec2cd4e117c5fa2fc406ee62229365b5e6d9de6",
+    "source-building-9.geojson.gz": "320012899fd9dec6e5f99186a8c9fa54ca7fb0a388ee063981eb0f27c309f31b",
+    "source-building-10.geojson.gz": "5280badbd0b034aff10a88cc93559b1c0eda1e5e7a719c4574d0d1748b9494c6",
+    "source-building-11.geojson.gz": "34516743e4a075a7600f56de4a06b675e67f314caa8720eb2ecb4cbe0853bc2b",
+    "source-building-12.geojson.gz": "0af21092cb0c02c1e05dba428a57cd0460d3f4efd4b28c4dab18a1fb23284640",
+    "source-building-13.geojson.gz": "61101d00b00e8361186d90673debef9fb7ba26f09e4b97c99da1e32b0d92dba8",
+    "source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    "source-landuse-0.geojson.gz": "7495f4bce47555cc01e1950b37215adbc36205e90e7e43e1a95d93b6620c0135",
+    "source-water-0.geojson.gz": "fe4a14932a5b51a8c6dac84243f4e103dd2fccc595444787c9214412cc0c7048",
+    "source-waterway-0.geojson.gz": "6aa79b2dcac3b49650c9a846754de9ebf7be9b19905bb045417885cf220aa787",
+    "source-poi-0.geojson.gz": "4d580b90f100ddea5f7c7cf30bd38bbbd748a406d0bfdedd4536dcae83cc044f",
+    "source-place-0.geojson.gz": "1325e48e492d4270ca7df24a6247e3413231da69cad8b4534615c5fe4ecf7ef9"
+  },
+  "auditRecipeSha256": "5a0c16c0f935a493c6cce405a220ab1914c4829d9b3eee8fc6a6ae52c7f60155",
+  "counts": {
+    "building": {
+      "inside-region": 661991,
+      "outside-region": 2224,
+      "crosses-region": 3
+    },
+    "road": {
+      "inside-region": 96988,
+      "outside-region": 2893,
+      "crosses-region": 88
+    },
+    "landuse": {
+      "inside-region": 2604,
+      "outside-region": 121,
+      "crosses-region": 19
+    },
+    "water": {
+      "inside-region": 681,
+      "crosses-region": 1
+    },
+    "waterway": {
+      "inside-region": 2629,
+      "crosses-region": 3,
+      "outside-region": 6
+    },
+    "poi": {
+      "inside-region": 11529,
+      "outside-region": 58
+    },
+    "place": {
+      "inside-region": 403,
+      "outside-region": 48
+    }
+  },
+  "examples": {
+    "building:outside-region": [
+      {
+        "publishedId": 532201858,
+        "name": "Berekuso Police Station",
+        "bounds": [
+          -0.2240789,
+          5.7621736,
+          -0.2239099,
+          5.7623444
+        ]
+      },
+      {
+        "publishedId": 769435838,
+        "name": "",
+        "bounds": [
+          -0.2107684,
+          5.7826079,
+          -0.210483,
+          5.7827688
+        ]
+      },
+      {
+        "publishedId": 793106236,
+        "name": "",
+        "bounds": [
+          -0.1870042,
+          5.8182351,
+          -0.1868061,
+          5.8185329
+        ]
+      },
+      {
+        "publishedId": 11914809,
+        "name": "",
+        "bounds": [
+          -0.1813944,
+          5.806356,
+          -0.1808835,
+          5.8067381
+        ]
+      },
+      {
+        "publishedId": 793375854,
+        "name": "",
+        "bounds": [
+          -0.1821818,
+          5.8063625,
+          -0.1819576,
+          5.8065102
+        ]
+      },
+      {
+        "publishedId": 793375856,
+        "name": "",
+        "bounds": [
+          -0.1823964,
+          5.8066775,
+          -0.182252,
+          5.8067837
+        ]
+      },
+      {
+        "publishedId": 793375858,
+        "name": "",
+        "bounds": [
+          -0.1823678,
+          5.8056903,
+          -0.1821436,
+          5.8058381
+        ]
+      },
+      {
+        "publishedId": 793375860,
+        "name": "",
+        "bounds": [
+          -0.1826944,
+          5.8060366,
+          -0.1824703,
+          5.8061843
+        ]
+      }
+    ],
+    "building:crosses-region": [
+      {
+        "publishedId": 1181728570,
+        "name": "",
+        "bounds": [
+          -0.333194,
+          5.7770337,
+          -0.3329922,
+          5.7772295
+        ]
+      },
+      {
+        "publishedId": 1181728572,
+        "name": "",
+        "bounds": [
+          -0.3334287,
+          5.7771204,
+          -0.333069,
+          5.7774856
+        ]
+      },
+      {
+        "publishedId": 1181728574,
+        "name": "",
+        "bounds": [
+          -0.3336044,
+          5.7770013,
+          -0.3331966,
+          5.7774158
+        ]
+      }
+    ],
+    "road:outside-region": [
+      {
+        "publishedId": 13286035,
+        "name": "St. Johns - Dome - Kwabenya - Brekusu Road",
+        "bounds": [
+          -0.2298988,
+          5.7531894,
+          -0.1867877,
+          5.8140458
+        ]
+      },
+      {
+        "publishedId": 136875517,
+        "name": "",
+        "bounds": [
+          -0.1849544,
+          5.8274139,
+          -0.184558,
+          5.8281468
+        ]
+      },
+      {
+        "publishedId": 163557363,
+        "name": "",
+        "bounds": [
+          -0.3659955,
+          5.8023042,
+          -0.3595964,
+          5.8177055
+        ]
+      },
+      {
+        "publishedId": 164046010,
+        "name": "Ohene Djan High Street",
+        "bounds": [
+          -0.3526946,
+          5.8090725,
+          -0.3478845,
+          5.8124221
+        ]
+      },
+      {
+        "publishedId": 164546630,
+        "name": "Nsawam Road",
+        "bounds": [
+          -0.3643114,
+          5.8177055,
+          -0.3642239,
+          5.8181188
+        ]
+      },
+      {
+        "publishedId": 164546631,
+        "name": "",
+        "bounds": [
+          -0.364905,
+          5.818037,
+          -0.3645498,
+          5.8191584
+        ]
+      },
+      {
+        "publishedId": 164546632,
+        "name": "",
+        "bounds": [
+          -0.3654894,
+          5.8264258,
+          -0.3646870196788801,
+          5.83
+        ]
+      },
+      {
+        "publishedId": 167071510,
+        "name": "",
+        "bounds": [
+          -0.3723621,
+          5.7697317,
+          -0.3355554,
+          5.7858017
+        ]
+      }
+    ],
+    "road:crosses-region": [
+      {
+        "publishedId": 20394288,
+        "name": "",
+        "bounds": [
+          -0.3158435,
+          5.7645592,
+          -0.2688646,
+          5.8131531
+        ]
+      },
+      {
+        "publishedId": 20394760,
+        "name": "",
+        "bounds": [
+          -0.2455509,
+          5.7758035,
+          -0.2321868,
+          5.8235479
+        ]
+      },
+      {
+        "publishedId": 161867300,
+        "name": "",
+        "bounds": [
+          -0.2598459,
+          5.7618345,
+          -0.2422826,
+          5.7793736
+        ]
+      },
+      {
+        "publishedId": 168208962,
+        "name": "",
+        "bounds": [
+          -0.3912907,
+          5.7577982,
+          -0.3648233,
+          5.8050451
+        ]
+      },
+      {
+        "publishedId": 226555426,
+        "name": "Hebron-Aburi Road",
+        "bounds": [
+          -0.3267333,
+          5.7716831,
+          -0.3005362,
+          5.8077226
+        ]
+      },
+      {
+        "publishedId": 378633336,
+        "name": "",
+        "bounds": [
+          -0.2222545,
+          5.7420795,
+          -0.218193,
+          5.7443652
+        ]
+      },
+      {
+        "publishedId": 384717928,
+        "name": "",
+        "bounds": [
+          -0.2104548,
+          5.7640995,
+          -0.198169,
+          5.7822305
+        ]
+      },
+      {
+        "publishedId": 384718998,
+        "name": "",
+        "bounds": [
+          -0.2453242,
+          5.7763189,
+          -0.2353934,
+          5.7807816
+        ]
+      }
+    ],
+    "landuse:outside-region": [
+      {
+        "publishedId": 323734572,
+        "name": "",
+        "bounds": [
+          -0.2406505,
+          5.7652808,
+          -0.2362625,
+          5.7698146
+        ]
+      },
+      {
+        "publishedId": 323734584,
+        "name": "",
+        "bounds": [
+          -0.2372507,
+          5.7806231,
+          -0.2304448,
+          5.7933655
+        ]
+      },
+      {
+        "publishedId": 336417886,
+        "name": "",
+        "bounds": [
+          -0.2924975,
+          5.8131379,
+          -0.2900001,
+          5.8159734
+        ]
+      },
+      {
+        "publishedId": 336417888,
+        "name": "",
+        "bounds": [
+          -0.2725001,
+          5.8101582,
+          -0.2661908,
+          5.8160221
+        ]
+      },
+      {
+        "publishedId": 404552412,
+        "name": "",
+        "bounds": [
+          -0.4,
+          5.813200498439342,
+          -0.3977352,
+          5.8221701590040755
+        ]
+      },
+      {
+        "publishedId": 409656126,
+        "name": "",
+        "bounds": [
+          -0.2312624,
+          5.7569504,
+          -0.2207986,
+          5.7659136
+        ]
+      },
+      {
+        "publishedId": 410905524,
+        "name": "",
+        "bounds": [
+          -0.2315136,
+          5.823521,
+          -0.223469,
+          5.83
+        ]
+      },
+      {
+        "publishedId": 410905580,
+        "name": "",
+        "bounds": [
+          -0.2664721,
+          5.8138993,
+          -0.2606939,
+          5.8191718
+        ]
+      }
+    ],
+    "landuse:crosses-region": [
+      {
+        "publishedId": 323734578,
+        "name": "",
+        "bounds": [
+          -0.2444149,
+          5.7607396,
+          -0.2410469,
+          5.764331
+        ]
+      },
+      {
+        "publishedId": 496463222,
+        "name": "",
+        "bounds": [
+          0.0588946,
+          5.6936422,
+          0.12,
+          5.7664146
+        ]
+      },
+      {
+        "publishedId": 732385618,
+        "name": "",
+        "bounds": [
+          -0.2301863,
+          5.7783623,
+          -0.1940435,
+          5.8299709
+        ]
+      },
+      {
+        "publishedId": 757266668,
+        "name": "",
+        "bounds": [
+          -0.2227062,
+          5.7392864,
+          -0.2137528,
+          5.7477416
+        ]
+      },
+      {
+        "publishedId": 1055692444,
+        "name": "",
+        "bounds": [
+          -0.3588845,
+          5.7749495,
+          -0.3455758,
+          5.7913946
+        ]
+      },
+      {
+        "publishedId": 1055692446,
+        "name": "",
+        "bounds": [
+          -0.3461552,
+          5.7738181,
+          -0.3331089,
+          5.7862109
+        ]
+      },
+      {
+        "publishedId": 1057799636,
+        "name": "",
+        "bounds": [
+          -0.3859377,
+          5.7734978,
+          -0.3834057,
+          5.7754192
+        ]
+      },
+      {
+        "publishedId": 1057799714,
+        "name": "",
+        "bounds": [
+          -0.355625,
+          5.7626433,
+          -0.3517878,
+          5.7691686
+        ]
+      }
+    ],
+    "water:crosses-region": [
+      {
+        "publishedId": 0,
+        "name": "Gulf of Guinea",
+        "bounds": [
+          -0.4,
+          5.4,
+          0.12,
+          5.705950444283079
+        ]
+      }
+    ],
+    "waterway:crosses-region": [
+      {
+        "publishedId": 94218753,
+        "name": "",
+        "bounds": [
+          -0.1779515,
+          5.5497559,
+          -0.1740995,
+          5.5625013
+        ]
+      },
+      {
+        "publishedId": 586751980,
+        "name": "Densu",
+        "bounds": [
+          -0.4,
+          5.702239,
+          -0.3593811,
+          5.8021765
+        ]
+      },
+      {
+        "publishedId": 1479418366,
+        "name": "",
+        "bounds": [
+          -0.242889,
+          5.7658344,
+          -0.21711692041152275,
+          5.83
+        ]
+      }
+    ],
+    "waterway:outside-region": [
+      {
+        "publishedId": 582079087,
+        "name": "Densu",
+        "bounds": [
+          -0.3593811,
+          5.8021765,
+          -0.359349,
+          5.8025902
+        ]
+      },
+      {
+        "publishedId": 660356088,
+        "name": "Densu",
+        "bounds": [
+          -0.3596708,
+          5.8025902,
+          -0.3482553,
+          5.83
+        ]
+      },
+      {
+        "publishedId": 1021746809,
+        "name": "",
+        "bounds": [
+          -0.3654054,
+          5.8280814,
+          -0.3648716,
+          5.8281401
+        ]
+      },
+      {
+        "publishedId": 1021746810,
+        "name": "",
+        "bounds": [
+          -0.3663898,
+          5.8271528,
+          -0.3654054,
+          5.8281401
+        ]
+      },
+      {
+        "publishedId": 1021746814,
+        "name": "",
+        "bounds": [
+          -0.3648716,
+          5.8275878,
+          -0.3602743,
+          5.8293062
+        ]
+      },
+      {
+        "publishedId": 1296642688,
+        "name": "",
+        "bounds": [
+          -0.3624239,
+          5.8007729,
+          -0.361248,
+          5.8020192
+        ]
+      }
+    ],
+    "poi:outside-region": [
+      {
+        "publishedId": 1501642468,
+        "name": "Hillburi",
+        "bounds": [
+          -0.1841639,
+          5.8276231,
+          -0.1841639,
+          5.8276231
+        ]
+      },
+      {
+        "publishedId": 1508412429,
+        "name": "Little Acre Hotel",
+        "bounds": [
+          -0.1853677,
+          5.8274675,
+          -0.1853677,
+          5.8274675
+        ]
+      },
+      {
+        "publishedId": 3993662832,
+        "name": "Shell",
+        "bounds": [
+          -0.1842172,
+          5.8096757,
+          -0.1842172,
+          5.8096757
+        ]
+      },
+      {
+        "publishedId": 4423875500,
+        "name": "Cindix",
+        "bounds": [
+          -0.1864179,
+          5.8206711,
+          -0.1864179,
+          5.8206711
+        ]
+      },
+      {
+        "publishedId": 4502540593,
+        "name": "Convention ground for JW",
+        "bounds": [
+          -0.3368979,
+          5.8265654,
+          -0.3368979,
+          5.8265654
+        ]
+      },
+      {
+        "publishedId": 4502551992,
+        "name": "American Base Hotel",
+        "bounds": [
+          -0.3403193,
+          5.8172716,
+          -0.3403193,
+          5.8172716
+        ]
+      },
+      {
+        "publishedId": 4743213942,
+        "name": "Gyankama Methodist Primary & JHS",
+        "bounds": [
+          -0.1871678,
+          5.818216,
+          -0.1871678,
+          5.818216
+        ]
+      },
+      {
+        "publishedId": 5247389044,
+        "name": "Berekuso Day Care Centre",
+        "bounds": [
+          -0.2242461,
+          5.7624997,
+          -0.2242461,
+          5.7624997
+        ]
+      }
+    ],
+    "place:outside-region": [
+      {
+        "publishedId": 1794955443,
+        "name": "Fotobi",
+        "bounds": [
+          -0.2693593,
+          5.812035,
+          -0.2693593,
+          5.812035
+        ]
+      },
+      {
+        "publishedId": 1794955448,
+        "name": "Doboro",
+        "bounds": [
+          -0.2909686,
+          5.8147828,
+          -0.2909686,
+          5.8147828
+        ]
+      },
+      {
+        "publishedId": 1818836577,
+        "name": "Kunkunu",
+        "bounds": [
+          -0.1990143,
+          5.817339,
+          -0.1990143,
+          5.817339
+        ]
+      },
+      {
+        "publishedId": 1818836578,
+        "name": "Amanfrom",
+        "bounds": [
+          -0.2469909,
+          5.8240834,
+          -0.2469909,
+          5.8240834
+        ]
+      },
+      {
+        "publishedId": 1818836579,
+        "name": "Nsabaa",
+        "bounds": [
+          -0.2286347,
+          5.8279224,
+          -0.2286347,
+          5.8279224
+        ]
+      },
+      {
+        "publishedId": 2122494940,
+        "name": "Nsawam",
+        "bounds": [
+          -0.345786,
+          5.814382,
+          -0.345786,
+          5.814382
+        ]
+      },
+      {
+        "publishedId": 2148020781,
+        "name": "Berekuso",
+        "bounds": [
+          -0.2250359,
+          5.7593581,
+          -0.2250359,
+          5.7593581
+        ]
+      },
+      {
+        "publishedId": 2154259288,
+        "name": "Kitase",
+        "bounds": [
+          -0.185369,
+          5.8135316,
+          -0.185369,
+          5.8135316
+        ]
+      }
+    ]
+  },
+  "note": "Counts classify legacy source features, not current buildings, accepted places or saved players. Outside/crossing features require fresh source support review, not copying stale geometry or automatic player relocation."
+}

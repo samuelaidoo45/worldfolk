@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Osu Interior Ministry construction review</title>
+<style>body{margin:0;background:#c2d4de;color:white;font:14px system-ui}canvas{display:block;width:100vw;height:100vh}header{position:fixed;left:16px;top:16px;padding:14px;background:#173b36ed;max-width:420px;border-radius:8px}h1{font-size:18px;margin:0 0 8px}p{line-height:1.5;margin:6px 0}button{padding:8px;margin:6px 4px 0 0}output{display:block;margin-top:8px;font-size:12px;white-space:pre-wrap}</style>
+<canvas aria-label="Interior Ministry colonnade, shared veranda and adjoining service wing"></canvas><header><h1>Osu · Interior Ministry frontage</h1><p>Native Interior Ministry colonnade, veranda/steps and adjoining unnamed service wing. Historical full-facade reference: January2017, republished2019. July2026 photos show only partial compound details. No current-condition or public-admission claim.</p><p>Original materials and estimated dimensions; fixture lighting/cameras differ from gameplay.</p><button data-view="front">Colonnade</button><button data-view="steps">Entrance steps</button><button data-view="veranda">Veranda</button><button data-view="service">Service wing</button><button data-view="overview">Connected overview</button><button data-view="medium">Distant ministry model</button><output>Preparing model…</output></header>
+<script type="module">
+import * as T from '../three.module.js';
+import {CIVIC_INTERIOR_FRONTAGE as F,civicInteriorPoint} from '../civic-roadside-data.js';
+import {CIVIC_SITES} from '../independence-neighbourhood-data.js';
+import {CIVIC_ROADS} from '../independence-neighbourhood-map.js';
+import {createStaticLandmarkLoader} from '../static-landmark-loader.js';
+import {createCityLandmark} from '../city-landmarks.js';
+import {areaLocal} from '../mahama-neighbourhood-data.js';
+import {castleLineRing} from '../castle-asomdwe-data.js';
+import {modelCost} from '../world-streaming.js';
+import {loadStaticLod} from '../lod-assets.js';
+import {roadWidth} from '../street-safety.js';
+const scene=new T.Scene();scene.background=new T.Color('#c2d4de');
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+scene.add(new T.HemisphereLight(0xe3efff,0x8d806b,2));const sun=new T.DirectionalLight(0xfff1d8,2);sun.position.set(-70,100,30);scene.add(sun);
+const site=CIVIC_SITES.find(s=>s.zone==='east-north'),west=CIVIC_SITES.find(s=>s.zone==='west-north'),loader=createStaticLandmarkLoader(),worker=loader.canLoad(site.id),model=worker?await loader.load(site.id):createCityLandmark(site),service=worker?await loader.load(west.id):createCityLandmark(west),construction=loader.snapshot();loader.close();scene.add(model.group);const [dx,dz]=areaLocal(site,west.position);service.group.position.set(dx,0,dz);service.group.updateMatrix();scene.add(service.group);
+const far=await loadStaticLod(site.id);far.group.visible=false;scene.add(far.group);
+const ground=new T.Mesh(new T.PlaneGeometry(1500,1500),new T.MeshStandardMaterial({color:'#aaa795',roughness:1}));ground.rotation.x=-Math.PI/2;ground.position.y=-.04;scene.add(ground);
+const roadMaterial=new T.MeshStandardMaterial({color:'#6c706c',roughness:1});
+for(const road of CIVIC_ROADS.filter(r=>[11155713,448570479,265869193,265869195,1259197754,1535102736].includes(r.id)))for(let i=1;i<road.coordinates.length;i++){
+ const ring=castleLineRing(road.coordinates[i-1],road.coordinates[i],roadWidth(road.class)),shape=new T.Shape(ring.slice(0,-1).map(p=>{const[x,z]=areaLocal(site,p);return new T.Vector2(x,-z);})),mesh=new T.Mesh(new T.ShapeGeometry(shape),roadMaterial);mesh.rotation.x=-Math.PI/2;mesh.position.y=.008;scene.add(mesh);
+}
+const camera=new T.PerspectiveCamera(58,innerWidth/innerHeight,.05,1400),geo=(p,y)=>{const [x,z]=areaLocal(site,p);return[x,y,z];};
+const views={front:{from:geo(civicInteriorPoint(-18,-17),3.0),to:geo(F.frame.position,3.1)},steps:{from:geo(civicInteriorPoint(0,-5),1.7),to:geo(civicInteriorPoint(0,.8),1.8)},veranda:{from:geo(civicInteriorPoint(-18,.85),2),to:geo(civicInteriorPoint(15,.85),2)},service:{from:geo([-.1960234,5.551253],2),to:geo([-.19562,5.55163],3.5)},overview:{from:geo([-.1950,5.5509],90),to:geo([-.19570,5.5519],0)},medium:{from:geo(civicInteriorPoint(0,-55),27),to:geo(F.frame.position,2.8)}};
+let current='front';function draw(view=current){current=view;model.group.visible=view!=='medium';service.group.visible=view!=='medium';far.group.visible=view==='medium';camera.position.set(...views[view].from);camera.lookAt(...views[view].to);renderer.render(scene,camera);const output=document.querySelector('output');output.dataset.metrics=JSON.stringify({view,ministry:modelCost(model.group),servicePackage:modelCost(service.group),far:modelCost(far.group),worker,construction,draws:renderer.info.render.calls});output.textContent=`${modelCost(model.group).vertices.toLocaleString()} ministry-package vertices · ${modelCost(model.group).draws} model draws
+${modelCost(far.group).vertices.toLocaleString()} distant vertices · ${worker?'Worker':'Main-thread'} construction
+Shared steps/columns/door collision. Not a gameplay FPS test.`;}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(b.dataset.view));let frames=0;function warm(){draw();if(++frames<3)requestAnimationFrame(warm)}requestAnimationFrame(warm);addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();draw()});
+</script></html>

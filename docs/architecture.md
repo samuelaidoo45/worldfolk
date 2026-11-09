@@ -29,7 +29,7 @@ The diagram shows responsibilities, not a guarantee of production capacity. Read
 | --- | --- |
 | Boot, game state, input and UI coordination | `public/game/app.js`, `account.js`, `city-welcome.js` |
 | 3D scene and camera | `world3d.js`, `chase-camera.js`, `render-utils.js` |
-| Scene streaming / LOD / material lifecycle | `world-streaming.js`, `lod-catalog.js`, `graphics-materials.js`, `pbr-materials.js` |
+| Scene streaming / LOD / material lifecycle | `world-streaming.js`, `environment-stream.js`, `lod-catalog.js`, `graphics-materials.js`, `pbr-materials.js` |
 | Map presentation / searchable destinations | `map-style.js`, `overhead-map.js`, `place-search.js`, `city-destinations.js` |
 | Geography and routing | `public/maps/accra-v1/`, `osm-routing.js`, `server/maps/` |
 | Landmarks / city packages | `city-landmarks.js`, named renderer/data/map/layout modules |
@@ -60,9 +60,31 @@ City builders under `scripts/realism/` prepare native inventories and clipped la
 
 ## Rendering and performance
 
+The local 3D environment stream selects bounded nearby inferred vegetation
+chunks. It queues model construction and shaders through the shared render
+preparation system, then publishes geometry and trunk collisions together. Its
+reservation reduces the existing static landmark budget. Prepared DEM assets
+and `terrain-data.js` remain separate from actual gameplay terrain activation;
+all grounding and server elevation must agree before enabling terrain. See the
+[production checkpoint](realism/city-production-state.json).
+
 The browser shares finite GPU/CPU resources across map and 3D rendering. Keep per-frame work bounded, reuse materials/geometries, filter local collision candidates, avoid new GPU contexts/lights/passes without evidence, and dispose resident resources when streaming out. Preserve landmark silhouettes in distant models. Runtime clipping, unbounded crowd generation and full-city polling are inappropriate defaults.
 
 Geometry/asset tests catch some regressions. They do not establish frame-time stability on a physical phone. Shader startup, scene entry/streaming and control responsiveness need measured browser/device checks. See the [rendering notes](realism/browser-graphics-architecture.md) and [benchmark protocol](realism/mobile-performance-benchmark.md).
+
+## Map release compatibility
+
+The shared `public/game/map-release.js` definition selects the same immutable
+map root, source fingerprint and envelope for client/server services. HTTP and
+live socket compatibility checks prevent mixed-release movement/checkpoint
+writes. These public fingerprints are not authentication; session/ownership,
+origin and movement checks still apply. Active geography remains v1. Persistent
+positions and pending rides/flights now carry server-selected release provenance
+in existing life JSON. Missing metadata means exact legacy v1. HTTP checks precede
+checkpoints, and atomic SQLite guards stop older sockets overwriting a changed
+release. Rollback holds newer saves intact. Applying a reviewed transition and
+choosing recovery for expanded-area positions remain separate migration work;
+see the [migration guide](realism/map-version-migration.md).
 
 ## Deployment identity
 

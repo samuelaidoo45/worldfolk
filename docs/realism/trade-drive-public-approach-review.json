@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-02",
+  "area": "Osu / OSU-01",
+  "status": "source-reviewed-extents-unregistered",
+  "candidateRoadId": 522486267,
+  "candidateRoadName": "Liberia Avenue / Street View Liberia Road",
+  "adjoiningParentSourceId": 1202583894,
+  "sources": {
+    "street": {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2xiP0FDatJWKdfNAaMKZsg&heading=45&pitch=0",
+      "pano": "2xiP0FDatJWKdfNAaMKZsg",
+      "camera": [
+        -0.1981808,
+        5.5500995
+      ],
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "availableCaptureMonthsObserved": [
+        "2024-09",
+        "2016-01"
+      ],
+      "captureDayMarkerNotAccepted": true,
+      "rights": "Google Street View research only; no source pixels as runtime textures.",
+      "imageSha256": "90923a1f4fee948f69fda853083a309f8d960c91211f4fb7e4b4724cbeae8ec7",
+      "historyImageSha256": "9ed4e25e5c60febd6091411937fff6d6d842c974b7acbfc884bb7f93ca8ec176"
+    },
+    "overhead": {
+      "requestedUrl": "https://www.google.com/maps/@5.55026,-0.1981,107m/data=!3m1!1e3",
+      "observedPreZoomUrl": "https://www.google.com/maps/@5.55026,-0.1981,142m/data=!3m1!1e3",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-02",
+      "rights": "Google / Airbus / Maxar research only. Copyright2026 is not capture date.",
+      "imageSha256": "cd2a64c44a4d707336f0330d68bdb01fced9158fbee12bf341d545b62983c2ed",
+      "oneAdditionalZoomUsed": true,
+      "newGeographicControlPointsAccepted": false
+    }
+  },
+  "observations": [
+    {
+      "component": "pavement",
+      "visible": "Interlocking/herringbone blocks along the public road, with concrete edge/apron sections. Paver pattern also appears in parts of the canopy forecourt.",
+      "limits": "Do not label the complete brown/grey forecourt bare earth; exact paving perimeter and private/public transition are not registered."
+    },
+    {
+      "component": "vegetation",
+      "visible": "Low hedge, grass/planted bed and large mature tree beside the office.",
+      "limits": "Canopy obscures overhead ground edges; no complete hedge, grass or root/compound extent accepted."
+    },
+    {
+      "component": "drainage",
+      "visible": "Low road-edge/apron area beside the paving.",
+      "limits": "No surveyed channel, depth, outfall, drain connection or flood behavior established from this view."
+    }
+  ],
+  "roadRegistration": {
+    "sourceCentrelineUnchanged": true,
+    "sourceClass": "primary",
+    "classDefaultWidthMetres": 11,
+    "widthSurveyed": false,
+    "nearestProjectionToCarport": [
+      -0.19822849840697576,
+      5.550171915275511
+    ],
+    "carportCentreDistanceMetres": 14.566539806456747,
+    "note": "Centreline/default width is a clearance input, not an observed pavement edge. No road narrowing or inferred sidewalk offset."
+  },
+  "construction": {
+    "newGroundPolygon": false,
+    "newVegetationOrDrain": false,
+    "newOwnership": false,
+    "translatedOrClippedHeldGeometry": false,
+    "currentConditionAccepted": false,
+    "privateAdmissionGranted": false,
+    "nextAction": "Obtain independent overhead/ground registration for the visible interlocking-paving strip and planted edge, then test complete polygons against native road width/margins and structures. Do not manufacture extent from roof/centreline offsets. In parallel within OSU-01, continue another source-bound adjoining component if its evidence is sufficient; this is not a whole-goal blocker."
+  },
+  "independentAerialFollowup": {
+    "reviewed": "2026-11-02",
+    "metadataUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?geometry=-0.19810725%2C5.5502225&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "attributes": {
+      "OBJECTID": 4596062,
+      "SRC_DATE": 20250411,
+      "SRC_RES": 0.31,
+      "SRC_ACC": 8.47,
+      "SAMP_RES": 0.3,
+      "SRC_DESC": "WV03",
+      "MinMapLevel": 19,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1744329600000,
+      "NICE_DESC": "Vantor",
+      "Shape_Length": 115891.86027783684,
+      "Shape_Area": 130154989,
+      "BlockName": "DYNAMIC_ESRI_Accra_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "captureDate": "2025-04-11",
+    "publicationDate": null,
+    "uploadDate": null,
+    "tile": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/254048/261855",
+    "tileSha256": "dbeb155a69472e0b97eef02623273b44d90c69bd7b26cebc1948d964a4b52bf4",
+    "rights": "Esri / Vantor / GIS User Community research only; no source pixels as game assets.",
+    "sourceResolutionMetres": 0.31,
+    "sourceAccuracyMetres": 8.47,
+    "limits": "Citation queried at the carport centre, not surveyed ground controls. Native-road overlay and canopy cover do not establish exact pavement/planting/drain extent. Ground geometry remains unconstructed; no road width adjustment or forced alignment."
+  }
+}

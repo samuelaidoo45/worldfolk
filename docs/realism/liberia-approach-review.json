@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-11-03",
+  "status": "public-approach-source-review-no-runtime-activation",
+  "source": "docs/realism/liberia-approach-source.json",
+  "captures": [
+    {
+      "id": "a",
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PSDcKfrbcwdjmZwc2-Jvwg&heading=270&pitch=0",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures."
+    },
+    {
+      "id": "b",
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mepjaLZgnNEtJqV2oknsYw&heading=250&pitch=0",
+      "rights": "Google Street View research only; no pixels in repository/runtime textures."
+    },
+    {
+      "id": "d",
+      "captureMonth": "2024-09",
+      "captureDate": null,
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewDate": "2026-11-03",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uXgeYwdZPiJdXzRu1HTDKg&heading=270&pitch=0",
+      "rights": "Google Street View research only; no pixels redistributed/runtime textures."
+    }
+  ],
+  "frames": [
+    {
+      "cameraId": "a",
+      "imageSha256": "b78d8e591c5c3145f761bf1ef021329bc9775bbbb30f23bc1f3b41d9d315a6cd",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "b",
+      "imageSha256": "d24ff138c9ad231528dda3604bb1f91e51abddd3c42d2cbead97635a679ff90d",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    {
+      "cameraId": "d",
+      "imageSha256": "340b063059cb0ed5414c2b4847dc17c99cedd914eff0a6bd8109447087f03825",
+      "format": "jpeg",
+      "imageDimensions": [
+        1728,
+        902
+      ],
+      "viewport": [
+        1728,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    }
+  ],
+  "rejectedCapture": {
+    "imageSha256": "96088d10a7e39389e2fbcbcce27f1692873f8edd35144c84238b4246b09e6ab2",
+    "declaredViewport": [
+      1728,
+      958
+    ],
+    "actualImageDimensions": [
+      1728,
+      323
+    ],
+    "reason": "Image header is1728x323 while the intended control frame was1728x958. Viewport change, cropping or capture-backend behavior are unverified possible causes. Reject the mismatch rather than silently rescale observations.",
+    "rejected": true,
+    "dimensions": {
+      "format": "jpeg",
+      "width": 1728,
+      "height": 323
+    }
+  },
+  "controls": [
+    {
+      "id": "northern-kerb-inlet",
+      "position": [
+        -0.19862893157813888,
+        5.5508775597154045
+      ],
+      "horizontalResidualsMetres": [
+        0.026498358446911396,
+        0.00955658625249356,
+        0.021306456137275553
+      ],
+      "maxHorizontalResidualMetres": 0.026498358446911396,
+      "independentThirdRay": true,
+      "perCamera": [
+        {
+          "cameraId": "a",
+          "forwardMetres": 12.944704984160941,
+          "relativeHeightMetres": -2.2674760393541336
+        },
+        {
+          "cameraId": "b",
+          "forwardMetres": 9.64010577781415,
+          "relativeHeightMetres": -2.3084953969044966
+        },
+        {
+          "cameraId": "d",
+          "forwardMetres": 4.047625728819968,
+          "relativeHeightMetres": -2.2616445314027316
+        }
+      ],
+      "relativeHeightSpreadMetres": 0.04685086550176498,
+      "status": "relative-consistency-only",
+      "cameraLevelDatumVerified": false,
+      "absoluteAccuracyMetres": null,
+      "opticsCalibrated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    }
+  ],
+  "backEdge": {
+    "span": [
+      [
+        -0.1986880075024075,
+        5.5508364296512305
+      ],
+      [
+        -0.1987156221337052,
+        5.550917583015189
+      ]
+    ],
+    "spanLengthMetres": 9.538052888115544,
+    "normalEastNorth": [
+      0.9471526926771777,
+      0.32078306806060064
+    ],
+    "perCamera": [
+      {
+        "cameraId": "a",
+        "offsetsMetres": [
+          4.444985379306478,
+          2.0355244695698245
+        ],
+        "positions": [
+          [
+            -0.1986500097051605,
+            5.550849238455107
+          ],
+          [
+            -0.19869822152616975,
+            5.550923448643867
+          ]
+        ]
+      },
+      {
+        "cameraId": "b",
+        "offsetsMetres": [
+          4.685331653143798,
+          2.9149312967907055
+        ],
+        "positions": [
+          [
+            -0.1986479551137045,
+            5.550849931044175
+          ],
+          [
+            -0.19869070394861507,
+            5.550925982769093
+          ]
+        ]
+      },
+      {
+        "cameraId": "d",
+        "offsetsMetres": [
+          4.3713461121316115,
+          2.5052624606446914
+        ],
+        "positions": [
+          [
+            -0.1986506392077808,
+            5.550849026253974
+          ],
+          [
+            -0.1986942059878899,
+            5.550924802255024
+          ]
+        ]
+      }
+    ],
+    "crossViewSpreadsMetres": [
+      0.3139855410121868,
+      0.879406827220881
+    ],
+    "maxCrossViewSpreadMetres": 0.879406827220881,
+    "status": "unregistered-cross-view-disagreement",
+    "averagedPolygonCreated": false,
+    "actualPavingHeightMeasured": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "roadPlanReview": {
+    "source": "docs/realism/liberia-road-plan-source.json",
+    "sourceId": 514875713,
+    "captureDate": null,
+    "publicationDate": null,
+    "uploadDate": null,
+    "reviewDate": "2026-11-03",
+    "url": "https://www.google.com/maps/@5.55084,-0.19855,134m/data=!3m1!1e3",
+    "rights": "Research only. Screenshot retained in ignored local cache; no source pixels redistributed or used in runtime textures.",
+    "frame": {
+      "format": "jpeg",
+      "imageDimensions": [
+        1106,
+        902
+      ],
+      "viewport": [
+        1106,
+        902
+      ],
+      "frameMatches": true,
+      "opticsCalibrated": false
+    },
+    "registration": {
+      "imageSize": [
+        1106,
+        902
+      ],
+      "origin": [
+        -0.198621,
+        5.550869
+      ],
+      "originPixel": [
+        500,
+        429
+      ],
+      "xAxisMetres": [
+        0.14846930441514958,
+        0.00026301339359251994
+      ],
+      "yAxisMetres": [
+        0,
+        -0.14867795334840772
+      ],
+      "longitudeScale": 110797.98836951854,
+      "metresPerPixel": [
+        0.1484695373790986,
+        0.14867795334840772
+      ],
+      "maximumMetresPerPixel": 0.14874154894666192,
+      "anisotropy": 0.0014017947154594257,
+      "orthogonality": 0.0017714973605726795,
+      "withheld": [
+        {
+          "pixel": [
+            250,
+            650
+          ],
+          "position": [
+            -0.198956,
+            5.550574
+          ],
+          "residualMetres": 0.0841810384529964
+        }
+      ],
+      "maxWithheldResidualMetres": 0.0841810384529964,
+      "absoluteAccuracyMetres": null,
+      "independentSurvey": false,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    },
+    "comparison": {
+      "completeNativeLine": [
+        [
+          -0.198624,
+          5.5509299
+        ],
+        [
+          -0.1983879,
+          5.5503308
+        ],
+        [
+          -0.1983257,
+          5.550188
+        ],
+        [
+          -0.1982966,
+          5.5501132
+        ],
+        [
+          -0.1981014,
+          5.5496479
+        ],
+        [
+          -0.1980215,
+          5.5493894
+        ],
+        [
+          -0.1979016,
+          5.549038
+        ],
+        [
+          -0.1978585,
+          5.5488442
+        ],
+        [
+          -0.1978236,
+          5.548668
+        ],
+        [
+          -0.1977139,
+          5.548169
+        ],
+        [
+          -0.197692,
+          5.5480553
+        ],
+        [
+          -0.1976826,
+          5.5480049
+        ],
+        [
+          -0.1976654,
+          5.5479198
+        ]
+      ],
+      "segmentIndex": 0,
+      "edgePixels": [
+        [
+          [
+            500,
+            429
+          ],
+          [
+            533,
+            518
+          ],
+          [
+            570,
+            613
+          ],
+          [
+            610,
+            713
+          ]
+        ],
+        [
+          [
+            550,
+            449
+          ],
+          [
+            582,
+            533
+          ],
+          [
+            617,
+            625
+          ],
+          [
+            655,
+            720
+          ]
+        ]
+      ],
+      "samples": [
+        {
+          "nativeFraction": 0.2,
+          "centre": [
+            -0.19857678,
+            5.55081008
+          ],
+          "signedEdgeOffsetsMetres": [
+            -2.3159202150668547,
+            3.6392851113859184
+          ],
+          "perEdgeSelectionAllowancesMetres": [
+            0.704763761652984,
+            0.7114068431288738
+          ],
+          "widthSelectionAllowanceMetres": 1.4161706047818579,
+          "selectedEdgeSpanMetres": 5.955205326452774,
+          "pixelSelectionOnlyIntervalMetres": [
+            4.539034721670916,
+            7.371375931234631
+          ],
+          "retainedWidthMetres": 11,
+          "defaultWiderThanSelectionAllowance": true
+        },
+        {
+          "nativeFraction": 0.4,
+          "centre": [
+            -0.19852956,
+            5.55069026
+          ],
+          "signedEdgeOffsetsMetres": [
+            -2.4551365628112,
+            3.493525858221052
+          ],
+          "perEdgeSelectionAllowancesMetres": [
+            0.6964257772388945,
+            0.7004108357572971
+          ],
+          "widthSelectionAllowanceMetres": 1.3968366129961916,
+          "selectedEdgeSpanMetres": 5.948662421032251,
+          "pixelSelectionOnlyIntervalMetres": [
+            4.55182580803606,
+            7.3454990340284425
+          ],
+          "retainedWidthMetres": 11,
+          "defaultWiderThanSelectionAllowance": true
+        },
+        {
+          "nativeFraction": 0.6,
+          "centre": [
+            -0.19848234,
+            5.55057044
+          ],
+          "signedEdgeOffsetsMetres": [
+            -2.4264800444033785,
+            3.395601983318886
+          ],
+          "perEdgeSelectionAllowancesMetres": [
+            0.6905867714394585,
+            0.6960461707425439
+          ],
+          "widthSelectionAllowanceMetres": 1.3866329421820023,
+          "selectedEdgeSpanMetres": 5.8220820277222645,
+          "pixelSelectionOnlyIntervalMetres": [
+            4.435449085540262,
+            7.208714969904267
+          ],
+          "retainedWidthMetres": 11,
+          "defaultWiderThanSelectionAllowance": true
+        }
+      ],
+      "pixelSelectionUncertainty": 4,
+      "widthSelectionAllowanceMetres": 1.4161706047818579,
+      "uncertaintyIncludesGeoreferencing": false,
+      "sourceCentrelineMoved": false,
+      "sourceRoadNarrowed": false,
+      "recommendedRoadWidthMetres": null,
+      "pavingPolygonCreated": false,
+      "groundHeightAssigned": null,
+      "currentConditionAccepted": false,
+      "runtimeActivationAllowed": false
+    },
+    "priorKerbControlPixel": [
+      494.0809118366515,
+      422.5805928394504
+    ],
+    "fullWallApproachResolved": false,
+    "northernRoundedMedianRegistered": false,
+    "independentAcquisitionEstablished": false,
+    "currentConditionAccepted": false,
+    "runtimeActivationAllowed": false
+  },
+  "roadEnvelopeReview": {
+    "controlsInsideEstimatedRoadSurface": [
+      {
+        "sourceId": 514875713,
+        "roadClass": "primary",
+        "segment": [
+          [
+            -0.198624,
+            5.5509299
+          ],
+          [
+            -0.1983879,
+            5.5503308
+          ]
+        ],
+        "runtimeWidthMetres": 11,
+        "widthBasis": "retained profile/class default, not a surveyed width",
+        "marginMetres": 0.6,
+        "distanceToNativeCentrelineMetres": 2.6362726415430795,
+        "insideUnmarginedSurface": true,
+        "actualAsphaltWidthMetres": null,
+        "nativeWidthTagPresent": false
+      }
+    ],
+    "physicalWidthEstablished": false,
+    "sourceCentrelineMoved": false,
+    "sourceRoadNarrowed": false,
+    "sceneryClippedToFit": false,
+    "oppositeKerbControlEstablished": false,
+    "explanation": "Conditional historic kerb control lies inside the current road envelope. Missing native width, map/imagery alignment, optics and feature identity remain possible causes. This is not proof that the physical carriageway is11m, narrower, or incorrectly mapped. Acquire opposite physical edge and independent plan controls before a bounded shared road/surface profile."
+  },
+  "holds": [
+    "Full footway, kerb height, bare verge and drainage topology are not activated or clipped around a road conflict.",
+    "Back-edge projections disagree; preserve every view rather than create an averaged paving/soil polygon.",
+    "Vertical optical/camera-level datum, absolute positioning and present conditions remain unverified.",
+    "Individual tree fourth-view identity/elevation is unresolved; green canopy is not ground grass."
+  ],
+  "runtimeActivationAllowed": false,
+  "nativeOwnershipAdded": false,
+  "constructed": false,
+  "currentConditionAccepted": false,
+  "wholePropertyAccepted": false,
+  "inputSha256": {
+    "docs/realism/liberia-road-plan-source.json": "5467556fddeacaa0bf12a34688518b39ebfefd88dbfb49c8d3b768bc33e90c5f",
+    "scripts/city/plan-road-review.mjs": "2d18dbcc77f0a6dd1f37019cb23407520b86813dec5751211027c3afd2a3edb3",
+    "docs/realism/liberia-approach-source.json": "d7c5cd1256474d66670508a3bf8e2ce991018af8ebe89cc0fc4299ddd090a8ac",
+    "docs/realism/liberia-wave-native.json": "fcfc2a230a1e536015924fe289b3c69d0d052d912f3b2dfa768485c26a225ee5",
+    "docs/realism/liberia-wave-source.json": "d6817c8d3a9d0b155d646fcf9317e9b44d3096127cddc45a06a0dd34a470af92",
+    "public/game/liberia-wave-data.js": "43a3e2f8be55cce7a8494f06b6d7020177ea1a78eaa5156f2fc481c437168364",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41",
+    "scripts/realism/build-liberia-approach-review.mjs": "e9b7065295684abf1292a3020a91ad1c5e1105cb554f4ed8109f3ce051a23493",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "scripts/city/panorama-sightlines.mjs": "38a6b74f11962dce84c7cb45ab918c34feadea67f9899492d0acada092a24865"
+  }
+}

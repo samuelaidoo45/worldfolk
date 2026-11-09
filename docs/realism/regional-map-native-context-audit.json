@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "status": "represented-native-edges-and-coast-witnessed",
+  "mapActivationAccepted": false,
+  "completedAt": "2026-10-24T04:08:02.242129+00:00",
+  "auditScriptSha256": "7452366e908b3333c2c4f26a0e61d7b74fcdb59b4bf44fa4875974ad0023afc8",
+  "elapsedSeconds": 65.15,
+  "processPeakRssBytes": 691060736,
+  "sourceUrl": "https://download.geofabrik.de/africa/ghana-261022.osm.pbf",
+  "sourceDataThrough": "2026-10-22T20:21:33Z",
+  "sourceSha256": "5ee72f3336d285b2a65b0e24a86373ea02ce5541d81065c714606a3f4ce14b90",
+  "inputSha256": {
+    "source.json": "82f87f219c24fdf9f8d4836a06c18bc03327069e289e5447b2b77ca8ae80dc55",
+    "graph.json": "c5f959753d3c4362dd2bfbf6e7ba5482b7b2bbd0d4c909e967eda2f2454ce771",
+    "graph-provenance.json": "5978c1718d65e5c3645030c85480e4a0444b566ff760c55e6dd7f561cfd806a7",
+    "layers.json": "1c197f26847ad2ee61ef0aa46f9abd734f81f5d927c7a23595d2176c1ad5ecd5"
+  },
+  "graphNodesWitnessed": 648502,
+  "graphWaysWitnessed": 109606,
+  "nativeConsecutiveEdges": 699895,
+  "retainedRestrictions": 57,
+  "renderedRoutableWays": 109606,
+  "roadCoverageScopes": {
+    "region": 105912,
+    "legacy-support": 2915,
+    "crosses-region": 249,
+    "connector-context": 1102
+  },
+  "nativeCoastWays": 46,
+  "coastSideSamples": 6646,
+  "controls": [
+    {
+      "id": "independence-square-dry",
+      "position": [
+        -0.19256,
+        5.54742
+      ],
+      "water": false
+    },
+    {
+      "id": "accra-mall-dry",
+      "position": [
+        -0.173222,
+        5.623115
+      ],
+      "water": false
+    },
+    {
+      "id": "off-osu-sea",
+      "position": [
+        -0.19,
+        5.52
+      ],
+      "water": true
+    },
+    {
+      "id": "off-tema-sea",
+      "position": [
+        0.03,
+        5.58
+      ],
+      "water": true
+    }
+  ],
+  "decoderPeakBufferCharacters": 120748,
+  "limitations": [
+    "Does not prove completeness of omitted native ways or exact private/non-routing road geometry.",
+    "Named coast controls are geographic sanity checks, not surveyed/current image evidence.",
+    "Official district reconciliation, T3 references, saved-life migration, terrain grounding and gameplay/device acceptance remain open."
+  ]
+}

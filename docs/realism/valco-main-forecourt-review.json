@@ -1,0 +1,149 @@
+{
+  "reviewed": "2026-11-08",
+  "sourceFile": "docs/realism/valco-main-forecourt-source.json",
+  "inputs": {
+    "docs/realism/valco-main-forecourt-source.json": "79ddccd14de55a3ca19e8faaba81ccb9b45994dc1e338e7f29937fe3b26033e2",
+    "scripts/realism/build-valco-main-forecourt.mjs": "bd8cd504718aa39cb741bcb9f34a47e89fa62b61a8c494aa77227528567740d4",
+    "scripts/city/panorama-ground.mjs": "c8c661b2116410354b2539b379c53a4c60b481ce3e673fb3f150e29ce3083351",
+    "public/game/valco-supermarket-main-data.js": "6e1143e608ad45d65f2e256f2f85eceb4d8031237fc69c2a7ccad27cbaff8efc",
+    "docs/realism/valco-supermarket-main-runtime-review.json": "762f9da718b32ac77992676ea27447cb71a046f8d18b3f757ab7e7d68d799ab5",
+    "public/game/independence-neighbourhood-map.js": "b72d9659d6a6906b5cc717009641c061eee9b106f296a6187e21bbe4bba4fa80",
+    "public/game/road-elevation.js": "03f7039b6dfef0c464dad6621ff96c94fe147c7f8daf7d2804cb20d732912336",
+    "public/game/road-geometry.js": "510a781c0962f486f4cfe1aadbb282215d090fcd29291bf207f78967c2a43258",
+    "public/game/street-safety.js": "e39dd9f58c8d4424c9f1c5ef8898fe00e3284d37f98b1265f051ef53c08b88f1",
+    "public/game/local-road-section.js": "0c77be3206af7f98dac3de25999ffbb206ddff64fad558dde0028baf3ff391e5",
+    "public/game/liberia-road-section-data.js": "60c81f3857bf7191193309644d032663d137b6d69f9c6a3900e2e15f90001e70",
+    "package-lock.json": "59238d077396c0cab932135844abb5613e97f299107b07ae0a80b02a3bc1c78c",
+    ".cache/city-valco-main-porch/entrance-wide.jpg": "1e73b7e94b36ab67b802a34626bcbf40ab3967c8840076280c369d1312f34715",
+    ".cache/city-valco-supermarket/east-south.jpg": "62d84ab6c647bb5b9f29f8d46050207bdbbc0e2f8ea0dad2098032c05314418a",
+    "public/maps/accra-v1/source-road-0.geojson.gz": "f1ab0892a4ecf89efe8b510b21e19329c097b9c2ffc918b19a19cffd9d1733ac",
+    "public/maps/accra-v1/source-road-1.geojson.gz": "de564adc56ac0b5bbba4bfc3d7537564f926c41e7b2a057fd4983e39ee656f41"
+  },
+  "output": "public/game/valco-main-forecourt-data.js",
+  "outputSha256": "b6e99fae88e9e422d78213d24aca488f3575ccab1bd9168b3333d38669db71bc",
+  "areaMetres2": 112.93243609398826,
+  "vertices": 4,
+  "roadMarginsChecked": [
+    {
+      "id": 11155713,
+      "width": 9
+    },
+    {
+      "id": 11155713,
+      "width": 9
+    },
+    {
+      "id": 123266665,
+      "width": 7
+    },
+    {
+      "id": 123266665,
+      "width": 7
+    },
+    {
+      "id": 352410323,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 447598493,
+      "width": 9
+    },
+    {
+      "id": 448570479,
+      "width": 5
+    },
+    {
+      "id": 448869628,
+      "width": 5
+    },
+    {
+      "id": 448869628,
+      "width": 5
+    },
+    {
+      "id": 448869628,
+      "width": 5
+    },
+    {
+      "id": 448869628,
+      "width": 5
+    },
+    {
+      "id": 514454853,
+      "width": 9
+    },
+    {
+      "id": 514454853,
+      "width": 9
+    },
+    {
+      "id": 514454853,
+      "width": 9
+    },
+    {
+      "id": 601291955,
+      "width": 5
+    },
+    {
+      "id": 601291955,
+      "width": 5
+    },
+    {
+      "id": 601291955,
+      "width": 5
+    },
+    {
+      "id": 601291955,
+      "width": 5
+    },
+    {
+      "id": 630245165,
+      "width": 5
+    },
+    {
+      "id": 630245165,
+      "width": 5
+    }
+  ],
+  "groundFloorUnchanged": true,
+  "physicalOuterBoundaryVerified": false,
+  "currentAppearanceAccepted": false,
+  "wholePropertyAccepted": false,
+  "sourcePixelsShipped": false
+}

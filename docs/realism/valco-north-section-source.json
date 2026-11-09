@@ -1,0 +1,246 @@
+{
+  "captures": [
+    {
+      "id": "mouth-road",
+      "file": ".cache/city-valco-section/mouth-road.jpg",
+      "url": "https://www.google.com/maps/@5.5509819,-0.1965152,26a,75y,180h,90t/data=!3m7!1e1!3m5!1sC73QijLJAN9_6H06v8zaEg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DC73QijLJAN9_6H06v8zaEg%26yaw%3D180!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "sha256": "f3c5cc2678815bec1736d8da4469ac711d1e68e4d0fb86cbe9196dac52579c31",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1965152,
+        5.5509819
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "captureMonth": "2016-01",
+      "observation": "Both carriageway sides looking south. Eastern asphalt seam, western slabs and open gap below the yellow frontage."
+    },
+    {
+      "id": "mouth-road-centered",
+      "file": ".cache/city-valco-section/mouth-road-centered.jpg",
+      "url": "https://www.google.com/maps/@5.5509819,-0.1965152,26a,75y,270h,90t/data=!3m7!1e1!3m5!1sC73QijLJAN9_6H06v8zaEg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DC73QijLJAN9_6H06v8zaEg%26yaw%3D270!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "sha256": "fcf62d59a1b2175fb4338ad9a4b2f55f73ce87a3be928aa80de037b2fedb4fb1",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1965152,
+        5.5509819
+      ],
+      "headingDegrees": 270,
+      "verticalFovDegreesEstimated": 75,
+      "captureMonth": "2016-01",
+      "observation": "West-facing view of the same gap, slabs, steel rail, trees, bare taxi holding ground and the yellow wing with canopy and a broad stair."
+    },
+    {
+      "id": "mouth-north",
+      "file": ".cache/city-valco-section/mouth-north.jpg",
+      "url": "https://www.google.com/maps/@5.5509819,-0.1965152,26a,75y,90t/data=!3m7!1e1!3m5!1sC73QijLJAN9_6H06v8zaEg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DC73QijLJAN9_6H06v8zaEg%26yaw%3D0!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "sha256": "066704a274ab30adf148a5998344361666905c705e900dc391ef716adf24dba8",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1965152,
+        5.5509819
+      ],
+      "headingDegrees": 0,
+      "verticalFovDegreesEstimated": 75,
+      "captureMonth": "2016-01",
+      "observation": "North-facing view of both curved corners, paved corner and bare western taxi holding ground. Kerb paint and traffic fixtures are historical."
+    },
+    {
+      "id": "northbound-baseline",
+      "file": ".cache/city-valco-section/northbound-baseline.jpg",
+      "url": "https://www.google.com/maps/@5.5508811,-0.1965781,26a,90y,90t/data=!3m7!1e1!3m5!1sBpuRRQD6UDEAM78azvBxWQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DBpuRRQD6UDEAM78azvBxWQ%26yaw%3D0!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "sha256": "b3d1384d9883ce9fc6ed70d2ac962c52295d9947f6e4972ae8cfcfe6e2a5c9ef",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1965781,
+        5.5508811
+      ],
+      "headingDegrees": 0,
+      "verticalFovDegreesEstimated": 90,
+      "captureMonth": "2016-01",
+      "observation": "North-facing view of the eastern seam and bare taxi holding ground from the lower camera. The same origin supplies an earlier west-facing drain control."
+    },
+    {
+      "id": "starlets-valco-2024",
+      "file": ".cache/city-valco-section/starlets-valco-2024.jpg",
+      "url": "https://www.google.com/maps/@5.551273,-0.1964027,25a,75y,180h,90t/data=!3m7!1e1!3m5!1sTVlYGn4a57xd5WWptIdoDA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DTVlYGn4a57xd5WWptIdoDA%26yaw%3D180!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
+      "sha256": "511a473a8db8ef2842d0767dbb5da4efe75abb579514b4031a602e84987df856",
+      "publicationDate": null,
+      "uploadDate": null,
+      "reviewedAt": "2026-11-07",
+      "credit": "Google Street View",
+      "rights": "Reference only. No provider imagery in runtime.",
+      "pitchDegrees": 0,
+      "viewport": [
+        1728,
+        958
+      ],
+      "position": [
+        -0.1964027,
+        5.551273
+      ],
+      "headingDegrees": 180,
+      "verticalFovDegreesEstimated": 75,
+      "captureMonth": "2024-08",
+      "observation": "View across Starlets 91 Road with the Valco mouth and canopy cover visible. Vehicles and foliage hide the western frontage and much of the drain. The visible junction does not retain the 2016 striped kerb treatment."
+    }
+  ],
+  "thirdOriginControls": {
+    "northSteelRail": [
+      "mouth-road-centered",
+      290,
+      620
+    ],
+    "northSlabEnd": [
+      "mouth-road-centered",
+      307,
+      633
+    ],
+    "farOpenEnd": [
+      "mouth-road",
+      1620,
+      691
+    ]
+  },
+  "eastSeamPixels": {
+    "mouth-road": [
+      [
+        826,
+        941
+      ],
+      [
+        947,
+        831
+      ],
+      [
+        1017,
+        755
+      ],
+      [
+        1067,
+        681
+      ]
+    ],
+    "northbound-baseline": [
+      [
+        1434,
+        948
+      ],
+      [
+        1380,
+        789
+      ],
+      [
+        1321,
+        672
+      ],
+      [
+        1263,
+        603
+      ],
+      [
+        1228,
+        555
+      ]
+    ]
+  },
+  "apronTrace": {
+    "camera": "mouth-road-centered",
+    "pixels": [
+      [
+        347,
+        651
+      ],
+      [
+        411,
+        610
+      ],
+      [
+        520,
+        620
+      ],
+      [
+        695,
+        630
+      ],
+      [
+        900,
+        650
+      ],
+      [
+        1090,
+        680
+      ],
+      [
+        1150,
+        760
+      ],
+      [
+        1090,
+        800
+      ],
+      [
+        1009,
+        785
+      ],
+      [
+        833,
+        761
+      ],
+      [
+        658,
+        727
+      ],
+      [
+        510,
+        695
+      ],
+      [
+        380,
+        663
+      ]
+    ],
+    "minimumStationMetres": 61,
+    "maximumStationMetres": 75,
+    "minimumWestOffsetMetres": 4.3,
+    "maximumWestOffsetMetres": 9,
+    "observation": "Bare shoulder behind the visible drain lip continues north to the taxi holding forecourt. Selected outer line bridges vehicle occlusions as an estimate. Keep narrow ground coverage and clip prior apron and native obstructions."
+  },
+  "notes": "The third origin is distinct from both prior origins. Three headings from that new origin are a single camera position. The northern parking photograph constrains ground cover only. Vehicles, public parking operation, private admission, stairs and historic paint are not reproduced."
+}

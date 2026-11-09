@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "finance-block-road-presentation",
+  "blockId": "osu-finance-drive-close",
+  "bounds": [
+    -0.19755,
+    5.54865,
+    -0.1961,
+    5.54965
+  ],
+  "roadIds": [
+    11691142,
+    439346944,
+    607815920,
+    607865935
+  ],
+  "reviewedOn": "2026-10-29",
+  "mapReview": "docs/realism/finance-road-access-review.json",
+  "referenceIds": [
+    "finance-compound-ground-2016",
+    "finance-guard-west-ground-2016",
+    "finance-low-frontage-2016",
+    "finance-close-junction-ground-2016"
+  ],
+  "policy": "Suppress unsupported procedural pavement bands, kerbs, edge/centre paint, arrows and synthetic potholes only for reviewed native ways inside the work envelope. This does not claim those features are physically absent. Separately authored source-backed ground remains. Unbound procedural lamp/billboard candidates and simulated junction poles are also held for these native road samples within the envelope; separately authored utilities, advertisers and service records remain.",
+  "sourceLimits": [
+    "Four current-map lines match the pinned active map exactly. Only Finance Drive has an actual surface=asphalt tag; service paved values are serialized baseline estimates. Widths remain class defaults.",
+    "HistoricalJan2016frames show varied roadside bare/drain/covered conditions, not a continuous uniform paved band. They cannot certify current condition or a complete marking/kerb/pothole census.",
+    "Bounds delimit removal of unsupported generic decoration, not surveyed road/footway extents. Full native geometry/owners, access and gate operation remain unchanged.",
+    "Other ways and segments outside this envelope retain existing baseline presentation; this is not a full-city source verification or map activation."
+  ],
+  "historicalGroundReview": {
+    "frame": "review-artifacts/finance-close-ground-source225-20261027.png",
+    "sha256": "b0895d6cd19533388c4196686b89b98d3a0df6587f0773c8e94acac54df5a689",
+    "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-PAy9puVDvcMeDPl2FEweA&heading=225&pitch=-25",
+    "capturedOn": null,
+    "capturedMonth": "2016-01",
+    "publishedOn": null,
+    "uploadedOn": null,
+    "reviewedOn": "2026-10-29",
+    "rights": "Google research only; no source pixels redistributed.",
+    "review": "Variable bare edge, broken/uneven concrete drain covers and open mouths; no evidence for a uniform newly added road-edge kerb, footway band or paint. Historical estimate only; does not prove present absence or all-road extents."
+  },
+  "genericFurniture": {
+    "heldKinds": [
+      "lamp",
+      "billboard",
+      "signal"
+    ],
+    "placementScope": "Lamp/billboard candidate original road sample; signal junction with a reviewed native approach. Same four-way IDs and bounded envelope only.",
+    "densitySlotsRetained": true,
+    "authoredObjectsRetained": true,
+    "serviceRecordsRetained": true,
+    "physicalAbsenceVerified": false,
+    "currentAppearanceVerified": false
+  }
+}

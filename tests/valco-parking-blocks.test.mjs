@@ -1,0 +1,32 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';import pc from 'polygon-clipping';import * as T from '../public/game/three.module.js';
+import {parkingBlockGeometry} from '../scripts/realism/build-valco-parking-blocks.mjs';
+import {intersectPanoramaSilhouettes} from '../scripts/city/panorama-intervals.mjs';
+import {fitPanoramaControl} from '../scripts/city/panorama-sightlines.mjs';
+import {captureDimensions} from '../scripts/city/panorama-ground.mjs';
+import {CIVIC_BUILDINGS,CIVIC_ROADS} from '../public/game/independence-neighbourhood-map.js';
+import {roadStrip} from '../public/game/road-geometry.js';
+const read=p=>JSON.parse(fs.readFileSync(p)),source=read('docs/realism/valco-parking-blocks-source.json'),review=read('docs/realism/valco-parking-blocks-review.json');
+test('three actual native frames retain independent dates, exact bytes and reference-only rights',()=>{
+for(const c of source.captures){const bytes=fs.readFileSync(c.file),size=captureDimensions(bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),c.sha256);assert.deepEqual([size.width,size.height],c.viewport);assert.equal(c.captureMonth,'2024-08');assert.equal(c.publicationDate,null);assert.equal(c.uploadDate,null);assert.equal(c.observationReviewDate,'2026-11-09');assert.match(c.rights,/[Rr]esearch|[Rr]eference/);assert.equal(c.selectedBlockRectangle.length,4);}assert.equal(source.currentConditionAccepted,false);assert.equal(source.census.totalPhysicalBlockCount,null);for(const [i,name]of ['east','west','middle'].entries())assert.equal(createHash('sha256').update(fs.readFileSync('.cache/city-valco-parking-blocks-review/'+name+'.jpg')).digest('hex'),source.captures[i].sha256);
+});
+test('corrected concrete silhouettes constrain an offline estimated pose without claiming absolute survey precision',()=>{
+const rectangles=source.captures.map(c=>c.selectedBlockRectangle),support=intersectPanoramaSilhouettes(source.captures,rectangles,source.policy),fit=fitPanoramaControl(source.captures,rectangles.map(r=>(r[0]+r[2])/2),{maximumResidualMetres:.2});assert.deepEqual(support,review.support);assert.ok(support.areaMetres2>.5&&support.areaMetres2<source.policy.maximumAreaMetres2);assert.ok(support.diameterMetres<source.policy.maximumDiameterMetres);assert.ok(fit.maxResidualMetres<.2);assert.equal(support.absoluteAccuracyMetres,null);assert.equal(review.absoluteAccuracyMetres,null);assert.equal(review.selectedPositionEstimated,true);assert.equal(review.otherCorrespondencesAccepted,false);
+});
+test('a plausible geometric overlap cannot certify object identity or override the observed signpost rejection',()=>{
+const wrong=[[461,708,575,817],[270,584,319,628],[151,630,234,705]],mathematical=intersectPanoramaSilhouettes(source.captures,wrong,{maximumDiameterMetres:3,maximumAreaMetres2:4});assert.ok(mathematical.areaMetres2>0);assert.equal(mathematical.runtimeActivationAllowed,false);assert.equal(source.policy.certifiesSemanticIdentity,false);assert.match(source.rejectedObservations[0].reason,/signpost/);assert.match(source.rejectedObservations[1].reason,/empty paving/);assert.equal(source.census.selectedPreparedBlocks,1);
+});
+test('original recessed near block has outward walls, an open top recess and a cheaper closed distant cap',()=>{
+const shapes=parkingBlockGeometry(source.selected.dimensionsEstimated,source.selected.colour,source.selected.recessColour),meshes=[];
+try{for(const [name,spec]of Object.entries({near:shapes.near,medium:shapes.medium})){assert.ok(spec.positions.every(Number.isFinite));assert.ok(spec.indices.every(i=>Number.isInteger(i)&&i>=0&&i<spec.positions.length/3));const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(spec.positions,3));g.setIndex(spec.indices);g.computeVertexNormals();const mesh=new T.Mesh(g,new T.MeshBasicMaterial({side:T.FrontSide}));mesh.updateMatrixWorld(true);meshes.push(mesh);const center=new T.Raycaster(new T.Vector3(0,1,0),new T.Vector3(0,-1,0)).intersectObject(mesh)[0];assert.ok(center);assert.ok(Math.abs(center.point.y-(name==='near'?.43:.55))<1e-6);const top=new T.Raycaster(new T.Vector3(.2,1,0),new T.Vector3(0,-1,0)).intersectObject(mesh)[0];assert.ok(Math.abs(top.point.y-.55)<1e-6);const side=new T.Raycaster(new T.Vector3(1,.2,0),new T.Vector3(-1,0,0)).intersectObject(mesh)[0];assert.ok(side&&side.point.x>.3&&side.point.x<.425);}
+assert.equal(shapes.near.positions.length/3,52);assert.equal(shapes.medium.positions.length/3,20);
+}finally{for(const m of meshes){m.geometry.dispose();m.material.dispose();}}
+});
+test('invalid, inverted or unbounded dimensions cannot generate a held solid',()=>{
+const seed=source.selected.dimensionsEstimated;for(const patch of [{baseWidth:0},{height:NaN},{topWidth:2},{recessWidth:1},{recessDepth:1}])assert.throws(()=>parkingBlockGeometry({...seed,...patch},source.selected.colour,source.selected.recessColour));
+});
+test('prepared footprint is native-body-free but fully conflicts with retained road presentation; no relocation or activation is permitted',()=>{
+const packet=read(review.output),road=CIVIC_ROADS.find(r=>r.id===review.roadConflict.id);assert.equal(packet.collider.noDoor,true);assert.equal(packet.collider.minHeight,0);assert.equal(packet.collider.height,.55);for(const b of CIVIC_BUILDINGS)assert.deepEqual(pc.intersection(packet.collider.rings,b.rings),[]);assert.ok(road.coordinates.slice(1).some((b,i)=>pc.intersection(packet.collider.rings,[roadStrip(road.coordinates[i],b,9)]).length));assert.equal(review.roadConflict.widthIsSurveyed,false);assert.ok(review.roadConflict.minimumFootprintClearanceMetres<-1);assert.ok(review.roadConflict.maximumConditionalSupportCentreDistanceMetres<review.roadConflict.requiredCentreDistanceMetres);assert.equal(review.roadConflict.anyConditionalPoseClearsRetainedRoad,false);assert.equal(review.activationAllowed,false);assert.equal(packet.runtimeActivated,false);assert.equal(review.runtimeChanged,false);
+});
+test('every pinned input and the ignored original packet match the durable source review',()=>{
+for(const[file,hash]of Object.entries(review.inputs))assert.equal(createHash('sha256').update(fs.readFileSync(file)).digest('hex'),hash,file);assert.equal(createHash('sha256').update(fs.readFileSync(review.output)).digest('hex'),review.outputSha256);assert.equal(review.sourcePixelsShipped,false);assert.equal(review.totalPhysicalBlockCount,null);assert.equal(fs.existsSync('public/game/valco-parking-blocks-data.js'),false);
+});

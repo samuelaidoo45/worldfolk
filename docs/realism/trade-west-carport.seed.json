@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "osu-trade-west-carport",
+  "name": "Trade Drive selected western carport",
+  "parentSourceId": 1202583894,
+  "parentSiteId": "osu-trade-northern-office",
+  "sourceIds": [],
+  "position": [
+    -0.19810725,
+    5.5502225
+  ],
+  "rotation": 0,
+  "width": 6,
+  "depth": 11,
+  "height": 2.8,
+  "rings": [
+    [
+      [
+        -0.198125,
+        5.550257
+      ],
+      [
+        -0.198097,
+        5.550257
+      ],
+      [
+        -0.198088,
+        5.550189
+      ],
+      [
+        -0.198119,
+        5.550187
+      ],
+      [
+        -0.198125,
+        5.550257
+      ]
+    ]
+  ],
+  "westEaves": 2.5,
+  "eastEaves": 2.8,
+  "roofThickness": 0.12,
+  "supportRadius": 0.055,
+  "frameStations": [
+    0.06,
+    0.35,
+    0.65,
+    0.94
+  ],
+  "supportFeet": [
+    0.06,
+    0.94
+  ],
+  "supportApex": 0.5,
+  "collisionSegments": 8,
+  "dimensionsEstimated": true,
+  "registrationEstimated": true,
+  "supportLayoutEstimated": true,
+  "currentAppearanceAccepted": false,
+  "publicAdmissionGranted": false,
+  "wholeCarportAccepted": false,
+  "referenceIds": [
+    "trade-west-carport-overhead-unknown",
+    "trade-west-carport-2024"
+  ]
+}
