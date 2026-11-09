@@ -22,4 +22,16 @@ Before mutation, the production schema was compared with migrations 0000–0011 
 
 Only additive migration `0012_map_transition_journal.sql` was then applied, creating review/receipt tables and indexes. No map transition or player migration was performed. Cloudflare Time Travel returned a pre-mutation recovery bookmark, retained privately outside source control. Automatic approval review rejected a full local database export, so no production/player dump was exported. A code rollback can retain the unused additive tables; database restoration is a separate maintainer operation.
 
-Previous production Worker version: `69f8daff-c58f-44f2-a48b-18ad563eedb9`. Deployment revision, resulting version and live checks will be recorded after publication.
+Previous production Worker version: `69f8daff-c58f-44f2-a48b-18ad563eedb9`.
+
+## Published result
+
+- Source/gameplay commit: [b07e179](https://github.com/samuelaidoo45/worldfolk/commit/b07e179), pushed to main. Exactly12,634 approved pending files were committed; ignored credentials, databases, source imagery and new review captures were excluded.
+- Cloudflare Worker: `441df9aa-f5f8-4e2a-b9ec-a14deb72bc21`, deployed9November2026 to [worldfolk.world](https://worldfolk.world/game/) and its www route.
+- Production migration list reports no pending migrations.
+- Live homepage and /game/ return200. The live app, map-release module, Valco tree data, LOD manifest and independence-west-south binary exactly match built bytes.
+- Public game GET returns200 with no signed-in self and a numeric online count; an unauthenticated game mutation returns401. No production fixture account, purchase or player mutation was used.
+- Chrome live boot completes to Press Start, then the game menu; no recorded browser warnings/errors. The session is signed out, so this is launch/menu and asset/API verification, not full signed-in gameplay or phone performance acceptance.
+- Post-commit Gitleaks scanned96 reachable commits with zero findings. Five pre-existing whitespace-only diff warnings in source-pinned builder/research files were retained; no hashes or resource gates were changed to hide failures.
+
+The release-record documentation commit follows the gameplay commit; it does not change the deployed runtime bytes. Construction resumes from the same Osu checkpoint, with the held road/block study and unfinished three-slot-drain work separate. Whole-area completion, current-condition evidence, full gameplay and physical-device acceptance remain open.

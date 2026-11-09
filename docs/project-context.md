@@ -1,5 +1,11 @@
 # Worldfolk project context and handoff
 
+## Latest production release — 9 November 2026
+
+The maintainer authorized the complete prepared release. Gameplay commit [b07e179](https://github.com/samuelaidoo45/worldfolk/commit/b07e179) is pushed and deployed as Cloudflare Worker `441df9aa-f5f8-4e2a-b9ec-a14deb72bc21` at [worldfolk.world/game/](https://worldfolk.world/game/). The additive0012map-transition tables are applied; already-present0006–0011schema was reconciled in the ledger without replaying account or advertising SQL. No player map transition, geography replacement or terrain activation.
+
+871smoke and26disposable D1/WebSocket checks, the build, source/binary/receipt verification and secret scans pass. Live launch/menu, selected exact assets and unauthenticated API boundaries are verified. Full signed-in browser gameplay and physical-phone performance remain unverified. The current construction checkpoint and open next action below are unchanged; earlier “no release” entries describe their historical checkpoint, superseded for publication by this release. The three-slot-drain research is unfinished and not activated. See [release scope, database/rollback notes and verification](releases/2026-11-09-osu-construction.md).
+
 ## Current checkpoint — Paired road edges reviewed; datum held
 
 9 November 2026. Resume `osu-01-valco-paired-road-edge-reviewed-datum-held` in Osu/OSU-01. Captured road-facing views at three independent supermarket Street View origins; August 2024 remains historical, with unknown publication/upload dates. Implemented a reusable paired finite-edge audit retaining both sides, actual overlap, camera disagreement and correlated height scenarios. The third median observation is car-occluded and excluded. A stale viewport capture was rejected and replaced after reload. No road, pavement, collider or concrete block is activated.
